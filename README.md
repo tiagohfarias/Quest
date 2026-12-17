@@ -1,4 +1,4 @@
-﻿# Quest
+# Quest
 
 Jogo de quiz competitivo 1x1, feito em HTML, CSS e JavaScript puro, sem instalação.
 
@@ -8,8 +8,8 @@ Jogo de quiz competitivo 1x1, feito em HTML, CSS e JavaScript puro, sem instala�
 2. Baixe o projeto:
 
    ```
-   git clone https://github.com/tiagohfarias/quest-jogo.git
-   cd quest-jogo/jogo
+   git clone https://github.com/tiagohfarias/Quest.git
+   cd Quest/jogo
    ```
 
 3. Suba um servidor local dentro da pasta `jogo`:

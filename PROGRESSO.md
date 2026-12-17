@@ -8,7 +8,7 @@ Atualizado em 17/12/2026. Resume o que já foi feito no jogo e o que ficou pende
 - A especificação original está no PDF da raiz: *Especificação de interface e funcionalidades jogo de quiz competitivo 1x1.pdf*.
 - `jogo/LEIA-ME.md` descreve o jogo, as perguntas e a parte de conta e login.
 - `wrangler.jsonc` aponta os assets para `jogo/`, para um futuro deploy no Cloudflare. O deploy ainda não foi feito.
-- **GitHub (17/12/2026):** o projeto está em https://github.com/tiagohfarias/quest-jogo (privado, conta tiagohfarias, branch `main`). Baixar com `git clone https://github.com/tiagohfarias/quest-jogo.git`. Ficam fora do repositório (`.gitignore`): `.certs/` (chave do certificado), `.wrangler/` (cache com dados da conta Cloudflare) e `_skills_origem/`. O repositório `tiagohfarias/Quest` que já existia é outro projeto e não foi mexido. Para enviar mudanças: `git add -A`, `git commit -m "..."`, `git push`.
+- **GitHub (17/12/2026):** o projeto está em https://github.com/tiagohfarias/Quest (privado, conta tiagohfarias, branch `main`). Baixar com `git clone https://github.com/tiagohfarias/Quest.git`. Ficam fora do repositório (`.gitignore`): `.certs/` (chave do certificado), `.wrangler/` (cache com dados da conta Cloudflare) e `_skills_origem/`. Ele foi criado como `quest-jogo` e depois renomeado para `Quest` na conta (o link antigo redireciona). Para enviar mudanças: `git add -A`, `git commit -m "..."`, `git push`.
 - A ideia do jogo é ter vários modos (1x1, verdadeiro ou falso, 2v2 em equipe...). O foco é **aprender**, e não só premiar quem já sabe.
 
 ## Como rodar
