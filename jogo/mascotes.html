@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quest — opções de mascote</title>
+<style>
+@font-face { font-family: 'Unbounded'; src: url('assets/fonts/unbounded.woff2') format('woff2'); font-weight: 200 900; }
+@font-face { font-family: 'Figtree'; src: url('assets/fonts/figtree.woff2') format('woff2'); font-weight: 300 900; }
+:root { --ink:#1C1B22; --ink-3:#6F6D78; --bg:#F3F1EB; --surface:#FCFBF8; --line:#E4E0D7; --zap:#FFC61A; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 500 16px/1.5 'Figtree', sans-serif; }
+main { max-width: 1120px; margin: 0 auto; padding: 48px 24px 80px; }
+h1 { font: 800 2.2rem/1.1 'Unbounded', sans-serif; letter-spacing: -.02em; margin: 0 0 8px; }
+.lead { color: var(--ink-3); margin: 0 0 36px; max-width: 64ch; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 20px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 24px; padding: 24px; box-shadow: 0 4px 0 var(--line); display: grid; gap: 14px; }
+.hero { display: grid; place-items: center; height: 200px; border-radius: 18px; }
+.hero svg { width: 180px; height: 180px; animation: bob 2.6s ease-in-out infinite; }
+@keyframes bob { 50% { transform: translateY(-6px); } }
+@media (prefers-reduced-motion: reduce) { .hero svg { animation: none; } }
+.num { font: 800 .75rem 'Unbounded'; color: var(--ink-3); letter-spacing: .08em; }
+h2 { font: 800 1.35rem/1.2 'Unbounded'; margin: 2px 0 4px; }
+.why { margin: 0; color: #4A4852; font-size: 15px; }
+.faces { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.face { background: var(--bg); border-radius: 14px; display: grid; justify-items: center; padding: 8px 4px 6px; font-size: 12px; font-weight: 700; color: var(--ink-3); }
+.face svg { width: 72px; height: 72px; }
+.sec { font: 800 1.5rem/1.2 'Unbounded'; margin: 40px 0 6px; }
+.lead.sub { margin-bottom: 20px; }
+.uses { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.chip { display: flex; align-items: center; padding: 8px 14px; border-radius: 14px; background: var(--bg); }
+.chip.dark { background: var(--ink); color: #fff; }
+.lock { display: inline-flex; align-items: center; gap: 8px; font: 800 1.3rem/1 'Unbounded'; letter-spacing: -.02em; }
+.lock svg { width: 32px; height: 32px; }
+.tab { display: flex; align-items: center; gap: 8px; background: #fff; border: 1px solid var(--line); border-radius: 10px 10px 0 0; padding: 7px 12px; font-size: 13px; }
+.tab svg { width: 16px; height: 16px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Quest: opções de mascote</h1>
+  <p class="lead">Doze personagens em duas levas, todos na paleta do jogo e no mesmo estilo simples e arredondado. Cada um aparece com três expressões (normal, quando acerta e quando erra), porque o mascote pode reagir nas partidas, e como logo, ao lado do nome.</p>
+  <h2 class="sec">Leva 2: mais charme, menos infantil</h2>
+  <p class="lead sub">Criaturas com mais personalidade: olhos simples em forma de pílula (o estilo dos mascotes de apps e IAs de hoje), sem bochechas rosadas, formas mais limpas. Fofos, mas que um adulto também usaria.</p>
+  <div class="grid" id="grid2"></div>
+  <h2 class="sec">Leva 1</h2>
+  <div class="grid" id="grid"></div>
+</main>
+<script>
+const INK = '#1C1B22', CHEEK = '#FF8FA3';
+
+// Rosto padrão. expr: 'normal' | 'feliz' | 'triste'. (x, y) = centro entre os olhos; s = escala; d = meia distância dos olhos.
+function face(x, y, s, d, expr, o = {}) {
+  const er = (o.eyeR || 7) * s, pr = (o.pupilR || 3.6) * s;
+  let g = '';
+  const eyes = [x - d, x + d];
+  if (o.ring) g += eyes.map((ex) => `<circle cx="${ex}" cy="${y}" r="${er + 3.5 * s}" fill="${o.ring}"/>`).join('');
+  if (expr === 'feliz') {
+    g += eyes.map((ex) => `<path d="M${ex - er * .75} ${y + er * .25} Q${ex} ${y - er * 1.05} ${ex + er * .75} ${y + er * .25}" fill="none" stroke="${INK}" stroke-width="${3 * s}" stroke-linecap="round"/>`).join('');
+  } else {
+    const dy = expr === 'triste' ? 1.8 * s : -1.4 * s, dx = expr === 'triste' ? 0 : 1 * s;
+    g += eyes.map((ex) => `<circle cx="${ex}" cy="${y}" r="${er}" fill="#fff"/><circle cx="${ex + dx}" cy="${y + dy}" r="${pr}" fill="${INK}"/><circle cx="${ex + dx + pr * .35}" cy="${y + dy - pr * .4}" r="${pr * .32}" fill="#fff"/>`).join('');
+    if (expr === 'triste') g += eyes.map((ex, i) => { const k = i ? 1 : -1; return `<path d="M${ex - k * er * .9} ${y - er * 1.25} L${ex + k * er * .5} ${y - er * 1.7}" stroke="${INK}" stroke-width="${2.4 * s}" stroke-linecap="round"/>`; }).join('');
+  }
+  if (!o.noCheeks) g += eyes.map((ex, i) => `<ellipse cx="${ex + (i ? 1 : -1) * er * .55}" cy="${y + er * 1.35}" rx="${3.8 * s}" ry="${2.4 * s}" fill="${CHEEK}" opacity=".6"/>`).join('');
+  if (!o.noMouth) {
+    const my = y + (o.mouthY || 11) * s;
+    if (expr === 'feliz') g += `<path d="M${x - 6.5 * s} ${my - 2 * s} Q${x} ${my + 11 * s} ${x + 6.5 * s} ${my - 2 * s} Z" fill="${INK}" stroke="${INK}" stroke-width="${1.5 * s}" stroke-linejoin="round"/><ellipse cx="${x}" cy="${my + 4.2 * s}" rx="${3 * s}" ry="${1.8 * s}" fill="${CHEEK}"/>`;
+    else if (expr === 'triste') g += `<path d="M${x - 4.5 * s} ${my + 3 * s} Q${x} ${my - 2 * s} ${x + 4.5 * s} ${my + 3 * s}" fill="none" stroke="${INK}" stroke-width="${2.6 * s}" stroke-linecap="round"/>`;
+    else g += `<path d="M${x - 5 * s} ${my} Q${x} ${my + 5.5 * s} ${x + 5 * s} ${my}" fill="none" stroke="${INK}" stroke-width="${2.6 * s}" stroke-linecap="round"/>`;
+  }
+  return g;
+}
+
+const M = [
+  {
+    nome: 'Quinho', bicho: 'o próprio Q',
+    why: 'Evolução da opção 4: uma bolinha amarela que é o próprio Q, com a perninha virando um rabinho. É a mais ligada ao nome do jogo, e qualquer pessoa desenha de memória.',
+    bg: '#E9EEFF', tile: ['#3E63DD', '#2A47A8'],
+    draw: (e) => `<path d="M66 70 Q76 78 86 88" stroke="#E0A800" stroke-width="13" stroke-linecap="round"/><path d="M66 68 Q76 76 85 85" stroke="#FFC61A" stroke-width="12" stroke-linecap="round"/>
+      <circle cx="48" cy="51" r="34" fill="#E0A800"/><circle cx="48" cy="48" r="34" fill="#FFC61A"/>
+      <ellipse cx="34" cy="28" rx="8" ry="4.5" fill="#FFE07A" transform="rotate(-30 34 28)"/>` + face(48, 46, 1.2, 12, e)
+  },
+  {
+    nome: 'Sofia', bicho: 'coruja',
+    why: 'A coruja é o símbolo do saber, então combina com "jogue e aprenda". Olhões amarelos (a cor do jogo) num corpo azul, que é a cor dos tópicos.',
+    bg: '#FFF6D6', tile: ['#FFC61A', '#C99500'],
+    draw: (e) => `<path d="M22 36 L24 10 L42 26 Z M78 36 L76 10 L58 26 Z" fill="#3E63DD" stroke="#3E63DD" stroke-width="5" stroke-linejoin="round"/>
+      <rect x="16" y="23" width="68" height="70" rx="32" fill="#2A47A8"/><rect x="16" y="20" width="68" height="70" rx="32" fill="#3E63DD"/>
+      <ellipse cx="50" cy="73" rx="20" ry="14" fill="#8EA6F0"/>
+      <path d="M16 56 Q8 70 20 80 Z M84 56 Q92 70 80 80 Z" fill="#2A47A8"/>
+      <path d="M40 91 v4 M44 91 v4 M56 91 v4 M60 91 v4" stroke="#E8860B" stroke-width="3.5" stroke-linecap="round"/>` +
+      face(50, 45, 1.25, 14, e, { eyeR: 8.5, pupilR: 4.4, ring: '#FFC61A', noMouth: true, noCheeks: e !== 'feliz' }) +
+      `<path d="M45 56 L55 56 L50 ${e === 'feliz' ? 65 : 62} Z" fill="#E8860B" stroke="#E8860B" stroke-width="2.5" stroke-linejoin="round"/>`
+  },
+  {
+    nome: 'Lumi', bicho: 'lampadinha',
+    why: 'A lâmpada da ideia, do "acendeu!" quando você descobre a resposta. Dá para ela brilhar mais forte quando você acerta e apagar quando erra.',
+    bg: '#E6F6F3', tile: ['#0E9888', '#0A6E62'],
+    draw: (e) => `${e === 'triste' ? '' : `<path d="M50 4 v8 M18 16 l6 6 M82 16 l-6 6 M8 44 h8 M92 44 h-8" stroke="#FFC61A" stroke-width="4.5" stroke-linecap="round"/>`}
+      <rect x="36" y="74" width="28" height="18" rx="6" fill="#6F6D78"/><path d="M37 80 h26 M37 86 h26" stroke="#4A4852" stroke-width="2.5"/>
+      <path d="M30 62 Q22 52 22 44 A28 28 0 0 1 78 44 Q78 52 70 62 Q64 68 64 76 H36 Q36 68 30 62 Z" fill="${e === 'triste' ? '#E7D9A8' : '#E0A800'}" transform="translate(0 3)"/>
+      <path d="M30 62 Q22 52 22 44 A28 28 0 0 1 78 44 Q78 52 70 62 Q64 68 64 76 H36 Q36 68 30 62 Z" fill="${e === 'triste' ? '#F3E9C6' : '#FFC61A'}"/>
+      <ellipse cx="36" cy="28" rx="7" ry="4" fill="#fff" opacity=".55" transform="rotate(-35 36 28)"/>` + face(50, 44, 1.1, 11, e)
+  },
+  {
+    nome: 'Bloop', bicho: 'bichinho com antena',
+    why: 'Uma criaturinha verde-água com uma antena que acende. Fofa, diferente de tudo, e a antena pode virar um "?" quando ela está pensando.',
+    bg: '#FFF0E0', tile: ['#FFE07A', '#E0A800'],
+    draw: (e) => `<path d="M50 24 Q46 14 52 6" stroke="#0A6E62" stroke-width="3.5" fill="none" stroke-linecap="round"/><circle cx="52" cy="6" r="5.5" fill="${e === 'triste' ? '#B9B6BF' : '#FFC61A'}"/>
+      <path d="M16 88 Q12 30 50 22 Q88 30 84 88 Q50 96 16 88 Z" fill="#0A6E62" transform="translate(0 3)"/>
+      <path d="M16 88 Q12 30 50 22 Q88 30 84 88 Q50 96 16 88 Z" fill="#0E9888"/>
+      <path d="M16 70 q-9 -2 -10 -12 M84 70 q9 -2 10 ${e === 'feliz' ? -22 : -12}" stroke="#0E9888" stroke-width="7" fill="none" stroke-linecap="round"/>
+      <ellipse cx="34" cy="38" rx="7" ry="4" fill="#fff" opacity=".3" transform="rotate(-35 34 38)"/>` + face(50, 54, 1.2, 12, e)
+  },
+  {
+    nome: 'Zuca', bicho: 'raposinha',
+    why: 'Raposa é esperta e curiosa, bem o espírito de um quiz. Laranja com detalhes amarelos, e o rabo pode ter a forma do Q no logo.',
+    bg: '#EEF0FF', tile: ['#E8860B', '#B2630A'],
+    draw: (e) => `<path d="M14 18 L22 54 L44 34 Z M86 18 L78 54 L56 34 Z" fill="#E8860B" stroke="#E8860B" stroke-width="6" stroke-linejoin="round"/>
+      <path d="M20 28 L25 48 L36 38 Z M80 28 L75 48 L64 38 Z" fill="#FFC61A" stroke="#FFC61A" stroke-width="3" stroke-linejoin="round"/>
+      <ellipse cx="50" cy="61" rx="36" ry="30" fill="#B2630A"/><ellipse cx="50" cy="58" rx="36" ry="30" fill="#E8860B"/>
+      <path d="M22 66 Q36 60 50 70 Q64 60 78 66 Q72 88 50 88 Q28 88 22 66 Z" fill="#FCFBF8"/>
+      <ellipse cx="50" cy="69" rx="4.5" ry="3.2" fill="${INK}"/>` + face(50, 52, 1.1, 14, e, { mouthY: 22, noCheeks: false })
+  },
+  {
+    nome: 'Pipo', bicho: 'pinguim',
+    why: 'Pinguim é simpático, simples de desenhar e cabe em qualquer tamanho. Preto como o "ink" do jogo, com bico e pés amarelos e barriga creme.',
+    bg: '#FFE9EA', tile: ['#E5484D', '#A9282D'],
+    draw: (e) => `<ellipse cx="50" cy="58" rx="34" ry="37" fill="#000"/><ellipse cx="50" cy="55" rx="34" ry="37" fill="${INK}"/>
+      <ellipse cx="50" cy="64" rx="24" ry="27" fill="#FCFBF8"/>
+      <path d="M17 54 q-12 8 -8 ${e === 'feliz' ? -12 : 20} M83 54 q12 8 8 ${e === 'feliz' ? -12 : 20}" stroke="${INK}" stroke-width="8" fill="none" stroke-linecap="round"/>
+      <ellipse cx="38" cy="93" rx="9" ry="4" fill="#FFC61A"/><ellipse cx="62" cy="93" rx="9" ry="4" fill="#FFC61A"/>
+      <ellipse cx="34" cy="24" rx="7" ry="4" fill="#fff" opacity=".18" transform="rotate(-35 34 24)"/>` +
+      face(50, 40, 1.15, 12, e, { noMouth: true }) +
+      `<path d="M43 53 L57 53 L50 ${e === 'feliz' ? 63 : 60} Z" fill="#FFC61A" stroke="#FFC61A" stroke-width="3" stroke-linejoin="round"/>`
+  }
+];
+
+// Leva 2: olhos em pílula, sem bochechas, expressões mais contidas.
+function face2(x, y, s, d, expr, o = {}) {
+  const col = o.col || INK, eyes = o.single ? [x] : [x - d, x + d];
+  let g = '';
+  eyes.forEach((ex, i) => {
+    if (expr === 'feliz') { g += `<path d="M${ex - 4 * s} ${y + 1.5 * s} Q${ex} ${y - 5.5 * s} ${ex + 4 * s} ${y + 1.5 * s}" fill="none" stroke="${col}" stroke-width="${2.8 * s}" stroke-linecap="round"/>`; return; }
+    g += `<ellipse cx="${ex}" cy="${y}" rx="${3.4 * s}" ry="${5.2 * s}" fill="${col}"/>`;
+    if (expr === 'triste') {
+      const left = o.single ? false : i === 0;
+      const a = left ? 0.6 * s : -2.6 * s, b = left ? -2.6 * s : 0.6 * s;
+      g += `<path d="M${ex - 5 * s} ${y - 7 * s} H${ex + 5 * s} V${y + b} L${ex - 5 * s} ${y + a} Z" fill="${o.lid}"/>`;
+    } else g += `<circle cx="${ex + 1.1 * s}" cy="${y - 2.2 * s}" r="${1.15 * s}" fill="#fff" opacity=".9"/>`;
+  });
+  if (o.mouth) {
+    const my = y + (o.mouthY || 8) * s;
+    if (expr === 'feliz') g += `<path d="M${x - 4.5 * s} ${my - 1 * s} Q${x} ${my + 6 * s} ${x + 4.5 * s} ${my - 1 * s} Z" fill="${o.mouth}" stroke="${o.mouth}" stroke-width="${1.2 * s}" stroke-linejoin="round"/>`;
+    else if (expr === 'triste') g += `<path d="M${x - 3 * s} ${my + 2 * s} Q${x} ${my - .6 * s} ${x + 3 * s} ${my + 2 * s}" fill="none" stroke="${o.mouth}" stroke-width="${2 * s}" stroke-linecap="round"/>`;
+    else g += `<path d="M${x - 3 * s} ${my} Q${x} ${my + 2.6 * s} ${x + 3 * s} ${my}" fill="none" stroke="${o.mouth}" stroke-width="${2 * s}" stroke-linecap="round"/>`;
+  }
+  return g;
+}
+const spark = (cx, cy, r, c = '#FFC61A') => `<path d="M${cx} ${cy - r} Q${cx} ${cy} ${cx + r} ${cy} Q${cx} ${cy} ${cx} ${cy + r} Q${cx} ${cy} ${cx - r} ${cy} Q${cx} ${cy} ${cx} ${cy - r} Z" fill="${c}"/>`;
+
+const M2 = [
+  {
+    nome: 'Nox', bicho: 'coruja noturna',
+    why: 'A coruja de novo, agora elegante: corpo escuro como o "ink" do jogo e olhos amarelos que parecem dois faróis. O olhar calmo passa sabedoria sem ser bebezinho.',
+    bg: '#FFF6D6', tile: ['#FFC61A', '#C99500'],
+    draw: (e) => `<path d="M25 32 L21 12 L40 24 Z M75 32 L79 12 L60 24 Z" fill="${INK}" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/>
+      <rect x="18" y="22" width="64" height="72" rx="31" fill="#000"/><rect x="18" y="19" width="64" height="72" rx="31" fill="${INK}"/>
+      <ellipse cx="50" cy="75" rx="18" ry="12" fill="#2C2B35"/>
+      <circle cx="37" cy="46" r="13" fill="#FFC61A"/><circle cx="63" cy="46" r="13" fill="#FFC61A"/>` +
+      face2(50, 46, 1.25, 13, e, { col: INK, lid: '#FFC61A' }) +
+      `<path d="M46 59 L54 59 L50 ${e === 'feliz' ? 67 : 65} Z" fill="#E8860B" stroke="#E8860B" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M40 92 v3 M45 92 v3 M55 92 v3 M60 92 v3" stroke="#FFC61A" stroke-width="3" stroke-linecap="round"/>` + (e === 'feliz' ? spark(86, 20, 7) + spark(14, 54, 4.5) : '')
+  },
+  {
+    nome: 'Orbi', bicho: 'planetinha',
+    why: 'Um pequeno planeta com anel amarelo: o "mundo do conhecimento" e o jogo para gente do mundo todo. É abstrato como os mascotes de IA de hoje, e funciona muito bem pequeno.',
+    bg: '#E9EEFF', tile: ['#1C1B22', '#000'],
+    draw: (e) => `<ellipse cx="50" cy="54" rx="46" ry="11" transform="rotate(-14 50 54)" fill="none" stroke="${e === 'triste' ? '#C9BE96' : '#FFC61A'}" stroke-width="5"/>
+      <circle cx="50" cy="57" r="29" fill="#2A47A8"/><circle cx="50" cy="54" r="29" fill="#3E63DD"/>
+      <circle cx="67" cy="38" r="4" fill="#5677E6"/><circle cx="34" cy="70" r="3" fill="#5677E6"/>
+      <ellipse cx="38" cy="36" rx="7" ry="4" fill="#fff" opacity=".22" transform="rotate(-35 38 36)"/>` +
+      face2(50, 50, 1.45, 11, e, { col: '#FCFBF8', lid: '#3E63DD', mouth: '#FCFBF8', mouthY: 8 }) +
+      `<path d="M4 54 A46 11 0 0 0 96 54" transform="rotate(-14 50 54)" fill="none" stroke="${e === 'triste' ? '#C9BE96' : '#FFC61A'}" stroke-width="5"/>` +
+      (e === 'triste' ? '' : spark(86, 18, e === 'feliz' ? 8 : 5) + (e === 'feliz' ? spark(14, 22, 5) : ''))
+  },
+  {
+    nome: 'Lume', bicho: 'vagalume',
+    why: 'Meio coruja, meio lâmpada: um vagalume que carrega a própria luz. Acende forte quando você acerta e apaga quando erra. A luz é a ideia de "aprender algo novo".',
+    bg: '#E6F6F3', tile: ['#0E9888', '#0A6E62'],
+    draw: (e) => `${e === 'triste' ? '' : '<circle cx="66" cy="68" r="31" fill="#FFC61A" opacity=".2"/>'}
+      <ellipse cx="44" cy="30" rx="11" ry="19" transform="rotate(-28 44 30)" fill="#D6E2FF" opacity=".9"/>
+      <ellipse cx="60" cy="30" rx="10" ry="17" transform="rotate(24 60 30)" fill="#D6E2FF" opacity=".9"/>
+      <ellipse cx="66" cy="68" rx="20" ry="18" fill="${e === 'triste' ? '#D9CFA6' : '#FFC61A'}"/>
+      <path d="M58 54 Q54 68 60 82 M70 52 Q66 68 72 84" stroke="${e === 'triste' ? '#C4B98E' : '#E0A800'}" stroke-width="2.5" fill="none"/>
+      <ellipse cx="52" cy="58" rx="13" ry="13" fill="#2C2B35"/>
+      <path d="M28 30 Q22 14 12 16 M42 28 Q46 12 56 10" stroke="${INK}" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <circle cx="12" cy="16" r="3.2" fill="#FFC61A"/><circle cx="56" cy="10" r="3.2" fill="#FFC61A"/>
+      <circle cx="36" cy="51" r="22" fill="#000"/><circle cx="36" cy="48" r="22" fill="${INK}"/>` +
+      face2(36, 47, 1.1, 8.5, e, { col: '#FFC61A', lid: INK, mouth: '#FFC61A', mouthY: 9 })
+  },
+  {
+    nome: 'Theo', bicho: 'gato de óculos',
+    why: 'Um gato com óculos redondos: o "nerd" charmoso, que sabe de tudo mas é tranquilo. Gato atrai todas as idades, e os óculos dizem "quiz" sem precisar de texto.',
+    bg: '#F2EAFB', tile: ['#FFE07A', '#E0A800'],
+    draw: (e) => `<path d="M20 42 L22 10 L45 27 Z M80 42 L78 10 L55 27 Z" fill="#8E4EC6" stroke="#8E4EC6" stroke-width="6" stroke-linejoin="round"/>
+      <path d="M25 33 L26 18 L37 27 Z M75 33 L74 18 L63 27 Z" fill="#C9A3EA" stroke="#C9A3EA" stroke-width="3" stroke-linejoin="round"/>
+      <ellipse cx="50" cy="59" rx="35" ry="30" fill="#6B3A99"/><ellipse cx="50" cy="56" rx="35" ry="30" fill="#8E4EC6"/>
+      <ellipse cx="50" cy="71" rx="13" ry="8" fill="#A876D6"/>
+      <path d="M8 64 H22 M9 71 L22 68 M92 64 H78 M91 71 L78 68" stroke="#C9A3EA" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="36" cy="52" r="11.5" fill="#FCFBF8"/><circle cx="64" cy="52" r="11.5" fill="#FCFBF8"/>` +
+      face2(50, 52, 1.05, 14, e, { col: INK, lid: '#FCFBF8' }) +
+      `<circle cx="36" cy="52" r="11.5" fill="none" stroke="${INK}" stroke-width="3"/><circle cx="64" cy="52" r="11.5" fill="none" stroke="${INK}" stroke-width="3"/>
+      <path d="M47.5 51 Q50 47.5 52.5 51" stroke="${INK}" stroke-width="3" fill="none"/>
+      <path d="M47 66 H53 L50 69.5 Z" fill="#FF8FA3" stroke="#FF8FA3" stroke-width="1.5" stroke-linejoin="round"/>` +
+      (e === 'feliz' ? `<path d="M44 72 Q50 80 56 72 Z" fill="${INK}"/>` : e === 'triste' ? `<path d="M45 75 Q50 71 55 75" stroke="${INK}" stroke-width="2" fill="none" stroke-linecap="round"/>` : `<path d="M50 69.5 Q47 74 43.5 72 M50 69.5 Q53 74 56.5 72" stroke="${INK}" stroke-width="2" fill="none" stroke-linecap="round"/>`)
+  },
+  {
+    nome: 'Tuca', bicho: 'tucano',
+    why: 'Um tucano: brasileiro como o jogo, mas famoso no mundo inteiro. O bico amarelo e laranja usa as cores do Quest, e o perfil fica marcante até no tamanho do ícone.',
+    bg: '#FFF0E0', tile: ['#3E63DD', '#2A47A8'],
+    draw: (e) => `<path d="M24 80 L14 98 L34 90 Z" fill="${INK}"/>
+      <ellipse cx="40" cy="63" rx="26" ry="32" fill="#000"/><ellipse cx="40" cy="60" rx="26" ry="32" fill="${INK}"/>
+      <ellipse cx="52" cy="62" rx="12" ry="14" fill="#FCFBF8"/>
+      <path d="M40 92 v4 M48 92 v4" stroke="#FFC61A" stroke-width="3.5" stroke-linecap="round"/>
+      <g transform="rotate(${e === 'feliz' ? 12 : e === 'triste' ? 4 : 0} 60 54)"><path d="M60 54 Q82 50 96 50 Q86 62 62 62 Z" fill="#E8860B"/></g>
+      <path d="M56 38 Q84 28 97 50 Q80 50 60 56 Z" fill="#FFC61A"/>
+      <path d="M90 41 Q95 45 97 50 Q93 50 90 50 Z" fill="${INK}" opacity=".85"/>
+      <circle cx="46" cy="40" r="8.5" fill="#3E63DD"/>` +
+      face2(46, 40, 1.05, 0, e, { single: true, col: INK, lid: '#3E63DD' }) + (e === 'feliz' ? spark(16, 26, 6) : '')
+  },
+  {
+    nome: 'Ink', bicho: 'gotinha de tinta',
+    why: 'Uma gota de tinta escura com olhos amarelos acesos: a mais minimalista de todas, quase um símbolo. Tinta lembra escrever, estudar, saber. É moderna como os mascotes de IA, e fica ótima ao lado do nome.',
+    bg: '#FFF6D6', tile: ['#FCFBF8', '#D9D4C8'],
+    draw: (e) => `<path d="M50 8 C58 22 82 42 82 64 A32 32 0 0 1 18 64 C18 42 42 22 50 8 Z" fill="#000" transform="translate(0 3)"/>
+      <path d="M50 8 C58 22 82 42 82 64 A32 32 0 0 1 18 64 C18 42 42 22 50 8 Z" fill="${INK}"/>
+      <ellipse cx="30" cy="58" rx="3.5" ry="9" transform="rotate(18 30 58)" fill="#fff" opacity=".16"/>` +
+      face2(50, 60, 1.6, 12, e, { col: '#FFC61A', lid: INK, mouth: '#FFC61A', mouthY: 8 }) +
+      (e === 'triste' ? '' : spark(82, 22, e === 'feliz' ? 8 : 5.5) + (e === 'feliz' ? spark(16, 30, 5) : ''))
+  }
+];
+
+const svg = (inner, vb = '0 0 100 100') => `<svg viewBox="${vb}" xmlns="http://www.w3.org/2000/svg">${inner}</svg>`;
+// Logo: o mascote dentro do bloco arredondado com a borda de baixo, como os ícones do jogo.
+const logo = (m) => svg(`<rect y="6" width="100" height="94" rx="27" fill="${m.tile[1]}"/><rect width="100" height="92" rx="27" fill="${m.tile[0]}"/><g transform="translate(12 10) scale(.76)">${m.draw('normal')}</g>`);
+
+const card = (m, i) => `
+  <section class="card">
+    <div class="hero" style="background:${m.bg}">${svg(m.draw('normal'))}</div>
+    <div><div class="num">OPÇÃO ${i} · ${m.bicho.toUpperCase()}</div><h2>${m.nome}</h2><p class="why">${m.why}</p></div>
+    <div class="faces">
+      <div class="face">${svg(m.draw('normal'))}Normal</div>
+      <div class="face">${svg(m.draw('feliz'))}Acertou!</div>
+      <div class="face">${svg(m.draw('triste'))}Errou</div>
+    </div>
+    <div class="uses">
+      <div class="chip"><span class="lock">${logo(m)}Quest</span></div>
+      <div class="chip dark"><span class="lock">${logo(m)}Quest</span></div>
+      <div class="tab">${logo(m)}Quest</div>
+    </div>
+  </section>`;
+document.getElementById('grid2').innerHTML = M2.map((m, i) => card(m, i + 7)).join('');
+document.getElementById('grid').innerHTML = M.map((m, i) => card(m, i + 1)).join('');
+</script>
+</body>
+</html>

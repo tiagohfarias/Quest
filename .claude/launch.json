@@ -1,0 +1,18 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "quest-https",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["serve_https.py"],
+      "port": 8443,
+      "url": "https://localhost:8443"
+    },
+    {
+      "name": "quest",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "http.server", "8000", "-d", "jogo"],
+      "port": 8000
+    }
+  ]
+}

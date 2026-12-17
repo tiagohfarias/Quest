@@ -1,0 +1,23 @@
+﻿# Chaves e certificados locais (nunca subir)
+.certs/
+*.pem
+*.key
+.env
+.env.*
+
+# Cache e configuracao local do Cloudflare Wrangler
+.wrangler/
+node_modules/
+
+# Arquivos locais do Claude
+.claude/settings.local.json
+
+# Copia de origem das skills (ja estao em .claude/skills)
+_skills_origem/
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+__pycache__/
+*.pyc

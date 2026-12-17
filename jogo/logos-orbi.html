@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quest — logos com o Orbi</title>
+<style>
+@font-face { font-family: 'Unbounded'; src: url('assets/fonts/unbounded.woff2') format('woff2'); font-weight: 200 900; }
+@font-face { font-family: 'Figtree'; src: url('assets/fonts/figtree.woff2') format('woff2'); font-weight: 300 900; }
+:root { --ink:#1C1B22; --ink-3:#6F6D78; --bg:#F3F1EB; --surface:#FCFBF8; --line:#E4E0D7; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 500 16px/1.5 'Figtree', sans-serif; }
+main { max-width: 1120px; margin: 0 auto; padding: 48px 24px 80px; }
+h1 { font: 800 2.2rem/1.1 'Unbounded', sans-serif; letter-spacing: -.02em; margin: 0 0 8px; }
+.lead { color: var(--ink-3); margin: 0 0 32px; max-width: 64ch; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(500px, 1fr)); gap: 20px; }
+@media (max-width: 560px) { .grid { grid-template-columns: 1fr; } }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 24px; padding: 22px; box-shadow: 0 4px 0 var(--line); display: grid; gap: 14px; }
+.stage { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.stage > div { border-radius: 16px; display: grid; place-items: center; height: 170px; padding: 16px; }
+.stage .light { background: var(--bg); }
+.stage .dark { background: var(--ink); }
+.stage svg { max-width: 100%; max-height: 120px; }
+.num { font: 800 .75rem 'Unbounded'; color: var(--ink-3); letter-spacing: .08em; }
+h2 { font: 800 1.3rem/1.2 'Unbounded'; margin: 2px 0 4px; }
+.why { margin: 0; color: #4A4852; font-size: 15px; }
+.small { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; font-size: 13px; color: var(--ink-3); font-weight: 600; }
+.tab { display: flex; align-items: center; gap: 8px; background: #fff; border: 1px solid var(--line); border-radius: 10px 10px 0 0; padding: 7px 12px; color: var(--ink); font-size: 13px; font-weight: 500; }
+.tab svg { width: 16px; height: 16px; }
+.app { width: 56px; height: 56px; }
+.app svg { width: 100%; height: 100%; }
+svg text { font-family: 'Unbounded', sans-serif; font-weight: 800; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Logos do Quest com o Orbi</h1>
+  <p class="lead">Seis ideias de logo usando o Orbi. Cada uma aparece em fundo claro e escuro, e embaixo no tamanho de ícone de app e de aba do navegador. O Orbi já está no jogo (entrada, partidas e resultado); o logo do topo muda quando você escolher um destes.</p>
+  <div class="grid" id="grid"></div>
+</main>
+<script src="js/orbi.js"></script>
+<script>
+const INK = '#1C1B22', ZAP = '#FFC61A', BLUE = '#3E63DD', BLUE_D = '#2A47A8';
+const orbi = (e = 'normal') => Q.orbiBody(e);
+const S = (vb, inner) => `<svg viewBox="${vb}" xmlns="http://www.w3.org/2000/svg">${inner}</svg>`;
+const tile = (top, deep, inner) => `<rect y="6" width="100" height="94" rx="27" fill="${deep}"/><rect width="100" height="92" rx="27" fill="${top}"/>${inner}`;
+// Planeta sem rosto, com o anel formando a perninha do Q.
+const planetQ = (ring = ZAP) => `<ellipse cx="50" cy="52" rx="44" ry="11" transform="rotate(-18 50 52)" fill="none" stroke="${ring}" stroke-width="7"/>
+  <circle cx="50" cy="55" r="27" fill="${BLUE_D}"/><circle cx="50" cy="52" r="27" fill="${BLUE}"/>
+  <ellipse cx="40" cy="38" rx="7" ry="4" fill="#fff" opacity=".25" transform="rotate(-35 40 38)"/>
+  <path d="M7 60 A44 11 0 0 0 93 44" transform="rotate(-18 50 52)" fill="none" stroke="${ring}" stroke-width="7" stroke-linecap="round"/>
+  <path d="M66 70 L86 90" stroke="${ring}" stroke-width="9" stroke-linecap="round"/>`;
+const word = (x, y, size, color, t = 'Quest', extra = '') => `<text x="${x}" y="${y}" font-size="${size}" fill="${color}" letter-spacing="-1.5" ${extra}>${t}</text>`;
+
+const L = [
+  {
+    nome: 'Orbi no bloco', tipo: 'ícone + nome',
+    why: 'O mais direto: o Orbi dentro do bloco escuro com a borda de baixo, igual aos botões e ícones do jogo, e o nome ao lado. Funciona como ícone de app e no topo do site.',
+    mark: (d) => tile(d ? '#2C2B35' : INK, d ? '#000' : '#000', `<g transform="translate(10 8) scale(.8)">${orbi()}</g>`),
+    full: (d) => S('0 0 330 100', `<g transform="scale(.9) translate(0 5)">${tile(d ? '#2C2B35' : INK, '#000', `<g transform="translate(10 8) scale(.8)">${orbi()}</g>`)}</g>` + word(104, 66, 50, d ? '#fff' : INK))
+  },
+  {
+    nome: 'O Orbi é o Q', tipo: 'nome com o mascote',
+    why: 'O Orbi vira a letra Q do nome, com uma perninha amarela. Lê "Quest" de longe e já apresenta o mascote. É o mais chamativo para a tela de entrada e para divulgação.',
+    mark: (d) => tile(BLUE, BLUE_D, `<g transform="translate(6 6) scale(.82)">${orbi('feliz')}</g><path d="M70 70 L84 84" stroke="${ZAP}" stroke-width="8" stroke-linecap="round"/>`),
+    full: (d) => S('0 0 330 110', `<g transform="translate(0 4)">${orbi('normal')}<path d="M70 72 L88 90" stroke="${ZAP}" stroke-width="9" stroke-linecap="round"/></g>` + word(96, 76, 60, d ? '#fff' : INK, 'uest'))
+  },
+  {
+    nome: 'Anel em volta do nome', tipo: 'nome com anel',
+    why: 'O anel amarelo do Orbi abraça a palavra Quest, passando por trás e pela frente das letras, e um Orbi pequeno orbita no canto. É elegante e fica bonito em camiseta, vídeo e redes sociais.',
+    mark: (d) => tile(INK, '#000', `<path d="M8 48 A42 16 0 0 1 92 48" transform="rotate(-10 50 48)" fill="none" stroke="${ZAP}" stroke-width="5" opacity=".55"/><text x="50" y="66" font-size="50" fill="#fff" text-anchor="middle">Q</text><path d="M8 48 A42 16 0 0 0 92 48" transform="rotate(-10 50 48)" fill="none" stroke="${ZAP}" stroke-width="5" stroke-linecap="round"/>`),
+    full: (d) => S('0 0 340 130', `<path d="M14 66 A152 34 0 0 1 318 66" transform="rotate(-5 166 66)" fill="none" stroke="${ZAP}" stroke-width="6" opacity=".55"/>
+      ${word(26, 86, 62, d ? '#fff' : INK)}
+      <path d="M14 66 A152 34 0 0 0 318 66" transform="rotate(-5 166 66)" fill="none" stroke="${ZAP}" stroke-width="6" stroke-linecap="round"/>
+      <g transform="translate(282 6) scale(.48)">${orbi('feliz')}</g>`)
+  },
+  {
+    nome: 'Planeta Q', tipo: 'símbolo + nome',
+    why: 'A versão "séria" do Orbi: o planeta sem rosto, com o anel virando a perninha do Q. Fica nítido até no ícone da aba, e o Orbi com rosto continua como mascote dentro do jogo.',
+    mark: (d) => tile(INK, '#000', `<g transform="translate(9 6) scale(.82)">${planetQ()}</g>`),
+    full: (d) => S('0 0 330 100', `<g transform="translate(0 2) scale(.96)">${planetQ()}</g>` + word(104, 68, 52, d ? '#fff' : INK))
+  },
+  {
+    nome: 'Selo', tipo: 'emblema redondo',
+    why: 'O Orbi dentro de um selo redondo com "QUEST · QUIZ 1X1" em volta, como um carimbo. Tem cara de jogo e de conquista, e serve para figurinhas, medalhas e a tela de abertura.',
+    mark: (d) => `<circle cx="50" cy="52" r="48" fill="#000"/><circle cx="50" cy="49" r="48" fill="${INK}"/><g transform="translate(14 13) scale(.72)">${orbi()}</g>`,
+    full: (d) => S('0 0 120 120', `<defs><path id="arc${d ? 'd' : 'l'}" d="M60 60 m-44 0 a44 44 0 1 1 88 0 a44 44 0 1 1 -88 0"/></defs>
+      <circle cx="60" cy="63" r="56" fill="#000"/><circle cx="60" cy="60" r="56" fill="${INK}"/>
+      <circle cx="60" cy="60" r="36" fill="#2C2B35"/>
+      <text font-size="10.5" fill="${ZAP}"><textPath href="#arc${d ? 'd' : 'l'}" textLength="272" lengthAdjust="spacing">QUEST · QUIZ 1X1 · QUEST · QUIZ 1X1 · </textPath></text>
+      <g transform="translate(29 30) scale(.62)">${orbi()}</g>`)
+  },
+  {
+    nome: 'Bloco amarelo', tipo: 'ícone + nome',
+    why: 'O Orbi sobre o amarelo do Quest, com o anel escuro para dar contraste. É o que mais salta aos olhos numa tela cheia de apps, e combina com o botão amarelo "Jogar".',
+    mark: (d) => tile(ZAP, '#C99500', `<g transform="translate(10 8) scale(.8)">${orbi().replaceAll(ZAP, INK)}</g>`),
+    full: (d) => S('0 0 330 100', `<g transform="scale(.9) translate(0 5)">${tile(ZAP, '#C99500', `<g transform="translate(10 8) scale(.8)">${orbi().replaceAll(ZAP, INK)}</g>`)}</g>` + word(104, 66, 50, d ? '#fff' : INK))
+  }
+];
+
+document.getElementById('grid').innerHTML = L.map((l, i) => `
+  <section class="card">
+    <div class="stage"><div class="light">${l.full(false)}</div><div class="dark">${l.full(true)}</div></div>
+    <div><div class="num">LOGO ${i + 1} · ${l.tipo.toUpperCase()}</div><h2>${l.nome}</h2><p class="why">${l.why}</p></div>
+    <div class="small"><span class="app">${S('0 0 100 100', l.mark(false))}</span>Ícone de app<span class="tab">${S('0 0 100 100', l.mark(false))}Quest — quiz 1x1</span></div>
+  </section>`).join('');
+</script>
+</body>
+</html>

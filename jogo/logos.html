@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quest — 5 opções de logo</title>
+<style>
+@font-face { font-family: 'Unbounded'; src: url('assets/fonts/unbounded.woff2') format('woff2'); font-weight: 200 900; }
+@font-face { font-family: 'Figtree'; src: url('assets/fonts/figtree.woff2') format('woff2'); font-weight: 300 900; }
+:root { --ink:#1C1B22; --ink-3:#6F6D78; --bg:#F3F1EB; --surface:#FCFBF8; --line:#E4E0D7; --zap:#FFC61A; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 500 16px/1.5 'Figtree', sans-serif; }
+main { max-width: 1080px; margin: 0 auto; padding: 48px 24px 80px; }
+h1 { font: 800 2.2rem/1.1 'Unbounded', sans-serif; letter-spacing: -.02em; margin: 0 0 8px; }
+.lead { color: var(--ink-3); margin: 0 0 40px; max-width: 60ch; }
+.opt { display: grid; grid-template-columns: 200px 1fr; gap: 32px; align-items: center; background: var(--surface); border: 1px solid var(--line); border-radius: 24px; padding: 28px; margin-bottom: 20px; box-shadow: 0 4px 0 var(--line); }
+.big svg { width: 176px; height: 176px; display: block; }
+.num { font: 800 .8rem 'Unbounded'; color: var(--ink-3); letter-spacing: .08em; }
+h2 { font: 800 1.5rem/1.2 'Unbounded'; margin: 4px 0 6px; letter-spacing: -.01em; }
+.why { margin: 0 0 20px; color: #4A4852; max-width: 58ch; }
+.uses { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+.chip { display: flex; align-items: center; gap: 10px; padding: 10px 16px; border-radius: 14px; background: var(--bg); }
+.chip.dark { background: var(--ink); color: #fff; }
+.lock { display: inline-flex; align-items: center; gap: 8px; font: 800 1.35rem/1 'Unbounded'; letter-spacing: -.02em; }
+.lock svg { width: 28px; height: 28px; }
+.lock.hero { font-size: 2rem; gap: 10px; }
+.lock.hero svg { width: 42px; height: 42px; }
+.tab { display: flex; align-items: center; gap: 8px; background: #fff; border: 1px solid var(--line); border-radius: 10px 10px 0 0; padding: 7px 14px; font-size: 13px; }
+.tab svg { width: 16px; height: 16px; }
+.lbl { font-size: 12px; color: var(--ink-3); font-weight: 700; width: 100%; margin-top: 4px; }
+@media (max-width: 720px) { .opt { grid-template-columns: 1fr; justify-items: start; } .big svg { width: 128px; height: 128px; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Quest: 5 opções de logo</h1>
+  <p class="lead">Todas usam a paleta e o estilo do jogo: o mesmo bloco arredondado com a "borda de baixo" dos botões e dos ícones de categoria. Cada opção aparece grande, no topo do jogo, na tela de entrada, no fundo escuro e na aba do navegador.</p>
+  <div id="list"></div>
+</main>
+<script>
+// Base comum: bloco arredondado com a borda de baixo mais escura, como os ícones de categoria.
+const tile = (top, deep) => `<rect y="5" width="64" height="59" rx="17" fill="${deep}"/><rect width="64" height="58" rx="17" fill="${top}"/>`;
+const svg = (inner) => `<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">${inner}</svg>`;
+
+const OPTS = [
+  {
+    nome: 'Q Relâmpago',
+    why: 'Um Q grosso em amarelo, com a perninha virando um raio. Passa a ideia de resposta rápida e disputa 1x1, e usa o amarelo "zap" que o jogo já tem.',
+    svg: svg(tile('#1C1B22', '#000') +
+      `<circle cx="30" cy="27" r="14" fill="none" stroke="#FFC61A" stroke-width="8.5"/>
+       <path d="M35 33 L53 28 L46 39.5 L58 53 L36 45 L41 38.5 Z" fill="#FFC61A" stroke="#1C1B22" stroke-width="2.5" stroke-linejoin="round"/>`)
+  },
+  {
+    nome: 'Roda de Categorias',
+    why: 'O Q é uma roda colorida com as cores das categorias (geografia, cinema, esportes, animais, espaço, TV). Mostra de cara que o jogo tem de tudo, e combina com os ícones coloridos da tela de entrada.',
+    svg: (() => {
+      const cols = ['#0E9888', '#E5484D', '#2B9A66', '#5C9A1B', '#3E63DD', '#8E4EC6'];
+      const r = 14.5, C = 2 * Math.PI * r, seg = C / 6;
+      const arcs = cols.map((c, i) => `<circle cx="31" cy="28" r="${r}" fill="none" stroke="${c}" stroke-width="10" stroke-dasharray="${seg - 1.6} ${C - seg + 1.6}" stroke-dashoffset="${-i * seg}" transform="rotate(-90 31 28)"/>`).join('');
+      return svg(tile('#1C1B22', '#000') + arcs +
+        `<path d="M39 36 L50 47" stroke="#1C1B22" stroke-width="10" stroke-linecap="round"/>
+         <path d="M39 36 L50 47" stroke="#FFC61A" stroke-width="7" stroke-linecap="round"/>`);
+    })()
+  },
+  {
+    nome: 'Q Certeiro',
+    why: 'A perninha do Q é um "certo" (✓): o momento bom do jogo, quando você acerta. Fundo amarelo com o Q escuro: é a opção que mais chama atenção numa lista de apps.',
+    svg: svg(tile('#FFC61A', '#C99500') +
+      `<circle cx="29" cy="27" r="14" fill="none" stroke="#1C1B22" stroke-width="8.5"/>
+       <path d="M33 39 L40 46 L54 30" fill="none" stroke="#FFC61A" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+       <path d="M33 39 L40 46 L54 30" fill="none" stroke="#1F9D55" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>`)
+  },
+  {
+    nome: 'Q Curioso',
+    why: 'O Q vira um personagem: dois olhos olhando para cima, como quem está pensando na resposta. Um mascote deixa o jogo mais simpático e fácil de lembrar (dá para usar ele nas telas de vitória e derrota depois).',
+    svg: svg(tile('#3E63DD', '#2A47A8') +
+      `<circle cx="30" cy="28" r="17" fill="#FFC61A"/>
+       <path d="M40 39 L51 50" stroke="#FFC61A" stroke-width="9" stroke-linecap="round"/>
+       <circle cx="30" cy="28" r="9.5" fill="#1C1B22"/>
+       <circle cx="26.5" cy="27" r="3.4" fill="#fff"/><circle cx="34" cy="27" r="3.4" fill="#fff"/>
+       <circle cx="27.6" cy="25.6" r="1.6" fill="#1C1B22"/><circle cx="35.1" cy="25.6" r="1.6" fill="#1C1B22"/>`)
+  },
+  {
+    nome: 'Lupa da Busca',
+    why: 'Quest quer dizer busca, missão. O Q vira uma lupa, com um brilho dentro: a curiosidade de descobrir algo novo a cada pergunta, que é a proposta "jogue, aprenda e evolua".',
+    svg: svg(tile('#0E9888', '#0A6E62') +
+      `<path d="M40 38 L51 49" stroke="#1C1B22" stroke-width="10" stroke-linecap="round"/>
+       <circle cx="29" cy="26" r="13" fill="#E6F6F3" stroke="#FFC61A" stroke-width="7"/>
+       <path d="M29 17.5 C30 23 32 25 37.5 26 C32 27 30 29 29 34.5 C28 29 26 27 20.5 26 C26 25 28 23 29 17.5 Z" fill="#FFC61A"/>`)
+  }
+];
+
+document.getElementById('list').innerHTML = OPTS.map((o, i) => `
+  <section class="opt">
+    <div class="big">${o.svg}</div>
+    <div>
+      <div class="num">OPÇÃO ${i + 1}</div>
+      <h2>${o.nome}</h2>
+      <p class="why">${o.why}</p>
+      <div class="uses">
+        <div class="chip"><span class="lock">${o.svg}Quest</span></div>
+        <div class="chip"><span class="lock hero">${o.svg}Quest</span></div>
+        <div class="chip dark"><span class="lock">${o.svg}Quest</span></div>
+        <div class="tab">${o.svg}Quest — quiz 1x1</div>
+      </div>
+    </div>
+  </section>`).join('');
+</script>
+</body>
+</html>
