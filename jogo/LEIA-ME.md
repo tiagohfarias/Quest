@@ -6,7 +6,7 @@ Abra o arquivo `index.html` em qualquer navegador moderno (Chrome, Edge, Firefox
 
 - **Primeira abertura:** nome, país, escolha de pelo menos 3 tópicos (agrupados por categoria) e sugestões de rivais para seguir.
 - **1004 tópicos** em 16 categorias (Filmes e TV, Música, Esportes, Ciência, Natureza e Animais, Tecnologia, Geografia, Brasil, Games, Arte e Cultura, Livros e Literatura, Idiomas, Estilo de vida, Comida e Bebida, História e Conhecimentos gerais), cada um com cor e ícone próprios e seis títulos temáticos por faixa de nível.
-- **Partida 1x1:** sorteio do rival (um robô), confronto, 7 perguntas de 10 segundos, pontos por velocidade (até 20) e última pergunta em dobro.
+- **Partida 1x1:** sorteio do rival, confronto, 7 perguntas de 10 segundos, pontos por velocidade (até 20) e última pergunta em dobro.
 - **Resultado:** placar, revanche, outro rival ou outra quest, XP e a revisão das perguntas que você errou.
 - **Progressão:** nível e título por tópico, nível geral, conquistas e estatísticas.
 - **Rivais:** ranking (Seguidos, País, Mundo), perfil com o seu retrospecto contra cada um, desafios e chat com respostas prontas. O histórico de partidas aparece no Início, no perfil e em cada quest.
@@ -34,7 +34,7 @@ Os botões "Continuar com o Google" e "Continuar com Facebook" aparecem na prime
 
 ## O que é simulado
 
-Tudo roda no navegador, sem servidor. Os adversários são 42 robôs com nome, nível de habilidade, país e tópicos preferidos, e o jogo diz isso ao jogador. O progresso fica salvo no próprio navegador (localStorage). Partidas online de verdade entre pessoas e login conferido precisam de um servidor (por exemplo Node.js com WebSocket, ou Firebase/Supabase) — a estrutura do código já separa os dados (`data.js`, `social.js`) para facilitar essa troca.
+Tudo roda no navegador, sem servidor. Os adversários são 42 robôs com nome, nível de habilidade, país e tópicos preferidos; os textos do jogo dizem só "rivais". O progresso fica salvo no próprio navegador (localStorage). Partidas online de verdade entre pessoas e login conferido precisam de um servidor (por exemplo Node.js com WebSocket, ou Firebase/Supabase) — a estrutura do código já separa os dados (`data.js`, `social.js`) para facilitar essa troca.
 
 ## Arquivos
 

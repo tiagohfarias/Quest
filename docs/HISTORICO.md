@@ -342,3 +342,4 @@ Atualizado em 17/12/2026. Resume o que já foi feito no jogo e o que ficou pende
 - Pedido do Tiago: a régua podia confundir, e os pontos no topo já mostram quem está ganhando. `trilha()` saiu da partida, do resultado, do histórico e da entrada. No lugar, a partida mostra "Pergunta 3 de 7".
 - **Entrada:** voltou a frase "Jogue, aprenda e evolua a cada pergunta.", onde ficava o exemplo da régua.
 - Saiu da entrada a frase sobre 1.004 quests e rivais robôs: o número vai mudar, e no futuro os rivais serão pessoas.
+- Os outros textos também deixaram de dizer que os rivais são robôs, a pedido do Tiago. O Robô de Treino do modo visitante ficou.

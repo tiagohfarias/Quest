@@ -365,7 +365,7 @@
         const sugg = (byTopic.length ? byTopic : D.PLAYERS).slice(0, 8);
         if (!draft.followSet) { draft.follow = sugg.slice(0, 4).map((p) => p.id); draft.followSet = true; }
         root.innerHTML = `<div class="onb"><div class="onb-card">
-          <div class="onb-hero"><h1 class="h-display">Rivais das suas quests</h1><p class="muted">São robôs, cada um bom em alguns assuntos. Siga os que você quer ter por perto no ranking.</p></div>
+          <div class="onb-hero"><h1 class="h-display">Rivais das suas quests</h1><p class="muted">Cada um é bom em alguns assuntos. Siga os que você quer ter por perto no ranking.</p></div>
           ${steps(2)}${stepNav()}
           <div class="card list" style="padding:8px">${sugg.map((p) => `<div class="row-item">${avatar(p.id)}<p class="who"><span><b>${esc(p.name)} ${flag(p.country)}</b><small>${p.favs.map((f) => esc(topicById[f].name)).join(', ')}</small></span></p><button class="btn sm ${draft.follow.includes(p.id) ? 'on' : ''}" data-f="${p.id}" aria-pressed="${draft.follow.includes(p.id)}">${draft.follow.includes(p.id) ? 'Seguindo' : 'Seguir'}</button></div>`).join('')}</div>
           <button class="btn zap xl block" data-done>Começar a jogar</button></div></div>`;
@@ -567,7 +567,7 @@
         <small class="muted">${fmt(L.need - L.into)} XP para o nível ${L.level + 1}${L.level < 22 ? `. Próximo título no nível ${D.TITLE_BANDS.find((b) => b > L.level)}` : ''}</small>
       </section>
       <div class="two-col section">
-        <section><div class="section-head"><h2 class="h-section">Ranking</h2></div><p class="muted nota">Você contra os ${D.PLAYERS.length} robôs do jogo.</p>
+        <section><div class="section-head"><h2 class="h-section">Ranking</h2></div><p class="muted nota">Sua posição entre os rivais desta quest.</p>
           <div class="tabs" role="tablist">${[['amigos', 'Seguidos'], ['pais', countryName(s.me.country)], ['mundo', 'Mundo']].map(([k, l]) => `<button role="tab" data-tab="${k}" aria-selected="${k === tab}">${esc(l)}</button>`).join('')}</div>
           <div id="rank">${rankingRows(tid, tab)}</div></section>
         <section><div class="section-head"><h2 class="h-section">Suas partidas</h2></div>${partidas(s.history.filter((h) => h.topic === tid).slice(0, 8), 'Sua primeira partida nesta quest aparece aqui.')}</section>
@@ -613,7 +613,7 @@
         ${avatar(id)}<div class="pcard-id"><h1>${esc(p.name)}</h1>
           <p>${flag(p.country, true)} ${esc(countryName(p.country))}</p>
           ${p.bio ? `<p>${esc(p.bio)}</p>` : mine ? '<p><a href="#/ajustes">Adicione uma bio</a></p>' : ''}</div>
-        <p class="pcard-lvl"><span>${mine ? esc(Q.globalTitle(G.level)) : 'Robô, melhor nível'}</span><b>${mine ? '<span class="sr-only">Nível </span>' : ''}${mine ? G.level : best}</b></p>
+        <p class="pcard-lvl"><span>${mine ? esc(Q.globalTitle(G.level)) : 'Melhor nível'}</span><b>${mine ? '<span class="sr-only">Nível </span>' : ''}${mine ? G.level : best}</b></p>
         ${mine ? xpBar(G) : ''}
         <div class="pcard-acts">${mine ? `<a class="btn follow" href="#/ajustes">${icon('pencil-simple')}Editar perfil</a><span>ID ${esc(Q.account.fmtCode(Q.playerCode(id)))}</span><span>Você segue ${n} ${n === 1 ? 'rival' : 'rivais'}</span>` :
           `<button class="btn zap" data-challenge>${icon('sword')}Desafiar</button>
@@ -640,7 +640,7 @@
     const s = S();
     const ids = Object.keys(s.chats).filter((id) => s.chats[id].length).sort((a, b) => s.chats[b].at(-1).ts - s.chats[a].at(-1).ts);
     const others = s.followsPlayers.filter((id) => !ids.includes(id));
-    root.innerHTML = `<div class="page-head"><h1 class="h-display">Mensagens</h1></div><p class="muted nota">Os rivais são robôs e respondem com frases prontas.</p>
+    root.innerHTML = `<div class="page-head"><h1 class="h-display">Mensagens</h1></div>
       ${ids.length ? `<div class="card inbox" style="padding:8px">${ids.map((id) => { const p = person(id), last = s.chats[id].at(-1), unread = last.from !== 'me' && last.ts > (s.chatRead[id] || 0);
         return `<a href="#/mensagens/${id}" class="${unread ? 'unread' : ''}">${avatar(id)}<span class="who" style="flex:1"><span><b>${esc(p.name)} ${flag(p.country)}</b><span class="preview">${last.from === 'me' ? 'Você: ' : ''}${esc(last.text)}</span></span></span><time>${ago(last.ts)}</time></a>`; }).join('')}</div>`
         : `<p class="vazio">${others.length ? 'Nenhuma conversa ainda. Escolha um rival para começar.' : 'Nenhuma conversa ainda. <a href="#/topicos">Busque um rival</a> e mande a primeira mensagem.'}</p>`}
@@ -651,7 +651,7 @@
     const s = S(); const p = playerById[id]; if (!p) return screens.notFound(root);
     s.chats[id] = s.chats[id] || []; s.chatRead[id] = Date.now(); Q.save(); Q.app.refreshBadges();
     root.innerHTML = `<section class="card chat">
-      <div class="chat-head"><a class="icon-btn" href="#/mensagens" aria-label="Voltar">${icon('arrow-left')}</a><a class="who" href="#/perfil/${id}">${avatar(id)}<div><b>${esc(p.name)} ${flag(p.country)}</b><small>Respostas prontas</small></div></a><button class="btn sm zap" data-challenge>${icon('sword')}Desafiar</button></div>
+      <div class="chat-head"><a class="icon-btn" href="#/mensagens" aria-label="Voltar">${icon('arrow-left')}</a><a class="who" href="#/perfil/${id}">${avatar(id)}<div><b>${esc(p.name)} ${flag(p.country)}</b><small>${p.favs.map((f) => esc(topicById[f].name)).join(', ')}</small></div></a><button class="btn sm zap" data-challenge>${icon('sword')}Desafiar</button></div>
       <div class="chat-log" id="log" aria-live="polite"></div>
       <form class="chat-form"><label class="sr-only" for="msg">Mensagem</label><input id="msg" autocomplete="off" maxlength="500" placeholder="Escreva uma mensagem"><button class="btn" type="submit" aria-label="Enviar">${icon('paper-plane-right')}</button></form></section>`;
     const log = $('#log', root);

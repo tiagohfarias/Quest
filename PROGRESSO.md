@@ -28,5 +28,6 @@ Ao concluir uma pendência, tire-a daqui e registre o que foi feito no fim de `d
 
 ### Deploy no Cloudflare
 
+- Se abrir ao público antes de ter rivais reais, avisar no jogo que eles são simulados.
 - Conferir o nome em `wrangler.jsonc`: está `uest`, provável erro de digitação.
 - Trocar o tradutor de `js/idioma.js`, que usa um endpoint não oficial do Google. Opções: API paga ou textos traduzidos à mão.
