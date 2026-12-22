@@ -204,23 +204,6 @@ QTOPICOS([
     ['Clara Nunes nasceu em qual estado?', 'Minas Gerais', 'Rio de Janeiro', 'Bahia', 'Pernambuco'],
     ['Qual cantora ficou conhecida como "a madrinha do samba"?', 'Beth Carvalho', 'Alcione', 'Clara Nunes', 'Dona Ivone Lara']
   ] },
-  { id: 'jazz', name: 'Jazz e Blues', cat: 'musica', color: '#2C4A7A', icon: 'music-notes-simple', titles: ['Ouvinte', 'Frequentador de Clube', 'Improvisador', 'Solista', 'Bandleader', 'Lenda do Jazz'], q: [
-    ['Qual cidade americana é considerada o berço do jazz?', 'Nova Orleans', 'Chicago', 'Nova York', 'Memphis'],
-    ['Qual instrumento Louis Armstrong tocava?', 'Trompete', 'Saxofone', 'Piano', 'Trombone'],
-    ['Qual é o álbum mais vendido de Miles Davis?', 'Kind of Blue', 'Bitches Brew', 'A Love Supreme', 'Time Out'],
-    ['"Bird" era o apelido de qual saxofonista?', 'Charlie Parker', 'John Coltrane', 'Sonny Rollins', 'Stan Getz'],
-    ['Como B.B. King chamava sua guitarra?', 'Lucille', 'Blackie', 'Trigger', 'Rosie'],
-    ['O blues do Delta nasceu às margens de qual rio?', 'Mississippi', 'Hudson', 'Colorado', 'Missouri'],
-    ['Qual cantora era chamada de "a primeira-dama da canção"?', 'Ella Fitzgerald', 'Billie Holiday', 'Nina Simone', 'Sarah Vaughan'],
-    ['Qual grupo gravou "Take Five" (1959)?', 'Dave Brubeck Quartet', 'Miles Davis Quintet', 'Modern Jazz Quartet', 'Duke Ellington Orchestra'],
-    ['Qual instrumento John Coltrane tocava?', 'Saxofone', 'Trompete', 'Contrabaixo', 'Bateria'],
-    ['Qual canção de Billie Holiday denunciava os linchamentos nos EUA?', 'Strange Fruit', 'Summertime', 'God Bless the Child', 'My Funny Valentine'],
-    ['Qual instrumento Duke Ellington tocava?', 'Piano', 'Clarinete', 'Trompete', 'Vibrafone'],
-    ['O que é "scat" no jazz?', 'Cantar sílabas sem sentido imitando instrumentos', 'Um tipo de bateria', 'Uma pausa longa', 'Tocar sem partitura'],
-    ['Segundo a lenda, onde o bluesman Robert Johnson vendeu a alma ao diabo?', 'Numa encruzilhada', 'Num cemitério', 'Num bar', 'Numa igreja'],
-    ['Qual estilo de jazz rápido e complexo surgiu nos anos 1940 com Parker e Gillespie?', 'Bebop', 'Swing', 'Dixieland', 'Cool jazz'],
-    ['Qual trompetista ficou famoso pelo trompete com a campana virada para cima?', 'Dizzy Gillespie', 'Miles Davis', 'Louis Armstrong', 'Chet Baker']
-  ] },
   { id: 'instrumentos', name: 'Instrumentos Musicais', cat: 'musica', color: '#8A4B2A', icon: 'metronome', titles: ['Batucador', 'Aprendiz', 'Músico de Banda', 'Multi-instrumentista', 'Luthier', 'Virtuose'], q: [
     ['Quantas cordas tem um violão comum?', '6', '4', '5', '7'],
     ['Quem é considerado o inventor do piano, por volta de 1700?', 'Bartolomeo Cristofori', 'Henry Steinway', 'Wolfgang Amadeus Mozart', 'Antonio Stradivari'],
@@ -237,23 +220,6 @@ QTOPICOS([
     ['O ukulele se popularizou em qual lugar, a partir de um instrumento levado por imigrantes da Ilha da Madeira?', 'Havaí', 'México', 'Brasil', 'Filipinas'],
     ['O didgeridoo é um instrumento tradicional de qual povo?', 'Aborígenes da Austrália', 'Maoris da Nova Zelândia', 'Incas', 'Inuítes'],
     ['Quantas cordas tem um violino?', '4', '5', '6', '3']
-  ] },
-  { id: 'teoriamusical', name: 'Teoria Musical', cat: 'musica', color: '#5A4FB0', icon: 'music-note-simple', titles: ['Solfejador', 'Aluno de Conservatório', 'Leitor de Partitura', 'Arranjador', 'Compositor', 'Maestro'], q: [
-    ['Quantas notas musicais naturais existem (dó, ré, mi...)?', '7', '5', '8', '12'],
-    ['Quantas linhas tem a pauta musical?', '5', '4', '6', '7'],
-    ['Na clave de sol, qual nota fica na segunda linha da pauta?', 'Sol', 'Dó', 'Fá', 'Mi'],
-    ['Qual símbolo eleva uma nota em meio tom?', 'Sustenido', 'Bemol', 'Bequadro', 'Fermata'],
-    ['O que o bemol faz com uma nota?', 'Abaixa meio tom', 'Eleva meio tom', 'Dobra a duração', 'Cancela a alteração'],
-    ['Uma semibreve vale quantas semínimas?', '4', '2', '8', '3'],
-    ['Quantos semitons há em uma oitava?', '12', '8', '7', '10'],
-    ['O que significa "piano" numa partitura?', 'Tocar suavemente', 'Tocar rápido', 'Tocar com força', 'Usar o pedal'],
-    ['O que indica a palavra "allegro"?', 'Um andamento rápido', 'Um andamento lento', 'Tocar baixinho', 'Repetir o trecho'],
-    ['Um acorde maior é formado por tônica, terça maior e...', 'Quinta justa', 'Quarta justa', 'Sétima menor', 'Sexta maior'],
-    ['Quantos sustenidos ou bemóis tem a escala de dó maior?', 'Nenhum', '1', '2', '3'],
-    ['Quem deu nome às notas (ut, ré, mi...) a partir de um hino, no século 11?', 'Guido d\'Arezzo', 'Johann Sebastian Bach', 'Pitágoras', 'Giovanni Palestrina'],
-    ['Quantos tempos tem cada compasso de 3/4?', '3', '4', '2', '6'],
-    ['O que significa "crescendo"?', 'Aumentar a intensidade aos poucos', 'Acelerar o andamento', 'Subir uma oitava', 'Parar de repente'],
-    ['Na notação por letras, a letra "A" corresponde a qual nota?', 'Lá', 'Dó', 'Ré', 'Si']
   ] },
   { id: 'kpop', name: 'K-pop', cat: 'musica', color: '#D6408A', icon: 'microphone', titles: ['Ouvinte', 'Fã de Clipe', 'Trainee', 'Idol', 'Líder do Grupo', 'Lenda do K-pop'], q: [
     ['Qual grupo lançou "Dynamite" (2020)?', 'BTS', 'EXO', 'SEVENTEEN', 'Stray Kids'],

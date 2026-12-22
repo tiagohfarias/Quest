@@ -1,0 +1,63 @@
+/* Quest — perguntas extras: Pinturas Famosas. */
+
+// Veio da quest "Van Gogh e Pós-impressionismo", juntada em 22/12/2026.
+QMAIS('pinturasfamosas', [
+  ['Qual quadro de Van Gogh tem um céu em redemoinhos sobre uma vila?', 'A Noite Estrelada', 'Os Girassóis', 'O Quarto em Arles', 'Os Comedores de Batata'],
+  ['Qual flor Van Gogh pintou em vários vasos famosos?', 'Girassol', 'Rosa', 'Tulipa', 'Lírio'],
+  ['Qual era a nacionalidade de Van Gogh?', 'Holandesa', 'Francesa', 'Belga', 'Alemã'],
+  ['Qual irmão sustentou e trocou cartas com Van Gogh?', 'Theo', 'Johan', 'Paul', 'Vincent Jr.'],
+  ['Qual parte do corpo Van Gogh cortou em 1888?', 'Parte da orelha', 'Um dedo', 'O cabelo', 'A barba'],
+  ['Quantos quadros Van Gogh vendeu em vida, segundo a tradição?', 'Quase nenhum', 'Centenas', 'Cerca de cinquenta', 'Mais de mil'],
+  ['Com qual pintor Van Gogh brigou em Arles?', 'Paul Gauguin', 'Claude Monet', 'Paul Cézanne', 'Georges Seurat'],
+  ['Qual pintor pós-impressionista pintou mulheres no Taiti?', 'Paul Gauguin', 'Van Gogh', 'Toulouse-Lautrec', 'Seurat'],
+  ['Qual pintor criou a técnica de pontinhos, o pontilhismo?', 'Georges Seurat', 'Cézanne', 'Matisse', 'Degas'],
+  ['Qual pintor retratou o cabaré Moulin Rouge em cartazes?', 'Toulouse-Lautrec', 'Gauguin', 'Renoir', 'Manet'],
+  ['Em qual cidade fica o Museu Van Gogh?', 'Amsterdã', 'Paris', 'Arles', 'Bruxelas'],
+  ['Qual pintor de maçãs e montanhas é chamado de "pai da arte moderna"?', 'Paul Cézanne', 'Van Gogh', 'Picasso', 'Monet']
+]);
+
+// Veio da quest "Leonardo da Vinci", juntada em 22/12/2026.
+QMAIS('pinturasfamosas', [
+  ['Qual quadro de Da Vinci está no Louvre e tem um sorriso misterioso?', 'Mona Lisa', 'A Dama com Arminho', 'A Virgem das Rochas', 'Salvator Mundi'],
+  ['Qual afresco de Da Vinci mostra Jesus com os apóstolos?', 'A Última Ceia', 'A Criação de Adão', 'O Juízo Final', 'A Escola de Atenas'],
+  ['Qual desenho de Da Vinci mostra um homem com braços e pernas num círculo e quadrado?', 'Homem Vitruviano', 'Homem de Ferro', 'Anatomia', 'Davi'],
+  ['Em qual país Da Vinci nasceu?', 'Itália', 'França', 'Espanha', 'Grécia'],
+  ['Em qual país Da Vinci morreu, a convite do rei?', 'França', 'Itália', 'Espanha', 'Inglaterra'],
+  ['Como Da Vinci escrevia em seus cadernos?', 'Espelhado, da direita para a esquerda', 'Em código numérico', 'Só em latim', 'Em grego'],
+  ['Que tipo de máquina voadora Da Vinci desenhou séculos antes do avião?', 'Ornitóptero (asas que batem)', 'Foguete', 'Dirigível a motor', 'Balão de ar quente'],
+  ['Qual técnica de sombra suave Da Vinci usava, sem contornos?', 'Sfumato', 'Chiaroscuro', 'Pontilhismo', 'Afresco'],
+  ['Qual quadro atribuído a Da Vinci foi vendido por mais de 450 milhões de dólares?', 'Salvator Mundi', 'Mona Lisa', 'A Anunciação', 'São Jerônimo'],
+  ['Qual cidade guarda "A Última Ceia" num refeitório de convento?', 'Milão', 'Florença', 'Roma', 'Veneza'],
+  ['Qual livro de Dan Brown usa obras de Da Vinci como pistas?', 'O Código Da Vinci', 'Inferno', 'Anjos e Demônios', 'Origem'],
+  ['Leonardo da Vinci: qual era o nome completo do artista?', 'Leonardo di ser Piero da Vinci', 'Leonardo Buonarroti', 'Leonardo Sanzio', 'Leonardo de Medici']
+]);
+
+// Veio da quest "Pintores Modernos", juntada em 22/12/2026.
+QMAIS('pinturasfamosas', [
+  ['Qual movimento Picasso criou com Georges Braque?', 'Cubismo', 'Surrealismo', 'Fauvismo', 'Dadaísmo'],
+  ['Qual cor dominou a primeira fase famosa de Picasso, de tristeza?', 'Azul', 'Rosa', 'Verde', 'Amarelo'],
+  ['Qual pintor surrealista pintou relógios derretendo?', 'Salvador Dalí', 'René Magritte', 'Joan Miró', 'Max Ernst'],
+  ['Qual pintor belga pintou um cachimbo com a frase "Isto não é um cachimbo"?', 'René Magritte', 'Dalí', 'Miró', 'Ensor'],
+  ['Qual pintora mexicana fez muitos autorretratos com sobrancelhas marcantes?', 'Frida Kahlo', 'Tarsila do Amaral', 'Remedios Varo', 'Leonora Carrington'],
+  ['Com qual muralista mexicano Frida Kahlo se casou?', 'Diego Rivera', 'Orozco', 'Siqueiros', 'Tamayo'],
+  ['Qual artista pop pintou latas de sopa Campbell e Marilyn Monroe?', 'Andy Warhol', 'Roy Lichtenstein', 'Keith Haring', 'Jasper Johns'],
+  ['Qual pintor norueguês pintou "O Grito"?', 'Edvard Munch', 'Gustav Klimt', 'Egon Schiele', 'Kandinsky'],
+  ['Qual artista exibiu um mictório como obra de arte, chamado "A Fonte"?', 'Marcel Duchamp', 'Man Ray', 'Picasso', 'Warhol'],
+  ['Qual expressionista abstrato fazia "drip painting" com a tela estendida no chão?', 'Jackson Pollock', 'Mark Rothko', 'Basquiat', 'Hopper']
+]);
+
+// Veio da quest "Michelangelo e Rafael", juntada em 22/12/2026.
+QMAIS('pinturasfamosas', [
+  ['Qual estátua de mármore de Michelangelo mostra o jovem que venceu Golias?', 'Davi', 'Moisés', 'Pietà', 'Baco'],
+  ['Em qual cidade está o Davi original de Michelangelo?', 'Florença', 'Roma', 'Veneza', 'Milão'],
+  ['Qual escultura de Michelangelo mostra Maria com Jesus morto no colo?', 'Pietà', 'Davi', 'Moisés', 'Êxtase'],
+  ['Qual cena do teto da Capela Sistina mostra dois dedos quase se tocando?', 'A Criação de Adão', 'O Juízo Final', 'O Dilúvio', 'A Última Ceia'],
+  ['Quantos anos Michelangelo levou para pintar o teto da Capela Sistina, aproximadamente?', '4', '1', '10', '20'],
+  ['Qual afresco de Rafael mostra filósofos gregos reunidos?', 'A Escola de Atenas', 'O Parnaso', 'A Disputa', 'A Transfiguração'],
+  ['Quais dois anjinhos de Rafael viraram estampa de tudo?', 'Os querubins da Madona Sistina', 'Os anjos de Botticelli', 'Os putti de Donatello', 'Os anjos de Giotto'],
+  ['Qual pintor do Renascimento pintou "O Nascimento de Vênus"?', 'Botticelli', 'Rafael', 'Ticiano', 'Caravaggio'],
+  ['Qual família rica de Florença patrocinou artistas do Renascimento?', 'Médici', 'Bórgia', 'Sforza', 'Este'],
+  ['Quais são os quatro "Renascentistas" que viraram Tartarugas Ninja?', 'Leonardo, Michelangelo, Rafael e Donatello', 'Ticiano, Giotto, Bernini e Rafael', 'Botticelli, Caravaggio, Leonardo e Dante', 'Michelangelo, Van Gogh, Monet e Picasso'],
+  ['Qual pintor barroco italiano é famoso pelos contrastes de luz e sombra?', 'Caravaggio', 'Rafael', 'Botticelli', 'Giotto'],
+  ['Qual cúpula de Florença foi projetada por Brunelleschi?', 'A da Catedral de Santa Maria del Fiore', 'A de São Pedro', 'A do Panteão', 'A de São Marcos']
+]);

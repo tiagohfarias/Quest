@@ -90,3 +90,100 @@ QMAIS('cinema', [
   ['Como se chama o troféu do Festival de Gramado?', 'Kikito', 'Candango', 'Leão', 'Oscarito'],
   ['Qual foi o primeiro filme a ganhar o Oscar de Melhor Filme, em 1929?', 'Asas', 'Casablanca', 'E o Vento Levou', 'Ben-Hur']
 ]);
+
+// Veio da quest "Filmes dos Anos 80 e 90", juntada em 22/12/2026.
+QMAIS('cinema', [
+  ['Quem é o cientista maluco de "De Volta para o Futuro"?', 'Doc Brown', 'Marty McFly', 'Biff', 'Egon'],
+  ['Qual extraterrestre quer "telefonar para casa"?', 'E.T.', 'Alf', 'Yoda', 'Stitch'],
+  ['Qual filme tem bichinhos que não podem ser molhados nem comer depois da meia-noite?', 'Gremlins', 'Critters', 'Os Goonies', 'Caça-Fantasmas'],
+  ['Filmes dos anos 80: quem você vai chamar, segundo a música?', 'Os Caça-Fantasmas', 'Os Goonies', 'Os Vingadores', 'A Polícia'],
+  ['Qual grupo de crianças busca o tesouro de Willy Caolho?', 'Os Goonies', 'Os Caça-Fantasmas', 'Turma do Bairro', 'Stand by Me'],
+  ['Qual filme de 1994 tem Forrest dizendo que a vida é uma caixa de chocolates?', 'Forrest Gump', 'Um Sonho de Liberdade', 'Pulp Fiction', 'O Rei Leão'],
+  ['Qual filme de 1990 mostra um menino sozinho em casa enfrentando ladrões?', 'Esqueceram de Mim', 'Matilda', 'Jumanji', 'O Pestinha'],
+  ['Qual jogo de tabuleiro mágico solta animais em casa?', 'Jumanji', 'Zathura', 'Banco Imobiliário', 'Detetive'],
+  ['Qual filme de 1993 tem Robin Williams vestido de babá idosa?', 'Uma Babá Quase Perfeita', 'Hook', 'Patch Adams', 'Jumanji'],
+  ['Qual filme de 1985 reúne cinco jovens numa detenção de sábado?', 'Clube dos Cinco', 'Curtindo a Vida Adoidado', 'Gatinhas e Gatões', 'A Garota de Rosa-Shocking']
+]);
+
+// Veio da quest "Cinema Clássico", juntada em 22/12/2026.
+QMAIS('cinema', [
+  ['Qual personagem de Chaplin usa chapéu-coco, bengala e bigodinho?', 'Carlitos', 'O Gordo', 'Buster', 'Harold'],
+  ['Qual dupla de comédia era formada por um gordo e um magro?', 'O Gordo e o Magro', 'Os Três Patetas', 'Abbott e Costello', 'Irmãos Marx'],
+  ['Qual filme de Chaplin satiriza a linha de produção?', 'Tempos Modernos', 'O Grande Ditador', 'Luzes da Cidade', 'O Garoto'],
+  ['Qual diretor é o "mestre do suspense", de "Psicose"?', 'Alfred Hitchcock', 'Orson Welles', 'Billy Wilder', 'Stanley Kubrick'],
+  ['Qual atriz ficou famosa como sex symbol de "Os Homens Preferem as Loiras"?', 'Marilyn Monroe', 'Audrey Hepburn', 'Grace Kelly', 'Rita Hayworth'],
+  ['Qual filme de 1939 tem Dorothy e a estrada de tijolos amarelos?', 'O Mágico de Oz', 'E o Vento Levou', 'Alice', 'Pinóquio'],
+  ['Qual filme de 1942 tem a frase "Sempre teremos Paris"?', 'Casablanca', 'E o Vento Levou', 'Cidadão Kane', 'Interlúdio'],
+  ['Qual diretor japonês fez "Rashomon", de 1950?', 'Akira Kurosawa', 'Yasujirō Ozu', 'Hayao Miyazaki', 'Kenji Mizoguchi']
+]);
+
+// Veio da quest "Cinema do Mundo", juntada em 22/12/2026.
+QMAIS('cinema', [
+  ['Qual festival dá o Leão de Ouro?', 'Veneza', 'Cannes', 'Berlim', 'Toronto'],
+  ['Qual festival dá o Urso de Ouro?', 'Berlim', 'Cannes', 'Veneza', 'Gramado'],
+  ['Qual filme brasileiro de 2024 ganhou o Oscar de Filme Internacional?', 'Ainda Estou Aqui', 'Cidade de Deus', 'Central do Brasil', 'Bacurau'],
+  ['Qual diretor mexicano fez "Roma" e "Gravidade"?', 'Alfonso Cuarón', 'Guillermo del Toro', 'Alejandro Iñárritu', 'Carlos Reygadas'],
+  ['Qual diretor mexicano fez "O Labirinto do Fauno" e "A Forma da Água"?', 'Guillermo del Toro', 'Cuarón', 'Iñárritu', 'Robert Rodriguez'],
+  ['Qual diretor espanhol é famoso por filmes coloridos como "Tudo Sobre Minha Mãe"?', 'Pedro Almodóvar', 'Luis Buñuel', 'Carlos Saura', 'Alejandro Amenábar'],
+  ['Qual filme francês de 2011 mostra a amizade entre um milionário tetraplégico e seu cuidador?', 'Intocáveis', 'Amélie', 'O Artista', 'A Família Bélier'],
+  ['Qual filme italiano de Roberto Benigni se passa num campo de concentração?', 'A Vida é Bela', 'Cinema Paradiso', 'A Doce Vida', 'O Carteiro e o Poeta']
+]);
+
+// Veio da quest "Diretores de Cinema", juntada em 22/12/2026.
+QMAIS('cinema', [
+  ['Quem dirigiu "Tubarão", "E.T." e "Jurassic Park"?', 'Steven Spielberg', 'George Lucas', 'James Cameron', 'Ridley Scott'],
+  ['Quem dirigiu "Titanic" e "Avatar"?', 'James Cameron', 'Peter Jackson', 'Christopher Nolan', 'Michael Bay'],
+  ['Quem dirigiu "A Origem", "Interestelar" e "Oppenheimer"?', 'Christopher Nolan', 'Denis Villeneuve', 'Ridley Scott', 'Sam Mendes'],
+  ['Quem dirigiu "O Iluminado" e "2001: Uma Odisseia no Espaço"?', 'Stanley Kubrick', 'Francis Ford Coppola', 'Brian De Palma', 'John Carpenter'],
+  ['Quem dirigiu a trilogia "O Poderoso Chefão"?', 'Francis Ford Coppola', 'Martin Scorsese', 'Sergio Leone', 'Michael Mann'],
+  ['Quem dirigiu "Taxi Driver" e "Os Bons Companheiros"?', 'Martin Scorsese', 'Francis Ford Coppola', 'Woody Allen', 'Spike Lee'],
+  ['Qual diretor japonês fez "Os Sete Samurais"?', 'Akira Kurosawa', 'Hayao Miyazaki', 'Yasujirō Ozu', 'Takeshi Kitano'],
+  ['Quem dirigiu "Cidadão Kane" (1941)?', 'Orson Welles', 'John Ford', 'Charles Chaplin', 'Frank Capra'],
+  ['Qual diretora ganhou o Oscar por "Guerra ao Terror", a primeira mulher a vencer?', 'Kathryn Bigelow', 'Greta Gerwig', 'Sofia Coppola', 'Jane Campion']
+]);
+
+// Veio da quest "Christopher Nolan e Filmes de Mente", juntada em 22/12/2026.
+QMAIS('cinema', [
+  ['Qual filme de Nolan entra nos sonhos com um pião que gira?', 'A Origem', 'Interestelar', 'Tenet', 'Amnésia'],
+  ['Qual filme de Nolan ganhou o Oscar de melhor filme em 2024?', 'Oppenheimer', 'Tenet', 'Dunkirk', 'Interestelar'],
+  ['Qual ator interpretou Oppenheimer?', 'Cillian Murphy', 'Matt Damon', 'Robert Downey Jr.', 'Christian Bale'],
+  ['Qual filme de Nolan é contado de trás para frente com um homem sem memória?', 'Amnésia', 'A Origem', 'Insônia', 'Following'],
+  ['Qual trilogia de super-herói Nolan dirigiu?', 'O Cavaleiro das Trevas', 'Homem-Aranha', 'X-Men', 'Superman'],
+  ['Qual ator ganhou o Oscar póstumo como Coringa em "O Cavaleiro das Trevas"?', 'Heath Ledger', 'Joaquin Phoenix', 'Jared Leto', 'Jack Nicholson'],
+  ['Qual filme de Nolan tem mágicos rivais no século XIX?', 'O Grande Truque', 'O Ilusionista', 'Truque de Mestre', 'A Origem'],
+  ['Qual filme de Nolan mostra a evacuação de soldados na França em 1940?', 'Dunkirk', 'O Resgate do Soldado Ryan', '1917', 'Oppenheimer'],
+  ['Qual filme de Nolan tem pessoas e balas indo para trás no tempo?', 'Tenet', 'A Origem', 'Looper', 'Amnésia'],
+  ['Qual compositor fez muitas trilhas de Nolan, como Interestelar?', 'Hans Zimmer', 'John Williams', 'Ennio Morricone', 'Danny Elfman'],
+  ['Qual poema de Dylan Thomas é recitado em Interestelar?', 'Não entres nessa noite acolhedora com doçura', 'O Corvo', 'Se', 'A Estrada Não Tomada']
+]);
+
+// Veio da quest "Hitchcock e o Suspense Clássico", juntada em 22/12/2026.
+QMAIS('cinema', [
+  ['Qual filme de 1960 tem uma cena de chuveiro no Bates Motel?', 'Psicose', 'Os Pássaros', 'Vertigo', 'Rebecca'],
+  ['Filmes de Hitchcock: qual filme mostra aves atacando uma cidade costeira?', 'Os Pássaros', 'Psicose', 'Tubarão', 'Marnie'],
+  ['Filmes de Hitchcock: qual filme tem um fotógrafo de perna quebrada espiando os vizinhos?', 'Janela Indiscreta', 'Vertigo', 'Festim Diabólico', 'Psicose'],
+  ['Qual filme tem Cary Grant fugindo de um avião num milharal?', 'Intriga Internacional', 'Ladrão de Casaca', 'Interlúdio', 'Suspeita'],
+  ['Qual filme com James Stewart fala de um detetive com medo de altura?', 'Um Corpo que Cai', 'Janela Indiscreta', 'Psicose', 'Os Pássaros'],
+  ['Qual hábito Hitchcock tinha em quase todos os seus filmes?', 'Aparecer rapidamente numa cena', 'Narrar o começo', 'Usar a mesma atriz', 'Filmar em preto e branco'],
+  ['Como se chama o objeto que move a trama, mas pouco importa, termo de Hitchcock?', 'MacGuffin', 'Plot twist', 'Cliffhanger', 'Spoiler'],
+  ['Qual atriz de Hitchcock virou princesa de Mônaco?', 'Grace Kelly', 'Tippi Hedren', 'Kim Novak', 'Ingrid Bergman'],
+  ['Qual era o nome do dono do motel em Psicose?', 'Norman Bates', 'Jack Torrance', 'Hannibal Lecter', 'Michael Myers'],
+  ['Qual filme de Hitchcock parece todo filmado num só plano contínuo?', 'Festim Diabólico', 'Psicose', 'Rebecca', 'Os Pássaros'],
+  ['Qual foi o único filme de Hitchcock a ganhar o Oscar de melhor filme?', 'Rebecca', 'Psicose', 'Vertigo', 'Janela Indiscreta']
+]);
+
+// Veio da quest "Prêmios de Cinema, TV e Festivais", juntada em 22/12/2026.
+QMAIS('cinema', [
+  ['Qual é o principal prêmio da TV americana?', 'Emmy', 'Oscar', 'Grammy', 'Tony'],
+  ['Qual é o principal prêmio do teatro da Broadway?', 'Tony', 'Emmy', 'Grammy', 'Oscar'],
+  ['O que significa EGOT?', 'Ganhar Emmy, Grammy, Oscar e Tony', 'Um festival', 'Um estúdio', 'Um tipo de câmera'],
+  ['Qual é o prêmio máximo do Festival de Cannes?', 'Palma de Ouro', 'Leão de Ouro', 'Urso de Ouro', 'Concha de Ouro'],
+  ['Qual animal dourado é o troféu do Festival de Veneza?', 'Leão', 'Urso', 'Águia', 'Cavalo'],
+  ['Qual é o prêmio máximo do cinema francês, entregue em Paris?', 'César', 'Goya', 'BAFTA', 'Ariel'],
+  ['Qual festival de cinema independente acontece nas montanhas de Utah?', 'Sundance', 'Tribeca', 'Toronto', 'Gramado'],
+  ['Qual prêmio da imprensa estrangeira de Hollywood antecede o Oscar?', 'Globo de Ouro', 'Emmy', 'BAFTA', 'César'],
+  ['Qual é o "Oscar britânico"?', 'BAFTA', 'César', 'Goya', 'Emmy'],
+  ['Qual é o principal prêmio do cinema espanhol, com nome de pintor?', 'Goya', 'Velázquez', 'Picasso', 'Dalí'],
+  ['Qual festival brasileiro de cinema acontece na Serra Gaúcha e dá o Kikito?', 'Festival de Gramado', 'Festival do Rio', 'Mostra de SP', 'Festival de Brasília'],
+  ['Qual prêmio satírico "premia" os piores filmes do ano?', 'Framboesa de Ouro', 'IgNobel', 'Kikito', 'Palma de Ouro']
+]);

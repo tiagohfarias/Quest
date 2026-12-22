@@ -5,7 +5,7 @@ Abra o arquivo `index.html` em qualquer navegador moderno (Chrome, Edge, Firefox
 ## O que já funciona
 
 - **Primeira abertura:** nome, país, escolha de pelo menos 3 tópicos (agrupados por categoria) e sugestões de rivais para seguir.
-- **1004 tópicos** em 16 categorias (Filmes e TV, Música, Esportes, Ciência, Natureza e Animais, Tecnologia, Geografia, Brasil, Games, Arte e Cultura, Livros e Literatura, Idiomas, Estilo de vida, Comida e Bebida, História e Conhecimentos gerais), cada um com cor e ícone próprios e seis títulos temáticos por faixa de nível.
+- **215 tópicos** em 16 categorias (Filmes e TV, Música, Esportes, Ciência, Natureza e Animais, Tecnologia, Geografia, Brasil, Games, Arte e Cultura, Livros e Literatura, Idiomas, Estilo de vida, Comida e Bebida, História e Conhecimentos gerais), cada um com cor e ícone próprios e seis títulos temáticos por faixa de nível.
 - **Partida 1x1:** sorteio do rival, confronto, 7 perguntas de 10 segundos, pontos por velocidade (até 20) e última pergunta em dobro.
 - **Resultado:** placar, revanche, outro rival ou outra quest, XP e a revisão das perguntas que você errou.
 - **Progressão:** nível e título por tópico, nível geral, conquistas e estatísticas.
@@ -27,7 +27,7 @@ Os botões "Continuar com o Google" e "Continuar com Facebook" aparecem na prime
 
 ## Perguntas
 
-- Cerca de 28.400 perguntas (de 10 a mais de 100 por tópico). Os tópicos mais novos ficam em `js/topicos/lote-1.js` a `lote-84.js`. Em cada partida, no máximo uma pergunta tem a resposta certa como a mais comprida (`equilibra()` em `js/core.js`).
+- Cerca de 17.900 perguntas (de 12 a mais de 200 por tópico). Os tópicos ficam em `js/data.js` e nos lotes de `js/topicos/`; as perguntas extras, em `js/perguntas/`. Em cada partida, no máximo uma pergunta tem a resposta certa como a mais comprida (`equilibra()` em `js/core.js`).
 - Capitais do Mundo, Bandeiras (com imagem) e Matemática Rápida são geradas na hora, então nunca se repetem do mesmo jeito.
 - Para adicionar perguntas, edite `js/data.js`: cada linha é `['pergunta', 'certa', 'errada', 'errada', 'errada']`.
 - Para criar um tópico novo: acrescente-o em `TOPICS` e as perguntas em `Q` (`js/data.js`) e o ícone Phosphor "-fill" em `js/icons.js`.

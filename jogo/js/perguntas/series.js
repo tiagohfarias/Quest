@@ -96,3 +96,151 @@ QMAIS('series', [
   ['Qual série coreana da Netflix tem uma vingança de vítima de bullying escolar?', 'A Lição', 'Round 6', 'Kingdom', 'All of Us Are Dead'],
   ['Qual série coreana mostra zumbis no reino de Joseon?', 'Kingdom', 'All of Us Are Dead', 'Sweet Home', 'Train to Busan']
 ]);
+
+// Veio da quest "Sitcoms Americanas", juntada em 22/12/2026.
+QMAIS('series', [
+  ['Quem interpreta Michael Scott em "The Office"?', 'Steve Carell', 'John Krasinski', 'Rainn Wilson', 'Ed Helms'],
+  ['Qual físico de "The Big Bang Theory" tem "seu lugar" no sofá?', 'Sheldon Cooper', 'Leonard Hofstadter', 'Raj', 'Howard'],
+  ['Em "How I Met Your Mother", qual personagem diz "Legendary"?', 'Barney Stinson', 'Ted Mosby', 'Marshall', 'Lily'],
+  ['Qual sitcom se passa numa delegacia do Brooklyn?', 'Brooklyn Nine-Nine', 'Parks and Recreation', 'Community', 'Superstore'],
+  ['Qual sitcom acompanha uma família com câmeras de documentário, em Los Angeles?', 'Modern Family', 'Arrested Development', 'The Goldbergs', 'Black-ish'],
+  ['Qual série tem Jerry, George, Elaine e Kramer?', 'Seinfeld', 'Friends', 'Frasier', 'Cheers'],
+  ['Qual sitcom mostra Chris Rock na infância, nos anos 1980?', 'Todo Mundo Odeia o Chris', 'Um Maluco no Pedaço', 'Eu, a Patroa e as Crianças', 'The Cosby Show'],
+  ['Qual ator estrelou "Um Maluco no Pedaço"?', 'Will Smith', 'Eddie Murphy', 'Martin Lawrence', 'Jamie Foxx'],
+  ['Em "Two and a Half Men", qual era o nome do irmão de Alan?', 'Charlie', 'Jake', 'Walden', 'Herb'],
+  ['Qual série tem Leslie Knope trabalhando na prefeitura de Pawnee?', 'Parks and Recreation', 'The Office', 'Veep', '30 Rock'],
+  ['Qual seriado clássico dos anos 1950 tinha Lucille Ball?', 'I Love Lucy', 'Bewitched', 'Happy Days', 'Mork & Mindy']
+]);
+
+// Veio da quest "Séries de Streaming", juntada em 22/12/2026.
+QMAIS('series', [
+  ['Que máscara os assaltantes de "La Casa de Papel" usam?', 'De Salvador Dalí', 'De Guy Fawkes', 'De palhaço', 'De caveira'],
+  ['Qual canção italiana virou hino de "La Casa de Papel"?', 'Bella Ciao', 'O Sole Mio', 'Volare', 'Funiculì Funiculà'],
+  ['Qual série da Netflix mostra a filha da família Addams num internato?', 'Wandinha', 'Sabrina', 'Riverdale', 'Elite'],
+  ['Qual série mostra a rainha Elizabeth II ao longo das décadas?', 'The Crown', 'Downton Abbey', 'Victoria', 'Bridgerton'],
+  ['Qual série baseada em game mostra Joel e Ellie num mundo de fungos?', 'The Last of Us', 'Arcane', 'Fallout', 'Halo'],
+  ['Qual série tem um mundo pós-apocalíptico com zumbis chamados de "walkers"?', 'The Walking Dead', 'Z Nation', 'Fear Street', 'Black Summer'],
+  ['Qual série mostra uma enxadrista prodígio nos anos 1960?', 'O Gambito da Rainha', 'Mindhunter', 'Ozark', 'Dark'],
+  ['Qual série brasileira da Netflix mostra um mundo dividido em Continente e Maralto?', '3%', 'Cidade Invisível', 'Sintonia', 'Bom dia, Verônica'],
+  ['Qual série médica tem Meredith Grey?', 'Grey\'s Anatomy', 'House', 'ER', 'The Good Doctor'],
+  ['Qual série tem um médico genial e rabugento que manca?', 'House', 'Grey\'s Anatomy', 'Scrubs', 'The Resident']
+]);
+
+// Veio da quest "Round 6 (Squid Game)", juntada em 22/12/2026.
+QMAIS('series', [
+  ['De qual país é a série "Round 6"?', 'Coreia do Sul', 'Japão', 'China', 'Tailândia'],
+  ['Round 6: qual é o número do protagonista Seong Gi-hun?', '456', '001', '067', '218'],
+  ['Round 6: qual brincadeira infantil é o primeiro jogo, com uma boneca gigante?', 'Batatinha frita 1, 2, 3', 'Cabo de guerra', 'Bolinha de gude', 'Pular corda'],
+  ['Round 6: que formas aparecem nas máscaras dos guardas?', 'Círculo, triângulo e quadrado', 'Estrela, lua e sol', 'Coração, espada e flor', 'Números'],
+  ['Round 6: de que cor são os uniformes dos jogadores?', 'Verde', 'Rosa', 'Preto', 'Branco'],
+  ['Round 6: de que cor são os macacões dos guardas?', 'Rosa', 'Verde', 'Preto', 'Azul'],
+  ['Round 6: quanto dinheiro o vencedor da primeira temporada leva, em wons?', '45,6 bilhões', '1 milhão', '100 milhões', '1 trilhão'],
+  ['Em qual plataforma Round 6 foi lançada em 2021?', 'Netflix', 'Disney+', 'Prime Video', 'HBO'],
+  ['Qual ator de Round 6 ganhou o Emmy de melhor ator em série dramática?', 'Lee Jung-jae', 'Park Hae-soo', 'Gong Yoo', 'Lee Byung-hun'],
+  ['Round 6: qual jogo com bolinhas de gude deixou o público em lágrimas?', 'O episódio "Gganbu"', 'O cabo de guerra', 'A ponte de vidro', 'O dalgona'],
+  ['Round 6: em que ano saiu a terceira e última temporada?', '2025', '2023', '2022', '2027']
+]);
+
+// Veio da quest "Wandinha e Família Addams", juntada em 22/12/2026.
+QMAIS('series', [
+  ['Qual é a escola onde Wandinha estuda na série da Netflix?', 'Escola Nunca Mais', 'Hogwarts', 'Riverdale High', 'Sweet Valley'],
+  ['Qual diretor dirigiu episódios de "Wandinha"?', 'Tim Burton', 'Guillermo del Toro', 'Wes Anderson', 'Steven Spielberg'],
+  ['Qual atriz interpreta Wandinha na série de 2022?', 'Jenna Ortega', 'Christina Ricci', 'Millie Bobby Brown', 'Zendaya'],
+  ['Qual mão ajudante acompanha Wandinha?', 'Mãozinha', 'Garrinha', 'Dedinho', 'Tio Chico'],
+  ['Qual dança de Wandinha virou febre no TikTok?', 'A dança no baile da escola', 'Macarena', 'Thriller', 'Gangnam Style'],
+  ['Qual instrumento Wandinha toca?', 'Violoncelo', 'Piano', 'Violino', 'Harpa'],
+  ['Qual é o nome da colega de quarto colorida de Wandinha?', 'Enid', 'Bianca', 'Yoko', 'Divina'],
+  ['Quem são os pais de Wandinha?', 'Mortícia e Gomez', 'Lilly e Herman', 'Elvira e Drácula', 'Sally e Jack'],
+  ['Qual é o nome do irmão mais novo de Wandinha?', 'Feioso', 'Tio Chico', 'Tropeço', 'Primo Coisa'],
+  ['Qual mordomo alto e silencioso trabalha para os Addams?', 'Tropeço', 'Alfred', 'Jarvis', 'Feioso'],
+  ['Em que dia da semana o nome Wandinha se inspira, em inglês?', 'Quarta-feira', 'Sexta-feira', 'Segunda-feira', 'Domingo'],
+  ['Qual atriz fez Wandinha nos filmes dos anos 1990 e voltou na série?', 'Christina Ricci', 'Winona Ryder', 'Anjelica Huston', 'Lisa Loring']
+]);
+
+// Veio da quest "The Walking Dead e Zumbis", juntada em 22/12/2026.
+QMAIS('series', [
+  ['Qual xerife acorda do coma no início de The Walking Dead?', 'Rick Grimes', 'Shane Walsh', 'Daryl Dixon', 'Negan'],
+  ['The Walking Dead: qual personagem usa uma besta e anda de moto?', 'Daryl Dixon', 'Glenn', 'Rick', 'Carl'],
+  ['Qual vilão usa um taco de beisebol chamado Lucille?', 'Negan', 'O Governador', 'Alpha', 'Gareth'],
+  ['The Walking Dead: como os personagens chamam os zumbis na série?', 'Errantes', 'Zumbis', 'Mortos-vivos', 'Infectados'],
+  ['De qual mídia veio The Walking Dead?', 'Quadrinhos', 'Videogame', 'Livro', 'Filme'],
+  ['The Walking Dead: qual entregador de pizza é um dos personagens mais queridos?', 'Glenn', 'Carl', 'Morgan', 'Eugene'],
+  ['The Walking Dead: qual guerreira usa uma katana?', 'Michonne', 'Carol', 'Maggie', 'Andrea'],
+  ['Qual jogo de zumbis da Naughty Dog virou série da HBO em 2023?', 'The Last of Us', 'Resident Evil', 'Left 4 Dead', 'Dying Light'],
+  ['Qual série de jogos de zumbis da Capcom tem Raccoon City?', 'Resident Evil', 'Dead Rising', 'Silent Hill', 'The Evil Within'],
+  ['Qual filme de 2013 com Brad Pitt tem zumbis rápidos em multidão?', 'Guerra Mundial Z', 'Eu Sou a Lenda', 'Extermínio', 'Zumbilândia'],
+  ['Qual série coreana da Netflix mistura zumbis e a Coreia medieval?', 'Kingdom', 'Parasita', 'Alive', 'Invasão Zumbi'],
+  ['Qual diretor criou o zumbi moderno com "A Noite dos Mortos-Vivos" em 1968?', 'George A. Romero', 'John Carpenter', 'Wes Craven', 'Sam Raimi']
+]);
+
+// Veio da quest "Grey's Anatomy e Séries Médicas", juntada em 22/12/2026.
+QMAIS('series', [
+  ['Em qual cidade se passa Grey\'s Anatomy?', 'Seattle', 'Chicago', 'Boston', 'Nova York'],
+  ['Qual é o primeiro nome da Dra. Grey?', 'Meredith', 'Cristina', 'Izzie', 'Lexie'],
+  ['Qual é o apelido do Dr. Derek Shepherd?', 'McDreamy', 'McSteamy', 'Dr. Bom', 'Dr. Charme'],
+  ['Qual amiga de Meredith é chamada de "sua pessoa"?', 'Cristina Yang', 'Izzie Stevens', 'Miranda Bailey', 'April Kepner'],
+  ['Qual série tem um cirurgião autista com síndrome de Savant?', 'The Good Doctor', 'House', 'ER', 'New Amsterdam'],
+  ['Qual série médica dos anos 90 lançou George Clooney?', 'Plantão Médico', 'Scrubs', 'Chicago Med', 'M*A*S*H'],
+  ['Qual série cômica tem J.D. e Turk no hospital Sacred Heart?', 'Scrubs', 'House', 'Grey\'s', 'ER'],
+  ['Qual criadora de Grey\'s Anatomy também fez "Scandal" e "Bridgerton"?', 'Shonda Rhimes', 'Greta Gerwig', 'Ava DuVernay', 'Phoebe Waller-Bridge'],
+  ['Qual hospital fictício é o cenário de Grey\'s?', 'Grey Sloan Memorial', 'Princeton-Plainsboro', 'Sacred Heart', 'County General'],
+  ['Qual cirurgião plástico tem o apelido de McSteamy?', 'Mark Sloan', 'Alex Karev', 'Owen Hunt', 'Jackson Avery'],
+  ['Grey\'s Anatomy é um trocadilho com qual livro clássico?', 'Um manual de anatomia', 'Gray\'s Inn', 'Dorian Gray', 'Lady Grey']
+]);
+
+// Veio da quest "Bridgerton e Romances de Época", juntada em 22/12/2026.
+QMAIS('series', [
+  ['Qual colunista anônima conta as fofocas da sociedade em Bridgerton?', 'Lady Whistledown', 'Lady Danbury', 'Lady Featherington', 'Rainha Charlotte'],
+  ['Em qual cidade e época se passa Bridgerton?', 'Londres, no início do século XIX', 'Paris, no século XVIII', 'Nova York, em 1900', 'Viena, em 1850'],
+  ['Quantos irmãos Bridgerton existem?', '8', '5', '6', '10'],
+  ['Os nomes dos irmãos Bridgerton seguem qual ordem?', 'Alfabética', 'Por cores', 'Por meses', 'Por flores'],
+  ['Bridgerton: qual duque se apaixona por Daphne na primeira temporada?', 'Simon Basset', 'Anthony', 'Colin', 'Benedict'],
+  ['Qual autora escreveu os livros de Bridgerton?', 'Julia Quinn', 'Jane Austen', 'Nora Roberts', 'Diana Gabaldon'],
+  ['Qual série de viagem no tempo tem a enfermeira Claire na Escócia?', 'Outlander', 'Poldark', 'Downton Abbey', 'The Crown'],
+  ['Qual série derivada conta a juventude da Rainha Charlotte?', 'Rainha Charlotte: Uma História Bridgerton', 'A Rainha Branca', 'Victoria', 'The Great'],
+  ['Que tipo de música toca nos bailes de Bridgerton?', 'Sucessos pop em versão de cordas', 'Rock pesado', 'Sertanejo', 'Funk'],
+  ['Qual atriz de "Orgulho e Preconceito" (2005) fez Elizabeth Bennet?', 'Keira Knightley', 'Emma Watson', 'Anne Hathaway', 'Kate Winslet'],
+  ['Qual baile é o evento principal da "temporada" das debutantes?', 'Os bailes da temporada social', 'O carnaval', 'A festa junina', 'O Halloween']
+]);
+
+// Veio da quest "Peaky Blinders e Séries de Gângster", juntada em 22/12/2026.
+QMAIS('series', [
+  ['Em qual cidade inglesa se passa Peaky Blinders?', 'Birmingham', 'Londres', 'Manchester', 'Liverpool'],
+  ['Qual é o nome do líder da família Shelby?', 'Thomas', 'Arthur', 'John', 'Michael'],
+  ['O que os Peaky Blinders escondiam no boné?', 'Lâminas de barbear', 'Dinheiro', 'Cartas', 'Armas de fogo'],
+  ['Qual ator irlandês interpreta Tommy Shelby e ganhou o Oscar por Oppenheimer?', 'Cillian Murphy', 'Tom Hardy', 'Colin Farrell', 'Michael Fassbender'],
+  ['Peaky Blinders: em qual época se passa a série?', 'Depois da Primeira Guerra', 'Era vitoriana', 'Anos 1960', 'Idade Média'],
+  ['Qual série da HBO tem o chefão da máfia Tony Soprano?', 'Família Soprano', 'Boardwalk Empire', 'Narcos', 'Peaky Blinders'],
+  ['Qual trilogia de filmes tem Don Vito Corleone?', 'O Poderoso Chefão', 'Scarface', 'Os Bons Companheiros', 'Cassino'],
+  ['Qual ator interpretou Vito Corleone no primeiro filme?', 'Marlon Brando', 'Al Pacino', 'Robert De Niro', 'James Caan'],
+  ['Qual filme de Scorsese com De Niro mostra a máfia em Nova York nos anos 1970?', 'Os Bons Companheiros', 'Taxi Driver', 'O Irlandês', 'Touro Indomável']
+]);
+
+// Veio da quest "Séries Britânicas", juntada em 22/12/2026.
+QMAIS('series', [
+  ['Como se chama a nave do Doutor?', 'TARDIS', 'Enterprise', 'Millennium Falcon', 'Serenity'],
+  ['Qual ator interpretou Sherlock na série da BBC de 2010?', 'Benedict Cumberbatch', 'Martin Freeman', 'Robert Downey Jr.', 'Jeremy Brett'],
+  ['Qual série mostra a família Crawley e seus criados numa mansão?', 'Downton Abbey', 'Bridgerton', 'The Crown', 'Poldark'],
+  ['Qual série mostra uma gangue de Birmingham com navalhas nos bonés?', 'Peaky Blinders', 'Snatch', 'Top Boy', 'Luther'],
+  ['Qual comediante britânico interpretou o Mr. Bean?', 'Rowan Atkinson', 'John Cleese', 'Ricky Gervais', 'Hugh Laurie'],
+  ['Qual grupo de comédia fez "O Circo Voador" e "Em Busca do Cálice Sagrado"?', 'Monty Python', 'Little Britain', 'The Office UK', 'Fawlty Towers'],
+  ['Qual série de época mostra romances da alta sociedade londrina com fofoqueira anônima?', 'Bridgerton', 'Downton Abbey', 'Orgulho e Preconceito', 'Victoria'],
+  ['Qual série criou o formato de documentário de escritório antes da versão americana?', 'The Office', 'Extras', 'Brass Eye', 'Peep Show'],
+  ['Qual série da BBC mostra um jovem mago em Camelot?', 'Merlin', 'Doctor Who', 'Atlantis', 'Robin Hood'],
+  ['Qual série de 2019 tem Fleabag quebrando a quarta parede?', 'Fleabag', 'Killing Eve', 'Sex Education', 'Normal People']
+]);
+
+// Veio da quest "Séries Policiais e de Investigação", juntada em 22/12/2026.
+QMAIS('series', [
+  ['Qual série de peritos começou em Las Vegas e teve versões em Miami e Nova York?', 'CSI', 'NCIS', 'Criminal Minds', 'Bones'],
+  ['Qual série estuda perfis de criminosos com uma equipe do FBI?', 'Criminal Minds', 'CSI', 'Castle', 'Monk'],
+  ['Qual série tem uma antropóloga forense e um agente do FBI?', 'Bones', 'Castle', 'The Mentalist', 'Lucifer'],
+  ['Qual detetive com TOC resolve crimes em São Francisco?', 'Monk', 'Columbo', 'Castle', 'Poirot'],
+  ['Qual detetive de capa de chuva dizia "só mais uma coisa"?', 'Columbo', 'Monk', 'Kojak', 'Magnum'],
+  ['Qual série tem um ex-vidente falso que ajuda a polícia da Califórnia?', 'The Mentalist', 'Psych', 'Castle', 'Lucifer'],
+  ['Qual série tem um escritor de mistério que ajuda uma detetive em Nova York?', 'Castle', 'Bones', 'Monk', 'Elementary'],
+  ['Qual série tem o diabo ajudando a polícia de Los Angeles?', 'Lucifer', 'Supernatural', 'Constantine', 'Castle'],
+  ['Qual série britânica tem o detetive John Luther?', 'Luther', 'Sherlock', 'Broadchurch', 'Line of Duty'],
+  ['Qual série de 2014 com Matthew McConaughey investiga crimes na Louisiana?', 'True Detective', 'Mindhunter', 'Fargo', 'The Wire'],
+  ['Qual série da HBO acompanha traficantes e policiais em Baltimore?', 'The Wire', 'The Sopranos', 'Oz', 'Boardwalk Empire']
+]);

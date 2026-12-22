@@ -95,3 +95,46 @@ QMAIS('oceanos', [
   ['Qual peixe das águas frias é a base do prato português mais famoso?', 'Bacalhau', 'Salmão', 'Atum', 'Sardinha'],
   ['Qual peixe gigante é o mais valioso em leilões no Japão?', 'Atum-azul', 'Salmão', 'Garoupa', 'Marlim']
 ]);
+
+// Veio da quest "Baleias e Golfinhos", juntada em 22/12/2026.
+QMAIS('oceanos', [
+  ['Qual baleia pode passar de 30 metros e 150 toneladas?', 'Baleia-azul', 'Tubarão-baleia', 'Cachalote', 'Argentinossauro'],
+  ['Qual baleia aparece no litoral da Bahia para se reproduzir, famosa pelos saltos?', 'Baleia-jubarte', 'Baleia-azul', 'Orca', 'Baleia-franca-pigmeia'],
+  ['A orca é, na verdade, que tipo de animal?', 'O maior golfinho', 'Uma baleia de barbatanas', 'Um tubarão', 'Uma foca'],
+  ['As baleias respiram como?', 'Pelo ar, pelo espiráculo', 'Pelas brânquias', 'Pela pele', 'Não respiram'],
+  ['O que as baleias de barbatanas filtram para comer?', 'Krill e peixinhos', 'Algas', 'Focas', 'Areia'],
+  ['Qual cidade de Santa Catarina é famosa pela observação da baleia-franca?', 'Imbituba', 'Florianópolis', 'Itajaí', 'Joinville'],
+  ['Qual arquipélago brasileiro é famoso pelos golfinhos-rotadores?', 'Fernando de Noronha', 'Abrolhos', 'Ilhabela', 'Marajó'],
+  ['Como os golfinhos se orientam com sons?', 'Ecolocalização', 'Fotossíntese', 'Magnetismo', 'Visão noturna'],
+  ['Qual arquipélago baiano recebe as jubartes entre julho e novembro?', 'Abrolhos', 'Fernando de Noronha', 'Ilha Grande', 'Atol das Rocas']
+]);
+
+// Veio da quest "Criaturas do Fundo do Mar", juntada em 22/12/2026.
+QMAIS('oceanos', [
+  ['Em qual fossa do Pacífico fica o Abismo Challenger?', 'Fossa das Marianas', 'Fossa de Porto Rico', 'Fossa de Java', 'Abismo Atlântico'],
+  ['Qual é a profundidade aproximada da Fossa das Marianas?', 'Quase 11 mil metros', '3 mil metros', '500 metros', '20 mil metros'],
+  ['Como se chama a produção de luz por seres vivos?', 'Bioluminescência', 'Fotossíntese', 'Fluorescência', 'Quimiossíntese'],
+  ['Qual lula gigantesca pode ter olhos do tamanho de uma bola de futebol?', 'Lula-colossal', 'Lula-comum', 'Náutilo', 'Sépia'],
+  ['Qual peixe gelatinoso foi eleito o "animal mais feio do mundo"?', 'Peixe-bolha', 'Peixe-lua', 'Moreia', 'Peixe-sapo'],
+  ['Qual polvo das profundezas tem "orelhas" parecidas com o Dumbo?', 'Polvo-dumbo', 'Polvo-mímico', 'Polvo-de-anéis-azuis', 'Argonauta'],
+  ['Como vivem seres perto de fontes hidrotermais sem luz do sol?', 'Por quimiossíntese de bactérias', 'Por fotossíntese', 'Comendo plantas', 'Hibernando'],
+  ['Quanto do fundo do mar já foi mapeado em alta resolução, aproximadamente?', 'Bem menos da metade', 'Tudo', 'Quase tudo', 'Exatamente a metade'],
+  ['Qual mergulhador francês inventou o aqualung e fez documentários do mar?', 'Jacques Cousteau', 'Auguste Piccard', 'Sylvia Earle', 'Hans Hass'],
+  ['Qual tubarão raro de boca enorme é chamado de "boca-grande"?', 'Tubarão-boca-grande (megamouth)', 'Tubarão-baleia', 'Tubarão-frade', 'Tubarão-duende']
+]);
+
+// Veio da quest "Polvos, Lulas e Águas-vivas", juntada em 22/12/2026.
+QMAIS('oceanos', [
+  ['Quantos braços tem um polvo?', '8', '6', '10', '12'],
+  ['Onde fica o cérebro do polvo, em boa parte?', 'Espalhado pelos braços', 'Só na cabeça', 'Na barriga', 'Na tinta'],
+  ['Qual é a cor do sangue do polvo?', 'Azul', 'Vermelho', 'Verde', 'Transparente'],
+  ['O que o polvo solta para fugir de predadores?', 'Tinta', 'Veneno', 'Bolhas', 'Luz'],
+  ['Quantos braços tem uma lula, contando os dois tentáculos longos?', '10', '8', '6', '12'],
+  ['Qual lula gigante tem os maiores olhos do reino animal?', 'Lula-colossal', 'Lula-comum', 'Lula-vampira', 'Lula-de-humboldt'],
+  ['Qual monstro marinho lendário nórdico parece uma lula gigante?', 'Kraken', 'Leviatã', 'Nessie', 'Hidra'],
+  ['Qual água-viva é considerada "imortal" por rejuvenescer?', 'Turritopsis dohrnii', 'Caravela-portuguesa', 'Vespa-do-mar', 'Água-viva-lua'],
+  ['Qual animal marinho australiano tem um dos venenos mais potentes do mundo?', 'Vespa-do-mar', 'Polvo-comum', 'Lula', 'Estrela-do-mar'],
+  ['Qual animal com tentáculos azuis parece água-viva, mas é uma colônia?', 'Caravela-portuguesa', 'Lula', 'Medusa-lua', 'Anêmona'],
+  ['Qual parente do polvo tem uma concha em espiral e existe há milhões de anos?', 'Náutilo', 'Caramujo', 'Ostra', 'Mexilhão'],
+  ['Qual documentário de 2020 mostra a amizade de um mergulhador com um polvo?', 'Professor Polvo', 'Seaspiracy', 'Blackfish', 'Planeta Azul']
+]);

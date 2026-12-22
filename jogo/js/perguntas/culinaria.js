@@ -94,3 +94,19 @@ QMAIS('culinaria', [
   ['Qual doce grego e turco leva massa folhada, nozes e mel?', 'Baklava', 'Strudel', 'Loukoumades', 'Halva'],
   ['Qual prato grego é uma torta de berinjela e carne com molho branco?', 'Moussaká', 'Gyros', 'Souvlaki', 'Tzatziki']
 ]);
+
+// Veio da quest "Técnicas e Termos de Cozinha", juntada em 22/12/2026.
+QMAIS('culinaria', [
+  ['O que significa "refogar"?', 'Fritar levemente em pouca gordura', 'Cozinhar no vapor', 'Assar no forno', 'Congelar'],
+  ['O que é "flambar"?', 'Pôr fogo na bebida alcoólica do prato', 'Ferver em água', 'Cortar em cubos', 'Bater claras'],
+  ['O que significa cozinhar em "banho-maria"?', 'Aquecer um recipiente dentro de outro com água', 'Cozinhar no vapor', 'Fritar em imersão', 'Grelhar'],
+  ['O que é "branquear" um legume?', 'Mergulhar rápido em água fervente e depois em água gelada', 'Pintar de branco', 'Descascar', 'Assar'],
+  ['Qual corte de legumes em tirinhas finas tem nome francês?', 'Julienne', 'Brunoise', 'Chiffonade', 'Mirepoix'],
+  ['Qual corte em cubinhos minúsculos tem nome francês?', 'Brunoise', 'Julienne', 'Rondelle', 'Paysanne'],
+  ['Qual técnica cozinha alimentos embalados a vácuo em água morna por horas?', 'Sous vide', 'Flambado', 'Confit', 'Tempura'],
+  ['O que é "al dente" no macarrão?', 'Cozido, mas ainda firme ao morder', 'Muito mole', 'Cru', 'Frito'],
+  ['O que significa "mise en place"?', 'Deixar tudo separado e pronto antes de cozinhar', 'Pôr a mesa', 'Lavar a louça', 'Servir o prato'],
+  ['O que é um "roux"?', 'Mistura de farinha e manteiga para engrossar molhos', 'Um tipo de pão', 'Um corte de carne', 'Um doce'],
+  ['O que significa "deglaçar" uma panela?', 'Soltar o fundo queimadinho com líquido', 'Congelar', 'Lavar com sabão', 'Engordurar'],
+  ['Qual técnica cozinha a carne lentamente na própria gordura, como o pato?', 'Confit', 'Sous vide', 'Grelhado', 'Vapor']
+]);

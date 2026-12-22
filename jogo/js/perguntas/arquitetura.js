@@ -95,3 +95,44 @@ QMAIS('arquitetura', [
   ['Qual estação de trem de São Paulo tem uma torre inspirada no Big Ben?', 'Estação da Luz', 'Estação Júlio Prestes', 'Estação Brás', 'Estação Barra Funda'],
   ['Qual estádio de futebol brasileiro foi o maior do mundo na Copa de 1950?', 'Maracanã', 'Morumbi', 'Mineirão', 'Pacaembu']
 ]);
+
+// Veio da quest "Arranha-céus e Prédios Famosos", juntada em 22/12/2026.
+QMAIS('arquitetura', [
+  ['Qual torre em construção na Arábia Saudita promete passar de 1 km de altura?', 'Jeddah Tower', 'Burj Khalifa', 'Kingdom Centre', 'Abraj Al-Bait'],
+  ['Quais torres gêmeas da Malásia foram as mais altas do mundo de 1998 a 2004?', 'Petronas', 'Taipei 101', 'Burj Al Arab', 'World Trade Center'],
+  ['Qual arranha-céu de Taiwan tem uma bola gigante que amortece terremotos e ventos?', 'Taipei 101', 'Petronas', 'Lotte Tower', 'Shanghai Tower'],
+  ['Qual prédio de Londres tem formato de pepino?', 'The Gherkin', 'The Shard', 'Big Ben', 'Walkie-Talkie'],
+  ['Qual hotel de Dubai tem forma de vela de barco?', 'Burj Al Arab', 'Burj Khalifa', 'Atlantis', 'Marina Torch'],
+  ['Qual prédio de Singapura tem um "navio" com piscina no topo de três torres?', 'Marina Bay Sands', 'Raffles', 'Petronas', 'Gardens Tower'],
+  ['Qual famoso edifício paulistano em formato de onda foi projetado por Niemeyer?', 'Copan', 'Martinelli', 'Itália', 'Altino Arantes'],
+  ['Qual cidade brasileira de Santa Catarina tem vários dos prédios mais altos do país?', 'Balneário Camboriú', 'Florianópolis', 'São Paulo', 'Joinville'],
+  ['Qual invenção tornou possíveis os arranha-céus, além do aço?', 'O elevador seguro', 'O ar-condicionado', 'A escada rolante', 'O vidro']
+]);
+
+// Veio da quest "Arquitetos e Prédios Famosos", juntada em 22/12/2026.
+QMAIS('arquitetura', [
+  ['Qual arquiteto catalão projetou a Sagrada Família?', 'Antoni Gaudí', 'Le Corbusier', 'Calatrava', 'Mies van der Rohe'],
+  ['Qual arquiteto projetou o Museu Guggenheim de Bilbao, de titânio?', 'Frank Gehry', 'Norman Foster', 'Renzo Piano', 'Rem Koolhaas'],
+  ['Qual arquiteta iraquiano-britânica foi a primeira mulher a ganhar o Pritzker?', 'Zaha Hadid', 'Kazuyo Sejima', 'Lina Bo Bardi', 'Denise Scott Brown'],
+  ['Qual prédio de Sydney tem tetos em forma de velas?', 'Ópera de Sydney', 'Sydney Tower', 'Harbour Bridge', 'Royal Exhibition'],
+  ['Qual arquiteto dinamarquês projetou a Ópera de Sydney?', 'Jørn Utzon', 'Bjarke Ingels', 'Arne Jacobsen', 'Alvar Aalto'],
+  ['Qual arquiteto sino-americano projetou a pirâmide do Louvre?', 'I. M. Pei', 'Renzo Piano', 'Tadao Ando', 'Frank Gehry'],
+  ['Qual arquiteto suíço-francês criou a "máquina de morar"?', 'Le Corbusier', 'Walter Gropius', 'Mies', 'Alvar Aalto'],
+  ['Qual escola alemã de design e arquitetura foi fundada em 1919?', 'Bauhaus', 'Art Nouveau', 'De Stijl', 'Werkbund']
+]);
+
+// Veio da quest "Castelos e Fortalezas", juntada em 22/12/2026.
+QMAIS('arquitetura', [
+  ['Qual castelo alemão inspirou o castelo da Disney?', 'Neuschwanstein', 'Hohenzollern', 'Heidelberg', 'Bran'],
+  ['Qual rei da Baviera mandou construir Neuschwanstein?', 'Luís II', 'Frederico, o Grande', 'Guilherme I', 'Oto I'],
+  ['Qual castelo da Romênia é associado à lenda do Drácula?', 'Castelo de Bran', 'Castelo de Praga', 'Castelo de Edimburgo', 'Castelo de Windsor'],
+  ['Qual é o maior castelo habitado do mundo, residência da família real britânica?', 'Windsor', 'Balmoral', 'Buckingham', 'Edimburgo'],
+  ['Qual fortaleza de Londres guarda as joias da coroa?', 'Torre de Londres', 'Windsor', 'Westminster', 'Hampton Court'],
+  ['Como se chama o fosso com água em volta do castelo?', 'Fosso', 'Muralha', 'Torre de menagem', 'Ameia'],
+  ['Como se chama a grade que desce para fechar o portão do castelo?', 'Grade levadiça', 'Ponte levadiça', 'Seteira', 'Barbacã'],
+  ['Qual fortaleza moura na Espanha é um dos monumentos mais visitados?', 'Alhambra', 'Alcázar de Segóvia', 'Escorial', 'Montserrat'],
+  ['Qual castelo japonês branco é chamado de "Garça Branca"?', 'Himeji', 'Osaka', 'Matsumoto', 'Nijo'],
+  ['Qual castelo do Rio de Janeiro na Ilha Fiscal sediou o último baile do Império?', 'Ilha Fiscal', 'Forte de Copacabana', 'Paço Imperial', 'Castelo de Itaipava'],
+  ['Qual castelo medieval na Bahia, ligado a Garcia d\'Ávila, é o único do tipo no Brasil?', 'Castelo Garcia d\'Ávila', 'Castelo de São Jorge', 'Castelo de Brennand', 'Forte de Monte Serrat'],
+  ['Qual castelo em Lisboa fica no alto da cidade antiga?', 'Castelo de São Jorge', 'Castelo de Guimarães', 'Palácio da Pena', 'Torre de Belém']
+]);

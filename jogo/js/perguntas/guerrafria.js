@@ -87,3 +87,17 @@ QMAIS('guerrafria', [
   ['Qual secretário de Estado americano foi arquiteto da détente e da aproximação com a China?', 'Henry Kissinger', 'Colin Powell', 'George Marshall', 'Dean Acheson'],
   ['Qual primeira-ministra britânica era chamada de "Dama de Ferro" pelos soviéticos?', 'Margaret Thatcher', 'Theresa May', 'Elizabeth II', 'Indira Gandhi']
 ]);
+
+// Veio da quest "União Soviética", juntada em 22/12/2026.
+QMAIS('guerrafria', [
+  ['Em que ano foi criada a União Soviética?', '1922', '1917', '1945', '1905'],
+  ['Quem liderou a Revolução Russa de 1917?', 'Lênin', 'Stalin', 'Trotsky', 'Nicolau II'],
+  ['Qual foi o último czar da Rússia?', 'Nicolau II', 'Pedro, o Grande', 'Alexandre III', 'Ivã, o Terrível'],
+  ['Qual líder soviético governou de 1924 a 1953 com mão de ferro?', 'Stalin', 'Lênin', 'Khrushchev', 'Brejnev'],
+  ['Quais símbolos estavam na bandeira soviética?', 'Foice e martelo', 'Águia de duas cabeças', 'Sol e lua', 'Estrela e lua'],
+  ['Como se chamavam os campos de trabalho forçado soviéticos?', 'Gulag', 'Kolkhoz', 'Dacha', 'Kremlin'],
+  ['Em que ano a União Soviética acabou?', '1991', '1989', '1985', '1999'],
+  ['Qual usina nuclear ucraniana explodiu em 1986?', 'Chernobyl', 'Fukushima', 'Three Mile Island', 'Kursk'],
+  ['Qual estação espacial soviética ficou em órbita de 1986 a 2001?', 'Mir', 'Skylab', 'ISS', 'Tiangong'],
+  ['Quantas repúblicas formavam a URSS no fim?', '15', '10', '20', '7']
+]);

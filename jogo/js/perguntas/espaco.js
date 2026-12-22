@@ -91,3 +91,63 @@ QMAIS('espaco', [
   ['Qual cosmonauta russo detém o recorde de mais tempo contínuo no espaço, cerca de 437 dias?', 'Valeri Polyakov', 'Gagarin', 'Leonov', 'Krikalev'],
   ['Qual foi o primeiro turista espacial pagante, em 2001?', 'Dennis Tito', 'Richard Branson', 'Jeff Bezos', 'Mark Shuttleworth']
 ]);
+
+// Veio da quest "Corrida Espacial", juntada em 22/12/2026.
+QMAIS('espaco', [
+  ['Qual satélite soviético iniciou a corrida espacial?', 'Sputnik 1', 'Explorer 1', 'Vostok 1', 'Telstar'],
+  ['Qual missão levou o homem à Lua em 1969?', 'Apollo 11', 'Apollo 13', 'Gemini 4', 'Mercury 7'],
+  ['Qual estação espacial orbita a Terra com várias nações?', 'Estação Espacial Internacional', 'Mir', 'Skylab', 'Tiangong 1'],
+  ['Qual empresa de Elon Musk faz foguetes reutilizáveis?', 'SpaceX', 'Blue Origin', 'Boeing', 'Virgin Galactic'],
+  ['De onde o Brasil lança foguetes, no Maranhão?', 'Centro de Lançamento de Alcântara', 'Barreira do Inferno', 'Cabo Canaveral', 'Kourou']
+]);
+
+// Veio da quest "Buracos Negros e Universo", juntada em 22/12/2026.
+QMAIS('espaco', [
+  ['O que é um buraco negro?', 'Uma região onde a gravidade não deixa nem a luz escapar', 'Uma estrela apagada fria', 'Um buraco no espaço vazio', 'Um planeta escuro'],
+  ['Como se chama o limite do qual nada escapa de um buraco negro?', 'Horizonte de eventos', 'Singularidade', 'Disco de acreção', 'Cinturão'],
+  ['Qual físico britânico previu que buracos negros emitem radiação?', 'Stephen Hawking', 'Isaac Newton', 'Albert Einstein', 'Carl Sagan'],
+  ['Qual é a idade aproximada do universo?', '13,8 bilhões de anos', '4,5 bilhões de anos', '6 mil anos', '100 bilhões de anos'],
+  ['O que é a "matéria escura"?', 'Matéria invisível detectada pela gravidade', 'Poeira de carvão', 'Buracos negros pequenos', 'Planetas sem luz'],
+  ['Qual teoria de Einstein explica a gravidade como curvatura do espaço-tempo?', 'Relatividade geral', 'Relatividade restrita', 'Mecânica quântica', 'Gravitação universal'],
+  ['Qual divulgador científico apresentou a série "Cosmos" em 1980?', 'Carl Sagan', 'Neil deGrasse Tyson', 'Stephen Hawking', 'Brian Cox'],
+  ['Qual é o buraco negro supermassivo no centro da Via Láctea?', 'Sagitário A*', 'M87*', 'Cygnus X-1', 'Andrômeda A'],
+  ['O que é uma estrela de nêutrons?', 'O núcleo superdenso de uma estrela que explodiu', 'Uma estrela feita de gelo', 'Um planeta gasoso', 'Uma estrela jovem'],
+  ['Qual filme de Nolan mostra um buraco negro chamado Gargântua?', 'Interestelar', 'Gravidade', 'Perdido em Marte', 'Contato']
+]);
+
+// Veio da quest "Estrelas e Constelações", juntada em 22/12/2026.
+QMAIS('espaco', [
+  ['Qual é a estrela mais próxima do Sol?', 'Proxima Centauri', 'Sirius', 'Vega', 'Polaris'],
+  ['Qual é a estrela mais brilhante do céu noturno?', 'Sirius', 'Polaris', 'Betelgeuse', 'Vega'],
+  ['Qual constelação aparece na bandeira do Brasil e indica o sul?', 'Cruzeiro do Sul', 'Órion', 'Escorpião', 'Ursa Maior'],
+  ['Qual estrela fica quase fixa sobre o Polo Norte?', 'Estrela Polar', 'Sirius', 'Canopus', 'Antares'],
+  ['Qual é a galáxia onde fica o Sistema Solar?', 'Via Láctea', 'Andrômeda', 'Triângulo', 'Sombrero'],
+  ['Qual é a galáxia grande mais próxima da Via Láctea?', 'Andrômeda', 'Nuvem de Magalhães', 'Triângulo', 'Sombrero'],
+  ['O que é um ano-luz?', 'A distância que a luz percorre em um ano', 'Um ano em outro planeta', 'O tempo de uma volta da Terra', 'A idade de uma estrela'],
+  ['O que é uma supernova?', 'A explosão de uma estrela', 'Uma estrela nascendo', 'Um cometa', 'Um planeta novo'],
+  ['Qual cor indica as estrelas mais quentes?', 'Azul', 'Vermelho', 'Laranja', 'Amarelo'],
+  ['Quantas constelações oficiais a União Astronômica Internacional reconhece?', '88', '12', '50', '120']
+]);
+
+// Veio da quest "NASA e Agências Espaciais", juntada em 22/12/2026.
+QMAIS('espaco', [
+  ['O que significa a sigla NASA, em português?', 'Administração Nacional da Aeronáutica e Espaço', 'Agência Norte-Americana Espacial', 'Núcleo de Astronomia', 'Nova Agência de Satélites'],
+  ['Em que ano a NASA foi criada?', '1958', '1945', '1969', '1970'],
+  ['Qual frase famosa foi dita na Apollo 13?', '"Houston, temos um problema"', '"Um pequeno passo"', '"A Terra é azul"', '"Ao infinito"'],
+  ['Qual cidade da Flórida é base de lançamento da NASA?', 'Cabo Canaveral', 'Miami', 'Orlando', 'Tampa'],
+  ['Qual cidade texana abriga o controle das missões tripuladas?', 'Houston', 'Dallas', 'Austin', 'San Antonio'],
+  ['Qual nave reutilizável da NASA voou de 1981 a 2011?', 'Ônibus espacial', 'Apollo', 'Dragon', 'Soyuz'],
+  ['Qual ônibus espacial explodiu logo após a decolagem em 1986?', 'Challenger', 'Columbia', 'Discovery', 'Atlantis'],
+  ['Qual é a agência espacial europeia?', 'ESA', 'JAXA', 'ISRO', 'CNSA'],
+  ['Qual é a agência espacial do Japão?', 'JAXA', 'ISRO', 'CNSA', 'KARI'],
+  ['Qual nave russa leva astronautas à ISS há décadas?', 'Soyuz', 'Vostok', 'Dragon', 'Orion'],
+  ['Qual é a agência espacial brasileira, com base em Alcântara?', 'AEB', 'INPE', 'ITA', 'Embraer']
+]);
+
+// Veio da quest "Exploração Espacial", juntada em 22/12/2026.
+QMAIS('espaco', [
+  ['Qual foguete da SpaceX pousa de volta em pé?', 'Falcon 9', 'Saturn V', 'Soyuz', 'Ariane 5'],
+  ['Como se chama o helicóptero que voou em Marte?', 'Ingenuity', 'Dragonfly', 'Wings', 'Skyhawk'],
+  ['Qual estação orbita a Terra com astronautas de vários países?', 'Estação Espacial Internacional', 'Mir', 'Skylab', 'Tiangong 1'],
+  ['Qual programa com nome da irmã de Apolo planeja nova ida à Lua?', 'Artemis', 'Apollo', 'Gemini', 'Mercury']
+]);

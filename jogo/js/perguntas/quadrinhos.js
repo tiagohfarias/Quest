@@ -100,3 +100,17 @@ QMAIS('quadrinhos', [
   ['Qual saga da Marvel de 2006 dividiu os heróis sobre o registro de super-humanos?', 'Guerra Civil', 'Guerras Secretas', 'Dinastia M', 'Invasão Secreta'],
   ['Qual saga da Marvel de 1991 tem Thanos com a Manopla do Infinito?', 'Desafio Infinito', 'Guerra Civil', 'Guerras Secretas', 'Era de Ultron']
 ]);
+
+// Veio da quest "HQs Europeias e Tirinhas", juntada em 22/12/2026.
+QMAIS('quadrinhos', [
+  ['Qual guerreiro gaulês bebe poção mágica para ficar forte?', 'Asterix', 'Obelix', 'Panoramix', 'Abracurcix'],
+  ['Qual repórter belga de topete viaja com o cão Milu?', 'Tintim', 'Spirou', 'Lucky Luke', 'Gaston'],
+  ['Quais seres azuis pequenos vivem em casas de cogumelo?', 'Smurfs', 'Duendes', 'Gnomos', 'Fraggles'],
+  ['De qual país vieram Tintim, os Smurfs e Lucky Luke?', 'Bélgica', 'França', 'Suíça', 'Holanda'],
+  ['Qual menina argentina de cabelo preto odeia sopa?', 'Mafalda', 'Luluzinha', 'Magali', 'Lucy'],
+  ['Qual menino desenhado por Charles Schulz é dono do Snoopy?', 'Charlie Brown', 'Linus', 'Calvin', 'Dennis'],
+  ['Qual tira tem um menino e seu tigre de pelúcia que fala?', 'Calvin e Haroldo', 'Snoopy', 'Garfield', 'Hagar'],
+  ['Qual cachorro beagle sonha ser piloto na Primeira Guerra?', 'Snoopy', 'Odie', 'Bidu', 'Pluto'],
+  ['Qual gato laranja odeia segundas-feiras e ama lasanha?', 'Garfield', 'Frajola', 'Tom', 'Félix'],
+  ['Qual viking barrigudo é personagem de tirinhas de jornal?', 'Hagar, o Horrível', 'Asterix', 'Vicky', 'Thor']
+]);

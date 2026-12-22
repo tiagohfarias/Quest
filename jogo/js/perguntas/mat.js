@@ -102,3 +102,30 @@ QMAIS('mat', [
   ['Quanto é o número 5 em binário?', '101', '110', '111', '100'],
   ['Quanto é o número binário 1000 em decimal?', '8', '1000', '4', '16']
 ]);
+
+// Veio da quest "Formas e Geometria", juntada em 22/12/2026.
+QMAIS('mat', [
+  ['Quantos lados tem um hexágono?', '6', '5', '7', '8'],
+  ['Quantos lados tem um pentágono?', '5', '6', '4', '8'],
+  ['Qual forma tem os favos das abelhas?', 'Hexágono', 'Quadrado', 'Círculo', 'Triângulo'],
+  ['Qual é a soma dos ângulos internos de um triângulo?', '180 graus', '360 graus', '90 graus', '270 graus'],
+  ['Quantas arestas tem um cubo?', '12', '6', '8', '10'],
+  ['Qual sólido tem todos os pontos da superfície à mesma distância do centro?', 'Esfera', 'Cubo', 'Cone', 'Cilindro'],
+  ['Qual forma tem uma lata de refrigerante?', 'Cilindro', 'Cone', 'Prisma', 'Pirâmide'],
+  ['Qual é a fórmula da área de um retângulo?', 'Base vezes altura', 'Base mais altura', 'Lado ao cubo', 'Pi vezes raio'],
+  ['Qual teorema diz que o quadrado da hipotenusa é a soma dos quadrados dos catetos?', 'Teorema de Pitágoras', 'Teorema de Tales', 'Teorema de Fermat', 'Teorema de Euclides'],
+  ['Quantos graus tem um ângulo reto?', '90', '180', '45', '360']
+]);
+
+// Veio da quest "Números Famosos", juntada em 22/12/2026.
+QMAIS('mat', [
+  ['Qual número é aproximadamente 3,14159?', 'Pi (π)', 'Número de Euler', 'Número de ouro', 'Raiz de 2'],
+  ['Qual número, aproximadamente 1,618, aparece na arte e na natureza?', 'Número de ouro', 'Pi', 'e', 'Raiz de 3'],
+  ['Qual sequência começa 0, 1, 1, 2, 3, 5, 8, 13...?', 'Fibonacci', 'Pascal', 'Euler', 'Gauss'],
+  ['Qual número é "perfeito" por ser a soma dos seus divisores (1+2+3)?', '6', '8', '9', '12'],
+  ['Qual é o número romano para 50?', 'L', 'C', 'D', 'X'],
+  ['Qual é o número romano para 1000?', 'M', 'D', 'C', 'K'],
+  ['O que o número de Avogadro conta, aproximadamente 6 x 10²³?', 'Partículas em um mol', 'Estrelas na galáxia', 'Grãos de areia na Terra', 'Células do corpo'],
+  ['Qual número é o "e", base dos logaritmos naturais, aproximadamente?', '2,718', '3,141', '1,618', '1,414'],
+  ['Qual povo antigo usava base 60, que ainda vemos nos minutos e segundos?', 'Babilônios', 'Egípcios', 'Romanos', 'Chineses']
+]);

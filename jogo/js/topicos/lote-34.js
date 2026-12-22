@@ -14,20 +14,6 @@ QTOPICOS([
     ['Qual é o maior estádio de futebol do mundo em capacidade?', 'Estádio Rungrado 1º de Maio', 'Maracanã', 'Camp Nou', 'Wembley'],
     ['Qual filme foi a maior bilheteria da história?', 'Avatar', 'Vingadores: Ultimato', 'Titanic', 'Star Wars: O Despertar da Força']
   ] },
-  { id: 'brinquedos', name: 'Brinquedos Clássicos', cat: 'gerais', color: '#E0457A', icon: 'puzzle-piece', titles: ['Criança', 'Colecionador', 'Montador', 'Lojista', 'Inventor', 'Rei dos Brinquedos'], q: [
-    ['De qual país vem a LEGO?', 'Dinamarca', 'Alemanha', 'Suécia', 'Estados Unidos'],
-    ['O que significa "LEGO" em dinamarquês?', 'Brinque bem', 'Monte tudo', 'Pequeno bloco', 'Diversão'],
-    ['Qual boneca loira foi lançada pela Mattel em 1959?', 'Barbie', 'Susi', 'Polly', 'Bratz'],
-    ['Qual é o nome do namorado da Barbie?', 'Ken', 'Max', 'Ben', 'Joe'],
-    ['Qual cubo colorido de quebra-cabeça foi inventado por um húngaro?', 'Cubo mágico', 'Tetris', 'Tangram', 'Sudoku'],
-    ['Qual brinquedo de mola desce escadas sozinho?', 'Mola maluca', 'Ioiô', 'Pião', 'Bilboquê'],
-    ['Qual boneca brasileira foi a companheira de muitas crianças nos anos 70 e 80?', 'Susi', 'Barbie', 'Emília', 'Polly'],
-    ['Qual bichinho virtual japonês dos anos 90 precisava de comida e carinho?', 'Tamagotchi', 'Pou', 'Furby', 'Digimon'],
-    ['Qual bicho de pelúcia falante e de olhos grandes foi febre em 1998?', 'Furby', 'Teddy Ruxpin', 'Tamagotchi', 'Ursinho Carinhoso'],
-    ['Qual jogo de varetas coloridas exige tirar uma sem mexer as outras?', 'Pega-varetas', 'Dominó', 'Jenga', 'Resta um'],
-    ['Qual jogo de torre de blocos de madeira cai se tirar o bloco errado?', 'Jenga', 'Pega-varetas', 'Uno', 'Lego'],
-    ['Qual ursinho de pelúcia ganhou o nome do presidente Theodore Roosevelt?', 'Ursinho Teddy', 'Ursinho Pooh', 'Paddington', 'Fozzie']
-  ] },
   { id: 'memes', name: 'Memes e Internet', cat: 'gerais', color: '#3A8CE0', icon: 'smiley', titles: ['Lurker', 'Compartilhador', 'Meme Lord', 'Viral', 'Influencer', 'Lenda da Internet'], q: [
     ['Qual cachorro shiba inu virou meme e até criptomoeda?', 'Doge', 'Cheems', 'Hachiko', 'Bidu'],
     ['Qual vídeo coreano foi o primeiro a passar de 1 bilhão de visualizações no YouTube?', 'Gangnam Style', 'Despacito', 'Baby Shark', 'Bad Romance'],
@@ -56,20 +42,6 @@ QTOPICOS([
     ['Qual emoji de caveira os jovens usam para dizer "morri de rir"?', '💀', '👻', '🤡', '😱'],
     ['Qual empresa japonesa de celular criou o primeiro conjunto de emojis em 1999?', 'NTT DoCoMo', 'Sony', 'Nintendo', 'Panasonic']
   ] },
-  { id: 'profissoes', name: 'Profissões', cat: 'vida', color: '#5A6E8C', icon: 'briefcase', titles: ['Estagiário', 'Trainee', 'Júnior', 'Pleno', 'Sênior', 'Chefe'], q: [
-    ['Qual profissional cuida dos dentes?', 'Dentista', 'Dermatologista', 'Oftalmologista', 'Fonoaudiólogo'],
-    ['Qual médico cuida da pele?', 'Dermatologista', 'Cardiologista', 'Ortopedista', 'Pediatra'],
-    ['Qual médico cuida de crianças?', 'Pediatra', 'Geriatra', 'Urologista', 'Neurologista'],
-    ['Qual médico cuida dos olhos?', 'Oftalmologista', 'Otorrino', 'Dermatologista', 'Ortopedista'],
-    ['Qual profissional projeta prédios e casas?', 'Arquiteto', 'Agrônomo', 'Contador', 'Geólogo'],
-    ['Qual profissional cuida das contas e impostos de uma empresa?', 'Contador', 'Advogado', 'Engenheiro', 'Economista'],
-    ['Qual profissional estuda rochas e o solo?', 'Geólogo', 'Biólogo', 'Astrônomo', 'Meteorologista'],
-    ['Qual profissional prevê o tempo?', 'Meteorologista', 'Astrólogo', 'Geógrafo', 'Oceanógrafo'],
-    ['Qual profissional cuida da saúde dos animais?', 'Veterinário', 'Zootecnista', 'Biólogo', 'Agrônomo'],
-    ['Qual profissional ajuda quem tem dificuldade na fala e na audição?', 'Fonoaudiólogo', 'Fisioterapeuta', 'Psicólogo', 'Nutricionista'],
-    ['Qual profissional estuda os astros?', 'Astrônomo', 'Astrólogo', 'Geólogo', 'Físico nuclear'],
-    ['Qual profissional faz cálculos de risco para seguros?', 'Atuário', 'Corretor', 'Auditor', 'Bancário']
-  ] },
   { id: 'lendasurbanas', name: 'Lendas Urbanas', cat: 'gerais', color: '#3A2E3A', icon: 'ghost', titles: ['Medroso', 'Ouvinte de Histórias', 'Investigador', 'Caçador de Mitos', 'Cético', 'Mestre do Mistério'], q: [
     ['Qual lenda diz que aparece uma mulher no espelho se você chamar o nome dela?', 'Bloody Mary', 'Banshee', 'La Llorona', 'Dama de Branco'],
     ['Qual lenda latino-americana tem uma mulher que chora procurando os filhos?', 'La Llorona', 'Bloody Mary', 'Mula sem Cabeça', 'Iara'],
@@ -97,48 +69,6 @@ QTOPICOS([
     ['Que charada a Esfinge fez a Édipo?', 'Que ser anda de quatro, de dois e de três patas', 'Qual é o maior animal', 'Quem nasceu primeiro', 'O que cai e não se machuca'],
     ['O que é, o que é: cai em pé e corre deitado?', 'A chuva', 'O rio', 'A bola', 'O vento'],
     ['O que é, o que é: tem cidades mas não tem casas, tem rios mas não tem água?', 'O mapa', 'O globo de neve', 'O livro', 'A TV']
-  ] },
-  { id: 'desenhosbebes', name: 'Desenhos Infantis', full: 'Desenhos para Crianças Pequenas', cat: 'tv', color: '#E07A9A', icon: 'baby', titles: ['Bebê', 'Pequenino', 'Pré-escola', 'Fã de Desenho', 'Cantor de Musiquinha', 'Rei do Desenho'], q: [
-    ['Qual porquinha cor-de-rosa britânica adora pular em poças de lama?', 'Peppa Pig', 'Miss Piggy', 'Porky', 'Petúnia'],
-    ['Qual é o nome do irmão mais novo da Peppa?', 'George', 'Richard', 'Danny', 'Pedro'],
-    ['Qual grupo de filhotes resgatistas é liderado pelo menino Ryder?', 'Patrulha Canina', 'PJ Masks', 'Bluey', 'Os Backyardigans'],
-    ['Qual cadela australiana azul vive brincando com a irmã Bingo?', 'Bluey', 'Peppa', 'Lady', 'Clifford'],
-    ['Qual galinha brasileira azul canta músicas infantis e é sucesso no YouTube?', 'Galinha Pintadinha', 'Galinha Pintada', 'Pintinho Amarelinho', 'Galinha Ruiva'],
-    ['Qual garotinha russa vive aprontando com um urso?', 'Masha', 'Peppa', 'Dora', 'Lili'],
-    ['Qual exploradora latina viaja com o macaco Botas?', 'Dora', 'Masha', 'Lola', 'Luna'],
-    ['Qual dupla de crianças vira heróis à noite com pijamas?', 'PJ Masks', 'Patrulha Canina', 'Super Wings', 'Lego City'],
-    ['Qual trem azul com rosto é amigo de outros trens na ilha de Sodor?', 'Thomas', 'Percy', 'Gordon', 'James'],
-    ['Qual programa americano tem Elmo, Garibaldo e o Come-Come?', 'Vila Sésamo', 'Os Muppets', 'Barney', 'Teletubbies'],
-    ['Qual dinossauro roxo cantava "eu te amo, você me ama"?', 'Barney', 'Dino', 'Littlefoot', 'Rex'],
-    ['Quais bonecos coloridos tinham TVs na barriga?', 'Teletubbies', 'Backyardigans', 'Fraggles', 'Smurfs']
-  ] },
-  { id: 'natalmundo', name: 'Natal pelo Mundo', cat: 'gerais', color: '#C9302C', icon: 'gift', titles: ['Ajudante', 'Elfo', 'Embrulhador', 'Rena', 'Papai Noel', 'Espírito do Natal'], q: [
-    ['Qual santo inspirou a figura do Papai Noel?', 'São Nicolau', 'São José', 'São Pedro', 'São Francisco'],
-    ['Como se chama o Papai Noel na França?', 'Père Noël', 'Santa Claus', 'Babbo Natale', 'Weihnachtsmann'],
-    ['Como se chama o Papai Noel na Itália?', 'Babbo Natale', 'Père Noël', 'Sinterklaas', 'Ded Moroz'],
-    ['Qual bruxa boa traz presentes às crianças italianas em 6 de janeiro?', 'Befana', 'Baba Yaga', 'Krampus', 'Morgana'],
-    ['Qual criatura assustadora pune crianças malcomportadas na Áustria?', 'Krampus', 'Grinch', 'Befana', 'Bicho-papão'],
-    ['Qual rede de fast food virou tradição de Natal no Japão?', 'KFC', 'McDonald\'s', 'Burger King', 'Subway'],
-    ['Em qual país a árvore de Natal enfeitada virou tradição primeiro?', 'Alemanha', 'Estados Unidos', 'Brasil', 'Itália'],
-    ['Qual flor vermelha é símbolo do Natal, vinda do México?', 'Bico-de-papagaio', 'Rosa', 'Tulipa', 'Cravo'],
-    ['Qual pão doce italiano com frutas é tradição no Natal?', 'Panetone', 'Brioche', 'Stollen', 'Croissant'],
-    ['Qual personagem verde odeia o Natal no livro do Dr. Seuss?', 'Grinch', 'Shrek', 'Krampus', 'Hulk'],
-    ['Quantas renas puxam o trenó na tradição, sem contar Rudolph?', '8', '12', '6', '4'],
-    ['Qual é a rena de nariz vermelho?', 'Rudolph', 'Corredora', 'Cometa', 'Relâmpago']
-  ] },
-  { id: 'halloween', name: 'Halloween e Monstros', cat: 'gerais', color: '#E07A1F', icon: 'ghost', titles: ['Fantasiado', 'Caçador de Doces', 'Assombrado', 'Bruxo', 'Monstro', 'Rei do Halloween'], q: [
-    ['Em que dia é o Halloween?', '31 de outubro', '1º de novembro', '2 de novembro', '13 de outubro'],
-    ['O que as crianças dizem pedindo doces no Halloween?', 'Doces ou travessuras', 'Feliz Halloween', 'Abracadabra', 'Bu!'],
-    ['Qual legume é esculpido com rosto e vela dentro?', 'Abóbora', 'Melancia', 'Nabo', 'Batata'],
-    ['Como se chama a abóbora iluminada do Halloween?', 'Jack-o\'-lantern', 'Pumpkin pie', 'Candy corn', 'Witch lamp'],
-    ['Qual monstro foi criado por um cientista com partes de corpos?', 'O monstro de Frankenstein', 'Drácula', 'O Lobisomem', 'A Múmia'],
-    ['Qual vampiro famoso vem da Transilvânia?', 'Drácula', 'Nosferatu', 'Lestat', 'Edward'],
-    ['Qual monstro vira fera na lua cheia?', 'Lobisomem', 'Vampiro', 'Zumbi', 'Múmia'],
-    ['Qual festa mexicana acontece logo depois do Halloween, com caveiras coloridas?', 'Dia dos Mortos', 'Cinco de Mayo', 'Las Posadas', 'Carnaval'],
-    ['Qual filme de Tim Burton junta Halloween e Natal?', 'O Estranho Mundo de Jack', 'Edward Mãos de Tesoura', 'Beetlejuice', 'Frankenweenie'],
-    ['Qual doce de milho tricolor é típico do Halloween americano?', 'Candy corn', 'Pipoca doce', 'Marshmallow', 'Jujuba'],
-    ['Qual família assombrada tem Mortícia e Gomez?', 'Família Addams', 'Os Monstros', 'Família Drácula', 'Hotel Transilvânia'],
-    ['Qual animal é símbolo de azar no Halloween, quando é preto?', 'Gato', 'Corvo', 'Morcego', 'Coruja']
   ] },
   { id: 'youtubers', name: 'YouTube e Criadores', cat: 'tec', color: '#E0302E', icon: 'youtube-logo', titles: ['Espectador', 'Inscrito', 'Comentarista', 'Criador', 'Parceiro', 'Botão de Diamante'], q: [
     ['Qual foi o primeiro vídeo do YouTube, gravado num zoológico?', 'Me at the zoo', 'Charlie bit my finger', 'Evolution of Dance', 'Gangnam Style'],

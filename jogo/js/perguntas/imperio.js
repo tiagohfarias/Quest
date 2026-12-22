@@ -95,3 +95,30 @@ QMAIS('imperio', [
   ['Qual instituição de ensino de artes foi fundada após a Missão Francesa?', 'Academia Imperial de Belas Artes', 'Escola Politécnica', 'USP', 'Colégio Pedro II'],
   ['Qual colégio do Rio, fundado em 1837, leva o nome do imperador?', 'Colégio Pedro II', 'Colégio Imperial', 'Colégio Militar', 'Colégio Santo Inácio']
 ]);
+
+// Veio da quest "Guerra do Paraguai", juntada em 22/12/2026.
+QMAIS('imperio', [
+  ['Quais países formaram a Tríplice Aliança contra o Paraguai?', 'Brasil, Argentina e Uruguai', 'Brasil, Chile e Peru', 'Argentina, Bolívia e Chile', 'Brasil, Bolívia e Uruguai'],
+  ['Quem governava o Paraguai durante a guerra?', 'Francisco Solano López', 'Stroessner', 'Rosas', 'Artigas'],
+  ['Qual batalha naval de 1865 foi vencida pela Marinha brasileira?', 'Batalha do Riachuelo', 'Batalha de Tuiuti', 'Batalha de Trafalgar', 'Batalha de Itororó'],
+  ['Qual militar brasileiro comandou as tropas e virou patrono do Exército?', 'Duque de Caxias', 'Deodoro', 'Floriano', 'Osório'],
+  ['Qual foi a maior batalha campal da América do Sul, em 1866?', 'Batalha de Tuiuti', 'Riachuelo', 'Curupaiti', 'Humaitá'],
+  ['Guerra do Paraguai: como se chamavam os batalhões de brasileiros convocados para a guerra?', 'Voluntários da Pátria', 'Bandeirantes', 'Dragões da Independência', 'Cangaceiros'],
+  ['Guerra do Paraguai: qual imperador brasileiro governava durante a guerra?', 'Dom Pedro II', 'Dom Pedro I', 'Dom João VI', 'Deodoro'],
+  ['Qual foi a consequência da guerra para a população do Paraguai?', 'Perdeu grande parte de seus homens', 'Dobrou de tamanho', 'Ganhou território', 'Nada mudou'],
+  ['Qual fortaleza paraguaia no rio Paraguai era considerada inexpugnável?', 'Humaitá', 'Itaipu', 'Assunção', 'Corumbá'],
+  ['Qual enfermeira baiana atuou na guerra e é homenageada como patrona da enfermagem no Brasil?', 'Ana Néri', 'Anita Garibaldi', 'Maria Quitéria', 'Joana Angélica']
+]);
+
+// Veio da quest "Família Imperial Brasileira", juntada em 22/12/2026.
+QMAIS('imperio', [
+  ['Em que ano a família real portuguesa chegou ao Brasil fugindo de Napoleão?', '1808', '1822', '1500', '1889'],
+  ['Qual rei português veio para o Rio com a corte?', 'Dom João VI', 'Dom Pedro I', 'Dom Manuel', 'Dom Sebastião'],
+  ['Qual rainha portuguesa, mãe de Dom João VI, era chamada de "a Louca"?', 'Dona Maria I', 'Carlota Joaquina', 'Leopoldina', 'Isabel'],
+  ['Qual esposa austríaca de Dom Pedro I ajudou na Independência?', 'Leopoldina', 'Amélia', 'Carlota Joaquina', 'Teresa Cristina'],
+  ['Com quantos anos Dom Pedro II virou imperador de fato, com o Golpe da Maioridade?', '14', '5', '21', '30'],
+  ['Qual paixão de Dom Pedro II o fez conhecer Graham Bell e Pasteur?', 'Ciência e tecnologia', 'Futebol', 'Cavalos', 'Caça'],
+  ['Para qual país a família imperial foi exilada em 1889?', 'Portugal e França', 'Inglaterra', 'Espanha', 'EUA'],
+  ['Qual museu em Petrópolis guarda a coroa de Dom Pedro II?', 'Museu Imperial', 'Museu Nacional', 'Museu do Ipiranga', 'Paço Imperial'],
+  ['Qual palácio do Rio, residência imperial, virou Museu Nacional e pegou fogo em 2018?', 'Palácio de São Cristóvão', 'Paço Imperial', 'Palácio do Catete', 'Palácio Guanabara']
+]);

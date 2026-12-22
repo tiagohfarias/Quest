@@ -94,3 +94,31 @@ QMAIS('carros', [
   ['O que é "tuning"?', 'Modificar o carro para melhorar visual ou desempenho', 'Lavar o carro', 'Trocar o óleo', 'Pintar a placa'],
   ['O que é "rebaixar" um carro?', 'Diminuir a altura da suspensão', 'Trocar o motor', 'Tirar o teto', 'Baixar o preço']
 ]);
+
+// Veio da quest "Montadoras e Modelos", juntada em 22/12/2026.
+QMAIS('carros', [
+  ['Qual montadora tem o cavalo empinado como símbolo?', 'Ferrari', 'Porsche', 'Lamborghini', 'Mustang'],
+  ['Qual montadora tem um touro no símbolo?', 'Lamborghini', 'Ferrari', 'Maserati', 'Bugatti'],
+  ['Qual carro da Volkswagen é chamado de "Fusca" no Brasil?', 'Beetle', 'Golf', 'Gol', 'Polo'],
+  ['Qual carro foi o mais vendido do Brasil por 27 anos seguidos?', 'Gol', 'Uno', 'Palio', 'Fusca'],
+  ['Qual montadora sueca é famosa pela segurança?', 'Volvo', 'Saab', 'Scania', 'Koenigsegg'],
+  ['Qual Fiat compacto, com versão Mille, vendeu muito nos anos 90 e 2000?', 'Uno', 'Punto', 'Siena', 'Marea'],
+  ['Qual montadora americana tem o Mustang?', 'Ford', 'Chevrolet', 'Dodge', 'Chrysler'],
+  ['Qual montadora fabrica o Onix e fabricou o Chevette e o Opala?', 'Chevrolet', 'Ford', 'Fiat', 'Volkswagen'],
+  ['Qual fabricante chinesa de carros elétricos chegou forte ao Brasil?', 'BYD', 'Tesla', 'Rivian', 'Lucid']
+]);
+
+// Veio da quest "Carros Elétricos e Futuro", juntada em 22/12/2026.
+QMAIS('carros', [
+  ['Qual montadora chinesa é uma das maiores vendedoras de elétricos?', 'BYD', 'Toyota', 'Fiat', 'Honda'],
+  ['O que é um carro híbrido?', 'Usa motor a combustão e elétrico', 'Só elétrico', 'Só a gás', 'Movido a hidrogênio só'],
+  ['Que tipo de bateria é mais usada em carros elétricos?', 'Íon-lítio', 'Chumbo-ácido', 'Níquel-cádmio', 'Alcalina'],
+  ['O que é um carro autônomo?', 'Um carro que dirige sozinho', 'Um carro sem rodas', 'Um carro de corrida', 'Um carro sem motor'],
+  ['Qual empresa do Google desenvolve táxis autônomos?', 'Waymo', 'Cruise', 'Uber ATG', 'Zoox'],
+  ['Qual categoria de corrida usa só carros elétricos?', 'Fórmula E', 'Fórmula 1', 'Stock Car', 'Nascar'],
+  ['Onde se recarrega um carro elétrico?', 'Num eletroposto ou tomada', 'No posto de gasolina comum', 'Na oficina só', 'Não precisa recarregar'],
+  ['Qual metal leve é essencial nas baterias e tem grandes reservas na América do Sul?', 'Lítio', 'Ouro', 'Chumbo', 'Estanho'],
+  ['Qual montadora vai fabricar elétricos em Camaçari, na Bahia?', 'BYD', 'Tesla', 'Ford', 'Volvo'],
+  ['Qual é a vantagem ambiental do carro elétrico no uso?', 'Não emite gases pelo escapamento', 'Não usa pneus', 'Não precisa de freio', 'Não tem peso'],
+  ['Qual país lidera as vendas de carros elétricos no mundo?', 'China', 'Brasil', 'Índia', 'Austrália']
+]);

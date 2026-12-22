@@ -94,3 +94,17 @@ QMAIS('instrumentos', [
   ['Qual aparelho ajuda o músico a manter o andamento com cliques?', 'Metrônomo', 'Afinador', 'Diapasão', 'Pedal'],
   ['Qual objeto de metal em forma de "U" vibra numa nota exata para afinar?', 'Diapasão', 'Metrônomo', 'Capotraste', 'Palheta']
 ]);
+
+// Veio da quest "Instrumentos do Mundo", juntada em 22/12/2026.
+QMAIS('instrumentos', [
+  ['Qual tambor australiano aborígene é um tubo longo de madeira?', 'Didgeridoo', 'Djembê', 'Tabla', 'Bongô'],
+  ['Qual tambor africano em forma de taça é tocado com as mãos?', 'Djembê', 'Cajón', 'Tabla', 'Timbal'],
+  ['Qual caixa de madeira peruana se toca sentado em cima?', 'Cajón', 'Djembê', 'Bombo', 'Cuíca'],
+  ['Qual pequeno violão havaiano tem quatro cordas?', 'Ukulele', 'Cavaquinho', 'Charango', 'Banjo'],
+  ['Qual instrumento português deu origem ao ukulele?', 'Machete', 'Guitarra portuguesa', 'Bandolim', 'Viola'],
+  ['Qual flauta de pan andina tem vários tubos lado a lado?', 'Zampoña', 'Quena', 'Ocarina', 'Pífano'],
+  ['Qual instrumento de metal caribenho é feito de barril de petróleo?', 'Steelpan', 'Marimba', 'Vibrafone', 'Xilofone'],
+  ['Qual instrumento brasileiro faz um som de "ronco" e é tocado no samba?', 'Cuíca', 'Pandeiro', 'Tamborim', 'Agogô'],
+  ['Qual instrumento de arco e corda única é base da capoeira?', 'Berimbau', 'Rabeca', 'Viola', 'Arco musical'],
+  ['Qual instrumento chinês de duas cordas é tocado com arco?', 'Erhu', 'Pipa', 'Guzheng', 'Shamisen']
+]);

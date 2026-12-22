@@ -97,3 +97,108 @@ QMAIS('cidadesbr', [
   ['Qual cidade goiana tem a Chapada dos Veadeiros e cristais, em Alto Paraíso?', 'Alto Paraíso de Goiás', 'Pirenópolis', 'Formosa', 'Luziânia'],
   ['Qual ilha tocantinense é a maior ilha fluvial do mundo?', 'Ilha do Bananal', 'Marajó', 'Ilha Grande', 'Ilha Comprida']
 ]);
+
+// Veio da quest "Bahia", juntada em 22/12/2026.
+QMAIS('cidadesbr', [
+  ['Qual cidade baiana foi a primeira capital do Brasil?', 'Salvador', 'Feira de Santana', 'Ilhéus', 'Porto Seguro'],
+  ['Qual bairro histórico de Salvador tem casarões coloridos?', 'Pelourinho', 'Barra', 'Rio Vermelho', 'Itapuã'],
+  ['Qual elevador liga a Cidade Alta à Cidade Baixa em Salvador?', 'Elevador Lacerda', 'Elevador Gonçalves', 'Plano Inclinado', 'Elevador do Carmo'],
+  ['Qual bolinho de feijão-fradinho frito no dendê é típico da Bahia?', 'Acarajé', 'Abará', 'Bolinho de chuva', 'Pastel'],
+  ['Qual igreja de Salvador é famosa pelas fitinhas no portão?', 'Igreja do Bonfim', 'Igreja de São Francisco', 'Catedral Basílica', 'Igreja do Carmo'],
+  ['Em qual cidade baiana os portugueses desembarcaram em 1500?', 'Porto Seguro', 'Salvador', 'Ilhéus', 'Valença'],
+  ['Qual parque nacional baiano tem trilhas, cachoeiras e o Morro do Pai Inácio?', 'Chapada Diamantina', 'Chapada dos Veadeiros', 'Serra da Capivara', 'Jalapão'],
+  ['Qual escritor baiano criou "Gabriela, Cravo e Canela"?', 'Jorge Amado', 'Castro Alves', 'João Ubaldo Ribeiro', 'Gregório de Matos'],
+  ['Qual é a data da independência da Bahia, celebrada com festa?', '2 de julho', '7 de setembro', '15 de novembro', '24 de junho'],
+  ['Qual arte marcial afro-brasileira, com berimbau, é forte na Bahia?', 'Capoeira', 'Jiu-jítsu', 'Huka-huka', 'Maculelê'],
+  ['Qual poeta baiano é o "Poeta dos Escravos"?', 'Castro Alves', 'Gonçalves Dias', 'Olavo Bilac', 'Cruz e Sousa'],
+  ['Salvador foi a primeira capital do Brasil até qual ano?', '1763', '1822', '1700', '1808']
+]);
+
+// Veio da quest "Minas Gerais", juntada em 22/12/2026.
+QMAIS('cidadesbr', [
+  ['Qual é a capital de Minas Gerais?', 'Belo Horizonte', 'Ouro Preto', 'Juiz de Fora', 'Uberlândia'],
+  ['Qual cidade histórica foi capital de Minas e é Patrimônio da Humanidade?', 'Ouro Preto', 'Tiradentes', 'Mariana', 'Diamantina'],
+  ['Qual escultor barroco fez os profetas de Congonhas?', 'Aleijadinho', 'Mestre Valentim', 'Victor Brecheret', 'Mestre Ataíde'],
+  ['Qual movimento de 1789 em Minas foi contra a cobrança de impostos?', 'Inconfidência Mineira', 'Conjuração Baiana', 'Revolta de Beckman', 'Guerra dos Emboabas'],
+  ['Qual quitute mineiro é feito com polvilho e queijo?', 'Pão de queijo', 'Coxinha', 'Broa', 'Biscoito de maizena'],
+  ['Qual museu de arte a céu aberto fica em Brumadinho?', 'Inhotim', 'MAM', 'Pampulha', 'Masp'],
+  ['Qual conjunto arquitetônico de Niemeyer em BH é Patrimônio da Humanidade?', 'Pampulha', 'Praça da Liberdade', 'Mineirão', 'Savassi'],
+  ['Qual prato mineiro leva feijão, farinha, torresmo e couve?', 'Feijão tropeiro', 'Feijoada', 'Baião de dois', 'Tutu à paulista'],
+  ['Qual rio importante nasce na Serra da Canastra, em Minas?', 'São Francisco', 'Tietê', 'Paraná', 'Tocantins'],
+  ['Qual cidade mineira é a terra de JK (Juscelino Kubitschek)?', 'Diamantina', 'Ouro Preto', 'Montes Claros', 'Sabará'],
+  ['Qual metal precioso motivou a corrida a Minas no século XVIII?', 'Ouro', 'Prata', 'Cobre', 'Ferro'],
+  ['Qual expressão mineira é usada para mostrar surpresa?', 'Uai', 'Oxente', 'Bah', 'Égua']
+]);
+
+// Veio da quest "Rio Grande do Sul", juntada em 22/12/2026.
+QMAIS('cidadesbr', [
+  ['Qual é a capital do Rio Grande do Sul?', 'Porto Alegre', 'Caxias do Sul', 'Pelotas', 'Santa Maria'],
+  ['Qual bebida quente de erva-mate é tradição gaúcha?', 'Chimarrão', 'Tereré', 'Quentão', 'Café tropeiro'],
+  ['Qual guerra gaúcha durou de 1835 a 1845?', 'Revolução Farroupilha', 'Guerra do Paraguai', 'Revolta da Chibata', 'Guerra dos Mascates'],
+  ['Qual região gaúcha produz vinhos, com imigrantes italianos?', 'Vale dos Vinhedos', 'Campanha', 'Missões', 'Litoral Norte'],
+  ['Quais ruínas jesuítas gaúchas são Patrimônio da Humanidade?', 'São Miguel das Missões', 'Santo Ângelo', 'Ruínas de Trindade', 'São Borja'],
+  ['Qual bioma gaúcho de campos abertos é chamado de Pampa?', 'Pampa', 'Cerrado', 'Caatinga', 'Pantanal'],
+  ['Qual é o clássico de futebol de Porto Alegre?', 'Grenal', 'Fla-Flu', 'Ba-Vi', 'Atletiba'],
+  ['Qual cânion gaúcho fica no Parque de Aparados da Serra?', 'Itaimbezinho', 'Guartelá', 'Xingó', 'Fortaleza'],
+  ['Qual famosa expressão gaúcha mostra surpresa?', 'Bah', 'Uai', 'Oxe', 'Égua'],
+  ['Em que ano aconteceu a maior enchente da história gaúcha, que alagou Porto Alegre?', '2024', '1941', '2010', '1983'],
+  ['Qual dia é feriado gaúcho, a data da Revolução Farroupilha?', '20 de setembro', '2 de julho', '9 de julho', '24 de junho']
+]);
+
+// Veio da quest "Pernambuco", juntada em 22/12/2026.
+QMAIS('cidadesbr', [
+  ['Qual ritmo pernambucano é dançado com sombrinha colorida?', 'Frevo', 'Maracatu', 'Xaxado', 'Coco'],
+  ['Qual é o maior bloco de carnaval do mundo, em Recife?', 'Galo da Madrugada', 'Cordão da Bola Preta', 'Bloco das Virgens', 'Ilê Aiyê'],
+  ['Qual cidade do agreste tem um dos maiores São João do Brasil?', 'Caruaru', 'Garanhuns', 'Arcoverde', 'Gravatá'],
+  ['Qual arquipélago pernambucano é um paraíso ecológico?', 'Fernando de Noronha', 'Abrolhos', 'Atol das Rocas', 'São Pedro e São Paulo'],
+  ['Qual movimento musical dos anos 1990 teve Chico Science?', 'Manguebeat', 'Tropicália', 'Axé', 'Clube da Esquina'],
+  ['Qual bolo pernambucano de rolo é Patrimônio Imaterial do estado?', 'Bolo de rolo', 'Bolo de fubá', 'Bolo Souza Leão', 'Pé de moleque'],
+  ['Qual povo europeu ocupou Pernambuco no século XVII?', 'Holandeses', 'Franceses', 'Ingleses', 'Espanhóis'],
+  ['Qual governante holandês trouxe artistas e cientistas para Recife?', 'Maurício de Nassau', 'Johan van Oldenbarnevelt', 'Calabar', 'Pieter Heyn'],
+  ['Qual ritmo pernambucano tem reis, rainhas e tambores de origem africana?', 'Maracatu', 'Frevo', 'Ciranda', 'Forró'],
+  ['Qual praia pernambucana é famosa pelas piscinas naturais?', 'Porto de Galinhas', 'Boa Viagem', 'Maracaípe', 'Carneiros']
+]);
+
+// Veio da quest "Paraná", juntada em 22/12/2026.
+QMAIS('cidadesbr', [
+  ['Quais cataratas ficam na fronteira com a Argentina?', 'Cataratas do Iguaçu', 'Niágara', 'Salto Angel', 'Cachoeira do Caracol'],
+  ['Qual usina hidrelétrica binacional fica entre Brasil e Paraguai?', 'Itaipu', 'Belo Monte', 'Tucuruí', 'Xingó'],
+  ['Qual árvore com pinhão é símbolo do Paraná?', 'Araucária', 'Ipê', 'Jacarandá', 'Pau-brasil'],
+  ['Qual prato paranaense de carne é cozido em panela de barro lacrada?', 'Barreado', 'Arroz de carreteiro', 'Moqueca', 'Picadinho'],
+  ['Qual teatro de Curitiba é feito de tubos de aço e vidro?', 'Ópera de Arame', 'Teatro Guaíra', 'Teatro Paiol', 'Teatro Positivo'],
+  ['Qual sistema de ônibus de Curitiba ficou famoso no mundo?', 'Estações-tubo e canaletas exclusivas', 'Bondes elétricos', 'Metrô subterrâneo', 'Teleférico'],
+  ['Qual parque estadual paranaense tem formações de arenito?', 'Vila Velha', 'Guartelá', 'Ilha do Mel', 'Superagui'],
+  ['Qual trem turístico desce a Serra do Mar até Morretes?', 'Serra Verde Express', 'Trem do Vinho', 'Maria Fumaça', 'Trem de Prata'],
+  ['Qual ilha paranaense não permite carros?', 'Ilha do Mel', 'Ilhabela', 'Ilha Grande', 'Ilha do Cardoso'],
+  ['Qual imigrante formou grande comunidade no Paraná, com igrejas de cúpulas ucranianas?', 'Ucranianos', 'Japoneses', 'Holandeses', 'Árabes']
+]);
+
+// Veio da quest "Santa Catarina", juntada em 22/12/2026.
+QMAIS('cidadesbr', [
+  ['Qual capital catarinense fica quase toda numa ilha?', 'Florianópolis', 'Joinville', 'Blumenau', 'Chapecó'],
+  ['Qual apelido tem Florianópolis?', 'Ilha da Magia', 'Cidade Maravilhosa', 'Terra da Garoa', 'Cidade Sorriso'],
+  ['Qual ponte pênsil é cartão-postal de Florianópolis?', 'Ponte Hercílio Luz', 'Ponte Colombo Salles', 'Ponte JK', 'Ponte da Amizade'],
+  ['Qual cidade catarinense tem grande Oktoberfest?', 'Blumenau', 'Joinville', 'Lages', 'Itajaí'],
+  ['Qual parque temático fica em Penha?', 'Beto Carrero World', 'Hopi Hari', 'Beach Park', 'Playcenter'],
+  ['Qual cidade serrana catarinense é das mais frias do Brasil?', 'Urubici', 'Florianópolis', 'Balneário Camboriú', 'Itajaí'],
+  ['Santa Catarina: qual cidade litorânea tem prédios altíssimos à beira-mar?', 'Balneário Camboriú', 'Bombinhas', 'Garopaba', 'Laguna'],
+  ['Como se chama o morador nativo de Florianópolis?', 'Manezinho', 'Barriga-verde', 'Ilhéu', 'Catarina'],
+  ['Qual prato com ostras é famoso em Florianópolis?', 'Ostras gratinadas', 'Moqueca', 'Bobó', 'Caranguejada'],
+  ['Qual cidade catarinense de colonização açoriana tem rendeiras?', 'Florianópolis (Lagoa da Conceição)', 'Blumenau', 'Pomerode', 'Joinville']
+]);
+
+// Veio da quest "Ceará", juntada em 22/12/2026.
+QMAIS('cidadesbr', [
+  ['Qual é a capital do Ceará?', 'Fortaleza', 'Juazeiro do Norte', 'Sobral', 'Crato'],
+  ['Qual praia cearense com dunas é famosa pelo kitesurf?', 'Jericoacoara', 'Pipa', 'Porto de Galinhas', 'Maragogi'],
+  ['Qual padre é venerado em Juazeiro do Norte?', 'Padre Cícero', 'Frei Damião', 'Padre Ibiapina', 'Padre Anchieta'],
+  ['Qual prato cearense mistura arroz, feijão e queijo coalho?', 'Baião de dois', 'Arroz carreteiro', 'Mungunzá', 'Paçoca'],
+  ['O Ceará foi pioneiro em abolir a escravidão em que ano?', '1884', '1888', '1871', '1850'],
+  ['Como se chamava o jangadeiro herói da abolição no Ceará?', 'Dragão do Mar (Chico da Matilde)', 'Zumbi', 'Luís Gama', 'André Rebouças'],
+  ['Qual parque aquático de Fortaleza é um dos maiores da América Latina?', 'Beach Park', 'Wet\'n Wild', 'Hot Park', 'Thermas dos Laranjais'],
+  ['Qual embarcação de madeira com vela é símbolo do Ceará?', 'Jangada', 'Canoa', 'Saveiro', 'Gaiola'],
+  ['Qual escritora cearense escreveu "O Quinze"?', 'Rachel de Queiroz', 'Clarice Lispector', 'Cecília Meireles', 'Lygia Fagundes Telles'],
+  ['Qual escritor cearense escreveu "Iracema"?', 'José de Alencar', 'Machado de Assis', 'Aluísio Azevedo', 'Raul Pompeia'],
+  ['O Ceará é famoso por revelar muitos profissionais de qual área?', 'Humor', 'Ópera', 'Balé clássico', 'Patinação'],
+  ['Qual bebida clara e sem álcool, feita de caju, é típica do Piauí e do Ceará?', 'Cajuína', 'Tiquira', 'Aluá', 'Caxiri']
+]);

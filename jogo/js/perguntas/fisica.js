@@ -95,3 +95,40 @@ QMAIS('fisica', [
   ['A que temperatura a água tem sua maior densidade?', '4 °C', '0 °C', '100 °C', '20 °C'],
   ['Por que o gelo flutua na água?', 'O gelo é menos denso que a água líquida', 'O gelo tem ar dentro sempre', 'A água empurra o frio', 'O gelo é mais leve por ser branco']
 ]);
+
+// Veio da quest "Eletricidade e Magnetismo", juntada em 22/12/2026.
+QMAIS('fisica', [
+  ['Qual inventor americano fez a experiência da pipa num temporal?', 'Benjamin Franklin', 'Edison', 'Tesla', 'Faraday'],
+  ['Qual inventor ficou famoso pela lâmpada elétrica comercial?', 'Thomas Edison', 'Nikola Tesla', 'Graham Bell', 'Volta'],
+  ['Qual italiano criou a primeira pilha elétrica?', 'Alessandro Volta', 'Galvani', 'Marconi', 'Fermi'],
+  ['Em qual unidade se mede a corrente elétrica?', 'Ampère', 'Volt', 'Watt', 'Ohm'],
+  ['Polos iguais de dois ímãs fazem o quê?', 'Se repelem', 'Se atraem', 'Se apagam', 'Nada'],
+  ['Para onde aponta a agulha de uma bússola?', 'Para o polo norte magnético', 'Para o Sol', 'Para o sul geográfico', 'Para o mar'],
+  ['Qual material conduz bem eletricidade e é usado em fios?', 'Cobre', 'Borracha', 'Madeira', 'Vidro'],
+  ['Qual peixe amazônico dá choques fortes?', 'Poraquê', 'Piranha', 'Pirarucu', 'Tambaqui']
+]);
+
+// Veio da quest "Luz, Som e Cores", juntada em 22/12/2026.
+QMAIS('fisica', [
+  ['Qual é a velocidade da luz no vácuo, aproximadamente?', '300 mil km por segundo', '300 km por hora', '1.000 km por segundo', '30 mil km por segundo'],
+  ['O que acontece quando a luz branca passa por um prisma?', 'Se divide nas cores do arco-íris', 'Fica preta', 'Fica mais forte', 'Desaparece'],
+  ['Quantas cores tem o arco-íris na divisão tradicional?', '7', '5', '6', '12'],
+  ['Por que o céu é azul?', 'A atmosfera espalha mais a luz azul', 'Reflete o mar', 'O ar é azul', 'Pelo ozônio'],
+  ['O som viaja mais rápido no ar ou na água?', 'Na água', 'No ar', 'Igual', 'Não viaja na água'],
+  ['O som consegue viajar no vácuo do espaço?', 'Não', 'Sim', 'Só sons graves', 'Só perto de estrelas'],
+  ['Por que vemos o relâmpago antes de ouvir o trovão?', 'A luz é muito mais rápida que o som', 'O trovão acontece depois', 'O som se perde', 'Os olhos são mais rápidos'],
+  ['Quais são as cores primárias da luz?', 'Vermelho, verde e azul', 'Vermelho, amarelo e azul', 'Branco, preto e cinza', 'Laranja, roxo e verde'],
+  ['Qual cor resulta da mistura de todas as cores de luz?', 'Branco', 'Preto', 'Marrom', 'Cinza'],
+  ['Qual cientista mostrou que a luz branca é formada por várias cores?', 'Isaac Newton', 'Galileu', 'Einstein', 'Faraday']
+]);
+
+// Veio da quest "Átomos e Física Moderna", juntada em 22/12/2026.
+QMAIS('fisica', [
+  ['Quais partículas ficam no núcleo do átomo?', 'Prótons e nêutrons', 'Elétrons e prótons', 'Só elétrons', 'Fótons'],
+  ['Qual fórmula de Einstein relaciona massa e energia?', 'E = mc²', 'F = ma', 'PV = nRT', 'a² + b² = c²'],
+  ['Qual acelerador gigante na Suíça encontrou o bóson de Higgs?', 'LHC', 'Fermilab', 'ITER', 'Sirius'],
+  ['Como a imprensa apelidou o bóson de Higgs?', 'Partícula de Deus', 'Partícula Fantasma', 'Átomo Dourado', 'Quark Mágico'],
+  ['Qual projeto desenvolveu a bomba atômica na Segunda Guerra?', 'Projeto Manhattan', 'Projeto Apollo', 'Projeto Genoma', 'Projeto Orion'],
+  ['Qual filme de 2023 conta a história do "pai da bomba atômica"?', 'Oppenheimer', 'Barbie', 'Interestelar', 'O Jogo da Imitação'],
+  ['Qual físico dinamarquês criou um modelo de átomo com órbitas?', 'Niels Bohr', 'Heisenberg', 'Planck', 'Pauli']
+]);

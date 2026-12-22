@@ -14,90 +14,6 @@ QTOPICOS([
     ['Qual série de TV conta a saga de Ragnar Lothbrok?', 'Vikings', 'The Last Kingdom', 'Game of Thrones', 'Norsemen'],
     ['Qual rei viking dá nome à tecnologia sem fio Bluetooth?', 'Harald Dente-Azul', 'Canuto', 'Olavo', 'Sueno Barba-Bifurcada']
   ] },
-  { id: 'samurais', name: 'Samurais e Japão Antigo', cat: 'hist', color: '#8C2E2E', icon: 'sword', titles: ['Camponês', 'Ashigaru', 'Ronin', 'Samurai', 'Daimyo', 'Xogum'], q: [
-    ['Como se chama a espada curva dos samurais?', 'Katana', 'Cimitarra', 'Gládio', 'Rapieira'],
-    ['Qual era o código de honra dos samurais?', 'Bushido', 'Shinto', 'Zen', 'Kendo'],
-    ['Como se chamava o samurai sem senhor?', 'Ronin', 'Ninja', 'Daimyo', 'Shogun'],
-    ['Quem era o chefe militar que governava o Japão de fato?', 'Xogum', 'Imperador', 'Daimyo', 'Sensei'],
-    ['Qual xogunato governou o Japão de 1603 a 1868?', 'Tokugawa', 'Ashikaga', 'Kamakura', 'Minamoto'],
-    ['Qual história real tem 47 ronins vingando seu senhor?', 'Chūshingura', 'Os Sete Samurais', 'Rashomon', 'Yojimbo'],
-    ['Como se chamavam os espiões e assassinos furtivos do Japão feudal?', 'Ninjas', 'Ronins', 'Gueixas', 'Monges'],
-    ['Qual restauração acabou com o xogunato e modernizou o Japão em 1868?', 'Restauração Meiji', 'Era Edo', 'Reforma Taika', 'Revolução Showa'],
-    ['Qual era o nome antigo de Tóquio?', 'Edo', 'Kyoto', 'Nara', 'Osaka'],
-    ['Que povo europeu levou as armas de fogo ao Japão em 1543?', 'Portugueses', 'Holandeses', 'Espanhóis', 'Ingleses'],
-    ['Qual espadachim lendário escreveu "O Livro dos Cinco Anéis"?', 'Miyamoto Musashi', 'Oda Nobunaga', 'Tokugawa Ieyasu', 'Hattori Hanzo'],
-    ['Qual era o suicídio ritual dos samurais?', 'Seppuku', 'Kamikaze', 'Banzai', 'Haiku']
-  ] },
-  { id: 'chinaantiga', name: 'China Antiga', cat: 'hist', color: '#B32E2E', icon: 'scroll', titles: ['Camponês', 'Mercador', 'Mandarim', 'General', 'Imperador', 'Filho do Céu'], q: [
-    ['Quem foi o primeiro imperador da China unificada?', 'Qin Shi Huang', 'Kublai Khan', 'Confúcio', 'Puyi'],
-    ['Qual é uma das quatro grandes invenções chinesas?', 'Pólvora', 'Imprensa de Gutenberg', 'Telescópio', 'Relógio de pêndulo'],
-    ['Qual material de escrita foi inventado na China por Cai Lun?', 'Papel', 'Pergaminho', 'Papiro', 'Tábua de argila'],
-    ['Qual instrumento de navegação, com agulha magnética, veio da China?', 'Bússola', 'Astrolábio', 'Sextante', 'Quadrante'],
-    ['Qual dinastia construiu grande parte da Grande Muralha atual?', 'Ming', 'Qin', 'Han', 'Tang'],
-    ['Qual mercador veneziano viajou à corte de Kublai Khan?', 'Marco Polo', 'Vasco da Gama', 'Colombo', 'Ibn Battuta'],
-    ['Qual foi a última dinastia imperial da China?', 'Qing', 'Ming', 'Song', 'Yuan'],
-    ['Quem escreveu "A Arte da Guerra"?', 'Sun Tzu', 'Confúcio', 'Lao Tsé', 'Mêncio'],
-    ['Qual filósofo fundou o taoísmo?', 'Lao Tsé', 'Confúcio', 'Buda', 'Zhuangzi'],
-    ['Qual dinastia mongol governou a China, fundada por Kublai Khan?', 'Yuan', 'Ming', 'Qing', 'Han'],
-    ['Quem foi o último imperador da China, que abdicou criança?', 'Puyi', 'Guangxu', 'Cixi', 'Yongle'],
-    ['Qual tecido valioso dava nome à rota comercial chinesa?', 'Seda', 'Algodão', 'Linho', 'Lã']
-  ] },
-  { id: 'mesopotamia', name: 'Mesopotâmia', cat: 'hist', color: '#B5893E', icon: 'scroll', titles: ['Escriba', 'Agricultor', 'Mercador', 'Sacerdote', 'Rei', 'Rei dos Reis'], q: [
-    ['Entre quais rios ficava a Mesopotâmia?', 'Tigre e Eufrates', 'Nilo e Jordão', 'Indo e Ganges', 'Danúbio e Reno'],
-    ['Qual povo criou a escrita cuneiforme?', 'Sumérios', 'Egípcios', 'Fenícios', 'Persas'],
-    ['Qual rei babilônico criou um famoso código de leis?', 'Hamurabi', 'Nabucodonosor', 'Sargão', 'Ciro'],
-    ['Qual princípio do Código de Hamurabi é famoso?', 'Olho por olho, dente por dente', 'Amai-vos uns aos outros', 'Penso, logo existo', 'Todos são iguais'],
-    ['Quais jardins são uma das Sete Maravilhas do Mundo Antigo?', 'Jardins Suspensos da Babilônia', 'Jardins de Versalhes', 'Jardins de Alhambra', 'Jardins do Éden'],
-    ['Qual é o poema épico mais antigo conhecido, da Mesopotâmia?', 'Epopeia de Gilgamesh', 'Ilíada', 'Mahabharata', 'Beowulf'],
-    ['Como se chamavam os templos em forma de pirâmide escalonada?', 'Zigurates', 'Mastabas', 'Pagodes', 'Stupas'],
-    ['Em qual país atual fica a maior parte da antiga Mesopotâmia?', 'Iraque', 'Egito', 'Irã', 'Turquia'],
-    ['Qual invenção importante para transporte surgiu na Mesopotâmia?', 'A roda', 'O avião', 'A bússola', 'A pólvora'],
-    ['Qual rei babilônico levou os judeus ao cativeiro?', 'Nabucodonosor II', 'Hamurabi', 'Dario', 'Assurbanipal'],
-    ['Qual sistema numérico dos sumérios explica as 60 minutos da hora?', 'Sexagesimal (base 60)', 'Decimal', 'Binário', 'Base 12 apenas'],
-    ['Em que se escrevia a escrita cuneiforme?', 'Tábuas de argila', 'Papiro', 'Seda', 'Couro']
-  ] },
-  { id: 'precolombianos', name: 'Maias, Astecas e Incas', cat: 'hist', color: '#C9802E', icon: 'triangle', titles: ['Agricultor de Milho', 'Artesão', 'Sacerdote', 'Guerreiro Jaguar', 'Imperador', 'Filho do Sol'], q: [
-    ['Qual povo criou um calendário famoso e ficava na península de Yucatán?', 'Maias', 'Incas', 'Tupis', 'Olmecas'],
-    ['Qual era a capital asteca?', 'Tenochtitlán', 'Cusco', 'Tikal', 'Chichén Itzá'],
-    ['Qual cidade andina era o "umbigo do mundo" para os incas?', 'Cusco', 'Machu Picchu', 'Lima', 'Quito'],
-    ['Qual sistema de cordas com nós os incas usavam para registrar números?', 'Quipu', 'Ábaco', 'Codex', 'Glifo'],
-    ['Qual conquistador espanhol derrotou os astecas?', 'Hernán Cortés', 'Francisco Pizarro', 'Colombo', 'Balboa'],
-    ['Qual imperador asteca recebeu os espanhóis?', 'Montezuma II', 'Atahualpa', 'Cuauhtémoc', 'Pachacuti'],
-    ['Qual imperador inca foi capturado por Pizarro?', 'Atahualpa', 'Montezuma', 'Huáscar', 'Manco Cápac'],
-    ['Qual deus asteca era a "serpente emplumada"?', 'Quetzalcóatl', 'Huitzilopochtli', 'Tláloc', 'Inti'],
-    ['Qual era o deus-sol dos incas?', 'Inti', 'Ra', 'Quetzalcóatl', 'Kukulcán'],
-    ['Qual cereal era a base da alimentação desses povos?', 'Milho', 'Trigo', 'Arroz', 'Cevada'],
-    ['Qual povo tinha a cidade de Tikal, na Guatemala?', 'Maias', 'Astecas', 'Incas', 'Toltecas'],
-    ['Qual rede de estradas os incas construíram nos Andes?', 'Qhapaq Ñan (Caminho Inca)', 'Via Ápia', 'Rota da Seda', 'Caminho de Peabiru apenas']
-  ] },
-  { id: 'indigenas', name: 'Povos Indígenas', full: 'Povos Indígenas do Brasil', cat: 'hist', color: '#C96A2E', icon: 'feather', titles: ['Aprendiz', 'Curumim', 'Caçador', 'Guerreiro', 'Pajé', 'Cacique'], q: [
-    ['Qual povo indígena vivia no litoral brasileiro quando os portugueses chegaram?', 'Tupinambás (tupis)', 'Yanomamis', 'Guaranis do Chaco', 'Ianomâmis do Peru'],
-    ['Qual parque indígena no Mato Grosso foi criado pelos irmãos Villas-Bôas?', 'Parque Indígena do Xingu', 'Terra Yanomami', 'Raposa Serra do Sol', 'Vale do Javari'],
-    ['Qual líder kayapó com botoque labial ficou famoso na defesa da Amazônia?', 'Raoni', 'Juruna', 'Ailton Krenak', 'Davi Kopenawa'],
-    ['Qual cerimônia do Xingu homenageia os mortos com troncos enfeitados?', 'Kuarup', 'Toré', 'Quarup de Belém', 'Jurupari'],
-    ['Qual povo indígena tem a mesma língua falada oficialmente no Paraguai?', 'Guarani', 'Yanomami', 'Pataxó', 'Kaingang'],
-    ['Qual primeiro deputado federal indígena andava com um gravador?', 'Mário Juruna', 'Raoni', 'Ailton Krenak', 'Sônia Guajajara'],
-    ['Qual ministério foi criado em 2023, comandado por Sônia Guajajara?', 'Ministério dos Povos Indígenas', 'Ministério da Cultura', 'Funai', 'Ministério do Meio Ambiente'],
-    ['Qual xamã e líder yanomami escreveu "A Queda do Céu"?', 'Davi Kopenawa', 'Raoni', 'Ailton Krenak', 'Juruna'],
-    ['Qual pintura corporal preta vem de um fruto usado por muitos povos?', 'Jenipapo', 'Urucum', 'Açaí', 'Babaçu'],
-    ['Qual planta dá a tinta vermelha usada na pintura corporal?', 'Urucum', 'Jenipapo', 'Pau-brasil', 'Açafrão'],
-    ['Qual dia é o Dia dos Povos Indígenas no Brasil?', '19 de abril', '22 de abril', '13 de maio', '20 de novembro'],
-    ['Qual pensador indígena escreveu "Ideias para Adiar o Fim do Mundo" e entrou para a ABL?', 'Ailton Krenak', 'Daniel Munduruku', 'Davi Kopenawa', 'Raoni']
-  ] },
-  { id: 'escravidao', name: 'Escravidão e Resistência', cat: 'hist', color: '#5C3A2E', icon: 'hand-fist', titles: ['Estudante', 'Pesquisador', 'Abolicionista', 'Quilombola', 'Líder', 'Zumbi dos Palmares'], q: [
-    ['Qual foi o maior quilombo do Brasil colonial?', 'Palmares', 'Quilombo do Ambrósio', 'Quilombo do Leblon', 'Kalunga'],
-    ['Quem foi o principal líder do Quilombo dos Palmares?', 'Zumbi', 'Ganga Zumba', 'Dandara', 'Chico Rei'],
-    ['Qual lei de 1888 aboliu a escravidão no Brasil?', 'Lei Áurea', 'Lei do Ventre Livre', 'Lei Eusébio de Queirós', 'Lei dos Sexagenários'],
-    ['Qual regente do Império sancionou a abolição em 13 de maio?', 'Princesa Isabel', 'Dom Pedro II', 'Dom João VI', 'Deodoro'],
-    ['Qual lei de 1871 declarou livres os filhos de escravizadas nascidos a partir dali?', 'Lei do Ventre Livre', 'Lei Áurea', 'Lei Saraiva-Cotegipe', 'Lei de Terras'],
-    ['Qual dia é o Dia da Consciência Negra, feriado nacional desde 2024?', '20 de novembro', '13 de maio', '21 de março', '7 de setembro'],
-    ['Qual guerreira, companheira de Zumbi, lutou em Palmares?', 'Dandara', 'Tereza de Benguela', 'Luísa Mahin', 'Aqualtune'],
-    ['Qual revolta de escravizados malês aconteceu em Salvador em 1835?', 'Revolta dos Malês', 'Balaiada', 'Cabanagem', 'Sabinada'],
-    ['Qual abolicionista e advogado negro libertou centenas de escravizados na Justiça?', 'Luís Gama', 'Joaquim Nabuco', 'José do Patrocínio', 'André Rebouças'],
-    ['Qual foi o último país das Américas a abolir a escravidão?', 'Brasil', 'Estados Unidos', 'Cuba', 'Argentina'],
-    ['Qual cais no Rio recebeu centenas de milhares de africanos escravizados e é Patrimônio da Humanidade?', 'Cais do Valongo', 'Cais Mauá', 'Cais do Porto de Santos', 'Cais da Bahia'],
-    ['Como se chamam as comunidades formadas por descendentes de quilombos hoje?', 'Comunidades quilombolas', 'Aldeias', 'Vilas operárias', 'Colônias']
-  ] },
   { id: 'ditadura', name: 'Ditadura Militar', full: 'Ditadura e Redemocratização', cat: 'hist', color: '#4A4A4A', icon: 'newspaper', titles: ['Estudante', 'Leitor de Jornal', 'Militante', 'Jornalista', 'Constituinte', 'Diretas Já'], q: [
     ['Em que ano começou o regime militar no Brasil?', '1964', '1955', '1968', '1970'],
     ['Qual ato institucional de 1968 endureceu a ditadura?', 'AI-5', 'AI-1', 'AI-2', 'AI-13'],
@@ -125,34 +41,6 @@ QTOPICOS([
     ['Qual montadora alemã faz motos da linha GS, de aventura?', 'BMW', 'Audi', 'KTM', 'Mercedes'],
     ['O que é motocross?', 'Corrida de motos em pistas de terra com saltos', 'Corrida no asfalto', 'Passeio de estrada', 'Moto elétrica'],
     ['Qual categoria de habilitação é exigida para dirigir moto no Brasil?', 'A', 'B', 'C', 'D']
-  ] },
-  { id: 'primeirossocorros', name: 'Primeiros Socorros', cat: 'vida', color: '#D9302E', icon: 'first-aid-kit', titles: ['Curioso', 'Socorrista Iniciante', 'Brigadista', 'Socorrista', 'Paramédico', 'Anjo da Guarda'], q: [
-    ['Qual é o número do SAMU no Brasil?', '192', '190', '193', '199'],
-    ['Qual é o número dos Bombeiros no Brasil?', '193', '192', '190', '181'],
-    ['O que se deve fazer primeiro numa queimadura leve?', 'Lavar com água corrente fria', 'Passar manteiga', 'Passar pasta de dente', 'Furar a bolha'],
-    ['Qual manobra ajuda quem está engasgado?', 'Manobra de Heimlich', 'Manobra de Valsalva', 'Respiração boca a boca', 'Dar tapinhas leves'],
-    ['Na massagem cardíaca de adulto, quantas compressões por minuto se recomenda?', '100 a 120', '30 a 40', '200 a 220', '10 a 20'],
-    ['O que fazer com alguém que sangra pelo nariz?', 'Inclinar a cabeça para frente e apertar o nariz', 'Inclinar para trás', 'Deitar de costas', 'Assoar forte'],
-    ['O que é um DEA, encontrado em shoppings e aeroportos?', 'Desfibrilador externo automático', 'Detector de alergia', 'Dosador de emergência', 'Dispositivo de aquecimento'],
-    ['O que NÃO se deve fazer com uma vítima de acidente de moto?', 'Tirar o capacete', 'Chamar socorro', 'Sinalizar o local', 'Conversar com ela'],
-    ['Como se chama a posição para deixar uma pessoa desacordada respirando?', 'Posição lateral de segurança', 'Posição fetal', 'Posição de Trendelenburg', 'Decúbito ventral'],
-    ['Qual é o número da Polícia Militar?', '190', '192', '193', '197'],
-    ['O que fazer com um corte que sangra muito?', 'Pressionar com um pano limpo', 'Lavar com álcool puro', 'Deixar sangrar', 'Colocar terra'],
-    ['Num choque elétrico, o que fazer antes de tocar na vítima?', 'Desligar a energia', 'Puxar com as mãos', 'Jogar água', 'Esperar a vítima levantar']
-  ] },
-  { id: 'financas', name: 'Finanças Pessoais', cat: 'vida', color: '#2E8B57', icon: 'coins', titles: ['Gastador', 'Poupador', 'Planejador', 'Investidor', 'Educador Financeiro', 'Independente'], q: [
-    ['Por que os juros compostos fazem o dinheiro crescer mais rápido?', 'Juros que incidem sobre juros acumulados', 'Juros fixos sobre o valor inicial', 'Uma taxa de banco', 'Um imposto'],
-    ['O que é uma reserva de emergência?', 'Dinheiro guardado para imprevistos', 'Um empréstimo', 'Um cartão extra', 'Um seguro de carro'],
-    ['Qual é a taxa básica de juros do Brasil, definida pelo Copom?', 'Selic', 'IPCA', 'CDI', 'IGP-M'],
-    ['Qual índice do IBGE é usado como meta de inflação do Banco Central?', 'IPCA', 'Selic', 'PIB', 'Ibovespa'],
-    ['Qual sistema de pagamento instantâneo foi lançado pelo Banco Central em 2020?', 'Pix', 'TED', 'DOC', 'Boleto'],
-    ['O que é o FGTS?', 'Fundo de Garantia do Tempo de Serviço', 'Fundo Geral de Taxas', 'Financiamento de Imóveis', 'Imposto de renda'],
-    ['Qual título público é indicado para reserva de emergência?', 'Tesouro Selic', 'Tesouro Prefixado 2035', 'Ações', 'Criptomoedas'],
-    ['O que é o rotativo do cartão de crédito?', 'Crédito com juros altos quando não se paga a fatura toda', 'Um desconto', 'Um programa de pontos', 'Um cartão adicional'],
-    ['O que significa diversificar investimentos?', 'Distribuir o dinheiro em vários tipos de aplicação', 'Investir tudo num lugar', 'Gastar tudo', 'Guardar debaixo do colchão'],
-    ['Qual é o índice da bolsa de valores brasileira?', 'Ibovespa', 'Dow Jones', 'Nasdaq', 'Nikkei'],
-    ['O que é o 13º salário?', 'Um salário extra pago no fim do ano', 'Um bônus por metas', 'Um empréstimo', 'Um imposto'],
-    ['Qual imposto as pessoas declaram todo ano à Receita Federal?', 'Imposto de Renda', 'IPTU', 'IPVA', 'ICMS']
   ] },
   { id: 'signos', name: 'Signos e Astrologia', cat: 'vida', color: '#7A4FA0', icon: 'star', titles: ['Curioso', 'Leitor de Horóscopo', 'Mapa Astral', 'Astrólogo', 'Místico', 'Senhor dos Astros'], q: [
     ['Quantos signos tem o zodíaco ocidental?', '12', '10', '13', '7'],
@@ -182,34 +70,6 @@ QTOPICOS([
     ['O que significa o sufixo "-san" depois de um nome?', 'Senhor ou senhora (respeito)', 'Criança', 'Mestre', 'Irmão mais novo'],
     ['O que significa "ganbatte"?', 'Força! / Boa sorte!', 'Boa noite', 'Com licença', 'Que pena']
   ] },
-  { id: 'tupi', name: 'Palavras de Origem Tupi', cat: 'idiomas', color: '#2E8B3E', icon: 'feather', titles: ['Curioso', 'Leitor', 'Etimologista', 'Tupinólogo', 'Pajé das Palavras', 'Mestre do Nheengatu'], q: [
-    ['O que significa "Ipanema" em tupi?', 'Água ruim', 'Praia bonita', 'Rio grande', 'Mar azul'],
-    ['O que significa "Itaquera" em tupi?', 'Pedra dura', 'Rio fundo', 'Mata alta', 'Terra vermelha'],
-    ['Qual destas palavras vem do tupi?', 'Pipoca', 'Sapato', 'Cadeira', 'Janela'],
-    ['O que significa "Piracicaba"?', 'Lugar onde o peixe para', 'Rio do ouro', 'Cachoeira alta', 'Terra do milho'],
-    ['O que significa "capivara" em tupi?', 'Comedor de capim', 'Bicho grande', 'Porco d\'água', 'Rato do rio'],
-    ['O que significa "Paraná"?', 'Semelhante ao mar (rio grande)', 'Terra fria', 'Pinheiro', 'Pedra preta'],
-    ['O que significa "Itapuã"?', 'Pedra redonda (ou que soa)', 'Praia grande', 'Rio doce', 'Coqueiro alto'],
-    ['A palavra "jacaré" vem de qual língua?', 'Tupi', 'Africana banta', 'Espanhol', 'Latim'],
-    ['O que significa "Guanabara"?', 'Seio do mar (baía)', 'Montanha alta', 'Rio de janeiro', 'Areia branca'],
-    ['O que significa "Ibirapuera"?', 'Árvore que foi (mata antiga)', 'Lago grande', 'Pássaro azul', 'Pedra mole'],
-    ['Qual destes nomes de animais vem do tupi?', 'Tatu', 'Cavalo', 'Gato', 'Leão'],
-    ['Qual língua geral, derivada do tupi, ainda é falada na Amazônia?', 'Nheengatu', 'Guarani do Chaco', 'Quíchua', 'Aimará']
-  ] },
-  { id: 'coletivos', name: 'Coletivos', full: 'Coletivos e Curiosidades da Língua', cat: 'idiomas', color: '#3E7AB5', icon: 'text-aa', titles: ['Aluno', 'Leitor', 'Gramático', 'Revisor', 'Professor', 'Dicionário Ambulante'], q: [
-    ['Qual é o coletivo de camelos?', 'Cáfila', 'Matilha', 'Manada', 'Récua'],
-    ['Qual é o coletivo de peixes?', 'Cardume', 'Bando', 'Enxame', 'Rebanho'],
-    ['Qual é o coletivo de abelhas?', 'Enxame', 'Colmeia de voo', 'Revoada', 'Nuvem'],
-    ['Qual é o coletivo de cães?', 'Matilha', 'Alcateia', 'Plantel', 'Récua'],
-    ['Qual é o coletivo de estrelas?', 'Constelação', 'Galáxia', 'Arquipélago', 'Penca'],
-    ['Qual é o coletivo de ilhas?', 'Arquipélago', 'Constelação', 'Cordilheira', 'Penca'],
-    ['Qual é o coletivo de montanhas em linha?', 'Cordilheira', 'Serrania', 'Arquipélago', 'Cume'],
-    ['Qual é o coletivo de bananas?', 'Penca (ou cacho)', 'Molho', 'Feixe', 'Ramalhete'],
-    ['Qual é o coletivo de músicos?', 'Banda ou orquestra', 'Elenco', 'Tripulação', 'Plateia'],
-    ['Qual é o coletivo de navios?', 'Frota (ou esquadra)', 'Cardume', 'Comboio de trem', 'Flotilha de aviões'],
-    ['Qual é o coletivo de bois?', 'Boiada', 'Récua', 'Vara', 'Fato'],
-    ['Qual é o coletivo de flores?', 'Ramalhete ou buquê', 'Feixe', 'Cacho', 'Penca']
-  ] },
   { id: 'marcas', name: 'Marcas Famosas', cat: 'gerais', color: '#E04F2E', icon: 'star', titles: ['Consumidor', 'Fã de Logo', 'Marqueteiro', 'Publicitário', 'Diretor de Marca', 'Lenda do Branding'], q: [
     ['Qual marca de tênis tem o "swoosh" como logo?', 'Nike', 'Adidas', 'Puma', 'Reebok'],
     ['Qual marca tem três listras como símbolo?', 'Adidas', 'Nike', 'Mizuno', 'Fila'],
@@ -224,20 +84,6 @@ QTOPICOS([
     ['Qual marca de refrigerante brasileiro é de guaraná, da Ambev?', 'Guaraná Antarctica', 'Kuat', 'Dolly', 'Jesus'],
     ['Qual marca de boneca foi lançada pela Mattel em 1959?', 'Barbie', 'Susi', 'Polly', 'Bratz']
   ] },
-  { id: 'egipcia', name: 'Mitologia Egípcia', cat: 'gerais', color: '#C9A227', icon: 'eye', titles: ['Escriba', 'Sacerdote', 'Guardião do Templo', 'Faraó', 'Filho de Rá', 'Deus do Nilo'], q: [
-    ['Qual era o deus-sol egípcio?', 'Rá', 'Osíris', 'Anúbis', 'Set'],
-    ['Qual deus com cabeça de chacal cuidava dos mortos?', 'Anúbis', 'Hórus', 'Thoth', 'Sobek'],
-    ['Qual deus com cabeça de falcão era filho de Osíris e Ísis?', 'Hórus', 'Rá', 'Set', 'Amon'],
-    ['Qual deus governava o mundo dos mortos?', 'Osíris', 'Set', 'Ptah', 'Bes'],
-    ['Qual deus do caos matou o irmão Osíris?', 'Set', 'Hórus', 'Anúbis', 'Khnum'],
-    ['Qual deusa com cabeça de gato era muito venerada?', 'Bastet', 'Sekhmet', 'Hathor', 'Maat'],
-    ['Qual deus com cabeça de íbis era o deus da escrita?', 'Thoth', 'Ptah', 'Hórus', 'Amon'],
-    ['Qual deusa usava uma pena para pesar os corações dos mortos?', 'Maat', 'Ísis', 'Néftis', 'Hathor'],
-    ['Qual deus com cabeça de crocodilo era ligado ao Nilo?', 'Sobek', 'Anúbis', 'Khepri', 'Apep'],
-    ['Qual era o símbolo egípcio da vida, uma cruz com alça?', 'Ankh', 'Olho de Hórus', 'Escaravelho', 'Djed'],
-    ['O disco solar Aton foi o deus único imposto por qual faraó?', 'Akhenaton', 'Ramsés II', 'Tutancâmon', 'Quéops'],
-    ['Qual serpente gigante era inimiga de Rá?', 'Apep (Apófis)', 'Jörmungandr', 'Píton', 'Quetzalcóatl']
-  ] },
   { id: 'curiosidades', name: 'Curiosidades do Mundo', cat: 'gerais', color: '#3EA8A8', icon: 'lightbulb', titles: ['Curioso', 'Perguntador', 'Sabichão', 'Enciclopédia', 'Gênio das Curiosidades', 'Você Sabia?'], q: [
     ['Qual animal tem impressões digitais muito parecidas com as humanas?', 'Coala', 'Macaco-prego', 'Panda', 'Urso'],
     ['Quantos olhos tem uma aranha comum, na maioria das espécies?', '8', '2', '4', '6'],
@@ -251,19 +97,5 @@ QTOPICOS([
     ['Os flamingos são cor-de-rosa por causa de quê?', 'Da alimentação com crustáceos e algas', 'Da genética apenas', 'Do sol', 'Da água salgada'],
     ['Qual é a cor do sangue dos polvos?', 'Azul', 'Verde', 'Vermelho', 'Transparente'],
     ['Quantos dias, mais ou menos, uma pessoa consegue ficar sem dormir no recorde registrado?', 'Cerca de 11 dias', 'Cerca de 2 dias', 'Cerca de 30 dias', 'Cerca de 60 dias']
-  ] },
-  { id: 'deusesromanos', name: 'Deuses Romanos', cat: 'gerais', color: '#8C2E4A', icon: 'crown', titles: ['Plebeu', 'Cidadão', 'Senador', 'Sacerdote', 'Pontífice', 'Júpiter'], q: [
-    ['Qual era o rei dos deuses romanos?', 'Júpiter', 'Marte', 'Netuno', 'Apolo'],
-    ['Qual era o deus romano da guerra?', 'Marte', 'Vulcano', 'Mercúrio', 'Saturno'],
-    ['Qual era a deusa romana do amor?', 'Vênus', 'Juno', 'Minerva', 'Diana'],
-    ['Qual era o deus romano dos mares?', 'Netuno', 'Plutão', 'Baco', 'Jano'],
-    ['Qual deus mensageiro dá nome ao planeta mais próximo do Sol?', 'Mercúrio', 'Apolo', 'Vulcano', 'Saturno'],
-    ['Qual deus romano do fogo e da forja dá nome aos vulcões?', 'Vulcano', 'Marte', 'Plutão', 'Febo'],
-    ['Qual deus de duas faces dá nome a janeiro?', 'Jano', 'Júpiter', 'Juno', 'Saturno'],
-    ['Qual era a deusa romana da sabedoria, equivalente a Atena?', 'Minerva', 'Vênus', 'Ceres', 'Vesta'],
-    ['Qual era a deusa da caça, equivalente a Ártemis?', 'Diana', 'Juno', 'Aurora', 'Flora'],
-    ['Qual deus romano do vinho é o Dionísio grego?', 'Baco', 'Apolo', 'Pã', 'Cupido'],
-    ['Qual deusa da agricultura dá nome aos "cereais"?', 'Ceres', 'Vesta', 'Flora', 'Pomona'],
-    ['Qual pequeno deus do amor atira flechas?', 'Cupido', 'Mercúrio', 'Apolo', 'Jano']
   ] }
 ]);

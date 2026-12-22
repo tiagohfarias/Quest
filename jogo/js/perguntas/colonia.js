@@ -98,3 +98,19 @@ QMAIS('colonia', [
   ['Qual estrada ligava as minas de ouro ao porto de Paraty e depois ao Rio?', 'Estrada Real', 'Rota 66', 'Caminho do Peabiru', 'Via Dutra'],
   ['Qual cidade fluminense era o porto de escoamento do ouro pelo Caminho Velho?', 'Paraty', 'Angra dos Reis', 'Niterói', 'Petrópolis']
 ]);
+
+// Veio da quest "Tiradentes e a Inconfidência Mineira", juntada em 22/12/2026.
+QMAIS('colonia', [
+  ['Qual era o apelido de Joaquim José da Silva Xavier?', 'Tiradentes', 'Aleijadinho', 'Zumbi', 'Lampião'],
+  ['Por que Tiradentes tinha esse apelido?', 'Também trabalhava como dentista prático', 'Era muito bravo', 'Perdeu os dentes', 'Vendia dentaduras'],
+  ['Qual imposto sobre o ouro revoltou os inconfidentes?', 'A derrama', 'O dízimo', 'O IPTU', 'O pedágio'],
+  ['Qual frase em latim, "liberdade ainda que tardia", estava na bandeira dos inconfidentes?', 'Libertas quae sera tamen', 'Ordem e Progresso', 'Veni vidi vici', 'Carpe diem'],
+  ['Qual estado usa hoje a bandeira dos inconfidentes?', 'Minas Gerais', 'São Paulo', 'Bahia', 'Rio de Janeiro'],
+  ['Quem traiu os inconfidentes denunciando o movimento?', 'Joaquim Silvério dos Reis', 'Cláudio Manuel da Costa', 'Tomás Antônio Gonzaga', 'Alvarenga Peixoto'],
+  ['Em que ano Tiradentes foi enforcado?', '1792', '1822', '1789', '1888'],
+  ['Qual pintor retratou Tiradentes esquartejado num quadro famoso de 1893?', 'Pedro Américo', 'Portinari', 'Debret', 'Victor Meirelles'],
+  ['Qual poeta inconfidente escreveu "Marília de Dirceu"?', 'Tomás Antônio Gonzaga', 'Cláudio Manuel da Costa', 'Gregório de Matos', 'Castro Alves'],
+  ['Qual era a capital de Minas Gerais na época da Inconfidência?', 'Vila Rica', 'Belo Horizonte', 'Mariana', 'Diamantina'],
+  ['Qual revolta baiana de 1798 também queria independência, com alfaiates e soldados?', 'Conjuração Baiana', 'Sabinada', 'Balaiada', 'Canudos'],
+  ['Qual rainha portuguesa assinou a sentença de Tiradentes?', 'D. Maria I', 'D. Carlota', 'D. Leopoldina', 'D. Amélia']
+]);

@@ -343,3 +343,13 @@ Atualizado em 17/12/2026. Resume o que já foi feito no jogo e o que ficou pende
 - **Entrada:** voltou a frase "Jogue, aprenda e evolua a cada pergunta.", onde ficava o exemplo da régua.
 - Saiu da entrada a frase sobre 1.004 quests e rivais robôs: o número vai mudar, e no futuro os rivais serão pessoas.
 - Os outros textos também deixaram de dizer que os rivais são robôs, a pedido do Tiago. O Robô de Treino do modo visitante ficou.
+
+### De 1.004 para 215 quests (22/12/2026)
+
+- **Motivo:** Tiago e o parceiro querem qualidade antes de quantidade. A pesquisa e a lista estão em `docs/ANALISE-QUESTS.md`.
+- **Backup:** branch `backup/1004-quests`, com o jogo de antes.
+- **Juntadas:** 270 quests viraram parte de outra. As perguntas (4.510) estão em `js/perguntas/`, com um comentário dizendo de onde vieram. 67 ganharam contexto, porque só faziam sentido na quest de origem ("Round 6: de que cor são os macacões dos guardas?").
+- **Repetidas:** 622 perguntas quase iguais a outra ficaram em `quests-guardadas/repetidas.js`.
+- **Guardadas:** 519 quests em `quests-guardadas/`, fora do que o jogo carrega.
+- **Progresso:** `migraQuests()` em `core.js` usa `js/topicos/juntadas.js` para levar XP, histórico e quests seguidas para a quest que ficou.
+- **Free Fire e Battle Royale:** novo nome de "Fortnite e Battle Royale" (o id continua `fortnite`).

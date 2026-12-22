@@ -98,3 +98,29 @@ QMAIS('consoles', [
   ['Qual empresa brasileira relançou Master System e Mega Drive por décadas no Brasil?', 'Tectoy', 'Gradiente', 'Estrela', 'CCE'],
   ['Qual console da Tectoy de 2009 usava conexão 3G para baixar jogos?', 'Zeebo', 'Master System Evolution', 'Mega Drive 4', 'Game Gear Micro']
 ]);
+
+// Veio da quest "PlayStation e Xbox", juntada em 22/12/2026.
+QMAIS('consoles', [
+  ['Qual série de tiro espacial com Master Chief é exclusiva do Xbox?', 'Halo', 'Gears of War', 'Destiny', 'Killzone'],
+  ['Qual jogo de PlayStation tem Kratos, o deus da guerra?', 'God of War', 'Uncharted', 'Ratchet & Clank', 'Spider-Man'],
+  ['Qual série de aventura tem o caçador de tesouros Nathan Drake?', 'Uncharted', 'Tomb Raider', 'Assassin\'s Creed', 'Far Cry'],
+  ['Qual serviço de assinatura de jogos é do Xbox?', 'Game Pass', 'PlayStation Plus', 'Nintendo Online', 'Steam Deck'],
+  ['Qual mascote do PlayStation 1 era um marsupial laranja?', 'Crash Bandicoot', 'Spyro', 'Sonic', 'Rayman'],
+  ['Qual era o dragãozinho roxo do PlayStation 1?', 'Spyro', 'Crash', 'Croc', 'Gex'],
+  ['Qual console da Sony foi lançado em 2020?', 'PlayStation 5', 'PlayStation 4', 'PS Vita', 'PS4 Pro'],
+  ['Qual jogo de corrida é exclusivo da Sony, o "simulador de direção real"?', 'Gran Turismo', 'Forza', 'Need for Speed', 'Burnout']
+]);
+
+// Veio da quest "Xbox e Halo", juntada em 22/12/2026.
+QMAIS('consoles', [
+  ['Qual Xbox de 2020 é o mais potente da família, preto e em forma de torre?', 'Xbox Series X', 'Xbox One S', 'Xbox 360', 'Xbox Series S'],
+  ['Em que ano saiu o primeiro Xbox?', '2001', '1995', '2005', '1999'],
+  ['Qual é o nome do super-soldado protagonista de Halo?', 'Master Chief', 'Marcus Fenix', 'Kratos', 'Doomguy'],
+  ['Qual inteligência artificial azul acompanha Master Chief?', 'Cortana', 'Siri', 'GLaDOS', 'EDI'],
+  ['Qual série do Xbox tem soldados contra os Locust, com serra no fuzil?', 'Gears of War', 'Halo', 'Titanfall', 'Crackdown'],
+  ['Qual é o nome da pontuação de conquistas do Xbox?', 'Gamerscore', 'Troféus', 'XP', 'Moedas'],
+  ['Qual defeito do Xbox 360 era chamado de "anel vermelho da morte"?', 'Luzes vermelhas indicando falha de hardware', 'Um vírus', 'Um jogo', 'Um controle'],
+  ['Qual sensor de movimento sem controle foi lançado para o Xbox 360?', 'Kinect', 'Wii Remote', 'PlayStation Move', 'EyeToy'],
+  ['Qual jogo de construção a Microsoft comprou junto com a Mojang em 2014?', 'Minecraft', 'Roblox', 'Terraria', 'Fortnite'],
+  ['Qual série de corrida em mundo aberto é exclusiva do Xbox?', 'Forza Horizon', 'Gran Turismo', 'Mario Kart', 'Need for Speed']
+]);

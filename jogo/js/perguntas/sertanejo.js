@@ -87,3 +87,20 @@ QMAIS('sertanejo', [
   ['Em qual estado nasceu Gusttavo Lima?', 'Minas Gerais', 'Goiás', 'São Paulo', 'Bahia'],
   ['Qual festa tradicional do interior tem quadrilha e música caipira em junho?', 'Festa junina', 'Carnaval', 'Oktoberfest', 'Círio de Nazaré']
 ]);
+
+// Veio da quest "Sertanejo Universitário", juntada em 22/12/2026.
+QMAIS('sertanejo', [
+  ['Qual cantor gravou "Ai Se Eu Te Pego", sucesso mundial?', 'Michel Teló', 'Gusttavo Lima', 'Luan Santana', 'Lucas Lucco'],
+  ['Qual dupla gravou "Seu Astral"?', 'Jorge & Mateus', 'Victor & Leo', 'Henrique & Juliano', 'Bruno & Marrone'],
+  ['Qual cantor jovem estourou com "Meteoro"?', 'Luan Santana', 'Gusttavo Lima', 'Michel Teló', 'Lucas Lucco']
+]);
+
+// Veio da quest "Feminejo e Marília Mendonça", juntada em 22/12/2026.
+QMAIS('sertanejo', [
+  ['Qual dupla de irmãs gêmeas fez parceria com Marília no projeto "Patroas"?', 'Maiara e Maraisa', 'Simone e Simaria', 'Day e Lara', 'Thaeme e Thiago'],
+  ['Qual dupla sertaneja de irmãs baianas era formada por Simone e...?', 'Simaria', 'Maraisa', 'Naiara', 'Paula'],
+  ['Qual cantora estourou com "Chupa Que É de Uva"?', 'Naiara Azevedo', 'Marília Mendonça', 'Paula Fernandes', 'Lauana Prado'],
+  ['Qual cantora goiana lançou "Cobaia" e é chamada de "Rainha do Modão Moderno"?', 'Lauana Prado', 'Ana Castela', 'Maraisa', 'Naiara'],
+  ['Qual instrumento de dez cordas é a alma do modão sertanejo?', 'Viola caipira', 'Violino', 'Cavaquinho', 'Bandolim'],
+  ['Qual estilo mistura sertanejo e temas do agronegócio, popular nos anos 2020?', 'Agronejo', 'Feminejo', 'Bregafunk', 'Piseiro']
+]);

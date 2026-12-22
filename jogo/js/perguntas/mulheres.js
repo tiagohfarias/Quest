@@ -92,3 +92,17 @@ QMAIS('mulheres', [
   ['Qual dançarina e espiã americana-francesa lutou na Resistência e está no Panteão de Paris?', 'Josephine Baker', 'Mata Hari', 'Coco Chanel', 'Édith Piaf'],
   ['Qual poeta americana negra escreveu "Eu Sei Por Que o Pássaro Canta na Gaiola"?', 'Maya Angelou', 'Toni Morrison', 'Alice Walker', 'Angela Davis']
 ]);
+
+// Veio da quest "Rainhas e Imperatrizes", juntada em 22/12/2026.
+QMAIS('mulheres', [
+  ['Qual rainha egípcia se aliou a Júlio César e Marco Antônio?', 'Cleópatra', 'Nefertiti', 'Hatshepsut', 'Nefertari'],
+  ['Qual rainha inglesa, filha de Henrique VIII, nunca se casou?', 'Elizabeth I', 'Maria I', 'Vitória', 'Ana Bolena'],
+  ['Qual rainha da França, austríaca, foi guilhotinada em 1793?', 'Maria Antonieta', 'Catarina de Médici', 'Josefina', 'Leonor de Aquitânia'],
+  ['Qual imperatriz russa de origem alemã é chamada "a Grande"?', 'Catarina II', 'Ana', 'Isabel I', 'Alexandra'],
+  ['Qual rainha espanhola financiou a viagem de Colombo?', 'Isabel de Castela', 'Joana, a Louca', 'Maria Luísa', 'Leonor'],
+  ['Qual rainha britânica reinou por 70 anos, até 2022?', 'Elizabeth II', 'Vitória', 'Elizabeth I', 'Ana'],
+  ['Qual rainha angolana resistiu aos portugueses no século XVII?', 'Nzinga', 'Amina', 'Makeda', 'Yaa Asantewaa'],
+  ['Qual rainha da Etiópia visitou o rei Salomão, segundo a Bíblia?', 'Rainha de Sabá', 'Cleópatra', 'Nefertiti', 'Zenóbia'],
+  ['Qual princesa brasileira assinou a Lei Áurea?', 'Princesa Isabel', 'Maria Leopoldina', 'Teresa Cristina', 'Carlota Joaquina'],
+  ['Qual imperatriz do Brasil, austríaca, apoiou a independência?', 'Maria Leopoldina', 'Teresa Cristina', 'Amélia', 'Isabel']
+]);

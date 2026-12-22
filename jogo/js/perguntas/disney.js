@@ -97,3 +97,30 @@ QMAIS('disney', [
   ['Em qual cidade fictícia mora o Pato Donald?', 'Patópolis', 'Ratópolis', 'Springfield', 'Gotham'],
   ['Qual inventor genial dos quadrinhos Disney tem um ajudante lâmpada?', 'Professor Pardal', 'Professor Ludovico', 'Gastão', 'Peninha']
 ]);
+
+// Veio da quest "Princesas e Contos da Disney", juntada em 22/12/2026.
+QMAIS('disney', [
+  ['Qual princesa perde o sapatinho de cristal?', 'Cinderela', 'Aurora', 'Bela', 'Branca de Neve'],
+  ['Qual princesa tem cabelos mágicos muito longos?', 'Rapunzel', 'Merida', 'Elsa', 'Ariel'],
+  ['Qual princesa chinesa se disfarça de soldado?', 'Mulan', 'Jasmine', 'Pocahontas', 'Raya'],
+  ['Qual heroína navega pelo Pacífico com o semideus Maui?', 'Moana', 'Lilo', 'Tiana', 'Raya'],
+  ['Qual princesa escocesa é arqueira e tem cabelo ruivo cacheado?', 'Merida', 'Anna', 'Ariel', 'Aurora'],
+  ['Qual princesa dorme após se espetar numa roca?', 'Aurora', 'Branca de Neve', 'Cinderela', 'Rapunzel'],
+  ['Qual candelabro falante é amigo da Fera?', 'Lumière', 'Horloge', 'Zip', 'Gaston'],
+  ['Qual sereia troca a voz por pernas?', 'Ariel', 'Moana', 'Melody', 'Marina'],
+  ['Qual princesa do Sudeste Asiático luta contra o Druun com uma dragoa?', 'Raya', 'Mulan', 'Moana', 'Mirabel']
+]);
+
+// Veio da quest "Frozen", juntada em 22/12/2026.
+QMAIS('disney', [
+  ['Qual é o nome do reino de Frozen?', 'Arendelle', 'Corona', 'Agrabah', 'Atlântica'],
+  ['Qual música de Elsa ganhou o Oscar de canção original?', 'Let It Go', 'Into the Unknown', 'Show Yourself', 'Do You Want to Build a Snowman?'],
+  ['Frozen: qual boneco de neve falante adora abraços quentinhos?', 'Olaf', 'Sven', 'Marshmallow', 'Kristoff'],
+  ['Frozen: qual príncipe acaba sendo o vilão do primeiro filme?', 'Hans', 'Kristoff', 'Eric', 'Felipe'],
+  ['Qual país e cultura inspiraram o visual de Arendelle?', 'Noruega', 'Rússia', 'Islândia', 'Suíça'],
+  ['Qual conto de Hans Christian Andersen inspirou Frozen?', 'A Rainha da Neve', 'A Pequena Sereia', 'O Patinho Feio', 'A Pequena Vendedora de Fósforos'],
+  ['Qual ato de amor verdadeiro salva Anna?', 'O sacrifício dela pela irmã', 'Um beijo do príncipe', 'Um feitiço dos trolls', 'Um abraço de Olaf'],
+  ['O que Elsa constrói com seus poderes na montanha?', 'Um castelo de gelo', 'Uma ponte', 'Um barco', 'Uma torre de neve'],
+  ['Qual é a cidade-espírito que Elsa busca em Frozen 2?', 'Ahtohallan', 'Atlântida', 'Asgard', 'Avalon'],
+  ['Quem dubla a Elsa em inglês?', 'Idina Menzel', 'Kristen Bell', 'Demi Lovato', 'Taylor Swift']
+]);

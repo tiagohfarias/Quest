@@ -96,3 +96,26 @@ QMAIS('doces', [
   ['Qual bombom redondo de chocolate com avelã inteira é famoso pela embalagem dourada?', 'Ferrero Rocher', 'Sonho de Valsa', 'Ouro Branco', 'Raffaello'],
   ['Qual bombom brasileiro é famoso pela embalagem rosa e pelo nome romântico?', 'Sonho de Valsa', 'Ouro Branco', 'Prestígio', 'Bis']
 ]);
+
+// Veio da quest "Sobremesas do Mundo", juntada em 22/12/2026.
+QMAIS('doces', [
+  ['Qual sobremesa italiana leva café, biscoito e mascarpone?', 'Tiramisù', 'Panna cotta', 'Cannoli', 'Zabaione'],
+  ['Qual país é famoso pelo gelato?', 'Itália', 'França', 'Suíça', 'Bélgica'],
+  ['Qual torta americana de maçã é símbolo dos EUA?', 'Apple pie', 'Cheesecake', 'Brownie', 'Pecan pie'],
+  ['Qual bolo alemão leva chocolate, cerejas e chantili?', 'Floresta Negra', 'Strudel', 'Sachertorte', 'Stollen'],
+  ['Qual doce português de massa folhada com creme vem de Belém, em Lisboa?', 'Pastel de nata', 'Bola de Berlim', 'Pão de ló', 'Queijada'],
+  ['Qual sobremesa argentina tem doce de leite entre dois biscoitos?', 'Alfajor', 'Churro', 'Panqueque', 'Brigadeiro'],
+  ['Qual bolo de queijo cremoso é famoso em Nova York?', 'Cheesecake', 'Red velvet', 'Cupcake', 'Carrot cake'],
+  ['Qual sobremesa filipina tem gelo raspado, frutas e sorvete roxo de inhame?', 'Halo-halo', 'Bingsu', 'Kakigori', 'Raspadinha']
+]);
+
+// Veio da quest "Bolos e Confeitaria", juntada em 22/12/2026.
+QMAIS('doces', [
+  ['Qual bolo de casamento francês é uma torre de carolinas com caramelo?', 'Croquembouche', 'Mil-folhas', 'Ópera', 'Paris-Brest'],
+  ['Qual doce francês colorido é feito de farinha de amêndoas e merengue?', 'Macaron', 'Merengue', 'Éclair', 'Madeleine'],
+  ['Qual bolo brasileiro tem massa de mandioca ou fubá e é típico da festa junina?', 'Bolo de fubá', 'Bolo de rolo', 'Bolo Floresta', 'Pão de ló'],
+  ['Qual bolo pernambucano tem camadas finíssimas enroladas com goiabada?', 'Bolo de rolo', 'Bolo Souza Leão', 'Pão de mel', 'Rocambole'],
+  ['Qual pasta de açúcar é usada para cobrir bolos decorados lisinhos?', 'Pasta americana', 'Chantili', 'Ganache', 'Fondant de chocolate'],
+  ['Qual fermento faz o bolo crescer no forno?', 'Fermento químico em pó', 'Sal', 'Açúcar', 'Vinagre'],
+  ['Qual bolo italiano de Natal tem frutas cristalizadas e forma de cúpula?', 'Panetone', 'Colomba', 'Tiramisù', 'Pandoro']
+]);

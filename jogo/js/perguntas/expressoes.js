@@ -98,3 +98,33 @@ QMAIS('expressoes', [
   ['O que significa "colocar os pingos nos is"?', 'Esclarecer tudo, deixar as coisas claras', 'Escrever corretamente', 'Corrigir provas', 'Mudar de assunto'],
   ['O que significa "tapar o sol com a peneira"?', 'Tentar esconder algo evidente', 'Fazer sombra', 'Peneirar farinha', 'Usar chapéu']
 ]);
+
+// Veio da quest "Gírias e Sotaques do Brasil", juntada em 22/12/2026.
+QMAIS('expressoes', [
+  ['O que significa "bah" para um gaúcho?', 'Uma expressão de surpresa', 'Um tipo de churrasco', 'Uma bebida', 'Tchau'],
+  ['O que significa "trem" em Minas Gerais?', 'Qualquer coisa', 'Só o veículo', 'Um doce', 'Um amigo'],
+  ['O que significa "oxente" no Nordeste?', 'Expressão de espanto', 'Bom dia', 'Comida', 'Amigo'],
+  ['O que é "mermão" no Rio de Janeiro?', 'Meu irmão', 'Um prato típico', 'Uma praia', 'Um ônibus'],
+  ['O que significa "mó" em São Paulo, como em "mó legal"?', 'Muito', 'Mais ou menos', 'Pouco', 'Nada'],
+  ['O que é "guri" no Sul?', 'Menino', 'Comida', 'Chuva', 'Cavalo'],
+  ['O que é "arretado" no Nordeste?', 'Muito bom ou bravo', 'Cansado', 'Com fome', 'Triste'],
+  ['O que significa "égua!" no Pará?', 'Expressão de espanto', 'Um cavalo', 'Um xingamento', 'Tchau'],
+  ['O que é "uai" para um mineiro?', 'Expressão de surpresa ou dúvida', 'Um cumprimento formal', 'Uma comida', 'Sim'],
+  ['O que significa "tchê" no Rio Grande do Sul?', 'Forma de chamar alguém', 'Chimarrão', 'Bombacha', 'Frio'],
+  ['O que é "biscoito" para um carioca e "bolacha" para um paulista?', 'A mesma coisa, com nomes diferentes', 'Coisas diferentes', 'Pão e bolo', 'Doce e salgado'],
+  ['O que significa "mandioca", "aipim" e "macaxeira"?', 'A mesma raiz, em regiões diferentes', 'Três raízes diferentes', 'Três farinhas', 'Três frutas']
+]);
+
+// Veio da quest "Provérbios do Mundo", juntada em 22/12/2026.
+QMAIS('expressoes', [
+  ['Complete o provérbio chinês: "Uma jornada de mil milhas começa com..."', 'Um único passo', 'Um bom mapa', 'Um cavalo', 'Uma oração'],
+  ['Qual provérbio japonês diz que, se cair sete vezes, deve-se...', 'Levantar oito', 'Desistir', 'Dormir', 'Chorar'],
+  ['Qual provérbio africano diz que para educar uma criança é preciso...', 'Uma aldeia inteira', 'Um bom pai', 'Muito dinheiro', 'Paciência'],
+  ['Qual ditado latino significa "aproveite o dia"?', 'Carpe diem', 'Veni, vidi, vici', 'Alea jacta est', 'Memento mori'],
+  ['Qual provérbio inglês diz que "uma maçã por dia mantém longe o..."?', 'Médico', 'Dentista', 'Professor', 'Ladrão'],
+  ['Complete: "Quem não tem cão..."', 'Caça com gato', 'Caça sozinho', 'Não caça', 'Compra um'],
+  ['Qual provérbio diz que é melhor ter algo garantido do que arriscar por mais?', 'Mais vale um pássaro na mão que dois voando', 'Quem espera sempre alcança', 'De grão em grão', 'A pressa é inimiga'],
+  ['Complete: "De grão em grão..."', 'A galinha enche o papo', 'O celeiro esvazia', 'Faz-se o pão', 'Chega-se lá'],
+  ['Qual provérbio árabe diz "confie em Deus, mas..."?', 'Amarre seu camelo', 'Durma bem', 'Reze mais', 'Fuja do deserto'],
+  ['Complete: "Em boca fechada..."', 'Não entra mosquito', 'Não sai mentira', 'Não entra comida', 'Não há palavras']
+]);

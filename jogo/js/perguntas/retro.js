@@ -93,3 +93,15 @@ QMAIS('retro', [
   ['Qual marsupial laranja foi mascote do PlayStation nos anos 1990?', 'Crash Bandicoot', 'Spyro', 'Sonic', 'Rayman'],
   ['Qual dragão roxo estrelou jogos de plataforma no PlayStation?', 'Spyro', 'Crash', 'Croc', 'Gex']
 ]);
+
+// Veio da quest "Fliperamas e Games Retrô", juntada em 22/12/2026.
+QMAIS('retro', [
+  ['Qual jogo de fliperama de 1980 tem uma bolinha amarela que come pontinhos?', 'Pac-Man', 'Space Invaders', 'Galaga', 'Frogger'],
+  ['Qual jogo de 1978 tem naves alienígenas descendo em fileiras?', 'Space Invaders', 'Asteroids', 'Pong', 'Galaga'],
+  ['Qual empresa americana lançou o console Atari 2600?', 'Atari', 'Nintendo', 'Sega', 'Coleco'],
+  ['Qual jogo do Atari foi tão ruim que cartuchos foram enterrados no deserto?', 'E.T.', 'Pitfall', 'River Raid', 'Enduro'],
+  ['Qual jogo do Atari tem um avião voando sobre um rio e abastecendo?', 'River Raid', 'Enduro', 'Pitfall', 'Frogger'],
+  ['Qual jogo de luta de fliperama tem Ryu e Chun-Li?', 'Street Fighter II', 'Mortal Kombat', 'Tekken', 'King of Fighters'],
+  ['Qual console brasileiro da Gradiente imitava o Nintendo nos anos 80 e 90?', 'Phantom System', 'Master System', 'Dynavision', 'Polystation'],
+  ['Qual jogo de luta da SNK teve torneios famosos nos fliperamas brasileiros?', 'The King of Fighters', 'Tekken', 'Smash Bros', 'Virtua Fighter']
+]);

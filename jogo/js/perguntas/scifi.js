@@ -97,3 +97,71 @@ QMAIS('scifi', [
   ['Qual filme de Alex Garland de 2018 mostra uma área chamada "O Brilho"?', 'Aniquilação', 'Ex Machina', 'Devs', 'Men'],
   ['Qual filme de 2023 de Gareth Edwards mostra uma guerra entre humanos e IA?', 'Resistência', 'M3GAN', 'Atlas', 'Elysium']
 ]);
+
+// Veio da quest "Matrix e Ficção Cyberpunk", juntada em 22/12/2026.
+QMAIS('scifi', [
+  ['Qual pílula Neo toma para conhecer a verdade?', 'Vermelha', 'Azul', 'Verde', 'Branca'],
+  ['Qual ator interpreta Neo?', 'Keanu Reeves', 'Laurence Fishburne', 'Hugo Weaving', 'Tom Cruise'],
+  ['Qual efeito de câmera lenta girando ficou famoso em Matrix?', 'Bullet time', 'Zoom dolly', 'Plano-sequência', 'Stop motion'],
+  ['Qual filme de Ridley Scott tem os replicantes?', 'Blade Runner', 'Alien', 'Gladiador', 'Prometheus'],
+  ['Qual anime cyberpunk de 1988 tem motos vermelhas em Neo-Tóquio?', 'Akira', 'Ghost in the Shell', 'Evangelion', 'Cowboy Bebop'],
+  ['Qual jogo de 2020 se passa em Night City?', 'Cyberpunk 2077', 'Deus Ex', 'Watch Dogs', 'Ghostrunner'],
+  ['Para que as máquinas usam os humanos na Matrix?', 'Como fonte de energia', 'Como soldados', 'Como comida', 'Como escravos em minas'],
+  ['Qual personagem diz a Neo que ele não é o escolhido, enquanto faz biscoitos?', 'Oráculo', 'Trinity', 'Niobe', 'Persephone']
+]);
+
+// Veio da quest "Star Trek", juntada em 22/12/2026.
+QMAIS('scifi', [
+  ['Qual é o nome da nave mais famosa de Star Trek?', 'USS Enterprise', 'Millennium Falcon', 'Serenity', 'Galactica'],
+  ['Star Trek: qual capitão comandava a Enterprise na série original?', 'James T. Kirk', 'Jean-Luc Picard', 'Han Solo', 'Kathryn Janeway'],
+  ['Star Trek: qual oficial de orelhas pontudas é meio vulcano?', 'Spock', 'Data', 'Worf', 'Sulu'],
+  ['Qual saudação vulcana diz "Vida longa e próspera"?', 'A mão em V', 'O polegar para cima', 'Continência', 'Reverência'],
+  ['Qual capitão careca de "A Nova Geração" dizia "Engage"?', 'Jean-Luc Picard', 'Kirk', 'Sisko', 'Archer'],
+  ['Star Trek: qual raça guerreira de testa enrugada tem língua própria inventada?', 'Klingons', 'Vulcanos', 'Romulanos', 'Borgs'],
+  ['Qual frase pede para ser transportado: "Beam me up, ..."?', 'Scotty', 'Spock', 'Kirk', 'Bones'],
+  ['Qual era o apelido do médico da Enterprise original?', 'Bones', 'Doc', 'Scotty', 'Sulu'],
+  ['Em que década estreou a série original de Star Trek?', 'Anos 1960', 'Anos 1980', 'Anos 1950', 'Anos 1990'],
+  ['Qual fã-clube de Star Trek tem um nome próprio?', 'Trekkies', 'Jedis', 'Whovians', 'Potterheads']
+]);
+
+// Veio da quest "Exterminador do Futuro e Alien", juntada em 22/12/2026.
+QMAIS('scifi', [
+  ['Qual frase famosa o Exterminador diz?', '"Hasta la vista, baby"', '"Yippee-ki-yay"', '"Eu sou seu pai"', '"Vou fazer uma oferta"'],
+  ['Quem o primeiro Exterminador quer matar?', 'Sarah Connor', 'John Connor', 'Kyle Reese', 'Miles Dyson'],
+  ['Qual diretor fez "O Exterminador do Futuro" e "Aliens"?', 'James Cameron', 'Ridley Scott', 'Spielberg', 'Nolan'],
+  ['Qual diretor fez o primeiro "Alien", de 1979?', 'Ridley Scott', 'James Cameron', 'David Fincher', 'Spielberg'],
+  ['Qual heroína enfrenta o Alien, interpretada por Sigourney Weaver?', 'Ripley', 'Sarah Connor', 'Leia', 'Trinity'],
+  ['Qual é o slogan de "Alien": "No espaço, ninguém pode ouvir você..."?', 'Gritar', 'Chorar', 'Respirar', 'Correr'],
+  ['Como nasce o filhote de Alien na cena mais chocante do filme?', 'Saindo do peito de um tripulante', 'De um ovo na nave', 'De uma planta', 'Do computador'],
+  ['Qual artista suíço criou o visual do Alien?', 'H. R. Giger', 'Moebius', 'Escher', 'Dalí'],
+  ['Qual caçador alienígena enfrentou Schwarzenegger na selva em 1987?', 'Predador', 'Alien', 'Xenomorfo', 'Skynet']
+]);
+
+// Veio da quest "De Volta para o Futuro", juntada em 22/12/2026.
+QMAIS('scifi', [
+  ['Qual ator interpreta Marty McFly?', 'Michael J. Fox', 'Tom Cruise', 'Matthew Broderick', 'Christopher Lloyd'],
+  ['De Volta para o Futuro: qual cientista maluco inventa a máquina do tempo?', 'Doc Brown', 'Doc Ock', 'Dr. Who', 'Dr. Frankenstein'],
+  ['De Volta para o Futuro: qual dispositivo faz a viagem no tempo funcionar?', 'Capacitor de fluxo', 'Reator de arco', 'Cristal de dilítio', 'Portal quântico'],
+  ['De Volta para o Futuro: para qual ano Marty volta no primeiro filme?', '1955', '1885', '2015', '1965'],
+  ['De Volta para o Futuro: para qual ano do "futuro" Marty viaja no segundo filme?', '2015', '2000', '2025', '1999'],
+  ['De Volta para o Futuro: qual era o "combustível" de 1,21 gigawatts no primeiro filme?', 'Um raio', 'Gasolina', 'Plutônio', 'Energia solar'],
+  ['De Volta para o Futuro: qual brinquedo flutuante de 2015 o filme imaginou?', 'Hoverboard', 'Drone', 'Patinete elétrico', 'Jetpack'],
+  ['Qual valentão persegue Marty e sua família nas diferentes épocas?', 'Biff Tannen', 'George McFly', 'Strickland', 'Doc'],
+  ['O que Marty quase impede sem querer ao voltar a 1955?', 'Que seus pais se conheçam', 'A eleição', 'A guerra', 'O invento de Doc'],
+  ['Em qual época do Velho Oeste se passa o terceiro filme?', '1885', '1955', '1920', '1776']
+]);
+
+// Veio da quest "Jurassic Park", juntada em 22/12/2026.
+QMAIS('scifi', [
+  ['Quem dirigiu o primeiro "Jurassic Park" (1993)?', 'Steven Spielberg', 'James Cameron', 'George Lucas', 'Colin Trevorrow'],
+  ['Jurassic Park: como os cientistas recriaram os dinossauros no filme?', 'Com DNA preservado em mosquitos no âmbar', 'Com ovos congelados', 'Com fósseis vivos', 'Com viagem no tempo'],
+  ['Qual animal teve DNA usado para completar o dos dinossauros?', 'Sapo', 'Galinha', 'Lagarto', 'Crocodilo'],
+  ['Jurassic Park: em qual ilha fica o parque do primeiro filme?', 'Isla Nublar', 'Isla Sorna', 'Ilha da Caveira', 'Ilha das Cobras'],
+  ['Jurassic Park: qual é o nome do bilionário que criou o parque?', 'John Hammond', 'Ian Malcolm', 'Alan Grant', 'Dennis Nedry'],
+  ['Qual matemático diz que "a vida encontra um meio"?', 'Ian Malcolm', 'Alan Grant', 'Henry Wu', 'Owen Grady'],
+  ['Qual dinossauro cospe veneno no programador Nedry?', 'Dilofossauro', 'Velocirraptor', 'Compsognato', 'Galimimo'],
+  ['Qual ator interpreta Owen, o treinador de raptores em "Jurassic World"?', 'Chris Pratt', 'Chris Evans', 'Sam Neill', 'Jeff Goldblum'],
+  ['Como se chama a raptor treinada por Owen?', 'Blue', 'Delta', 'Echo', 'Charlie'],
+  ['Qual dinossauro híbrido é o vilão de "Jurassic World"?', 'Indominus rex', 'Indoraptor', 'Giganotossauro', 'Spinossauro'],
+  ['Jurassic Park: qual cena famosa mostra um copo d\'água tremendo?', 'A chegada do T-Rex', 'O ataque dos raptores na cozinha', 'O voo dos pterossauros', 'A fuga do helicóptero']
+]);

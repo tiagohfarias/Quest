@@ -91,3 +91,28 @@ QMAIS('nintendo', [
   ['Qual empresa brasileira, ligada à Gradiente e à Estrela, distribuiu a Nintendo nos anos 1990?', 'Playtronic', 'Tectoy', 'CCE', 'Dynacom'],
   ['Como se chamam os bonecos com chip NFC que interagem com jogos da Nintendo?', 'Amiibo', 'Skylanders', 'Disney Infinity', 'Lego Dimensions']
 ]);
+
+// Veio da quest "Consoles da Nintendo", juntada em 22/12/2026.
+QMAIS('nintendo', [
+  ['O que a Nintendo fabricava antes dos videogames?', 'Cartas de baralho', 'Carros', 'Relógios', 'Televisores'],
+  ['Qual console da Nintendo tem controles com sensor de movimento lançado em 2006?', 'Wii', 'GameCube', 'Switch', 'Nintendo 64'],
+  ['Qual portátil da Nintendo, de 2004, tinha uma tela de toque embaixo?', 'Nintendo DS', 'Game Boy', 'Switch Lite', 'Virtual Boy'],
+  ['Qual console híbrido pode ser jogado na TV ou na mão?', 'Nintendo Switch', 'Wii U', 'Game Boy Advance', '3DS'],
+  ['Como se chamava o console da Nintendo de 8 bits no Brasil?', 'Nintendinho (NES)', 'Super Nintendo', 'Mega Drive', 'Atari'],
+  ['Qual era a mascote rosa que engole os inimigos?', 'Kirby', 'Yoshi', 'Jigglypuff', 'Peach'],
+  ['Qual dinossauro verde é amigo de Mario?', 'Yoshi', 'Bowser', 'Koopa', 'Birdo'],
+  ['Qual jogo de vida na ilha com animais fez sucesso na pandemia?', 'Animal Crossing: New Horizons', 'Stardew Valley', 'The Sims', 'Harvest Moon'],
+  ['Qual console sucessor do Switch foi lançado em 2025?', 'Switch 2', 'Switch Pro', 'Wii 2', 'Nintendo Ultra']
+]);
+
+// Veio da quest "Kirby, Donkey Kong e Metroid", juntada em 22/12/2026.
+QMAIS('nintendo', [
+  ['Em qual terra mora o Kirby?', 'Dream Land', 'Hyrule', 'Reino do Cogumelo', 'Zebes'],
+  ['Qual rei pinguim é rival de Kirby?', 'Rei Dedede', 'Meta Knight', 'Bowser', 'Wario'],
+  ['Qual gorila de gravata vermelha é estrela da Nintendo?', 'Donkey Kong', 'Diddy Kong', 'Cranky Kong', 'Funky Kong'],
+  ['No primeiro Donkey Kong, de 1981, o que o gorila jogava no herói?', 'Barris', 'Bananas', 'Cocos', 'Pedras'],
+  ['Qual surpresa o final do primeiro Metroid revelava?', 'Que Samus é uma mulher', 'Que era um sonho', 'Que Mario era o vilão', 'Que tudo era um vírus'],
+  ['Qual criatura que suga energia dá nome à série Metroid?', 'Os Metroids', 'Os Chozo', 'Os Piratas Espaciais', 'Os X'],
+  ['Qual gênero de jogo mistura "Metroid" e "Castlevania" no nome?', 'Metroidvania', 'Roguelike', 'Soulslike', 'Battle royale'],
+  ['Qual raposa piloto é herói de Star Fox?', 'Fox McCloud', 'Falco', 'Slippy', 'Peppy']
+]);

@@ -90,3 +90,63 @@ QMAIS('europa', [
   ['Qual é o país mais populoso da União Europeia?', 'Alemanha', 'França', 'Itália', 'Espanha'],
   ['Qual cidade suíça é famosa pelo relógio e pela ponte de madeira Kapellbrücke?', 'Lucerna', 'Berna', 'Genebra', 'Zurique']
 ]);
+
+// Veio da quest "Alemanha", juntada em 22/12/2026.
+QMAIS('europa', [
+  ['Qual é a capital da Alemanha?', 'Berlim', 'Munique', 'Frankfurt', 'Hamburgo'],
+  ['Qual festa da cerveja acontece em Munique?', 'Oktoberfest', 'Karneval', 'Fasching', 'Kirmes'],
+  ['Qual castelo de conto de fadas na Baviera inspirou a Disney?', 'Neuschwanstein', 'Hohenzollern', 'Heidelberg', 'Sanssouci'],
+  ['Como se chamam as rodovias alemãs, algumas sem limite de velocidade?', 'Autobahn', 'Freeway', 'Autostrada', 'Autopista'],
+  ['Qual rio importante passa por Colônia?', 'Reno', 'Danúbio', 'Elba', 'Meno'],
+  ['Qual montadora alemã tem as "quatro argolas"?', 'Audi', 'BMW', 'Mercedes', 'Volkswagen'],
+  ['Qual festa alemã foi trazida para Blumenau?', 'Oktoberfest', 'Natal de Dresden', 'Kieler Woche', 'Cannstatter Wasen'],
+  ['Em que ano a Alemanha foi reunificada?', '1990', '1989', '1985', '1995'],
+  ['Qual é a maior cidade portuária da Alemanha?', 'Hamburgo', 'Bremen', 'Kiel', 'Rostock'],
+  ['Qual chanceler governou a Alemanha de 2005 a 2021?', 'Angela Merkel', 'Olaf Scholz', 'Helmut Kohl', 'Gerhard Schröder']
+]);
+
+// Veio da quest "Rússia", juntada em 22/12/2026.
+QMAIS('europa', [
+  ['Qual é a capital da Rússia?', 'Moscou', 'São Petersburgo', 'Kazan', 'Novosibirsk'],
+  ['Qual fortaleza no centro de Moscou é sede do governo?', 'Kremlin', 'Hermitage', 'Bolshoi', 'Peterhof'],
+  ['Qual catedral colorida com cúpulas de cebola fica na Praça Vermelha?', 'Catedral de São Basílio', 'Catedral de Santo Isaac', 'Catedral de Cristo Salvador', 'Catedral de Kazan'],
+  ['Qual é a ferrovia mais longa do mundo, de Moscou a Vladivostok?', 'Transiberiana', 'Orient Express', 'Baikal-Amur', 'Trans-Ásia'],
+  ['Qual é o lago mais profundo do mundo, na Sibéria?', 'Baikal', 'Ladoga', 'Onega', 'Cáspio'],
+  ['Qual museu de São Petersburgo fica no Palácio de Inverno?', 'Hermitage', 'Louvre', 'Pushkin', 'Tretyakov'],
+  ['Qual boneca russa tem outras dentro dela?', 'Matrioska', 'Babushka', 'Kokeshi', 'Daruma'],
+  ['Qual companhia de balé de Moscou é mundialmente famosa?', 'Bolshoi', 'Mariinsky', 'Kirov', 'Ópera de Paris'],
+  ['Qual é a moeda russa?', 'Rublo', 'Zloty', 'Coroa', 'Hryvnia'],
+  ['Qual foi o primeiro homem a ir ao espaço, em 1961?', 'Yuri Gagarin', 'Neil Armstrong', 'Alexei Leonov', 'Valentina Tereshkova'],
+  ['Qual sopa de beterraba é típica da Rússia e Ucrânia?', 'Borscht', 'Gaspacho', 'Goulash', 'Pho']
+]);
+
+// Veio da quest "Suíça e Áustria", juntada em 22/12/2026.
+QMAIS('europa', [
+  ['Qual é a capital da Suíça?', 'Berna', 'Zurique', 'Genebra', 'Basileia'],
+  ['Qual língua é falada pela maioria dos suíços?', 'Alemão', 'Francês', 'Italiano', 'Romanche'],
+  ['Qual montanha suíça em forma de pirâmide estampa o chocolate Toblerone?', 'Matterhorn', 'Mont Blanc', 'Eiger', 'Jungfrau'],
+  ['Qual canivete multiuso é símbolo da Suíça?', 'Canivete suíço', 'Facão', 'Estilete', 'Bisturi'],
+  ['A Suíça é conhecida pela posição de neutralidade em quê?', 'Em guerras', 'No futebol', 'Nas Olimpíadas', 'No comércio'],
+  ['Qual é a capital da Áustria?', 'Viena', 'Salzburgo', 'Innsbruck', 'Graz'],
+  ['Qual compositor nasceu em Salzburgo, na Áustria?', 'Mozart', 'Beethoven', 'Bach', 'Chopin'],
+  ['Qual filme musical se passa em Salzburgo, com a família Von Trapp?', 'A Noviça Rebelde', 'Mary Poppins', 'My Fair Lady', 'Amadeus'],
+  ['Qual dança de salão em três tempos ficou famosa em Viena?', 'Valsa', 'Tango', 'Polca', 'Bolero'],
+  ['Qual prato austríaco é um bife empanado?', 'Wiener Schnitzel', 'Goulash', 'Strudel', 'Sachertorte'],
+  ['Qual laboratório de física de partículas fica perto de Genebra?', 'CERN', 'NASA', 'Fermilab', 'ESA']
+]);
+
+// Veio da quest "Escandinávia", juntada em 22/12/2026.
+QMAIS('europa', [
+  ['Qual é a capital da Noruega?', 'Oslo', 'Bergen', 'Estocolmo', 'Copenhague'],
+  ['Qual é a capital da Suécia?', 'Estocolmo', 'Gotemburgo', 'Oslo', 'Malmö'],
+  ['Qual é a capital da Dinamarca?', 'Copenhague', 'Aarhus', 'Oslo', 'Helsinque'],
+  ['Como se chamam os vales estreitos inundados pelo mar na Noruega?', 'Fiordes', 'Cânions', 'Atóis', 'Deltas'],
+  ['Qual fenômeno de luzes coloridas no céu é visto no norte da Escandinávia?', 'Aurora boreal', 'Arco-íris noturno', 'Chuva de meteoros', 'Eclipse'],
+  ['Qual estátua de uma sereia é símbolo de Copenhague?', 'A Pequena Sereia', 'Manneken Pis', 'Iemanjá', 'Ariel de Bronze'],
+  ['Qual empresa sueca de móveis é famosa no mundo?', 'IKEA', 'Volvo', 'H&M', 'Spotify'],
+  ['Qual banda sueca gravou "Dancing Queen"?', 'ABBA', 'Roxette', 'Europe', 'Ace of Base'],
+  ['Qual país nórdico entrega o Prêmio Nobel da Paz?', 'Noruega', 'Suécia', 'Dinamarca', 'Finlândia'],
+  ['Qual país tem a vila oficial do Papai Noel, na Lapônia?', 'Finlândia', 'Noruega', 'Suécia', 'Islândia'],
+  ['Qual palavra dinamarquesa significa aconchego e bem-estar?', 'Hygge', 'Lagom', 'Sisu', 'Fika'],
+  ['Qual fenômeno faz o sol não se pôr no verão do Ártico?', 'Sol da meia-noite', 'Noite polar', 'Equinócio', 'Solstício de inverno']
+]);

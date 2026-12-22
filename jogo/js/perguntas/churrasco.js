@@ -94,3 +94,13 @@ QMAIS('churrasco', [
   ['O que significa a expressão "pôr a mão no fogo por alguém"?', 'Confiar totalmente na pessoa', 'Machucar-se', 'Cozinhar para alguém', 'Brigar'],
   ['O que significa a carne "no ponto para mal"?', 'Entre o mal passado e o ao ponto', 'Totalmente crua', 'Bem passada', 'Queimada']
 ]);
+
+// Veio da quest "Cortes de Carne", juntada em 22/12/2026.
+QMAIS('churrasco', [
+  ['Qual corte mais macio do boi fica no lombo e é usado no filé mignon?', 'Filé mignon', 'Fraldinha', 'Cupim', 'Costela'],
+  ['Qual corte é a corcova do boi zebu, assado por horas?', 'Cupim', 'Picanha', 'Maminha', 'Alcatra'],
+  ['O que é o "marmoreio" de uma carne?', 'A gordura entremeada nas fibras', 'A cor do osso', 'A casca', 'O tempero'],
+  ['Qual corte de porco é usado no bacon?', 'Barriga', 'Lombo', 'Pernil', 'Paleta'],
+  ['Qual ponto de carne fica vermelho e frio por dentro?', 'Mal passado', 'Ao ponto', 'Bem passado', 'Ao ponto para mais'],
+  ['O que significa "dry aged" numa carne?', 'Maturada a seco por semanas', 'Carne desidratada', 'Carne congelada', 'Carne defumada']
+]);

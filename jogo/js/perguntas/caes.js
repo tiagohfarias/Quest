@@ -95,3 +95,14 @@ QMAIS('caes', [
   ['Qual parte do cão é única como a impressão digital humana?', 'O focinho (as marcas do nariz)', 'A cauda', 'As orelhas', 'As unhas'],
   ['Quantos músculos o cão usa para mexer cada orelha, aproximadamente?', 'Cerca de 18', '2', '50', '100']
 ]);
+
+// Veio da quest "Raças de Cães", juntada em 22/12/2026.
+QMAIS('caes', [
+  ['Qual raça gigante tem fama de resgatar pessoas na neve dos Alpes?', 'São-bernardo', 'Dogue alemão', 'Mastim', 'Husky'],
+  ['Qual raça é considerada a mais inteligente em testes de obediência?', 'Border collie', 'Pug', 'Basset hound', 'Bulldog'],
+  ['Qual raça tem o "salsichinha" como apelido?', 'Dachshund', 'Corgi', 'Basset', 'Beagle'],
+  ['Qual raça de focinho achatado é a mascote de muitos memes, com rugas?', 'Pug', 'Shih tzu', 'Lhasa apso', 'Maltês'],
+  ['Qual é a raça mais rápida, usada em corridas?', 'Galgo (greyhound)', 'Labrador', 'Poodle', 'Collie'],
+  ['Qual raça de pernas curtas era a preferida da rainha Elizabeth II?', 'Corgi', 'Beagle', 'Dachshund', 'Westie'],
+  ['Qual raça de pelo dourado é campeã de popularidade como cão de família nos EUA?', 'Golden retriever', 'Chow-chow', 'Pinscher', 'Pug']
+]);

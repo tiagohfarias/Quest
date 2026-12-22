@@ -93,3 +93,13 @@ QMAIS('mitologia', [
   ['Qual era o nome da espada do Rei Artur?', 'Excalibur', 'Durindana', 'Mjölnir', 'Gram'],
   ['Qual mago aconselhava o Rei Artur?', 'Merlin', 'Gandalf', 'Morgana', 'Dumbledore']
 ]);
+
+// Veio da quest "Heróis da Mitologia Grega", juntada em 22/12/2026.
+QMAIS('mitologia', [
+  ['Quantos trabalhos Hércules teve de cumprir?', '12', '7', '3', '10'],
+  ['Qual herói matou a Medusa olhando pelo reflexo de um escudo?', 'Perseu', 'Teseu', 'Hércules', 'Aquiles'],
+  ['Qual herói enganou os troianos com um cavalo de madeira?', 'Ulisses', 'Aquiles', 'Heitor', 'Agamenon'],
+  ['Qual jovem voou perto demais do sol com asas de cera?', 'Ícaro', 'Dédalo', 'Faetonte', 'Perseu'],
+  ['Qual cavalo alado nasceu do sangue da Medusa?', 'Pégaso', 'Bucéfalo', 'Sleipnir', 'Unicórnio'],
+  ['Qual músico desceu ao submundo para buscar sua amada Eurídice?', 'Orfeu', 'Apolo', 'Hermes', 'Narciso']
+]);

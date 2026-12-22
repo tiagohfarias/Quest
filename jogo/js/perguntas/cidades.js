@@ -93,3 +93,50 @@ QMAIS('cidades', [
   ['Qual cidade norueguesa tem o cais colorido de Bryggen?', 'Bergen', 'Oslo', 'Tromsø', 'Stavanger'],
   ['Qual cidade norueguesa no Ártico é famosa pela aurora boreal?', 'Tromsø', 'Bergen', 'Oslo', 'Trondheim']
 ]);
+
+// Veio da quest "Paris", juntada em 22/12/2026.
+QMAIS('cidades', [
+  ['Qual é o apelido de Paris?', 'Cidade Luz', 'Cidade Eterna', 'Big Apple', 'Cidade Maravilhosa'],
+  ['Em que ano a Torre Eiffel foi inaugurada?', '1889', '1900', '1851', '1925'],
+  ['Às margens de qual rio ficam os buquinistas de Paris?', 'Sena', 'Tâmisa', 'Reno', 'Loire'],
+  ['Qual arco monumental fica na Champs-Élysées?', 'Arco do Triunfo', 'Arco de Constantino', 'Portão de Brandemburgo', 'Arco da Lapa'],
+  ['Qual catedral gótica de Paris pegou fogo em 2019 e reabriu em 2024?', 'Notre-Dame', 'Sacré-Cœur', 'Sainte-Chapelle', 'Saint-Denis'],
+  ['Qual basílica branca fica no alto de Montmartre?', 'Sacré-Cœur', 'Notre-Dame', 'Panthéon', 'Madeleine'],
+  ['Paris: qual museu tem uma pirâmide de vidro na entrada?', 'Louvre', 'Orsay', 'Pompidou', 'Rodin'],
+  ['Qual museu numa antiga estação de trem tem obras impressionistas?', 'Museu d\'Orsay', 'Louvre', 'Pompidou', 'Orangerie'],
+  ['Qual palácio fica perto de Paris e foi residência de Luís XIV?', 'Versalhes', 'Fontainebleau', 'Louvre', 'Chambord'],
+  ['Qual cabaré parisiense tem um moinho vermelho na fachada?', 'Moulin Rouge', 'Lido', 'Crazy Horse', 'Folies Bergère'],
+  ['Em que ano Paris sediou os Jogos Olímpicos mais recentes?', '2024', '2016', '2012', '2020'],
+  ['Quantos distritos (arrondissements) tem Paris?', '20', '10', '15', '32']
+]);
+
+// Veio da quest "Londres", juntada em 22/12/2026.
+QMAIS('cidades', [
+  ['Qual rio passa sob a Tower Bridge?', 'Tâmisa', 'Sena', 'Danúbio', 'Reno'],
+  ['Qual é o nome do sino famoso na torre do Parlamento?', 'Big Ben', 'Little John', 'Great Tom', 'London Bell'],
+  ['Qual é a residência oficial do monarca britânico em Londres?', 'Palácio de Buckingham', 'Castelo de Windsor', 'Torre de Londres', 'Kensington'],
+  ['Qual roda-gigante fica na margem do Tâmisa?', 'London Eye', 'Wiener Riesenrad', 'Singapore Flyer', 'High Roller'],
+  ['Como os londrinos chamam o metrô?', 'Tube', 'Subway', 'Metro', 'U-Bahn'],
+  ['De que cor são os ônibus de dois andares de Londres?', 'Vermelhos', 'Azuis', 'Verdes', 'Amarelos'],
+  ['Qual ponte de Londres abre para os navios passarem?', 'Tower Bridge', 'London Bridge', 'Millennium Bridge', 'Westminster Bridge'],
+  ['Qual fortaleza guarda as Joias da Coroa?', 'Torre de Londres', 'Buckingham', 'Westminster', 'Windsor'],
+  ['Qual igreja histórica é palco das coroações britânicas?', 'Abadia de Westminster', 'Catedral de São Paulo', 'Catedral de Canterbury', 'St. Martin'],
+  ['Qual meridiano passa pelo bairro de Greenwich?', 'Meridiano de Greenwich', 'Equador', 'Trópico de Câncer', 'Linha de Data'],
+  ['Qual estação de trem tem a "Plataforma 9¾" para fãs de Harry Potter?', 'King\'s Cross', 'Victoria', 'Paddington', 'Waterloo'],
+  ['Qual ursinho de chapéu vermelho tem nome de estação londrina?', 'Paddington', 'Pooh', 'Rupert', 'Fozzie']
+]);
+
+// Veio da quest "Tóquio", juntada em 22/12/2026.
+QMAIS('cidades', [
+  ['Qual cruzamento de Tóquio é famoso por milhares de pedestres ao mesmo tempo?', 'Shibuya', 'Ginza', 'Shinjuku', 'Akihabara'],
+  ['Qual bairro de Tóquio é famoso pela moda jovem extravagante?', 'Harajuku', 'Akihabara', 'Ginza', 'Ueno'],
+  ['Qual torre de Tóquio é a mais alta do Japão?', 'Tokyo Skytree', 'Tokyo Tower', 'Burj Khalifa', 'Torre de Kyoto'],
+  ['Qual era o antigo nome de Tóquio?', 'Edo', 'Kyoto', 'Nara', 'Osaka'],
+  ['Qual templo budista antigo de Tóquio fica em Asakusa?', 'Senso-ji', 'Kinkaku-ji', 'Todai-ji', 'Fushimi Inari'],
+  ['Qual cachorro fiel tem estátua na estação de Shibuya?', 'Hachiko', 'Laika', 'Rin Tin Tin', 'Shiro'],
+  ['Qual trem-bala liga Tóquio a outras cidades?', 'Shinkansen', 'TGV', 'Maglev', 'Eurostar'],
+  ['Qual grande mercado de peixes de Tóquio se mudou para Toyosu?', 'Tsukiji', 'Kuromon', 'Nishiki', 'Ameyoko'],
+  ['Qual montanha pode ser vista de Tóquio em dias claros?', 'Monte Fuji', 'Monte Aso', 'Monte Takao', 'Monte Ontake'],
+  ['Em que ano Tóquio sediou Olimpíadas adiadas pela pandemia?', '2021', '2020', '2016', '2022'],
+  ['Qual é a região metropolitana mais populosa do mundo?', 'Tóquio', 'Nova York', 'São Paulo', 'Londres']
+]);

@@ -93,3 +93,13 @@ QMAIS('kpop', [
   ['Qual grupo de K-pop foi o primeiro a ter um álbum no topo da Billboard 200?', 'BTS', 'BLACKPINK', 'SuperM', 'Stray Kids'],
   ['Qual canção de 2024 de Rosé com Bruno Mars se inspira num jogo de bebida coreano?', 'APT.', 'On the Ground', 'Number One Girl', 'Gone']
 ]);
+
+// Veio da quest "BTS", juntada em 22/12/2026.
+QMAIS('kpop', [
+  ['Qual foi a primeira música do BTS toda em inglês a chegar ao topo da Billboard?', 'Dynamite', 'Butter', 'Boy With Luv', 'DNA'],
+  ['Qual palavra criada por V significa "eu te amo" com a cor roxa?', 'Borahae', 'Saranghae', 'Annyeong', 'Hwaiting'],
+  ['Qual cor é símbolo do BTS e dos ARMY?', 'Roxo', 'Rosa', 'Azul', 'Amarelo'],
+  ['Qual agência criou o BTS?', 'Big Hit', 'SM', 'YG', 'JYP'],
+  ['Por que o BTS fez uma pausa nos anos 2020?', 'Serviço militar obrigatório', 'Briga entre membros', 'Fim do contrato', 'Doença'],
+  ['Qual integrante do BTS é o mais velho?', 'Jin', 'Suga', 'RM', 'J-Hope']
+]);

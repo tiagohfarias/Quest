@@ -97,3 +97,13 @@ QMAIS('starwars', [
   ['Qual foi o primeiro nome pensado para Luke, alterado durante a produção?', 'Luke Starkiller', 'Luke Skyrunner', 'Luke Sunwalker', 'Luke Moonwalker'],
   ['De qual espécie é Watto, o comerciante voador de Tatooine?', 'Toydariano', 'Jawa', 'Rodiano', 'Hutt']
 ]);
+
+// Veio da quest "Star Wars: Personagens", juntada em 22/12/2026.
+QMAIS('starwars', [
+  ['Qual é a cor do sabre de luz de Mace Windu?', 'Roxo', 'Azul', 'Verde', 'Vermelho'],
+  ['Qual série tem o "Mandaloriano" e o bebê Grogu?', 'The Mandalorian', 'Andor', 'Ahsoka', 'O Livro de Boba Fett'],
+  ['Quem é a aprendiz de Anakin, com série própria?', 'Ahsoka Tano', 'Rey', 'Leia', 'Padmé'],
+  ['Qual é o nome do imperador que é Darth Sidious?', 'Palpatine', 'Dooku', 'Snoke', 'Tarkin'],
+  ['Qual povo de pequenos ursinhos vive na lua de Endor?', 'Ewoks', 'Jawas', 'Gungans', 'Porgs'],
+  ['Qual é o nome do pai de Kylo Ren?', 'Han Solo', 'Luke Skywalker', 'Lando', 'Poe Dameron']
+]);

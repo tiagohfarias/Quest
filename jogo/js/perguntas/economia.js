@@ -90,3 +90,47 @@ QMAIS('economia', [
   ['O que é a "reserva de emergência"?', 'Dinheiro guardado para imprevistos', 'Um imposto', 'Um tipo de ação', 'Um seguro de carro'],
   ['O que é um orçamento pessoal?', 'Planejamento de receitas e gastos', 'Um empréstimo', 'Um investimento', 'Um tipo de cartão']
 ]);
+
+// Veio da quest "Bitcoin e Criptomoedas", juntada em 22/12/2026.
+QMAIS('economia', [
+  ['Qual foi a primeira criptomoeda, criada em 2009?', 'Bitcoin', 'Ethereum', 'Dogecoin', 'Litecoin'],
+  ['Qual é o pseudônimo do criador do Bitcoin?', 'Satoshi Nakamoto', 'Vitalik Buterin', 'Hal Finney', 'Elon Musk'],
+  ['Qual tecnologia registra as transações de criptomoedas em blocos encadeados?', 'Blockchain', 'Nuvem', 'Wi-Fi', 'Bluetooth'],
+  ['Qual é o número máximo de bitcoins que existirão?', '21 milhões', '100 milhões', '1 bilhão', 'Ilimitado'],
+  ['O que um programador comprou com 10 mil bitcoins em 2010?', 'Duas pizzas', 'Um carro', 'Uma casa', 'Um videogame'],
+  ['Qual criptomoeda criada por Vitalik Buterin permite contratos inteligentes?', 'Ethereum', 'Bitcoin', 'Ripple', 'Cardano'],
+  ['Como se chama o processo de usar computadores para validar blocos de Bitcoin?', 'Mineração', 'Colheita', 'Pescaria', 'Impressão'],
+  ['O que é um NFT?', 'Um token digital único', 'Uma moeda comum', 'Um tipo de banco', 'Um vírus'],
+  ['Qual país adotou o Bitcoin como moeda oficial em 2021?', 'El Salvador', 'Venezuela', 'Argentina', 'Suíça'],
+  ['Como se chamam criptomoedas atreladas ao dólar, como o USDT?', 'Stablecoins', 'Altcoins', 'Memecoins', 'Tokens de jogo'],
+  ['Onde se guardam as chaves das criptomoedas?', 'Numa carteira digital', 'No banco central', 'Num cofre de banco', 'No e-mail'],
+  ['Qual é a menor unidade do Bitcoin?', 'Satoshi', 'Bit', 'Cent', 'Wei']
+]);
+
+// Veio da quest "Finanças Pessoais", juntada em 22/12/2026.
+QMAIS('economia', [
+  ['Por que os juros compostos fazem o dinheiro crescer mais rápido?', 'Juros que incidem sobre juros acumulados', 'Juros fixos sobre o valor inicial', 'Uma taxa de banco', 'Um imposto'],
+  ['Qual índice do IBGE é usado como meta de inflação do Banco Central?', 'IPCA', 'Selic', 'PIB', 'Ibovespa'],
+  ['Qual sistema de pagamento instantâneo foi lançado pelo Banco Central em 2020?', 'Pix', 'TED', 'DOC', 'Boleto'],
+  ['O que é o FGTS?', 'Fundo de Garantia do Tempo de Serviço', 'Fundo Geral de Taxas', 'Financiamento de Imóveis', 'Imposto de renda'],
+  ['Qual título público é indicado para reserva de emergência?', 'Tesouro Selic', 'Tesouro Prefixado 2035', 'Ações', 'Criptomoedas'],
+  ['O que é o rotativo do cartão de crédito?', 'Crédito com juros altos quando não se paga a fatura toda', 'Um desconto', 'Um programa de pontos', 'Um cartão adicional'],
+  ['O que significa diversificar investimentos?', 'Distribuir o dinheiro em vários tipos de aplicação', 'Investir tudo num lugar', 'Gastar tudo', 'Guardar debaixo do colchão'],
+  ['O que é o 13º salário?', 'Um salário extra pago no fim do ano', 'Um bônus por metas', 'Um empréstimo', 'Um imposto']
+]);
+
+// Veio da quest "Bilionários e Grandes Fortunas", juntada em 22/12/2026.
+QMAIS('economia', [
+  ['Qual revista americana publica a lista anual dos mais ricos do mundo?', 'Forbes', 'Time', 'Vogue', 'People'],
+  ['Qual empresário francês é dono da LVMH, de marcas como Louis Vuitton?', 'Bernard Arnault', 'François Pinault', 'Carlos Slim', 'Amancio Ortega'],
+  ['Qual empresário mexicano das telecomunicações já foi o mais rico do mundo?', 'Carlos Slim', 'Jeff Bezos', 'Warren Buffett', 'Jack Ma'],
+  ['Qual investidor americano é chamado de "Oráculo de Omaha"?', 'Warren Buffett', 'George Soros', 'Bill Gates', 'Charlie Munger'],
+  ['Qual empresário espanhol fundou a Zara?', 'Amancio Ortega', 'Bernard Arnault', 'Florentino Pérez', 'Carlos Slim'],
+  ['Quem é considerado o homem mais rico da história, rei do Mali no século XIV?', 'Mansa Musa', 'Rockefeller', 'Salomão', 'Creso'],
+  ['Qual magnata americano do petróleo do século XIX foi o primeiro bilionário dos EUA?', 'John D. Rockefeller', 'Andrew Carnegie', 'Henry Ford', 'J. P. Morgan'],
+  ['Qual empresário do aço americano doou quase toda a fortuna para bibliotecas?', 'Andrew Carnegie', 'Rockefeller', 'Vanderbilt', 'Ford'],
+  ['Qual banqueiro brasileiro é dono da AB InBev e da Burger King, ao lado de sócios?', 'Jorge Paulo Lemann', 'Abilio Diniz', 'Eike Batista', 'Silvio Santos'],
+  ['Qual empresário brasileiro chegou a ser o 7º mais rico do mundo e depois perdeu quase tudo?', 'Eike Batista', 'Jorge Paulo Lemann', 'Abilio Diniz', 'Antônio Ermírio'],
+  ['Qual compromisso de Gates e Buffett convida bilionários a doar metade da fortuna?', 'The Giving Pledge', 'Live Aid', 'Fundação Nobel', 'Rotary'],
+  ['Qual rei lendário da Lídia virou sinônimo de riqueza, "rico como..."?', 'Creso', 'Midas', 'Salomão', 'Dario']
+]);

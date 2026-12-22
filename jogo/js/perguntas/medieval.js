@@ -95,3 +95,28 @@ QMAIS('medieval', [
   ['Como se chamavam os combates simulados entre cavaleiros em festas?', 'Torneios (justas)', 'Duelos ao sol', 'Olimpíadas', 'Gladiadores'],
   ['Qual código de conduta guiava os cavaleiros medievais?', 'Cavalaria', 'Bushido', 'Código de Hamurabi', 'Lei Seca']
 ]);
+
+// Veio da quest "Cruzadas e Cavaleiros", juntada em 22/12/2026.
+QMAIS('medieval', [
+  ['Qual cidade os cruzados queriam conquistar?', 'Jerusalém', 'Roma', 'Constantinopla', 'Meca'],
+  ['Qual papa convocou a Primeira Cruzada, em 1095?', 'Urbano II', 'Gregório VII', 'Inocêncio III', 'Leão X'],
+  ['Qual lenda conta que milhares de crianças partiram numa cruzada?', 'Cruzada das Crianças', 'Cruzada Albigense', 'Cruzada do Norte', 'Cruzada dos Reis'],
+  ['Qual rei francês santo morreu na Oitava Cruzada?', 'Luís IX', 'Filipe Augusto', 'Carlos Magno', 'Luís XIV'],
+  ['Qual ordem de cavaleiros sobreviveu e se tornou a Ordem de Malta?', 'Hospitalários', 'Templários', 'Teutônicos', 'Ordem de Cristo'],
+  ['Qual filme de Ridley Scott de 2005 mostra Saladino e Jerusalém?', 'Cruzada', 'Gladiador', 'Coração Valente', 'Robin Hood']
+]);
+
+// Veio da quest "Joana d'Arc e a Guerra dos Cem Anos", juntada em 22/12/2026.
+QMAIS('medieval', [
+  ['Quais países lutaram na Guerra dos Cem Anos?', 'França e Inglaterra', 'Espanha e Portugal', 'Itália e Áustria', 'Alemanha e Rússia'],
+  ['Quantos anos durou de fato a Guerra dos Cem Anos, aproximadamente?', '116', '100', '50', '200'],
+  ['Qual jovem camponesa liderou tropas francesas dizendo ouvir vozes de santos?', 'Joana d\'Arc', 'Maria Antonieta', 'Catarina de Médici', 'Leonor de Aquitânia'],
+  ['Qual cidade Joana d\'Arc ajudou a libertar em 1429?', 'Orléans', 'Paris', 'Lyon', 'Calais'],
+  ['Como Joana d\'Arc morreu em 1431?', 'Queimada na fogueira', 'Em batalha', 'De peste', 'De velhice'],
+  ['Qual arma inglesa decidiu batalhas como Crécy e Azincourt?', 'Arco longo', 'Canhão', 'Besta', 'Catapulta'],
+  ['Qual rei inglês venceu a Batalha de Azincourt em 1415, tema de Shakespeare?', 'Henrique V', 'Ricardo III', 'Henrique VIII', 'Eduardo III'],
+  ['Em qual catedral francesa Carlos VII foi coroado com Joana ao lado?', 'Reims', 'Notre-Dame', 'Chartres', 'Amiens'],
+  ['Em que ano a Igreja canonizou Joana d\'Arc?', '1920', '1500', '1431', '1789'],
+  ['Qual doença matou milhões durante a Guerra dos Cem Anos?', 'Peste negra', 'Gripe', 'Varíola', 'Malária'],
+  ['Qual cidade francesa ficou nas mãos inglesas até 1558?', 'Calais', 'Bordeaux', 'Marselha', 'Nantes']
+]);

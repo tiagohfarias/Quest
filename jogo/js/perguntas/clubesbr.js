@@ -88,3 +88,16 @@ QMAIS('clubesbr', [
   ['Qual clube recebeu o nome de um time inglês que excursionou pelo Brasil em 1910?', 'Corinthians', 'Arsenal', 'Fluminense', 'Bangu'],
   ['Qual clube foi pioneiro ao aceitar jogadores negros e operários nos anos 1920, a "Resposta Histórica"?', 'Vasco', 'Fluminense', 'Flamengo', 'Botafogo']
 ]);
+
+// Veio da quest "Clubes do Nordeste", juntada em 22/12/2026.
+QMAIS('clubesbr', [
+  ['Como se chama o clássico entre Bahia e Vitória?', 'Ba-Vi', 'Clássico das Multidões', 'Clássico-Rei', 'Re-Pa'],
+  ['Como se chama o clássico entre Fortaleza e Ceará?', 'Clássico-Rei', 'Ba-Vi', 'Clássico dos Clássicos', 'Re-Pa'],
+  ['Como se chama o clássico entre Sport e Náutico, o mais antigo de Pernambuco?', 'Clássico dos Clássicos', 'Clássico das Multidões', 'Clássico das Emoções', 'Clássico-Rei'],
+  ['Qual clube baiano ganhou o primeiro Campeonato Brasileiro, em 1959?', 'Bahia', 'Vitória', 'Sport', 'Fortaleza'],
+  ['Qual clube pernambucano ganhou a Copa do Brasil de 2008?', 'Sport', 'Náutico', 'Santa Cruz', 'Bahia'],
+  ['Qual grupo empresarial comprou o Bahia em 2023?', 'City Football Group', 'Red Bull', '777 Partners', 'Textor'],
+  ['Qual clube cearense chegou à final da Sul-Americana em 2023?', 'Fortaleza', 'Ceará', 'Ferroviário', 'Bahia'],
+  ['Qual é o mascote do Vitória?', 'Leão', 'Tricolor de Aço', 'Tubarão', 'Vovô'],
+  ['Qual clube cearense é apelidado de "Vovô" por ser o mais antigo do estado?', 'Ceará', 'Fortaleza', 'Ferroviário', 'Icasa']
+]);

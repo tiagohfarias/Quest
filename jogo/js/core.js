@@ -48,10 +48,28 @@
     g.followsTopics = ['capitais', 'cinema', 'futebol', 'ciencia']; g.interests = g.followsTopics.slice();
     return g;
   }
+  // Quests reduzidas em 22/12/2026: leva o progresso das que foram juntadas (js/topicos/juntadas.js) para a que ficou.
+  // O XP das guardadas continua salvo e contando no nível geral, para o dia em que elas voltarem.
+  function migraQuests() {
+    const J = window.QJUNTAS || {}, novo = (id) => (topicById[id] ? id : J[id]);
+    const lista = (ids) => [...new Set(ids.map(novo).filter(Boolean))];
+    S.interests = lista(S.interests); S.followsTopics = lista(S.followsTopics);
+    S.lastTopic = novo(S.lastTopic) || null;
+    S.history.forEach((h) => { h.topic = novo(h.topic) || h.topic; });
+    S.notifs.forEach((n) => { if (n.topic) n.topic = novo(n.topic); });
+    S.notifs = S.notifs.filter((n) => n.type !== 'challenge' || n.topic);
+    for (const [id, para] of Object.entries(J)) {
+      if (S.xp[id]) S.xp[para] = (S.xp[para] || 0) + S.xp[id];
+      const a = S.topicStats[id];
+      if (a) { const b = S.topicStats[para] || { played: 0, wins: 0, best: 0 }; S.topicStats[para] = { played: b.played + a.played, wins: b.wins + a.wins, best: Math.max(b.best, a.best) }; }
+      delete S.xp[id]; delete S.topicStats[id]; delete S.seenQ[id];
+    }
+  }
   function load() {
     if (isGuest()) { S = guestState(); return S; }
     try { S = Object.assign(blank(), JSON.parse(localStorage.getItem(KEY)) || {}); } catch { S = blank(); }
     S.notifs = S.notifs.filter((n) => n.type !== 'follow'); // versões antigas inventavam seguidores
+    migraQuests();
     if (!Object.keys(S.rivais).length) S.history.forEach((h) => contaRival(h.opp, h.res));
     return S;
   }
@@ -203,7 +221,7 @@
   function emblema(id) {
     if (id !== 'me') return EMBLEMAS[id] || 'robot-fill';
     if (S.me.guest) return 'user-fill';
-    const melhor = Object.entries(S.xp).sort((a, b) => b[1] - a[1])[0], t = topicById[melhor ? melhor[0] : S.followsTopics[0]];
+    const melhor = Object.entries(S.xp).filter(([k]) => topicById[k]).sort((a, b) => b[1] - a[1])[0], t = topicById[melhor ? melhor[0] : S.followsTopics[0]];
     return t ? t.icon + '-fill' : 'user-fill';
   }
   function avatar(id, { size, link = false, cls = '' } = {}) {

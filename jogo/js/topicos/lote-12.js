@@ -28,20 +28,6 @@ QTOPICOS([
     ['Qual é a maior usina hidrelétrica do mundo, na China?', 'Três Gargantas', 'Itaipu', 'Xiluodu', 'Baihetan'],
     ['Qual filósofo chinês ensinou sobre respeito aos pais e à ordem social?', 'Confúcio', 'Lao Tsé', 'Sun Tzu', 'Mêncio']
   ] },
-  { id: 'india', name: 'Índia', cat: 'geo', color: '#F28C28', icon: 'globe-hemisphere-east', titles: ['Turista', 'Mochileiro', 'Viajante do Ganges', 'Conhecedor de Délhi', 'Marajá', 'Mestre da Índia'], q: [
-    ['Qual é a capital da Índia?', 'Nova Délhi', 'Mumbai', 'Calcutá', 'Bangalore'],
-    ['Qual mausoléu de mármore branco fica em Agra?', 'Taj Mahal', 'Forte Vermelho', 'Qutub Minar', 'Palácio dos Ventos'],
-    ['Em qual rio os peregrinos se banham em Varanasi?', 'Ganges', 'Indo', 'Brahmaputra', 'Narmada'],
-    ['Qual moeda se usa para comprar um chai em Délhi?', 'Rúpia', 'Taka', 'Dinar', 'Rupia indonésia'],
-    ['Quem liderou a independência indiana com a resistência pacífica?', 'Mahatma Gandhi', 'Nehru', 'Indira Gandhi', 'Buda'],
-    ['Em que ano a Índia se tornou independente do Reino Unido?', '1947', '1922', '1960', '1857'],
-    ['Como se chama a indústria de cinema de Mumbai?', 'Bollywood', 'Tollywood', 'Nollywood', 'Kollywood'],
-    ['Qual esporte é uma paixão nacional na Índia?', 'Críquete', 'Futebol', 'Basquete', 'Beisebol'],
-    ['Qual festival indiano é celebrado jogando pó colorido?', 'Holi', 'Diwali', 'Navratri', 'Pongal'],
-    ['Qual festival das luzes celebra a vitória do bem sobre o mal?', 'Diwali', 'Holi', 'Onam', 'Eid'],
-    ['Qual ex-colônia portuguesa fica na costa oeste da Índia?', 'Goa', 'Kerala', 'Chennai', 'Gujarat'],
-    ['Qual animal é sagrado para os hindus?', 'Vaca', 'Elefante', 'Macaco', 'Tigre']
-  ] },
   { id: 'portugal', name: 'Portugal', cat: 'geo', color: '#1E7A3E', icon: 'sailboat', titles: ['Turista', 'Comedor de Pastel de Nata', 'Ouvinte de Fado', 'Navegador', 'Conhecedor de Lisboa', 'Lusitano'], q: [
     ['Qual é a capital de Portugal?', 'Lisboa', 'Porto', 'Coimbra', 'Braga'],
     ['Qual gênero musical português é Patrimônio da Humanidade?', 'Fado', 'Vira', 'Corridinho', 'Malhão'],
@@ -98,34 +84,6 @@ QTOPICOS([
     ['Qual é a língua oficial de fato do México?', 'Espanhol', 'Náuatle', 'Inglês', 'Português'],
     ['Qual feriado de 2 de novembro tem altares com caveiras de açúcar?', 'Dia de los Muertos', 'Cinco de Mayo', 'Navidad', 'Semana Santa']
   ] },
-  { id: 'argentina', name: 'Argentina', cat: 'geo', color: '#6CACE4', icon: 'globe-hemisphere-west', titles: ['Turista', 'Tomador de Mate', 'Dançarino de Tango', 'Portenho', 'Gaúcho dos Pampas', 'Hermano'], q: [
-    ['Qual é a capital da Argentina?', 'Buenos Aires', 'Córdoba', 'Rosário', 'Mendoza'],
-    ['Qual dança sensual nasceu em Buenos Aires?', 'Tango', 'Salsa', 'Cueca', 'Milonga sertaneja'],
-    ['Qual geleira argentina é famosa por desabar em pedaços?', 'Perito Moreno', 'Upsala', 'Viedma', 'Grey'],
-    ['Qual cidade argentina é a mais austral do mundo, chamada de "fim do mundo"?', 'Ushuaia', 'El Calafate', 'Bariloche', 'Río Gallegos'],
-    ['Qual montanha argentina é a mais alta das Américas?', 'Aconcágua', 'Fitz Roy', 'Ojos del Salado', 'Tupungato'],
-    ['Qual doce argentino, parecido com o brigadeiro de colher, vai em alfajores?', 'Doce de leite', 'Brigadeiro', 'Goiabada', 'Cocada'],
-    ['Qual bairro de Buenos Aires tem casas coloridas e o Caminito?', 'La Boca', 'Palermo', 'Recoleta', 'San Telmo'],
-    ['Qual primeira-dama argentina é tema do musical "Evita"?', 'Eva Perón', 'Cristina Kirchner', 'Isabel Perón', 'Juliana Awada'],
-    ['Qual região de esqui argentina tem chocolates e lagos?', 'Bariloche', 'Mendoza', 'Salta', 'Jujuy'],
-    ['Qual uva é símbolo dos vinhos argentinos de Mendoza?', 'Malbec', 'Tannat', 'Carménère', 'Merlot'],
-    ['Quantas Copas do Mundo a Argentina venceu?', '3', '2', '4', '1'],
-    ['Qual revolucionário argentino lutou em Cuba?', 'Che Guevara', 'Fidel Castro', 'Simón Bolívar', 'San Martín']
-  ] },
-  { id: 'australia', name: 'Austrália', cat: 'geo', color: '#E0A21E', icon: 'globe-stand', titles: ['Turista', 'Surfista', 'Explorador do Outback', 'Mergulhador da Barreira', 'Aussie', 'Canguru-Chefe'], q: [
-    ['Qual é a capital da Austrália?', 'Camberra', 'Sydney', 'Melbourne', 'Perth'],
-    ['Qual famoso prédio com "velas" fica em Sydney?', 'Ópera de Sydney', 'Federation Square', 'Harbour Bridge', 'Eureka Tower'],
-    ['Qual é o maior sistema de recifes de coral do mundo?', 'Grande Barreira de Corais', 'Recife Mesoamericano', 'Atol de Rocas', 'Ningaloo'],
-    ['Qual enorme rocha vermelha é sagrada para os aborígenes?', 'Uluru', 'Kata Tjuta', 'Monte Kosciuszko', 'Wave Rock'],
-    ['Qual marsupial carrega o filhote na bolsa e salta?', 'Canguru', 'Coala', 'Vombate', 'Diabo-da-tasmânia'],
-    ['De que se alimenta o coala?', 'Folhas de eucalipto', 'Bambu', 'Insetos', 'Frutas'],
-    ['Como se chama o interior desértico da Austrália?', 'Outback', 'Bush', 'Pampa', 'Savana'],
-    ['Qual instrumento de sopro aborígene é um tronco longo?', 'Didgeridoo', 'Gaita de foles', 'Ocarina', 'Shakuhachi'],
-    ['Qual cidade sediou as Olimpíadas de 2000?', 'Sydney', 'Melbourne', 'Brisbane', 'Adelaide'],
-    ['Qual é a moeda da Austrália?', 'Dólar australiano', 'Libra', 'Euro', 'Dólar neozelandês'],
-    ['Qual ilha ao sul da Austrália é um estado?', 'Tasmânia', 'Fiji', 'Nova Caledônia', 'Papua'],
-    ['Qual arma de caça aborígene volta para quem a lança?', 'Bumerangue', 'Zarabatana', 'Boleadeira', 'Lança']
-  ] },
   { id: 'reinounido', name: 'Reino Unido', cat: 'geo', color: '#1E3A8C', icon: 'crown-simple', titles: ['Turista', 'Tomador de Chá', 'Guarda Real', 'Londrino', 'Lorde', 'Majestade'], q: [
     ['Quais quatro nações formam o Reino Unido?', 'Inglaterra, Escócia, País de Gales e Irlanda do Norte', 'Inglaterra, Irlanda, Escócia e Gales', 'Inglaterra, Escócia, Gales e Cornualha', 'Inglaterra, Escócia, Irlanda e Ilha de Man'],
     ['Qual é o famoso relógio do Parlamento de Londres?', 'Big Ben', 'Tower Clock', 'Greenwich', 'Westminster Bell'],
@@ -140,20 +98,6 @@ QTOPICOS([
     ['Qual prato inglês é peixe empanado com batatas fritas?', 'Fish and chips', 'Shepherd\'s pie', 'Haggis', 'Pudim de Yorkshire'],
     ['Qual roda-gigante fica às margens do Tâmisa?', 'London Eye', 'Wheel of Brighton', 'Sky Wheel', 'Thames Ring']
   ] },
-  { id: 'alemanha', name: 'Alemanha', cat: 'geo', color: '#3A3A3A', icon: 'castle-turret', titles: ['Turista', 'Comedor de Pretzel', 'Viajante da Autobahn', 'Berlinense', 'Bávaro', 'Kaiser'], q: [
-    ['Qual é a capital da Alemanha?', 'Berlim', 'Munique', 'Frankfurt', 'Hamburgo'],
-    ['Qual muro dividiu Berlim até 1989?', 'Muro de Berlim', 'Muralha Prussiana', 'Cortina de Aço', 'Muro de Weimar'],
-    ['Qual festa da cerveja acontece em Munique?', 'Oktoberfest', 'Karneval', 'Fasching', 'Kirmes'],
-    ['Qual portão é símbolo de Berlim?', 'Portão de Brandemburgo', 'Portão de Ishtar', 'Arco de Berlim', 'Portão do Reich'],
-    ['Qual castelo de conto de fadas na Baviera inspirou a Disney?', 'Neuschwanstein', 'Hohenzollern', 'Heidelberg', 'Sanssouci'],
-    ['Como se chamam as rodovias alemãs, algumas sem limite de velocidade?', 'Autobahn', 'Freeway', 'Autostrada', 'Autopista'],
-    ['Qual rio importante passa por Colônia?', 'Reno', 'Danúbio', 'Elba', 'Meno'],
-    ['Qual montadora alemã tem as "quatro argolas"?', 'Audi', 'BMW', 'Mercedes', 'Volkswagen'],
-    ['Qual festa alemã foi trazida para Blumenau?', 'Oktoberfest', 'Natal de Dresden', 'Kieler Woche', 'Cannstatter Wasen'],
-    ['Em que ano a Alemanha foi reunificada?', '1990', '1989', '1985', '1995'],
-    ['Qual é a maior cidade portuária da Alemanha?', 'Hamburgo', 'Bremen', 'Kiel', 'Rostock'],
-    ['Qual chanceler governou a Alemanha de 2005 a 2021?', 'Angela Merkel', 'Olaf Scholz', 'Helmut Kohl', 'Gerhard Schröder']
-  ] },
   { id: 'espanha', name: 'Espanha', cat: 'geo', color: '#C9302C', icon: 'sun', titles: ['Turista', 'Comedor de Paella', 'Dançarino de Flamenco', 'Madrilenho', 'Andaluz', 'Grande de Espanha'], q: [
     ['Qual é a capital da Espanha?', 'Madri', 'Barcelona', 'Sevilha', 'Valência'],
     ['Qual basílica de Gaudí, em Barcelona, está em obras desde 1882?', 'Sagrada Família', 'Catedral de Sevilha', 'Mezquita', 'Basílica do Pilar'],
@@ -167,89 +111,5 @@ QTOPICOS([
     ['Qual é o caminho de peregrinação até Santiago de Compostela?', 'Caminho de Santiago', 'Rota de Fátima', 'Via Francigena', 'Caminho Real'],
     ['Qual pintor espanhol criou "Guernica"?', 'Pablo Picasso', 'Salvador Dalí', 'Joan Miró', 'Goya'],
     ['Qual é a sopa fria espanhola de tomate?', 'Gaspacho', 'Cozido', 'Caldo verde', 'Minestrone']
-  ] },
-  { id: 'canada', name: 'Canadá', cat: 'geo', color: '#D52B1E', icon: 'leaf', titles: ['Turista', 'Patinador', 'Lenhador', 'Montanhista das Rochosas', 'Canadense', 'Polícia Montada'], q: [
-    ['Qual é a capital do Canadá?', 'Ottawa', 'Toronto', 'Montreal', 'Vancouver'],
-    ['Qual folha aparece na bandeira canadense?', 'Bordo (maple)', 'Carvalho', 'Pinheiro', 'Plátano'],
-    ['Quais são as línguas oficiais do Canadá?', 'Inglês e francês', 'Inglês e espanhol', 'Só inglês', 'Inglês e inuktitut'],
-    ['Qual província canadense fala majoritariamente francês?', 'Quebec', 'Ontário', 'Alberta', 'Manitoba'],
-    ['Qual xarope doce vem das árvores de bordo?', 'Xarope de bordo (maple)', 'Melado', 'Mel', 'Agave'],
-    ['Quais famosas cataratas o Canadá divide com os EUA?', 'Niágara', 'Iguaçu', 'Vitória', 'Angel'],
-    ['Qual é o esporte nacional de inverno do Canadá?', 'Hóquei no gelo', 'Curling', 'Esqui', 'Patinação'],
-    ['Qual prato canadense leva batata frita, queijo coalho e molho?', 'Poutine', 'Nachos', 'Fish and chips', 'Hash brown'],
-    ['Qual cordilheira tem os parques de Banff e Jasper?', 'Montanhas Rochosas', 'Apalaches', 'Andes', 'Alpes'],
-    ['Qual é a maior cidade do Canadá?', 'Toronto', 'Montreal', 'Vancouver', 'Calgary'],
-    ['Qual é a força policial famosa por casacos vermelhos e cavalos?', 'Real Polícia Montada do Canadá', 'Guarda Real', 'Texas Rangers', 'Carabinieri'],
-    ['Qual é o segundo maior país do mundo em área?', 'Canadá', 'Estados Unidos', 'China', 'Brasil']
-  ] },
-  { id: 'russia', name: 'Rússia', cat: 'geo', color: '#3A5FA8', icon: 'buildings', titles: ['Turista', 'Viajante da Transiberiana', 'Moscovita', 'Conhecedor do Kremlin', 'Czar', 'Grande Czar'], q: [
-    ['Qual é a capital da Rússia?', 'Moscou', 'São Petersburgo', 'Kazan', 'Novosibirsk'],
-    ['Qual fortaleza no centro de Moscou é sede do governo?', 'Kremlin', 'Hermitage', 'Bolshoi', 'Peterhof'],
-    ['Qual catedral colorida com cúpulas de cebola fica na Praça Vermelha?', 'Catedral de São Basílio', 'Catedral de Santo Isaac', 'Catedral de Cristo Salvador', 'Catedral de Kazan'],
-    ['Qual é a ferrovia mais longa do mundo, de Moscou a Vladivostok?', 'Transiberiana', 'Orient Express', 'Baikal-Amur', 'Trans-Ásia'],
-    ['Qual é o lago mais profundo do mundo, na Sibéria?', 'Baikal', 'Ladoga', 'Onega', 'Cáspio'],
-    ['Qual museu de São Petersburgo fica no Palácio de Inverno?', 'Hermitage', 'Louvre', 'Pushkin', 'Tretyakov'],
-    ['Qual boneca russa tem outras dentro dela?', 'Matrioska', 'Babushka', 'Kokeshi', 'Daruma'],
-    ['Qual companhia de balé de Moscou é mundialmente famosa?', 'Bolshoi', 'Mariinsky', 'Kirov', 'Ópera de Paris'],
-    ['Qual é a moeda russa?', 'Rublo', 'Zloty', 'Coroa', 'Hryvnia'],
-    ['Qual foi o primeiro homem a ir ao espaço, em 1961?', 'Yuri Gagarin', 'Neil Armstrong', 'Alexei Leonov', 'Valentina Tereshkova'],
-    ['Qual é o maior país do mundo em área?', 'Rússia', 'Canadá', 'China', 'Estados Unidos'],
-    ['Qual sopa de beterraba é típica da Rússia e Ucrânia?', 'Borscht', 'Gaspacho', 'Goulash', 'Pho']
-  ] },
-  { id: 'coreia', name: 'Coreia do Sul', cat: 'geo', color: '#1E5FA8', icon: 'globe-hemisphere-east', titles: ['Turista', 'Fã de K-pop', 'Comedor de Kimchi', 'Morador de Seul', 'Hallyu', 'Daebak'], q: [
-    ['Qual é a capital da Coreia do Sul?', 'Seul', 'Busan', 'Incheon', 'Daegu'],
-    ['Qual prato coreano é feito de acelga fermentada e pimenta?', 'Kimchi', 'Bibimbap', 'Bulgogi', 'Tteokbokki'],
-    ['Qual empresa coreana é gigante dos celulares e TVs?', 'Samsung', 'Sony', 'Huawei', 'Xiaomi'],
-    ['Qual arte marcial coreana é olímpica, com muitos chutes?', 'Taekwondo', 'Karatê', 'Judô', 'Kung fu'],
-    ['Qual é o alfabeto coreano?', 'Hangul', 'Kanji', 'Hiragana', 'Pinyin'],
-    ['Qual cidade sediou as Olimpíadas de 1988?', 'Seul', 'Busan', 'Pyeongchang', 'Incheon'],
-    ['Qual é a moeda sul-coreana?', 'Won', 'Iene', 'Yuan', 'Ringgit'],
-    ['Qual prato tem arroz com legumes, carne e ovo numa tigela?', 'Bibimbap', 'Kimchi', 'Japchae', 'Mandu'],
-    ['Qual montadora sul-coreana tem a fábrica em Piracicaba, no Brasil?', 'Hyundai', 'Kia', 'Toyota', 'Honda'],
-    ['Qual zona separa as duas Coreias?', 'Zona Desmilitarizada (DMZ)', 'Linha Maginot', 'Muro de Seul', 'Cortina de Bambu'],
-    ['Qual cidade portuária é a segunda maior do país?', 'Busan', 'Daejeon', 'Gwangju', 'Ulsan'],
-    ['Qual cidade sediou as Olimpíadas de Inverno de 2018?', 'Pyeongchang', 'Seul', 'Busan', 'Jeju']
-  ] },
-  { id: 'peru', name: 'Peru', cat: 'geo', color: '#C9302C', icon: 'mountains', titles: ['Turista', 'Comedor de Ceviche', 'Trilheiro Inca', 'Andino', 'Explorador de Machu Picchu', 'Filho do Sol'], q: [
-    ['Qual é a capital do Peru?', 'Lima', 'Cusco', 'Arequipa', 'Trujillo'],
-    ['Qual cidadela inca fica no alto dos Andes peruanos?', 'Machu Picchu', 'Chan Chan', 'Tiwanaku', 'Kuelap'],
-    ['Qual era a capital do Império Inca?', 'Cusco', 'Lima', 'Quito', 'La Paz'],
-    ['Qual prato peruano é peixe cru marinado no limão?', 'Ceviche', 'Sashimi', 'Lomo saltado', 'Anticucho'],
-    ['Qual lago navegável fica entre Peru e Bolívia?', 'Titicaca', 'Poopó', 'Junín', 'Maracaibo'],
-    ['Quais desenhos gigantes no deserto só são vistos do alto?', 'Linhas de Nazca', 'Geoglifos do Acre', 'Gigante de Atacama', 'Linhas de Paracas'],
-    ['Qual animal andino é usado como carga e dá lã?', 'Lhama', 'Guanaco', 'Camelo', 'Iaque'],
-    ['Qual é a moeda do Peru?', 'Sol', 'Peso', 'Boliviano', 'Inti'],
-    ['Qual bebida destilada de uva é disputada por Peru e Chile?', 'Pisco', 'Tequila', 'Cachaça', 'Grappa'],
-    ['Qual língua indígena é cooficial no Peru?', 'Quíchua', 'Guarani', 'Náuatle', 'Mapudungun'],
-    ['Qual conquistador espanhol derrotou os incas?', 'Francisco Pizarro', 'Hernán Cortés', 'Cristóvão Colombo', 'Pedro de Valdivia'],
-    ['Qual tubérculo é nativo dos Andes peruanos, com milhares de variedades?', 'Batata', 'Mandioca', 'Inhame', 'Cará']
-  ] },
-  { id: 'africadosul', name: 'África do Sul', cat: 'geo', color: '#2E8B3E', icon: 'globe', titles: ['Turista', 'Safarista', 'Explorador do Kruger', 'Morador da Cidade do Cabo', 'Big Five', 'Madiba'], q: [
-    ['Quantas capitais tem a África do Sul?', '3', '1', '2', '4'],
-    ['Quem foi o primeiro presidente negro da África do Sul?', 'Nelson Mandela', 'Desmond Tutu', 'Thabo Mbeki', 'Jacob Zuma'],
-    ['Como se chamava o regime de segregação racial do país?', 'Apartheid', 'Jim Crow', 'Commonwealth', 'Bantustão'],
-    ['Qual montanha de topo plano domina a Cidade do Cabo?', 'Montanha da Mesa', 'Kilimanjaro', 'Drakensberg', 'Lion\'s Head'],
-    ['Qual parque nacional é famoso pelos safáris?', 'Kruger', 'Serengeti', 'Masai Mara', 'Etosha'],
-    ['Quais são os "Big Five" dos safáris?', 'Leão, leopardo, elefante, rinoceronte e búfalo', 'Leão, girafa, zebra, hipopótamo e elefante', 'Leão, tigre, urso, lobo e águia', 'Leopardo, guepardo, leão, hiena e elefante'],
-    ['Qual é a moeda sul-africana?', 'Rand', 'Xelim', 'Naira', 'Kwacha'],
-    ['Qual país sediou a Copa de 2010, a primeira na África?', 'África do Sul', 'Egito', 'Marrocos', 'Nigéria'],
-    ['Qual instrumento barulhento virou símbolo da Copa de 2010?', 'Vuvuzela', 'Corneta', 'Apito', 'Tambor'],
-    ['Qual cabo no extremo sul foi contornado por Bartolomeu Dias?', 'Cabo da Boa Esperança', 'Cabo Horn', 'Cabo Verde', 'Cabo Bojador'],
-    ['Qual arcebispo sul-africano ganhou o Nobel da Paz em 1984?', 'Desmond Tutu', 'Nelson Mandela', 'Steve Biko', 'F. W. de Klerk'],
-    ['Qual pedra preciosa tornou Kimberley famosa?', 'Diamante', 'Esmeralda', 'Rubi', 'Safira']
-  ] },
-  { id: 'egitomoderno', name: 'Egito Hoje', cat: 'geo', color: '#C9A227', icon: 'triangle', titles: ['Turista', 'Passageiro do Nilo', 'Morador do Cairo', 'Guia de Gizé', 'Explorador do Sinai', 'Faraó Moderno'], q: [
-    ['Qual é a capital do Egito?', 'Cairo', 'Alexandria', 'Luxor', 'Gizé'],
-    ['Qual canal liga o Mediterrâneo ao Mar Vermelho?', 'Canal de Suez', 'Canal do Panamá', 'Canal de Corinto', 'Bósforo'],
-    ['Qual grande represa egípcia forma o Lago Nasser?', 'Represa de Assuã', 'Três Gargantas', 'Itaipu', 'Hoover'],
-    ['Qual península egípcia tem o Monte Sinai?', 'Sinai', 'Arábica', 'Anatólia', 'Somália'],
-    ['Qual é a língua oficial do Egito?', 'Árabe', 'Copta', 'Inglês', 'Turco'],
-    ['Qual é a moeda do Egito?', 'Libra egípcia', 'Dinar', 'Rial', 'Dirham'],
-    ['Qual cidade fundada por Alexandre teve um famoso farol e biblioteca?', 'Alexandria', 'Cairo', 'Port Said', 'Assuã'],
-    ['Qual grande museu novo foi inaugurado perto das pirâmides?', 'Grande Museu Egípcio', 'Museu do Cairo antigo', 'Louvre Abu Dhabi', 'Museu Britânico'],
-    ['Qual cidade do sul tem os templos de Karnak e o Vale dos Reis?', 'Luxor', 'Alexandria', 'Port Said', 'Hurghada'],
-    ['Qual jogador egípcio é ídolo do Liverpool?', 'Mohamed Salah', 'Mohamed Elneny', 'Ahmed Hegazi', 'Trezeguet'],
-    ['Qual mar banha o litoral norte do Egito?', 'Mediterrâneo', 'Mar Vermelho', 'Mar Negro', 'Mar Cáspio'],
-    ['Qual movimento de 2011 derrubou o presidente Hosni Mubarak?', 'Primavera Árabe', 'Revolução Verde', 'Revolução Laranja', 'Revolução de Veludo']
   ] }
 ]);

@@ -89,3 +89,33 @@ QMAIS('novelas', [
   ['Qual atriz interpretou a beata Perpétua em "Tieta"?', 'Joana Fomm', 'Betty Faria', 'Regina Duarte', 'Arlete Salles'],
   ['Qual ator interpretou o bicheiro Giovanni Improtta, do bordão "Felomenal"?', 'José Wilker', 'Tony Ramos', 'Antônio Fagundes', 'Lima Duarte']
 ]);
+
+// Veio da quest "Novelas Mexicanas", juntada em 22/12/2026.
+QMAIS('novelas', [
+  ['Qual atriz mexicana estrelou "Maria do Bairro", "Marimar" e "Maria Mercedes"?', 'Thalía', 'Lucero', 'Gabriela Spanic', 'Adela Noriega'],
+  ['Qual é a vilã de "Maria do Bairro", famosa pelo grito?', 'Soraya Montenegro', 'Paola Bracho', 'Catalina Creel', 'Teresa'],
+  ['Qual emissora exibiu as novelas mexicanas no Brasil por décadas?', 'SBT', 'Globo', 'Record', 'Band'],
+  ['Em "A Usurpadora", quais são as irmãs gêmeas?', 'Paola e Paulina', 'Maria e Marimar', 'Rubi e Maribel', 'Teresa e Aída'],
+  ['Qual atriz venezuelana fez as gêmeas de "A Usurpadora"?', 'Gabriela Spanic', 'Thalía', 'Bárbara Mori', 'Lucero'],
+  ['Qual banda surgiu da novela "Rebelde"?', 'RBD', 'Menudo', 'Timbiriche', 'Kabah'],
+  ['Novelas mexicanas: qual emissora mexicana produziu a maioria dessas novelas?', 'Televisa', 'TV Azteca', 'Telemundo', 'Univision'],
+  ['Em qual novela Thalía vive uma moça pobre que mora na praia com os avós?', 'Marimar', 'Rubi', 'A Usurpadora', 'Carrossel'],
+  ['Qual novela tem uma moça cega chamada Esmeralda?', 'Esmeralda', 'Maria do Bairro', 'Rubi', 'Marisol'],
+  ['Qual atriz franco-mexicana estrelou "Teresa" (2010)?', 'Angelique Boyer', 'Thalía', 'Maite Perroni', 'Anahí']
+]);
+
+// Veio da quest "Novelas Turcas e do Mundo", juntada em 22/12/2026.
+QMAIS('novelas', [
+  ['Qual país é um dos maiores exportadores de novelas do mundo, com "Mil e Uma Noites"?', 'Turquia', 'Índia', 'Japão', 'Itália'],
+  ['Qual novela turca de época mostra o sultão Solimão e Hürrem?', 'O Século Magnífico', 'Mil e Uma Noites', 'Fatmagül', 'Ertugrul'],
+  ['Qual país latino é famoso pelas telenovelas como "Betty, a Feia"?', 'Colômbia', 'Chile', 'Peru', 'Argentina'],
+  ['Qual novela colombiana mostra uma secretária inteligente considerada feia?', 'Betty, a Feia', 'Café com Aroma de Mulher', 'Pássaro Rebelde', 'La Reina del Flow'],
+  ['Qual novela da Globo foi vendida para mais de 100 países e tinha uma escrava?', 'Escrava Isaura', 'Roque Santeiro', 'Avenida Brasil', 'O Clone'],
+  ['Qual novela brasileira de 2012 tem a vilã Carminha?', 'Avenida Brasil', 'Senhora do Destino', 'Fina Estampa', 'A Favorita'],
+  ['Qual novela brasileira se passa entre o Brasil e o Marrocos com clonagem?', 'O Clone', 'Caminho das Índias', 'Salve Jorge', 'Explode Coração'],
+  ['Qual novela brasileira se passa na Índia?', 'Caminho das Índias', 'O Clone', 'Salve Jorge', 'Negócio da China'],
+  ['Qual novela argentina juvenil tinha a banda Erreway?', 'Rebelde Way', 'Chiquititas', 'Floricienta', 'Violetta'],
+  ['Qual série da Disney argentina tem Violetta cantando?', 'Violetta', 'Soy Luna', 'Floricienta', 'Patito Feo'],
+  ['Qual série coreana sobre jogos mortais virou fenômeno mundial?', 'Round 6', 'Kingdom', 'Sweet Home', 'Alice in Borderland'],
+  ['Qual série espanhola se passa num colégio de elite com assassinatos?', 'Elite', 'La Casa de Papel', 'Vis a Vis', 'Las Chicas del Cable']
+]);
