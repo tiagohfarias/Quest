@@ -78,3 +78,34 @@ QMAIS('divaspop', [
   ['Qual show do intervalo do Super Bowl Shakira dividiu com Jennifer Lopez?', 'Super Bowl 2020', 'Super Bowl 2010', 'Super Bowl 2024', 'Super Bowl 2000'],
   ['Qual fundação de Shakira constrói escolas na Colômbia?', 'Pies Descalzos', 'Manos Unidas', 'Niños Felices', 'Luz de Barranquilla']
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('divaspop', [
+  ['Qual cantora gravou "Firework" e "Roar"?', 'Katy Perry', 'Kesha', 'Pink', 'Miley Cyrus'],
+  ['Qual cantora gravou "Wrecking Ball"?', 'Miley Cyrus', 'Selena Gomez', 'Demi Lovato', 'Katy Perry'],
+  ['Qual personagem da Disney Miley Cyrus viveu?', 'Hannah Montana', 'Lizzie McGuire', 'Raven', 'Alex Russo'],
+  ['Qual cantora gravou "Levitating" e "Don\'t Start Now"?', 'Dua Lipa', 'Ava Max', 'Bebe Rexha', 'Zara Larsson'],
+  ['Qual cantora gravou "Bad Guy"?', 'Billie Eilish', 'Lorde', 'Halsey', 'Olivia Rodrigo'],
+  ['Com quem Billie Eilish compõe suas músicas?', 'O irmão Finneas', 'A mãe', 'O pai', 'Jack Antonoff'],
+  ['Qual cantora gravou "Drivers License"?', 'Olivia Rodrigo', 'Billie Eilish', 'Sabrina Carpenter', 'Tate McRae'],
+  ['Qual cantora gravou "Espresso"?', 'Sabrina Carpenter', 'Chappell Roan', 'Olivia Rodrigo', 'Dua Lipa'],
+  ['Qual cantora lançou o álbum verde "Brat"?', 'Charli XCX', 'Chappell Roan', 'Lorde', 'Troye Sivan'],
+  ['Qual cantora gravou "Good Luck, Babe!"?', 'Chappell Roan', 'Sabrina Carpenter', 'Charli XCX', 'Billie Eilish'],
+  ['Qual cantora gravou "Because of You" e venceu o primeiro American Idol?', 'Kelly Clarkson', 'Carrie Underwood', 'Jennifer Hudson', 'Fantasia'],
+  ['Qual cantora gravou "Genie in a Bottle"?', 'Christina Aguilera', 'Britney Spears', 'Mandy Moore', 'Jessica Simpson'],
+  ['Qual cantora gravou "So What" e faz acrobacias no palco?', 'Pink', 'Kesha', 'Avril Lavigne', 'Gwen Stefani'],
+  ['Qual cantora gravou "Girl on Fire"?', 'Alicia Keys', 'Rihanna', 'Ciara', 'Kelly Rowland'],
+  ['Qual cantora gravou "Jenny from the Block"?', 'Jennifer Lopez', 'Paulina Rubio', 'Thalía', 'Christina Milian'],
+  ['Qual cantora gravou "Believe" com efeito na voz, em 1998?', 'Cher', 'Madonna', 'Kylie Minogue', 'Tina Turner'],
+  ['Qual australiana gravou "Can\'t Get You Out of My Head"?', 'Kylie Minogue', 'Sia', 'Natalie Imbruglia', 'Iggy Azalea'],
+  ['Qual cantora esconde o rosto com perucas e gravou "Chandelier"?', 'Sia', 'Lorde', 'Björk', 'Grimes'],
+  ['Qual cantora gravou "What\'s Love Got to Do with It"?', 'Tina Turner', 'Diana Ross', 'Aretha Franklin', 'Donna Summer'],
+  ['Qual marca de maquiagem Rihanna criou?', 'Fenty Beauty', 'Rare Beauty', 'Haus Labs', 'KKW Beauty'],
+  ['Qual marca de maquiagem Selena Gomez criou?', 'Rare Beauty', 'Fenty Beauty', 'Kylie Cosmetics', 'Haus Labs'],
+  ['Qual palavra Rihanna repete em "Umbrella"?', 'Ella, ella', 'Baby, baby', 'Rainy, rainy', 'Hello, hello'],
+  ['Em que evento Rihanna cantou grávida em 2023?', 'Super Bowl', 'Oscar', 'Grammy', 'Coachella'],
+  ['Qual roupa Britney usa no clipe de "...Baby One More Time"?', 'Uniforme escolar', 'Vestido de noiva', 'Macacão vermelho', 'Roupa de astronauta'],
+  ['Qual roupa vermelha marcou o clipe de "Oops!... I Did It Again"?', 'Um macacão', 'Um vestido longo', 'Uma capa', 'Um biquíni'],
+  ['Qual animal Britney carregou nos ombros no VMA de 2001?', 'Uma cobra', 'Um macaco', 'Um tigre', 'Uma arara'],
+  ['Como se chamou o movimento dos fãs pela liberdade de Britney?', '#FreeBritney', '#SaveBritney', '#GoBritney', '#BritneyBack']
+]);
