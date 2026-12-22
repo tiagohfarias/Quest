@@ -46,3 +46,40 @@ QMAIS('sistemasolar', [
   ['Qual sonda da NASA foi a que mais se aproximou do Sol?', 'Parker Solar Probe', 'Voyager', 'Hubble', 'Juno'],
   ['Qual é a estrela mais próxima da Terra depois do Sol?', 'Proxima Centauri', 'Sirius', 'Betelgeuse', 'Polaris']
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('sistemasolar', [
+  ['Quantos planetas tem o Sistema Solar?', '8', '9', '7', '10'],
+  ['Qual é o planeta mais próximo do Sol?', 'Mercúrio', 'Vênus', 'Terra', 'Marte'],
+  ['Qual é o planeta mais distante do Sol?', 'Netuno', 'Urano', 'Saturno', 'Júpiter'],
+  ['Qual é o menor planeta do Sistema Solar?', 'Mercúrio', 'Marte', 'Vênus', 'Terra'],
+  ['Quais são os planetas rochosos?', 'Mercúrio, Vênus, Terra e Marte', 'Júpiter, Saturno, Urano e Netuno', 'Terra, Marte, Júpiter e Vênus', 'Só a Terra e Marte'],
+  ['Qual planeta é famoso pelos anéis mais visíveis?', 'Saturno', 'Júpiter', 'Urano', 'Netuno'],
+  ['De que são feitos os anéis de Saturno?', 'Gelo e rocha', 'Fogo e gás', 'Poeira de metal', 'Água líquida'],
+  ['Qual planeta flutuaria na água, por ter densidade baixa?', 'Saturno', 'Terra', 'Mercúrio', 'Marte'],
+  ['Em que ano Plutão deixou de ser considerado planeta?', '2006', '1999', '2015', '1986'],
+  ['O que Plutão é hoje?', 'Planeta anão', 'Asteroide', 'Lua', 'Cometa'],
+  ['Qual planeta é azul-escuro e tem ventos muito fortes?', 'Netuno', 'Vênus', 'Marte', 'Mercúrio'],
+  ['Qual planeta é chamado de Estrela-d\'alva?', 'Vênus', 'Marte', 'Júpiter', 'Mercúrio'],
+  ['Quantas luas tem a Terra?', '1', '2', '0', '4'],
+  ['Quais são as quatro grandes luas de Júpiter?', 'Io, Europa, Ganimedes e Calisto', 'Titã, Reia, Dione e Tétis', 'Fobos, Deimos, Io e Titã', 'Miranda, Ariel, Oberon e Titânia'],
+  ['Quem descobriu as grandes luas de Júpiter?', 'Galileu Galilei', 'Isaac Newton', 'Copérnico', 'Kepler'],
+  ['Qual lua de Júpiter pode ter um oceano embaixo do gelo?', 'Europa', 'Io', 'Calisto', 'Amalteia'],
+  ['Qual lua de Saturno solta jatos de água?', 'Encélado', 'Titã', 'Mimas', 'Reia'],
+  ['Qual lua de Saturno lembra a Estrela da Morte?', 'Mimas', 'Encélado', 'Titã', 'Jápeto'],
+  ['De que é feita a cauda de um cometa?', 'Gás e poeira', 'Fogo', 'Ferro derretido', 'Luz do Sol'],
+  ['De quanto em quanto tempo o cometa Halley aparece?', 'Cerca de 76 anos', 'Cerca de 10 anos', 'Todo ano', 'Cerca de 500 anos'],
+  ['Quando o cometa Halley deve voltar?', '2061', '2030', '2099', '2045'],
+  ['Como se chama o meteoro que chega ao chão?', 'Meteorito', 'Asteroide', 'Cometa', 'Satélite'],
+  ['O que é uma estrela cadente?', 'Um fragmento queimando na atmosfera', 'Uma estrela caindo', 'Um satélite quebrado', 'Um planeta distante'],
+  ['Qual telescópio espacial foi lançado no fim de 2021?', 'James Webb', 'Hubble', 'Kepler', 'Spitzer'],
+  ['Qual sonda visitou Plutão em 2015?', 'New Horizons', 'Voyager 1', 'Cassini', 'Juno'],
+  ['Qual sonda estudou Saturno por 13 anos?', 'Cassini', 'Galileu', 'Juno', 'Rosetta'],
+  ['Qual objeto humano está mais longe da Terra?', 'Voyager 1', 'New Horizons', 'Hubble', 'Pioneer 11'],
+  ['O que é a camada que nos protege dos raios ultravioleta?', 'Ozônio', 'Hélio', 'Vapor', 'Neônio'],
+  ['Quanto tempo a Terra leva para girar em torno de si?', 'Cerca de 24 horas', '365 dias', '27 dias', '12 horas'],
+  ['O que causa as estações do ano?', 'A inclinação da Terra', 'A distância do Sol', 'As fases da Lua', 'O vento solar'],
+  ['O que acontece em um eclipse solar?', 'A Lua cobre o Sol', 'A Terra cobre a Lua', 'O Sol apaga', 'Vênus cobre a Lua'],
+  ['O que acontece em um eclipse lunar?', 'A Terra faz sombra na Lua', 'A Lua cobre o Sol', 'A Lua some de vez', 'O Sol cobre a Terra'],
+  ['Em qual galáxia fica o Sistema Solar?', 'Via Láctea', 'Andrômeda', 'Sombreiro', 'Triângulo']
+]);

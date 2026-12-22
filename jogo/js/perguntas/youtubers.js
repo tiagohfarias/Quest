@@ -6,7 +6,7 @@ QMAIS('youtubers', [
   ['De qual cor é o logo da Twitch?', 'Roxo', 'Vermelho', 'Verde', 'Azul'],
   ['Qual streamer de cabelo azul jogava Fortnite com Drake em 2018?', 'Ninja', 'Shroud', 'Pokimane', 'xQc'],
   ['Qual streamer espanhol bateu recordes com eventos de boxe, como La Velada?', 'Ibai', 'AuronPlay', 'Rubius', 'TheGrefg'],
-  ['Qual streamer brasileiro de Free Fire e Minecraft tem um dos maiores canais do país?', 'Casimiro', 'Gaules', 'Alanzoka', 'Cellbit'],
+  ['Qual streamer brasileiro ficou famoso reagindo a futebol e criou a CazéTV?', 'Casimiro', 'Gaules', 'Alanzoka', 'Cellbit'],
   ['Qual streamer brasileiro de CS é conhecido como "o Tribo" e transmite jogos de futebol?', 'Gaules', 'Casimiro', 'Coringa', 'Loud Coringa'],
   ['O que significa "sub" na Twitch?', 'Inscrição paga no canal', 'Legenda', 'Submarino', 'Substituto'],
   ['O que é uma "raid" na Twitch?', 'Mandar seus espectadores para outro canal', 'Um ataque hacker', 'Um jogo', 'Um prêmio'],
