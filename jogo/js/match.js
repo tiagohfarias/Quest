@@ -50,14 +50,14 @@
   function bindQuit() { const b = $('[data-quit]', M.inner); if (b) b.onclick = () => askQuit(); }
 
   // ---------- 1. Sorteio do rival ----------
-  // Os rivais são robôs, então a espera é curta e o texto diz isso.
+  // Por enquanto os rivais são simulados, então a espera é curta.
   async function seek() {
     const me = M, nome = me.opp && esc(me.opp.name.split(' ')[0]);
     me.inner.innerHTML = `${topBar()}
       <div class="seek" aria-live="polite">
         ${Q.orbi('pensa', { size: 168, cls: 'orbi-float' })}
         <div><h2>${me.opp && me.opp.bot ? 'Preparando o Robô de Treino' : me.opp ? `Chamando ${nome}` : 'Sorteando um rival'}</h2>
-        <p>${me.opp && me.opp.bot ? 'No modo visitante, o rival é sempre ele.' : `Um robô para enfrentar você em ${esc(me.t.name)}`}</p></div>
+        <p>${me.opp && me.opp.bot ? 'No modo visitante, o rival é sempre ele.' : `Partida de ${esc(me.t.name)}`}</p></div>
         <button class="btn light" data-cancel>Cancelar</button>
       </div>`;
     bindQuit(); $('[data-cancel]', me.inner).onclick = () => close();
@@ -73,7 +73,7 @@
   function fighter(id, side) {
     const p = person(id), L = Q.levelInfo(Q.personXp(id, M.t.id)).level;
     return `<div class="fighter ${side}">${avatar(id, { size: 128 })}<h3>${esc(p.name)} ${flag(p.country, true)}</h3>
-      <span class="meta">${p.bot ? 'Adversário de treino' : `${id === 'me' ? 'Nível' : 'Robô, nível'} ${L}`}</span>${p.bot ? '' : `<span class="title-tag">${esc(Q.titleFor(M.t.id, L))}</span>`}</div>`;
+      <span class="meta">${p.bot ? 'Adversário de treino' : `Nível ${L}`}</span>${p.bot ? '' : `<span class="title-tag">${esc(Q.titleFor(M.t.id, L))}</span>`}</div>`;
   }
   async function versus() {
     const me = M; me.phase = 'vs';
