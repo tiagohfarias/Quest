@@ -207,9 +207,13 @@
     return tons[color];
   }
   const DOMINADA = 10; // nível em que a quest ganha moldura dourada
-  function tile(t, sub) {
-    const xp = myXp(t.id), L = xp ? levelInfo(xp).level : 0, top = L >= DOMINADA;
-    return `<a class="tile${tom(t.color)}${top ? ' dominada' : ''}" href="#/t/${t.id}" style="--c:${t.color}" title="${esc(t.full || t.name)}"><span class="tile-ico">${icon(t.icon + '-fill')}${L ? `<b class="tile-lvl"><span class="sr-only">Nível </span>${L}${top ? icon('star-fill') + '<span class="sr-only">, dominada</span>' : ''}</b>` : ''}</span><span>${esc(t.name)}</span>${sub ? `<small>${esc(sub)}</small>` : ''}</a>`;
+  // A peça da quest: cor, ícone e um de quatro detalhes de fundo, sempre o mesmo para cada quest.
+  function piece(t, extra = '') { return `<span class="tile-ico d${hash('peca:' + t.id) % 4}${tom(t.color)}" style="--c:${t.color}">${icon(t.icon + '-fill')}${extra}</span>`; }
+  // prog: mostra nível e barra de XP embaixo do nome, no lugar do número sobre a peça.
+  function tile(t, { prog = false } = {}) {
+    const xp = myXp(t.id), l = levelInfo(xp), L = l.level, top = xp > 0 && L >= DOMINADA;
+    const chip = xp && (!prog || top) ? `<b class="tile-lvl"${prog ? ' aria-hidden="true"' : ''}>${prog ? '' : `<span class="sr-only">Nível </span>${L}`}${top ? icon('star-fill') + '<span class="sr-only">, dominada</span>' : ''}</b>` : '';
+    return `<a class="tile${top ? ' dominada' : ''}" href="#/t/${t.id}" style="--c:${t.color}" title="${esc(t.full || t.name)}">${piece(t, chip)}<span class="tile-nome">${esc(t.name)}</span>${prog ? `<small>Nível ${L}</small><i class="mini-xp" aria-hidden="true"><i style="width:${(l.pct * 100).toFixed(1)}%"></i></i>` : ''}</a>`;
   }
   function badge(t, size) { return `<span class="topic-badge${tom(t.color)}" style="--c:${t.color};${size ? `--sz:${size}px` : ''}">${icon(t.icon + '-fill')}</span>`; }
   function ago(ts) {
@@ -247,6 +251,6 @@
     get S() { return S; }, load, save, reset, isGuest, startGuest, endGuest,
     levelInfo, xpStep, gStep, titleFor, globalTitle, myXp, myTotalXp, myGlobal, botXp,
     buildQuestions, play,
-    icon, flag, avatar, tile, badge, ago, fmt, initials, tom, questionCount, toast, notify, unreadNotifs, unreadChats
+    icon, flag, avatar, piece, tile, badge, ago, fmt, initials, tom, questionCount, toast, notify, unreadNotifs, unreadChats
   };
 })();

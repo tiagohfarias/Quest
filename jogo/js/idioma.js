@@ -241,7 +241,7 @@
       b.innerHTML = `${svg('translate')}<span>Idioma</span><b class="lang-now notranslate" translate="no"></b>`;
       b.addEventListener('click', open);
       const foot = side.querySelector('.side-foot');
-      if (foot) { foot.classList.add('notranslate'); foot.setAttribute('translate', 'no'); side.insertBefore(b, foot); } else side.append(b);
+      if (foot) { foot.classList.add('notranslate'); foot.setAttribute('translate', 'no'); foot.parentNode.prepend(b); } else side.append(b);
     }
     refreshButtons();
   }
