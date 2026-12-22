@@ -162,8 +162,7 @@
     document.body.classList.add('onb-mode'); window.scrollTo(0, 0);
     const shown = WELCOME_TOPICS.map((id) => topicById[id]).filter(Boolean);
     root.innerHTML = `<div class="onb welcome"><div class="onb-card">
-      <div class="onb-hero"><div class="orbi-hello"><button type="button" class="orbi-btn" data-orbi-btn aria-label="Falar com o Orbi">${Q.orbi('normal', { size: 92, cls: 'orbi-float' })}</button><span class="orbi-say" data-orbi-say aria-live="polite">Oi! Eu sou o Orbi.</span></div>
-      <span class="logo"><span class="logo-mark" aria-hidden="true"></span>Quest</span>
+      <div class="onb-hero"><span class="logo"><span class="logo-mark" aria-hidden="true"></span>Quest</span>
       <h1 class="h-display">Jogue, aprenda e evolua a cada pergunta.</h1>
       <p class="muted">Desafie outras pessoas, teste o que você sabe e aprenda algo novo a cada partida.</p></div>
       <div class="welcome-topics" aria-hidden="true">${shown.map((t) => `<span class="tile-ico" style="--c:${t.color}">${icon(t.icon + '-fill')}</span>`).join('')}</div>
@@ -181,16 +180,7 @@
     // Google/Facebook: a conta é criada com nome, e-mail e foto do provedor; falta só nascimento e país.
     wireSocialLogin((u) => screens.onboarding(root, u));
     wireGuest(root);
-    wireOrbi(root);
   };
-
-  // O Orbi da entrada: cada toque, uma frase nova e uma carinha diferente.
-  const ORBI_LINES = [['feliz', 'Bora testar o que você sabe?'], ['pensa', 'Cada pergunta é uma descoberta.'], ['feliz', 'Errar também ensina. Eu juro!'], ['pensa', 'Geografia, cinema, ciência... qual é a sua?'], ['normal', 'Oi! Eu sou o Orbi.']];
-  function wireOrbi(root) {
-    const btn = $('[data-orbi-btn]', root), say = $('[data-orbi-say]', root); if (!btn || !say) return;
-    let i = 0;
-    btn.addEventListener('click', () => { const [e, t] = ORBI_LINES[i++ % ORBI_LINES.length]; Q.orbiSet($('.orbi', btn), e); say.textContent = t; say.classList.remove('pop'); void say.offsetWidth; say.classList.add('pop'); Q.play && Q.play('tick'); });
-  }
 
   // ----- Entrar (quando a conta existe mas a sessão foi encerrada) -----
   screens.login = function (root) {
