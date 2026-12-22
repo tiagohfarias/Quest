@@ -1,5 +1,5 @@
 /* Quest — modo escuro e acessibilidade.
-   Um painel (botão ao lado do de idioma, na barra do topo, no menu lateral e em Ajustes)
+   Um painel (botão ao lado do de idioma, no menu lateral e em Ajustes)
    com: tema (automático, claro, escuro), tamanho do texto, alto contraste, fonte para
    dislexia, mais espaço no texto, leitura das perguntas em voz alta, modos para daltonismo,
    reduzir animações e foco do teclado destacado. O tempo por pergunta é fixo (10 s) para
@@ -40,7 +40,7 @@
     html.classList.toggle('a11y-focus', !!P.focus);
     if (P.cvd && P.cvd !== 'none') html.dataset.cvd = P.cvd; else delete html.dataset.cvd;
     let m = document.querySelector('meta[name="theme-color"]');
-    if (m) m.content = isDark() ? (P.contrast ? '#0C0B10' : '#16151B') : '#F3F1EB';
+    if (m) m.content = isDark() ? (P.contrast ? '#070B1C' : '#111838') : '#E9EEF9';
     if (!P.speak && window.speechSynthesis) speechSynthesis.cancel();
     refreshButtons();
   }
@@ -158,12 +158,6 @@
   function placeButtons() {
     if (!document.body) return;
     if (!document.querySelector('.a11y-fab')) document.body.append(makeBtn('a11y-fab'));
-    const bar = document.querySelector('.topbar');
-    if (bar && !bar.querySelector('[data-a11y-btn]')) {
-      const b = makeBtn('icon-btn a11y-top');
-      const after = bar.querySelector('.lang-top') || bar.querySelector('.logo');
-      if (after && after.nextSibling) bar.insertBefore(b, after.nextSibling); else bar.append(b);
-    }
     const side = document.getElementById('side');
     if (side && side.firstElementChild && !side.querySelector('[data-a11y-btn]')) {
       const b = document.createElement('button');
@@ -203,7 +197,7 @@
   // Texto de um elemento sem os avatares e ícones (as iniciais "RT" não devem ser lidas).
   const clean = (el) => {
     if (!el) return '';
-    const c = el.cloneNode(true); c.querySelectorAll('.avatar, .mark, svg').forEach((x) => x.remove());
+    const c = el.cloneNode(true); c.querySelectorAll('.avatar, .mark, .tecla, svg').forEach((x) => x.remove());
     return c.textContent.replace(/\s+/g, ' ').trim();
   };
   // Acompanha a partida: pergunta nova e resposta revelada.
@@ -240,8 +234,8 @@
     if (pending) return; pending = true;
     requestAnimationFrame(() => {
       pending = false;
-      const bar = document.querySelector('.topbar'), side = document.getElementById('side');
-      if (!document.querySelector('.a11y-fab') || (bar && !bar.querySelector('[data-a11y-btn]')) || (side && side.firstElementChild && !side.querySelector('[data-a11y-btn]'))) placeButtons();
+      const side = document.getElementById('side');
+      if (!document.querySelector('.a11y-fab') || (side && side.firstElementChild && !side.querySelector('[data-a11y-btn]'))) placeButtons();
       else { const lf = document.querySelector('.lang-fab'); if (lf && lf.offsetWidth) html.style.setProperty('--lang-w', lf.offsetWidth + 'px'); }
       watchMatch();
     });

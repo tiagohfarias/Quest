@@ -15,6 +15,12 @@ Tudo roda no navegador: os adversários são simulados e o progresso fica no `lo
 - **Antes do deploy:** remova `jogo/js/conta-teste.js` e a linha dele em `jogo/index.html`.
 - **Nomes internos:** o texto visível diz "Quests", mas mantenha a rota `#/topicos`, a pasta `js/topicos/` e `D.TOPICS`. Não renomeie.
 
+## Visual
+
+- Cor de quest só para quest, azul (`--marca`) na interface, amarelo (`--zap`) só para jogar e vencer.
+- Base sólida só no que se toca. A régua `.trilha` é a marca do jogo.
+- Nada de atividade social inventada: rivais são robôs e o texto diz isso.
+
 ## Onde consultar (só quando necessário)
 
 - `PROGRESSO.md`: estado atual e pendências.

@@ -323,3 +323,16 @@ Atualizado em 17/12/2026. Resume o que já foi feito no jogo e o que ficou pende
 - **Faixas que rolam para o lado:** `faixa()` e `ligarFaixas()` em `screens.js` trocam a barra do navegador por setas nas pontas (categorias, Início e Mensagens).
 - **Menu lateral:** cartão na cor do jogador com XP, ícones em peças coloridas; o item atual fica em relevo e mantém a cor da peça. Idioma e acessibilidade ficam em `.side-tools`, no rodapé.
 - **Nomes de quest:** sem limite de linhas. Antes, 10 nomes de três linhas eram cortados no celular.
+
+### Direção "o placar" (22/12/2026)
+
+- **Motivo:** tirar a cara de página gerada por IA. O diagnóstico apontou comunidade falsa, a mesma forma em tudo e uma partida genérica.
+- **Régua de sete casas:** `trilha()` em `core.js`. Clara é rodada sua, escura é do rival, a última é mais larga. Fica na entrada, na partida, no resultado e no histórico (`s.history[].rounds`). Usa claro e escuro, e não a cor dos jogadores, para nunca sumir sobre a quest nem depender de cor.
+- **Rivais são robôs, e o jogo diz isso.** Saíram feed, curtidas, comentários, seguidores e estatísticas inventadas. No lugar, `partidas()` mostra o histórico real e `s.rivais` guarda o retrospecto contra cada um. O chat avisa que as respostas são prontas.
+- **Partida:** segundos em número grande, alternativas em duas colunas no computador com a tecla de cada uma, e revisão dos erros no fim. Saíram o radar e o cartão branco entre rodadas.
+- **Visual:** azul do Orbi na interface, amarelo só para jogar e vencer, base sólida só no que se toca. Archivo em tudo (estreita nos nomes, larga nos números); Unbounded só no logo; Figtree saiu.
+- **Avatares:** ícone da quest preferida (`emblema()`), no lugar das iniciais.
+- **Celular:** barra de baixo (`.tabbar`) com Início, Quests, Perfil, Avisos e Mais. "Notificações" virou "Avisos"; a rota `#/notificacoes` não mudou.
+- **Alternativas:** `equilibra()` deixa no máximo uma pergunta por partida com a resposta certa mais longa. Numa simulação com todas as quests, chutar sempre a mais longa caiu de 41% para 23% de acerto.
+- **Música Eletrônica:** `eletronica.js` revisado (perguntas duplas separadas, erros corrigidos) e ligado no `index.html`.
+- **Correção:** abrir uma conversa sem escrever nada deixava a tela de Mensagens em branco.

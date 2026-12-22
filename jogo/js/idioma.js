@@ -1,5 +1,5 @@
 /* Quest — idioma da interface.
-   Botão de idioma (canto da tela e barra do topo no celular) que abre um seletor com os
+   Botão de idioma (canto da tela na entrada, menu lateral no jogo) que abre um seletor com os
    249 idiomas do Google Tradutor. O jogo é escrito em português; ao escolher outro idioma,
    a página inteira (menus, botões, tópicos e perguntas) é traduzida na hora pelo Google
    Tradutor. Nada é enviado ao Google enquanto o idioma for o original.
@@ -224,16 +224,9 @@
     b.addEventListener('click', open);
     return b;
   }
-  // Botão flutuante nas telas sem menu (entrada, cadastro); com menu, fica no menu lateral
-  // e, no celular, também na barra do topo.
+  // Botão flutuante nas telas sem menu (entrada, cadastro); com menu, fica no menu lateral.
   function placeButtons() {
     if (!document.querySelector('.lang-fab')) document.body.append(makeBtn('lang-fab'));
-    const bar = document.querySelector('.topbar');
-    if (bar && !bar.querySelector('[data-lang-btn]')) {
-      const b = makeBtn('icon-btn lang-top');
-      const logo = bar.querySelector('.logo');
-      if (logo && logo.nextSibling) bar.insertBefore(b, logo.nextSibling); else bar.append(b);
-    }
     const side = document.getElementById('side');
     if (side && side.firstElementChild && !side.querySelector('[data-lang-btn]')) {
       const b = document.createElement('button');
@@ -251,8 +244,8 @@
     if (pending) return; pending = true;
     requestAnimationFrame(() => {
       pending = false;
-      const bar = document.querySelector('.topbar'), side = document.getElementById('side');
-      if ((bar && !bar.querySelector('[data-lang-btn]')) || (side && side.firstElementChild && !side.querySelector('[data-lang-btn]'))) placeButtons();
+      const side = document.getElementById('side');
+      if ((side && side.firstElementChild && !side.querySelector('[data-lang-btn]'))) placeButtons();
       document.querySelectorAll('.logo:not(.notranslate), .side-foot:not(.notranslate)').forEach((l) => { l.classList.add('notranslate'); l.setAttribute('translate', 'no'); });
     });
   }
@@ -299,7 +292,7 @@
     dlg.innerHTML = `
       <div class="lang-head">
         <span class="lang-badge">${svg('translate')}</span>
-        <div><h2 id="lang-title">Idioma <span class="notranslate" translate="no">· Language</span></h2>
+        <div><h2 id="lang-title">Idioma <span class="notranslate" translate="no">/ Language</span></h2>
         <p>Escolha o idioma do jogo. Menus, quests e perguntas são traduzidos automaticamente.</p></div>
         <button type="button" class="icon-btn" data-close aria-label="Fechar">${svg('x')}</button>
       </div>

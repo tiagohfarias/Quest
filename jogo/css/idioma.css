@@ -12,10 +12,6 @@
 .lang-fab:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--line); }
 .lang-fab .ico { width: 20px; height: 20px; }
 @media (min-width: 1024px) { .lang-fab { top: 20px; right: 24px; } }
-/* No celular, com a barra do topo, o botão fica dentro dela. */
-@media (max-width: 1023px) { body:has(.topbar) .lang-fab { display: none; } }
-@media (min-width: 1024px) { .lang-top { display: none; } }
-.lang-top .lang-code { display: none; }
 
 /* Seletor */
 .lang-dlg {
@@ -24,13 +20,13 @@
   background: var(--surface); color: var(--ink); overflow: hidden;
 }
 .lang-dlg[open] { display: flex; flex-direction: column; }
-.lang-dlg::backdrop { background: rgb(28 27 34 / .5); }
+.lang-dlg::backdrop { background: rgb(23 32 74 / .5); }
 .lang-head { display: grid; grid-template-columns: auto 1fr auto; gap: var(--s-3); align-items: start; padding: var(--s-5) var(--s-5) var(--s-3); }
 .lang-head h2 { font: 800 var(--t-20)/1.2 var(--f-display); letter-spacing: -.01em; }
 .lang-head h2 span { color: var(--ink-3); font-weight: 600; }
 .lang-head p { margin-top: 4px; color: var(--ink-2); font-size: var(--t-14); }
 .lang-head .icon-btn { margin: -8px -8px 0 0; }
-.lang-badge { width: 44px; height: 44px; border-radius: var(--r-pill); display: grid; place-items: center; background: var(--zap); color: var(--ink); }
+.lang-badge { width: 44px; height: 44px; border-radius: var(--r-pill); display: grid; place-items: center; background: var(--marca); color: #FBFCFF; }
 .lang-badge .ico { width: 24px; height: 24px; }
 
 .lang-search {
@@ -42,7 +38,7 @@
 .lang-search input { flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; font-size: var(--t-16); }
 
 .lang-scroll { overflow-y: auto; padding: 0 var(--s-3) var(--s-3); overscroll-behavior: contain; }
-.lang-scroll h3 { margin: var(--s-3) var(--s-2) var(--s-2); font: 700 var(--t-12)/1 var(--f-body); text-transform: uppercase; letter-spacing: .08em; color: var(--ink-3); }
+.lang-scroll h3 { margin: var(--s-3) var(--s-2) var(--s-2); font: 750 var(--t-18)/1.2 var(--f-display); }
 .lang-count { margin-left: 4px; padding: 2px 7px; border-radius: var(--r-sm); background: var(--surface-2); color: var(--ink-2); letter-spacing: 0; }
 .lang-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 2px; }
 .lang-item {
@@ -72,9 +68,6 @@ body:has(.shell) .lang-fab { display: none; }
 .lang-wait .ico { width: 18px; height: 18px; animation: lang-pulse 1s ease-in-out infinite alternate; }
 @keyframes lang-pulse { from { opacity: .35; } to { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .lang-wait .ico { animation: none; } }
-/* Barra do topo do celular: o botão de idioma não pode empurrar "Criar conta" para duas linhas. */
-.topbar .lang-top { width: 40px; }
-.topbar:has(.lang-top) .btn { white-space: nowrap; }
 /* Celular estreito: botão flutuante só com o ícone, colado no canto, para não encostar no logo. */
 @media (max-width: 479px) {
   .lang-fab { top: 8px; right: 8px; width: 44px; padding: 0; justify-content: center; }

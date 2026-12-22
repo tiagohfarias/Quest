@@ -4,18 +4,18 @@ Abra o arquivo `index.html` em qualquer navegador moderno (Chrome, Edge, Firefox
 
 ## O que já funciona
 
-- **Primeira abertura:** nome, país, escolha de pelo menos 3 tópicos (agrupados por categoria) e sugestões de jogadores para seguir.
+- **Primeira abertura:** nome, país, escolha de pelo menos 3 tópicos (agrupados por categoria) e sugestões de rivais para seguir.
 - **1004 tópicos** em 16 categorias (Filmes e TV, Música, Esportes, Ciência, Natureza e Animais, Tecnologia, Geografia, Brasil, Games, Arte e Cultura, Livros e Literatura, Idiomas, Estilo de vida, Comida e Bebida, História e Conhecimentos gerais), cada um com cor e ícone próprios e seis títulos temáticos por faixa de nível.
-- **Partida 1x1:** busca de oponente, tela de confronto com "VS", 7 perguntas de 10 segundos, pontos por velocidade (até 20), última pergunta em dobro, resposta afundada até a revelação (o placar só sobe nela), verde/vermelho na resposta e a escolha do rival marcada, transição com os pontos da rodada.
-- **Resultado:** vitória, derrota ou empate, XP com barra enchendo, subida de nível e de título, revanche, seguir, conversar e jogar de novo.
+- **Partida 1x1:** sorteio do rival (um robô), confronto, 7 perguntas de 10 segundos, pontos por velocidade (até 20) e última pergunta em dobro. A régua de sete casas mostra quem venceu cada rodada: clara é sua, escura é do rival.
+- **Resultado:** placar com a régua, revanche, outro rival ou outra quest, XP e a revisão das perguntas que você errou.
 - **Progressão:** nível e título por tópico, nível geral, conquistas e estatísticas.
-- **Social:** rankings (Amigos, País, Mundo), feed do início e de cada tópico com posts, curtidas e comentários, perfis com seguir/desafiar/mensagem, chat, notificações (desafios, seguidores, mensagens).
-- **Extras:** busca de tópicos e jogadores, sugestão de perguntas, ajustes de perfil, som e notificações.
+- **Rivais:** ranking (Seguidos, País, Mundo), perfil com o seu retrospecto contra cada um, desafios e chat com respostas prontas. O histórico de partidas aparece no Início, no perfil e em cada quest.
+- **Extras:** busca de quests e rivais, sugestão de perguntas (guardada no navegador), ajustes de perfil, som e avisos.
 - **Atalhos:** teclas 1 a 4 respondem; Esc sai da partida.
 
 ## Jogar sem conta
 
-O botão "Jogar sem conta" abre o modo visitante: uma prévia do jogo contra o Robô de Treino, sem e-mail. Dá para jogar em todos os tópicos e ver rankings e feed, mas nada fica salvo, e perfis, mensagens, notificações e ajustes pedem uma conta. O botão "Criar conta" sai do modo visitante.
+O botão "Jogar sem conta" abre o modo visitante: uma prévia do jogo contra o Robô de Treino, sem e-mail. Dá para jogar em todos os tópicos e ver rankings, mas nada fica salvo, e perfis, mensagens, avisos e ajustes pedem uma conta. O botão "Criar conta" sai do modo visitante.
 
 ## Conta
 
@@ -27,14 +27,14 @@ Os botões "Continuar com o Google" e "Continuar com Facebook" aparecem na prime
 
 ## Perguntas
 
-- 12.486 perguntas escritas à mão (10 a 15 por tópico). Os tópicos mais novos ficam em `js/topicos/lote-1.js` a `lote-84.js`. A tela Tópicos mostra 12 por categoria com "Ver mais".
+- Cerca de 28.400 perguntas (de 10 a mais de 100 por tópico). Os tópicos mais novos ficam em `js/topicos/lote-1.js` a `lote-84.js`. Em cada partida, no máximo uma pergunta tem a resposta certa como a mais comprida (`equilibra()` em `js/core.js`).
 - Capitais do Mundo, Bandeiras (com imagem) e Matemática Rápida são geradas na hora, então nunca se repetem do mesmo jeito.
 - Para adicionar perguntas, edite `js/data.js`: cada linha é `['pergunta', 'certa', 'errada', 'errada', 'errada']`.
-- Para criar um tópico novo: acrescente-o em `TOPICS` e as perguntas em `Q` (`js/data.js`), duas frases em `TOPIC_LINES` (`js/social.js`) e o ícone Phosphor "-fill" em `js/icons.js`.
+- Para criar um tópico novo: acrescente-o em `TOPICS` e as perguntas em `Q` (`js/data.js`) e o ícone Phosphor "-fill" em `js/icons.js`.
 
 ## O que é simulado
 
-Tudo roda no navegador, sem servidor. Os adversários são 42 jogadores fictícios controlados pelo jogo, cada um com nível de habilidade, país e tópicos preferidos. O progresso fica salvo no próprio navegador (localStorage). Partidas online de verdade entre pessoas, login por rede social e um feed compartilhado precisam de um servidor (por exemplo Node.js com WebSocket, ou Firebase/Supabase) — a estrutura do código já separa os dados (`data.js`, `social.js`) para facilitar essa troca.
+Tudo roda no navegador, sem servidor. Os adversários são 42 robôs com nome, nível de habilidade, país e tópicos preferidos, e o jogo diz isso ao jogador. O progresso fica salvo no próprio navegador (localStorage). Partidas online de verdade entre pessoas e login conferido precisam de um servidor (por exemplo Node.js com WebSocket, ou Firebase/Supabase) — a estrutura do código já separa os dados (`data.js`, `social.js`) para facilitar essa troca.
 
 ## Arquivos
 
@@ -44,9 +44,9 @@ Tudo roda no navegador, sem servidor. Os adversários são 42 jogadores fictíci
 - `js/topicos/` — tópicos extras em lotes (`registrar.js` define o formato; cada `lote-N.js` chama `QTOPICOS([...])`)
 - `js/icons-extra.js` — ícones Phosphor dos tópicos novos
 - `js/core.js` — estado salvo, XP/níveis, geração de perguntas, sons
-- `js/social.js` — posts, comentários e respostas do chat
+- `js/social.js` — respostas prontas do chat
 - `js/screens.js` — telas
 - `js/match.js` — a partida
 - `js/app.js` — menu e navegação
 
-Créditos: ícones [Phosphor](https://phosphoricons.com) (MIT), bandeiras [flag-icons](https://flagicons.lipis.dev) (MIT), fontes Unbounded e Figtree (OFL).
+Créditos: ícones [Phosphor](https://phosphoricons.com) (MIT), bandeiras [flag-icons](https://flagicons.lipis.dev) (MIT), fontes Archivo, Unbounded e OpenDyslexic (OFL).
