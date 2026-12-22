@@ -60,3 +60,42 @@ QMAIS('signos', [
   ['Qual animal o ano de 2025 homenageou no horóscopo chinês?', 'Serpente', 'Dragão', 'Tigre', 'Macaco'],
   ['Qual animal o ano de 2027 homenageia no horóscopo chinês?', 'Cabra', 'Cavalo', 'Macaco', 'Galo']
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('signos', [
+  ['Qual signo tem um carneiro como símbolo?', 'Áries', 'Touro', 'Capricórnio', 'Leão'],
+  ['Qual signo é representado por alguém que derrama água?', 'Aquário', 'Peixes', 'Câncer', 'Libra'],
+  ['Qual animal representa o signo de Câncer?', 'Caranguejo', 'Lagosta azul', 'Tartaruga', 'Peixe'],
+  ['Qual signo é regido pelo Sol?', 'Leão', 'Áries', 'Sagitário', 'Virgem'],
+  ['Qual signo é regido pela Lua?', 'Câncer', 'Peixes', 'Escorpião', 'Aquário'],
+  ['Qual é o signo oposto de Áries?', 'Libra', 'Touro', 'Leão', 'Peixes'],
+  ['Qual é o signo oposto de Touro?', 'Escorpião', 'Libra', 'Leão', 'Aquário'],
+  ['Qual é o signo oposto de Leão?', 'Aquário', 'Virgem', 'Touro', 'Áries'],
+  ['Qual é o signo oposto de Câncer?', 'Capricórnio', 'Peixes', 'Virgem', 'Sagitário'],
+  ['O que o ascendente considera, além da data?', 'Hora e local do nascimento', 'Nome da mãe', 'Cor dos olhos', 'Tipo sanguíneo'],
+  ['Quantas casas tem o mapa astral?', '12', '7', '10', '24'],
+  ['Qual período "bagunça" a comunicação, segundo a astrologia?', 'Mercúrio retrógrado', 'Lua cheia', 'Eclipse solar', 'Vênus em Leão'],
+  ['Qual período antes do aniversário é chamado de ruim?', 'Inferno astral', 'Lua nova', 'Retorno de Saturno', 'Equinócio'],
+  ['Por volta de que idade acontece o "retorno de Saturno"?', '29 anos', '15 anos', '40 anos', '60 anos'],
+  ['O que a ciência diz sobre os signos?', 'Não há prova de que funcionem', 'São uma lei da física', 'Curam doenças', 'Preveem terremotos'],
+  ['Qual constelação fica entre Escorpião e Sagitário e não é signo?', 'Ofiúco', 'Órion', 'Cruzeiro do Sul', 'Pégaso'],
+  ['Qual horóscopo tem rato, dragão e coelho?', 'Chinês', 'Maia', 'Egípcio', 'Celta'],
+  ['Qual signo vem logo depois de Leão?', 'Virgem', 'Câncer', 'Libra', 'Escorpião'],
+  ['Qual signo vem logo antes de Sagitário?', 'Escorpião', 'Capricórnio', 'Libra', 'Aquário'],
+  ['Qual signo tem fama de ser o mais ciumento e intenso?', 'Escorpião', 'Aquário', 'Gêmeos', 'Sagitário'],
+  ['Qual signo tem fama de organizado e perfeccionista?', 'Virgem', 'Peixes', 'Áries', 'Leão'],
+  ['Qual signo tem fama de indeciso?', 'Libra', 'Áries', 'Capricórnio', 'Touro'],
+  ['Qual signo tem fama de chorão e apegado à família?', 'Câncer', 'Aquário', 'Sagitário', 'Capricórnio'],
+  ['Qual signo tem fama de gostar de ser o centro das atenções?', 'Leão', 'Virgem', 'Câncer', 'Peixes'],
+  ['Qual signo tem fama de comilão e teimoso?', 'Touro', 'Gêmeos', 'Aquário', 'Libra'],
+  ['Qual signo tem fama de falar demais e mudar de ideia?', 'Gêmeos', 'Touro', 'Capricórnio', 'Escorpião'],
+  ['Qual signo tem fama de viver sonhando?', 'Peixes', 'Capricórnio', 'Virgem', 'Áries'],
+  ['Qual signo tem fama de só pensar em trabalho?', 'Capricórnio', 'Sagitário', 'Leão', 'Peixes'],
+  ['Qual signo tem fama de brigão e impulsivo?', 'Áries', 'Libra', 'Peixes', 'Virgem'],
+  ['Qual signo tem fama de diferentão?', 'Aquário', 'Touro', 'Câncer', 'Virgem'],
+  ['Qual planeta moderno é ligado a Aquário?', 'Urano', 'Mercúrio', 'Vênus', 'Marte'],
+  ['Qual planeta moderno é ligado a Peixes?', 'Netuno', 'Urano', 'Marte', 'Vênus'],
+  ['Qual astro anão é ligado a Escorpião?', 'Plutão', 'Ceres', 'Éris', 'Haumea'],
+  ['De onde vem a palavra "zodíaco"?', 'Do grego, "círculo de animais"', 'Do latim, "estrela"', 'Do árabe, "sorte"', 'Do chinês, "ano"'],
+  ['Qual herói matou o leão que virou a constelação de Leão?', 'Hércules', 'Perseu', 'Teseu', 'Aquiles']
+]);
