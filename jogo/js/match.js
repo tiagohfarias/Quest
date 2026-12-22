@@ -83,6 +83,10 @@
     if (!me.alive) return;
     me.qs = Q.buildQuestions(me.t.id, ROUNDS); Q.save();
     me.my = 0; me.their = 0; me.i = 0; me.log = [];
+    // as imagens carregam antes da primeira pergunta, para o relógio não correr com a tela vazia
+    const imgs = me.qs.filter((q) => q.img).map((q) => new Promise((ok) => { const im = new Image(); im.onload = im.onerror = ok; im.src = q.img; }));
+    if (imgs.length) await Promise.race([Promise.all(imgs), wait(4000)]);
+    if (!me.alive) return;
     renderBoard(); round();
   }
 
@@ -116,7 +120,7 @@
       me.root.append(b); await wait(1500); b.remove(); if (!me.alive) return;
     }
     me.phase = 'q';
-    $('.question', me.inner).innerHTML = `<p class="q-num">Pergunta ${me.i + 1} de ${ROUNDS}${last ? ', vale o dobro' : ''}</p>${q.img ? `<div class="q-img"><img src="${q.img}" alt="${esc(q.imgAlt || '')}"></div>` : ''}<h2>${esc(q.q)}</h2>`;
+    $('.question', me.inner).innerHTML = `<p class="q-num">Pergunta ${me.i + 1} de ${ROUNDS}${last ? ', vale o dobro' : ''}</p>${q.img ? `<div class="q-img${q.foto ? ' foto' : ''}"><img src="${esc(q.img)}" alt="${esc(q.imgAlt || '')}"></div>${q.credito ? `<small class="q-credito">${esc(q.credito)}</small>` : ''}` : ''}<h2>${esc(q.q)}</h2>`;
     $('.answers', me.inner).innerHTML = q.opts.map((o, k) => `<button class="ans" data-k="${k}"><span class="sr-only">Opção ${k + 1}: </span><kbd class="tecla" aria-hidden="true">${k + 1}</kbd>${esc(o.text)}</button>`).join('');
     const bar = $('.timebar', me.inner), fill = $('.timebar i', me.inner), clock = $('[data-secs]', me.inner);
     bar.classList.remove('low'); clock.classList.remove('low'); clock.textContent = D / 1000; $('.sb-player.r', me.inner).classList.remove('pronto'); fill.style.transform = 'scaleX(1)';
@@ -222,7 +226,7 @@
     const H = { win: 'Vitória!', lose: 'Derrota', draw: 'Empate' }[res];
     const sub = { win: `Você venceu ${me.opp.name.split(' ')[0]} em ${me.t.name}`, lose: `${me.opp.name.split(' ')[0]} levou essa em ${me.t.name}`, draw: 'Ninguém cedeu um ponto' }[res];
     const erros = me.log.filter((x) => !x.right), nome = esc(me.opp.name.split(' ')[0]);
-    const revisao = erros.length ? `<section class="revisao"><h2>${erros.length === 1 ? 'A que você errou' : `As ${erros.length} que você errou`}</h2><ol>${erros.map((x) => `<li>${x.q.img ? `<img src="${x.q.img}" alt="">` : ''}<div><p>${esc(x.q.q)}</p><b>${icon('check')}${esc(x.q.opts[x.q.correct].text)}</b><small>${x.mine === null ? 'O tempo acabou' : `Você marcou ${esc(x.q.opts[x.mine].text)}`}</small></div></li>`).join('')}</ol></section>` : '';
+    const revisao = erros.length ? `<section class="revisao"><h2>${erros.length === 1 ? 'A que você errou' : `As ${erros.length} que você errou`}</h2><ol>${erros.map((x) => `<li>${x.q.img ? `<img${x.q.foto ? ' class="foto"' : ''} src="${esc(x.q.img)}" alt="">` : ''}<div><p>${esc(x.q.q)}</p><b>${icon('check')}${esc(x.q.opts[x.q.correct].text)}</b><small>${x.mine === null ? 'O tempo acabou' : `Você marcou ${esc(x.q.opts[x.mine].text)}`}</small></div></li>`).join('')}</ol></section>` : '';
     me.inner.innerHTML = `${topBar()}
       <div class="result">
         ${res === 'win' ? '<div class="confetti" aria-hidden="true"></div>' : ''}

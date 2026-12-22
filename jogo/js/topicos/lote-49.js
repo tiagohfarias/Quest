@@ -4,7 +4,7 @@ QTOPICOS([
     ['Qual cor do semáforo manda o motorista parar?', 'Vermelho', 'Amarelo', 'Verde', 'Azul'],
     ['Qual formato tem a placa de "Pare" (stop)?', 'Octógono', 'Triângulo', 'Círculo', 'Quadrado'],
     ['Em quais países se dirige do lado esquerdo da rua?', 'Reino Unido, Japão e Austrália', 'Brasil, EUA e França', 'Alemanha e Itália', 'China e Rússia'],
-    ['O que significa uma placa triangular amarela no Brasil?', 'Advertência', 'Proibição', 'Informação', 'Parada obrigatória'],
+    ['O que significa uma placa amarela em forma de losango no Brasil?', 'Advertência', 'Proibição', 'Informação', 'Parada obrigatória'],
     ['Qual faixa listrada é para pedestres atravessarem?', 'Faixa de pedestres', 'Ciclovia', 'Acostamento', 'Canteiro'],
     ['Qual é a idade mínima para tirar carteira de motorista no Brasil?', '18 anos', '16 anos', '21 anos', '17 anos'],
     ['Qual país tem estradas (autobahns) com trechos sem limite de velocidade?', 'Alemanha', 'EUA', 'Itália', 'Japão'],

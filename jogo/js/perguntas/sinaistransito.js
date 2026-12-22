@@ -1,0 +1,14 @@
+/* Quest — perguntas extras: Trânsito e Placas. As placas foram desenhadas para o jogo. */
+QMAIS('sinaistransito', [
+  ['Qual placa brasileira tem esta forma e esta cor?', 'Parada obrigatória', 'Dê a preferência', 'Sentido proibido', 'Proibido estacionar', { img: 'assets/perguntas/sinaistransito/octogono.svg', alt: 'Placa vermelha de oito lados, sem texto' }],
+  ['O que esta placa manda o motorista fazer?', 'Dar a preferência', 'Parar sempre', 'Fazer o retorno', 'Acender o farol', { img: 'assets/perguntas/sinaistransito/triangulo.svg', alt: 'Placa triangular branca de borda vermelha, com a ponta para baixo' }],
+  ['O que esta placa indica?', 'Sentido proibido', 'Siga em frente', 'Proibido estacionar', 'Mão dupla', { img: 'assets/perguntas/sinaistransito/seta-cortada.svg', alt: 'Placa redonda com uma seta para cima cortada por uma faixa vermelha' }],
+  ['O que esta placa indica?', 'Proibido virar à esquerda', 'Proibido virar à direita', 'Curva à esquerda', 'Vire à esquerda', { img: 'assets/perguntas/sinaistransito/curva-cortada.svg', alt: 'Placa redonda com uma seta que dobra para um lado, cortada por uma faixa vermelha' }],
+  ['O que esta placa indica?', 'Proibido estacionar', 'Proibido parar e estacionar', 'Estacionamento regulamentado', 'Entrada proibida', { img: 'assets/perguntas/sinaistransito/e-cortado.svg', alt: 'Placa redonda com a letra E cortada por uma faixa vermelha' }],
+  ['O que esta placa indica?', 'Proibido parar e estacionar', 'Estacionamento regulamentado', 'Fim da área de estacionamento', 'Cruzamento perigoso à frente', { img: 'assets/perguntas/sinaistransito/e-com-x.svg', alt: 'Placa redonda com a letra E cortada por duas faixas vermelhas em X' }],
+  ['O que esta placa indica?', 'Estacionamento regulamentado', 'Proibido parar e estacionar', 'Estrada em obras', 'Escola à frente', { img: 'assets/perguntas/sinaistransito/e-livre.svg', alt: 'Placa redonda de borda vermelha com a letra E, sem corte' }],
+  ['O que o número desta placa indica?', 'Velocidade máxima', 'Velocidade mínima', 'Distância até a cidade', 'Número da rodovia', { img: 'assets/perguntas/sinaistransito/oitenta.svg', alt: 'Placa redonda de borda vermelha com 80 km/h' }],
+  ['O que esta placa avisa?', 'Semáforo à frente', 'Cruzamento sem sinalização', 'Túnel à frente', 'Trilhos de trem à frente', { img: 'assets/perguntas/sinaistransito/luzes.svg', alt: 'Placa amarela em losango com três luzes na vertical' }],
+  ['O que esta placa avisa?', 'Lombada à frente', 'Ponte estreita', 'Pista escorregadia', 'Subida forte', { img: 'assets/perguntas/sinaistransito/elevacao.svg', alt: 'Placa amarela em losango com uma elevação no meio da pista' }],
+  ['O que esta placa avisa?', 'Mão dupla adiante', 'Mão única adiante', 'Pista dividida', 'Retorno à frente', { img: 'assets/perguntas/sinaistransito/duas-setas.svg', alt: 'Placa amarela em losango com duas setas em sentidos opostos' }]
+]);
