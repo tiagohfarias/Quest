@@ -67,3 +67,35 @@ QMAIS('shrek', [
   ['Em "A Origem dos Guardiões", quem é o vilão?', 'Breu', 'Jack Frost', 'Coelhão', 'Sandman'],
   ['Qual símbolo aparece na abertura dos filmes da DreamWorks?', 'Um menino pescando na lua', 'Uma luminária saltando', 'Um castelo com fogos', 'Um leão rugindo']
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('shrek', [
+  ['Que placa Shrek coloca no pântano?', 'Cuidado com o ogro', 'Vende-se', 'Bem-vindos', 'Volte logo'],
+  ['Quem invade o pântano de Shrek no primeiro filme?', 'Personagens de contos de fadas', 'Soldados romanos', 'Piratas', 'Turistas'],
+  ['Qual prova Farquaad exige de Shrek?', 'Salvar a princesa', 'Matar um dragão sozinho', 'Achar um tesouro', 'Construir um castelo'],
+  ['Qual personagem Farquaad tortura arrancando os botões?', 'Biscoito', 'Pinóquio', 'Lobo', 'Gato'],
+  ['Qual pergunta fazem ao Biscoito?', 'Se conhece o homem do bolinho', 'Onde está o rei', 'Quem roubou o pão', 'Qual é a senha'],
+  ['Como Farquaad morre?', 'Comido pela dragoa', 'Cai da torre', 'Vira sapo', 'Afogado'],
+  ['Qual música toca na festa final de "Shrek"?', 'I\'m a Believer', 'Hallelujah', 'Accidentally in Love', 'Bad Reputation'],
+  ['Qual música triste toca quando Shrek volta sozinho ao pântano?', 'Hallelujah', 'All Star', 'Holding Out for a Hero', 'Changes'],
+  ['Qual música a Fada Madrinha canta no baile?', 'Holding Out for a Hero', 'Livin\' la Vida Loca', 'I Will Survive', 'Dancing Queen'],
+  ['Qual música o Burro e o Gato cantam no fim de "Shrek 2"?', 'Livin\' la Vida Loca', 'All Star', 'Macarena', 'La Bamba'],
+  ['Quem o rei contrata para matar Shrek em "Shrek 2"?', 'O Gato de Botas', 'O Capitão Gancho', 'O Lobo', 'O Príncipe'],
+  ['Qual bebida Shrek toma para ficar bonito?', 'Poção Felizes para Sempre', 'Suco mágico', 'Chá de sapo', 'Água da fonte'],
+  ['Quem Shrek procura para ser rei em "Shrek Terceiro"?', 'Arthur', 'Lancelot', 'Merlin', 'Encantado'],
+  ['Que animais são os filhos do Burro com a dragoa?', 'Burrinhos-dragões', 'Dragões puros', 'Cavalos alados', 'Burros comuns'],
+  ['Qual personagem vê o nariz crescer ao mentir para salvar Shrek?', 'Pinóquio', 'Biscoito', 'Gepeto', 'Lobo Mau'],
+  ['Quantos ratos cegos aparecem em Shrek?', '3', '2', '7', '5'],
+  ['Quem é o rei Harold para Shrek?', 'Sogro', 'Tio', 'Irmão', 'Avô'],
+  ['Qual lugar imita Hollywood em "Shrek 2"?', 'Tão Tão Distante', 'Duloc', 'O pântano', 'Worcestershire'],
+  ['Que forma têm as orelhas de Shrek?', 'De trombeta', 'Pontudas de elfo', 'De coelho', 'De gato'],
+  ['Quem é o fã baixinho do Rei Julien?', 'Mort', 'Maurice', 'Recruta', 'Marlene'],
+  ['Quem é a líder dos Cinco Furiosos?', 'Tigresa', 'Víbora', 'Garça', 'Mei Mei'],
+  ['Qual vilão touro é de "Kung Fu Panda 3"?', 'Kai', 'Shen', 'Tai Lung', 'Camaleoa'],
+  ['Qual vilã de "Kung Fu Panda 4" copia os outros?', 'A Camaleoa', 'A Raposa', 'A Víbora', 'A Tigresa'],
+  ['Qual ator dubla Po em inglês?', 'Jack Black', 'Chris Rock', 'Dustin Hoffman', 'Seth Rogen'],
+  ['Quem é o pai de Soluço?', 'Stoico', 'Bocão', 'Dagur', 'Johann'],
+  ['Quem é a mãe de Soluço, que cuida de dragões?', 'Valka', 'Astrid', 'Gobber', 'Heather'],
+  ['Em qual zoológico viviam os animais de "Madagascar"?', 'Central Park', 'Londres', 'San Diego', 'Bronx'],
+  ['Qual comida o leão Alex mais ama?', 'Bife', 'Peixe cru', 'Salada', 'Pizza']
+]);
