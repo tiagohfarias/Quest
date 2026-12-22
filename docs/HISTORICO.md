@@ -375,3 +375,11 @@ Atualizado em 17/12/2026. Resume o que já foi feito no jogo e o que ficou pende
 - **Fontes:** Wikipédia, Esportelândia, Esports.net, Vandal e buscas. O site Free Fire Mania bloqueia leitura automática e não foi lido.
 - **O que ficou de fora:** números que a Garena muda a cada atualização (dano, recarga, pontos de patente) e nomes de habilidade em que as fontes discordam.
 - **Pode envelhecer:** as perguntas do bloco de campeonatos valem até o mundial de 2026; as que contam títulos dizem isso no texto.
+
+### Mais perguntas em 97 quests (22/12/2026)
+
+- **Pedido do Tiago:** encher todas de uma vez, em lotes, sem parar para escolher a próxima.
+- **Tamanho:** cerca de 4.300 perguntas novas. Nenhuma quest tem mais só 12; a menor tem 45. Tabela Periódica passou de 100.
+- **Conferência:** uma ferramenta barrou formato errado e perguntas iguais ou muito parecidas com as que já existiam. Os resultados de futebol de 2025 e 2026 foram pesquisados; o resto veio de conhecimento próprio, com uma releitura, e ainda não foi conferido um a um em fonte externa.
+- **Pode envelhecer:** campeões, contagem de títulos e recordes citam o ano sempre que possível.
+- **Correções em perguntas antigas:** a que dizia que Casimiro é streamer de Free Fire e Minecraft; as do Palmeiras com Abel Ferreira, que ficaram desatualizadas com a Libertadores de 2026.

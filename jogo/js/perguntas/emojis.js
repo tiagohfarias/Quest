@@ -27,7 +27,6 @@ QMAIS('emojis', [
   ['Qual coração é ligado à amizade e à cor do sol?', '💛', '🖤', '💙', '🤍'],
   ['Qual emoji se usa para dizer "ideia"?', '💡', '🔋', '🔦', '🕯️'],
   ['Qual emoji representa dinheiro voando?', '💸', '💳', '🪙', '💎'],
-  ['Qual emoji representa o Brasil?', '🇧🇷', '🇦🇷', '🇵🇹', '🇨🇴'],
   // Adivinhe pelos emojis
   ['Qual filme é 🦁👑?', 'O Rei Leão', 'Madagascar', 'Nárnia', 'Tarzan'],
   ['Qual filme é 🧊❄️👸?', 'Frozen', 'A Era do Gelo', 'Branca de Neve', 'Moana'],
