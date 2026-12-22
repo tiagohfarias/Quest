@@ -123,13 +123,16 @@
     if (r() < .6) return { q: `Qual é a capital de ${name}?`, a: [cap, ...wrong.map(([, v]) => v[1])] };
     return { q: `${cap} é a capital de qual país?`, a: [name, ...wrong.map(([, v]) => v[0])] };
   }
+  // Bandeiras iguais ou quase iguais: a gêmea da resposta certa não entra nas alternativas.
+  const GEMEAS = [['td', 'ro'], ['id', 'mc'], ['nl', 'lu']];
   function genFlag(r) {
-    const pool = Object.entries(D.COUNTRIES).filter(([c, v]) => window.QFLAGS[c] && v.length > 1);
-    const [code, [name, , cont]] = pick(pool, r);
+    const todas = Object.entries(D.COUNTRIES).filter(([c]) => window.QFLAGS[c]);
+    const [code, [name, , cont]] = pick(r() < .5 ? todas.filter(([c]) => D.CONHECIDOS.includes(c)) : todas, r);
+    const gemeas = GEMEAS.find((g) => g.includes(code)) || [], pool = todas.filter(([c]) => !gemeas.includes(c));
     const same = shuffle(pool.filter(([c, v]) => c !== code && v[2] === cont), r);
     const other = shuffle(pool.filter(([c, v]) => c !== code && v[2] !== cont), r);
     const wrong = same.slice(0, 2).concat(other).slice(0, 3);
-    return { q: 'De qual país é esta bandeira?', img: window.QFLAGS[code], imgAlt: 'Bandeira a identificar', a: [name, ...wrong.map(([, v]) => v[0])] };
+    return { q: 'De onde é esta bandeira?', img: window.QFLAGS[code], imgAlt: 'Bandeira a identificar', a: [name, ...wrong.map(([, v]) => v[0])] };
   }
   function near(ans, r, n = 3, spread = 10) {
     const s = new Set([ans]); let guard = 0;
@@ -158,6 +161,8 @@
     filas.forEach((fila) => fila.forEach((x) => { if (out.length < n && !usadas.has(x.i)) poe(x); })); // quest pequena: completa com o que houver
     return shuffle(out);
   }
+  // Imagem de uma pergunta escrita à mão: sexto item da linha, { img, alt, credito }.
+  const foto = (f) => (f ? { img: f.img, imgAlt: f.alt, credito: f.credito, foto: true } : {});
   function buildQuestions(tid, n = 7) {
     const r = rand;
     let list;
@@ -167,7 +172,7 @@
     else {
       // prioriza perguntas ainda não vistas pelo jogador
       const seen = new Set(S.seenQ[tid] || []);
-      const all = D.Q[tid].map((row, i) => ({ i, q: row[0], a: row.slice(1) }));
+      const all = D.Q[tid].map((row, i) => ({ i, q: row[0], a: row.slice(1, 5), ...foto(row[5]) }));
       const novas = shuffle(all.filter((x) => !seen.has(x.i))), vistas = shuffle(all.filter((x) => seen.has(x.i)));
       if (novas.length < n) S.seenQ[tid] = [];
       list = equilibra([novas, vistas], n);
@@ -179,7 +184,7 @@
       const key = x.q + (x.img || '') + x.a[0];
       if (keys.has(key)) continue; keys.add(key);
       const opts = shuffle(x.a.map((text, k) => ({ text, ok: k === 0 })));
-      out.push({ q: x.q, img: x.img, imgAlt: x.imgAlt, opts, correct: opts.findIndex((o) => o.ok) });
+      out.push({ q: x.q, img: x.img, imgAlt: x.imgAlt, credito: x.credito, foto: x.foto, opts, correct: opts.findIndex((o) => o.ok) });
       if (out.length === n) break;
     }
     return out;

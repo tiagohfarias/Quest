@@ -29,7 +29,7 @@ Os botões "Continuar com o Google" e "Continuar com Facebook" aparecem na prime
 
 - Cerca de 17.900 perguntas (de 12 a mais de 200 por tópico). Os tópicos ficam em `js/data.js` e nos lotes de `js/topicos/`; as perguntas extras, em `js/perguntas/`. Em cada partida, no máximo uma pergunta tem a resposta certa como a mais comprida (`equilibra()` em `js/core.js`).
 - Capitais do Mundo, Bandeiras (com imagem) e Matemática Rápida são geradas na hora, então nunca se repetem do mesmo jeito.
-- Para adicionar perguntas, edite `js/data.js`: cada linha é `['pergunta', 'certa', 'errada', 'errada', 'errada']`.
+- Para adicionar perguntas, edite `js/data.js`: cada linha é `['pergunta', 'certa', 'errada', 'errada', 'errada']`. Para mostrar uma imagem, acrescente `{ img, alt, credito }` no fim da linha.
 - Para criar um tópico novo: acrescente-o em `TOPICS` e as perguntas em `Q` (`js/data.js`) e o ícone Phosphor "-fill" em `js/icons.js`.
 
 ## O que é simulado

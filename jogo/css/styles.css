@@ -540,6 +540,9 @@ main { padding: var(--s-4) var(--s-4) var(--s-16); max-width: 1000px; margin: 0 
 .question h2 { font: 700 var(--t-q)/1.2 var(--f-body); }
 .question .q-img { margin: 0 auto; width: min(240px, 60vw); aspect-ratio: 4 / 3; border-radius: var(--r-sm); overflow: hidden; border: 4px solid var(--paper); background: var(--paper); }
 .question .q-img img { width: 100%; height: 100%; object-fit: cover; }
+.question .q-img.foto { width: min(320px, 72vw); aspect-ratio: 3 / 2; }
+.question .q-img.foto img { object-fit: contain; }
+.q-credito { font-size: var(--t-14); opacity: .85; margin-top: calc(var(--s-2) * -1); }
 .answers { display: grid; gap: var(--s-3); padding-bottom: var(--s-4); }
 @media (min-width: 720px) { .answers { grid-template-columns: 1fr 1fr; margin-bottom: auto; } .answers .ans { min-height: 80px; } .question { flex: 0 1 auto; min-height: 240px; } .scorebar { margin-top: auto; } }
 .ans {
@@ -603,6 +606,7 @@ html:not([data-theme="dark"]) .topic-hero.tom-claro ~ .progress-card .lvl-num { 
 .revisao ol { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-4); }
 .revisao li { display: flex; gap: var(--s-3); padding-top: var(--s-4); border-top: 2px solid color-mix(in oklab, var(--on) 30%, transparent); }
 .revisao img { width: 64px; height: 48px; object-fit: cover; border-radius: var(--r-xs); flex: none; }
+.revisao img.foto { object-fit: contain; background: var(--paper); }
 .revisao b { display: flex; align-items: center; gap: 6px; margin: var(--s-1) 0; font-size: var(--t-18); }
 .revisao small { font-size: var(--t-14); opacity: .85; }
 .xp-box .lines { display: grid; gap: 4px; font-size: var(--t-14); color: var(--ink-2); font-weight: 650; }

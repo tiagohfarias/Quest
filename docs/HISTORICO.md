@@ -353,3 +353,10 @@ Atualizado em 17/12/2026. Resume o que já foi feito no jogo e o que ficou pende
 - **Guardadas:** 519 quests em `quests-guardadas/`, fora do que o jogo carrega.
 - **Progresso:** `migraQuests()` em `core.js` usa `js/topicos/juntadas.js` para levar XP, histórico e quests seguidas para a quest que ficou.
 - **Free Fire e Battle Royale:** novo nome de "Fortnite e Battle Royale" (o id continua `fortnite`).
+
+### 200 bandeiras e imagens nas perguntas (22/12/2026)
+
+- **Bandeiras:** a quest usa as 200 do projeto, e não só 58. As mais conhecidas (`D.CONHECIDOS`) saem em quase dois terços das perguntas. A bandeira gêmea da resposta certa (Chade e Romênia, Indonésia e Mônaco, Países Baixos e Luxemburgo) não entra nas alternativas.
+- **Imagem em qualquer quest:** sexto item da linha, `{ img, alt, credito }`. O formato está em `js/topicos/registrar.js`, e os arquivos ficam em `assets/perguntas/<id>/`.
+- **Partida:** as imagens carregam antes da primeira pergunta (espera no máximo 4 segundos), para o relógio não correr com a tela vazia.
+- **Trânsito e Placas:** 11 perguntas com placas desenhadas para o jogo. Corrigida a que dizia que a placa de advertência é triangular: no Brasil ela é um losango.

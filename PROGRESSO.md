@@ -12,11 +12,11 @@ Ao concluir uma pendência, tire-a daqui e registre o que foi feito no fim de `d
 
 ### Mais perguntas por quest
 
-- Meta: 100 ou mais por quest, com imagens. 113 das 215 já chegaram lá; 78 ainda têm só 12.
+- Meta: 100 ou mais por quest, com imagens. 113 das 215 já chegaram lá; 77 ainda têm só 12.
 - Formato: `jogo/js/perguntas/<id>.js` com `QMAIS('<id>', [...])`, e a tag dele no `index.html`.
 - Próximas: a primeira leva está em `docs/ANALISE-QUESTS.md`, na seção "Por onde começar a encher".
-- Antes das perguntas com foto: aceitar imagem no formato das perguntas escritas à mão. Hoje só Bandeiras mostra imagem.
-- Bandeiras e Capitais sorteiam menos de 60 países; as bandeiras dos 200 já estão no projeto.
+- Perguntas com imagem: o formato está em `js/topicos/registrar.js`. Já usam: Bandeiras e Trânsito e Placas.
+- Capitais ainda sorteia só 56 países: falta escrever a capital dos outros em `js/data.js`.
 - "Free Fire e Battle Royale" ainda tem poucas perguntas de Free Fire.
 
 ### Respostas certas compridas demais

@@ -3,7 +3,9 @@
    { id, name, full?, cat, color, icon, titles: [6 títulos], q: [[pergunta, correta, errada, errada, errada], ...] }
    name é o nome curto, que cabe em até 2 linhas no ícone da quest. full (opcional) é o nome completo,
    mostrado na tela de abertura da quest; sem full, a abertura usa o name.
-   A primeira alternativa é sempre a correta (as alternativas são embaralhadas na partida). */
+   A primeira alternativa é sempre a correta (as alternativas são embaralhadas na partida).
+   Pergunta com imagem: um sexto item, { img: 'assets/perguntas/<id>/arquivo.svg', alt: 'descrição que não entrega a resposta',
+   credito: 'Foto: Autor, licença' }. O credito é opcional; use quando a licença da imagem pedir. */
 (function () {
   'use strict';
   const D = window.QDATA;
@@ -31,9 +33,11 @@
   window.QMAIS = function (id, list) {
     const arr = D.Q[id];
     if (!arr) { console.warn('Quest: perguntas extras para tópico inexistente:', id); return; }
-    const seen = new Set(arr.map((r) => r[0].trim().toLowerCase()));
+    // a mesma pergunta ("O que esta placa indica?") pode aparecer com imagens diferentes
+    const chave = (r) => r[0].trim().toLowerCase() + (r[5] ? r[5].img : '');
+    const seen = new Set(arr.map(chave));
     for (const r of list) {
-      const k = r[0].trim().toLowerCase();
+      const k = chave(r);
       if (seen.has(k)) continue;
       seen.add(k); arr.push(r);
     }
