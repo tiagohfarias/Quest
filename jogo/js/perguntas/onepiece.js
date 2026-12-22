@@ -54,3 +54,43 @@ QMAIS('onepiece', [
   ['Quem interpreta Luffy na série live-action?', 'Iñaki Godoy', 'Mackenyu', 'Jacob Gibson', 'Taz Skylar'],
   ['Qual homem-peixe tubarão dominava a vila de Nami?', 'Arlong', 'Jinbe', 'Hatchan', 'Hody']
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('onepiece', [
+  ['Qual oficial da Marinha é o caçador da fumaça?', 'Smoker', 'Garp', 'Coby', 'Aokiji'],
+  ['Qual espadachim da Marinha se parece com Kuina?', 'Tashigi', 'Hina', 'Boa', 'Perona'],
+  ['Quem era a amiga de infância de Zoro que morreu?', 'Kuina', 'Tashigi', 'Nojiko', 'Kaya'],
+  ['Como se chama a espada branca de Zoro, herança de Kuina?', 'Wado Ichimonji', 'Enma', 'Shusui', 'Sandai Kitetsu'],
+  ['Quem é a irmã de Nami?', 'Nojiko', 'Kaya', 'Vivi', 'Robin'],
+  ['Quem criou Nami e se sacrificou por ela?', 'Bell-mère', 'Dadan', 'Zeff', 'Hiriluk'],
+  ['Quem deu o chapéu ao Chopper?', 'Doutor Hiriluk', 'Doutora Kureha', 'Luffy', 'Dalton'],
+  ['Qual flor o Dr. Hiriluk queria ver na neve?', 'Cerejeira', 'Rosa', 'Girassol', 'Lírio'],
+  ['Qual organização secreta Crocodile liderava?', 'Baroque Works', 'CP9', 'Donquixote', 'Germa 66'],
+  ['Com que nome Robin trabalhava para Crocodile?', 'Miss All Sunday', 'Miss Wednesday', 'Miss Valentine', 'Miss Doublefinger'],
+  ['Qual pato é o companheiro de Vivi?', 'Karoo', 'Pell', 'Chaka', 'Laboon'],
+  ['Qual baleia espera um bando na entrada da Grand Line?', 'Laboon', 'Moby Dick', 'Surume', 'Wadatsumi'],
+  ['De qual bando antigo Brook fazia parte?', 'Rumbar', 'Roger', 'Rocks', 'Sol'],
+  ['Em qual cidade os carpinteiros da Galley-La constroem navios?', 'Water Seven', 'Loguetown', 'Sabaody', 'Baltigo'],
+  ['Onde Robin grita "Eu quero viver"?', 'Enies Lobby', 'Alabasta', 'Ohara', 'Skypiea'],
+  ['Em qual ilha Robin nasceu, destruída pelo governo?', 'Ohara', 'Wano', 'Dressrosa', 'Zou'],
+  ['Quem é o vilão leopardo da CP9?', 'Rob Lucci', 'Kaku', 'Blueno', 'Spandam'],
+  ['O que acontece com o Going Merry?', 'É queimado em um funeral no mar', 'É vendido', 'Vira museu', 'É roubado'],
+  ['Quem é o vilão que rouba sombras em Thriller Bark?', 'Gecko Moria', 'Perona', 'Hogback', 'Absalom'],
+  ['Qual dor Zoro assume no lugar de Luffy em Thriller Bark?', 'Toda a dor de Luffy', 'A fome de Luffy', 'O sono de Luffy', 'O medo de Luffy'],
+  ['Qual frase Zoro diz depois de aguentar a dor?', 'Não aconteceu nada', 'Eu venci', 'Estou com sede', 'Foi fácil'],
+  ['Em qual arquipélago Luffy soca um nobre mundial?', 'Sabaody', 'Amazon Lily', 'Water Seven', 'Skypiea'],
+  ['Quem separa o bando em Sabaody?', 'Kuma', 'Kizaru', 'Sentomaru', 'Aokiji'],
+  ['Em qual prisão Luffy entra para salvar Ace?', 'Impel Down', 'Enies Lobby', 'Marineford', 'Udon'],
+  ['Onde acontece a guerra para salvar Ace?', 'Marineford', 'Impel Down', 'Sabaody', 'Mary Geoise'],
+  ['Qual fruta Barba Branca comeu?', 'Gura Gura no Mi', 'Yami Yami no Mi', 'Mera Mera no Mi', 'Bara Bara no Mi'],
+  ['Qual é o poder da fruta de Barba Branca?', 'Terremotos', 'Escuridão', 'Fogo', 'Veneno'],
+  ['Quem é o único com duas Akuma no Mi?', 'Barba Negra', 'Kaido', 'Shanks', 'Doflamingo'],
+  ['Quanto tempo o bando treina separado?', '2 anos', '6 meses', '5 anos', '1 mês'],
+  ['Qual ilha fica nas costas de um elefante?', 'Zou', 'Wano', 'Ohara', 'Punk Hazard'],
+  ['De qual família Sanji vem?', 'Vinsmoke', 'Donquixote', 'Charlotte', 'Kozuki'],
+  ['Com quem Sanji quase se casou à força?', 'Pudding', 'Nami', 'Pekoms', 'Reiju'],
+  ['Qual samurai de Wano era o mestre de Momonosuke e foi cozido em óleo?', 'Kozuki Oden', 'Kin\'emon', 'Denjiro', 'Ryuma'],
+  ['Qual é o verdadeiro nome da fruta de Luffy?', 'Hito Hito no Mi, modelo Nika', 'Goro Goro no Mi', 'Mera Mera no Mi, modelo Sol', 'Ope Ope no Mi'],
+  ['Qual arma Usopp usa no começo?', 'Estilingue', 'Espada', 'Arpão', 'Chicote'],
+  ['Com que arma Nami controla o clima?', 'Um bastão (Clima-Tact)', 'Um leque', 'Uma flauta', 'Um guarda-chuva']
+]);

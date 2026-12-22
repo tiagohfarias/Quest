@@ -94,3 +94,9 @@ QMAIS('roblox', [
   ['O que é um "trade" no Roblox?', 'Troca de itens entre jogadores', 'Corrida', 'Batalha', 'Denúncia'],
   ['O que fazer se alguém pedir para sair do Roblox e conversar em outro app?', 'Recusar e contar a um adulto', 'Aceitar na hora', 'Passar o telefone', 'Mandar foto']
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('roblox', [
+  ['Qual jogo do Roblox é de corrida de carros em estradas longas?', 'Driving Empire', 'Piggy', 'Doors', 'Arsenal'],
+  ['Qual jogo do Roblox simula a vida em uma cidade com polícia e bandidos realistas?', 'Emergency Response', 'Bee Swarm', 'Blade Ball', 'Fisch']
+]);

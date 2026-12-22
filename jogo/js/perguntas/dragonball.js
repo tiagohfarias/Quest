@@ -53,3 +53,43 @@ QMAIS('dragonball', [
   ['Quem dublou Vegeta no Brasil?', 'Alfredo Rollo', 'Wendel Bezerra', 'Luiz Antônio Lobue', 'Carlos Campanile'],
   ['Em qual clássico chinês a história de Dragon Ball foi inspirada?', 'Jornada ao Oeste', 'Mulan', 'A Arte da Guerra', 'Romance dos Três Reinos']
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('dragonball', [
+  ['Qual cantora de cabelo que muda ao espirrar aparece no começo?', 'Lunch', 'Bulma', 'Chi-Chi', 'Videl'],
+  ['Qual vilão azul pequeno quer dominar o mundo com as Esferas?', 'Pilaf', 'Freeza', 'Babidi', 'Garlic'],
+  ['Quem mora no alto da Torre Karin?', 'Mestre Karin', 'Kami-Sama', 'Senhor Popo', 'Dende'],
+  ['Quem guarda a Terra na plataforma do céu?', 'Kami-Sama', 'Senhor Kaioh', 'Mestre Kame', 'Karin'],
+  ['Quem é o ajudante de Kami-Sama?', 'Senhor Popo', 'Dende', 'Karin', 'Kibito'],
+  ['Quem virou o Kami-Sama depois da fusão com Piccolo?', 'Dende', 'Popo', 'Karin', 'Moori'],
+  ['Qual competição acontece várias vezes no começo da série?', 'Torneio de Artes Marciais', 'Corrida de nuvens', 'Copa das Esferas', 'Duelo de dragões'],
+  ['Com que nome falso Mestre Kame luta no torneio?', 'Jackie Chun', 'Bruce Lee', 'Mr. Roshi', 'Chun Li'],
+  ['Quem ganha de Goku no primeiro torneio?', 'Jackie Chun', 'Tenshinhan', 'Kuririn', 'Yamcha'],
+  ['Quantos olhos tem Tenshinhan?', '3', '2', '4', '1'],
+  ['Quem é o pequeno amigo de Tenshinhan?', 'Chaos', 'Kuririn', 'Puar', 'Oolong'],
+  ['Quem é o assassino contratado pela Red Ribbon?', 'Tao Pai Pai', 'General Blue', 'Tambourine', 'Murasaki'],
+  ['Quem treina Yamcha e flutua ao lado dele?', 'Puar', 'Oolong', 'Chaos', 'Karin'],
+  ['Quem matou Goku pela primeira vez, com seu consentimento?', 'Piccolo', 'Raditz', 'Vegeta', 'Freeza'],
+  ['Quem chega à Terra junto com Vegeta?', 'Nappa', 'Raditz', 'Zarbon', 'Ginyu'],
+  ['Que criaturinhas verdes Nappa planta para lutar?', 'Saibaimans', 'Namekuseijins', 'Cell Juniors', 'Kaiohshins'],
+  ['Quem corta a cauda de Vegeta macaco?', 'Yajirobe', 'Kuririn', 'Gohan', 'Goku'],
+  ['Quais são os capangas elegantes de Freeza?', 'Zarbon e Dodoria', 'Raditz e Nappa', 'Ginyu e Jeice', 'Cui e Appule'],
+  ['Quantas transformações Freeza mostra em Namekusei, contando a última?', '4 formas', '2 formas', '6 formas', '1 forma'],
+  ['Quem corta Freeza ao meio na Terra?', 'Trunks do futuro', 'Goku', 'Vegeta', 'Piccolo'],
+  ['Quem alerta sobre os androides, vindo do futuro?', 'Trunks', 'Gohan', 'Goten', 'Bills'],
+  ['Qual doença Goku pega na saga dos androides?', 'Uma do coração', 'Uma gripe forte', 'Uma cegueira', 'Uma alergia'],
+  ['Onde Goku e Gohan treinam antes dos Jogos de Cell?', 'Sala do Tempo', 'Planeta Kaioh', 'Torre Karin', 'Namekusei'],
+  ['Quanto tempo de fora vale um ano na Sala do Tempo?', 'Um dia', 'Uma hora', 'Um mês', 'Uma semana'],
+  ['Qual forma Gohan alcança contra Cell?', 'Super Saiyajin 2', 'Super Saiyajin 3', 'Super Saiyajin Blue', 'Super Saiyajin 4'],
+  ['O que faz Gohan explodir de raiva contra Cell?', 'A morte do Androide 16', 'A derrota de Vegeta', 'A fuga de Kuririn', 'A queda de Piccolo'],
+  ['Quem é a filha de Mr. Satan?', 'Videl', 'Pan', 'Marron', 'Erasa'],
+  ['Qual herói mascarado Gohan inventa na escola?', 'Grande Saiyaman', 'Super Gohan', 'Capitão Justiça', 'Homem-Cápsula'],
+  ['Quem se sacrifica contra Majin Boo abraçando o filho antes?', 'Vegeta', 'Goku', 'Piccolo', 'Kuririn'],
+  ['Qual forma de cabelo comprido Goku mostra contra Boo?', 'Super Saiyajin 3', 'Super Saiyajin 2', 'Super Saiyajin 4', 'Super Saiyajin God'],
+  ['Como Goku derrota Kid Boo?', 'Com uma Genki Dama', 'Com um Kamehameha', 'Com a espada Z', 'Com a fusão'],
+  ['Quem é a reencarnação boa de Boo?', 'Uub', 'Pan', 'Goten', 'Trunks'],
+  ['Quem é o Goku de cabelo rosa em Dragon Ball Super?', 'Goku Black', 'Vegetto', 'Broly', 'Zamasu puro'],
+  ['Qual é o irmão gêmeo de Bills, do Universo 6?', 'Champa', 'Toppo', 'Quitela', 'Vados'],
+  ['Quem é o assassino que para o tempo no Universo 6?', 'Hit', 'Jiren', 'Cabba', 'Frost'],
+  ['Quem é o rei de tudo, pequenino e temido?', 'Zeno', 'Whis', 'Kaioh', 'Champa']
+]);
