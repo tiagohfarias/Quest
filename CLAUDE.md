@@ -19,7 +19,8 @@ Tudo roda no navegador: os adversários são simulados e o progresso fica no `lo
 
 - Cor de quest só para quest, azul (`--marca`) na interface, amarelo (`--zap`) só para jogar e vencer.
 - Base sólida só no que se toca. Na partida, os pontos no topo já mostram quem ganha: sem placar por rodada.
-- Nada de atividade social inventada: rivais são robôs e o texto diz isso.
+- Nada de atividade social inventada. Os rivais são robôs só durante o desenvolvimento; no futuro serão pessoas.
+- Na entrada, não cite robôs nem o número de quests: os dois vão mudar.
 - A frase da entrada, "Jogue, aprenda e evolua a cada pergunta.", fica.
 
 ## Onde consultar (só quando necessário)
