@@ -368,3 +368,10 @@ Atualizado em 17/12/2026. Resume o que já foi feito no jogo e o que ficou pende
 - **Perguntas "Qual destes…":** `QMAIS` aceita o mesmo texto com outra resposta certa, porque nelas o que muda são as alternativas.
 - **Termos:** nesta quest, os tipos passaram a ser sempre "Planta" e "Terrestre" (antes misturavam com "Grama" e "Terra"), e o fenômeno de Paldea virou "Terastalização".
 - **Repetidas:** duas perguntas iguais a outras foram para `quests-guardadas/repetidas.js`.
+
+### Free Fire e Battle Royale com 278 perguntas (22/12/2026)
+
+- **Tamanho:** de 12 para 278, em `js/perguntas/fortnite.js`: 184 novas de Free Fire (básico, modos, mapas, personagens, pets, armas, gírias, campeonatos e parcerias) e 82 de Fortnite, PUBG, Apex Legends, Warzone e do gênero.
+- **Fontes:** Wikipédia, Esportelândia, Esports.net, Vandal e buscas. O site Free Fire Mania bloqueia leitura automática e não foi lido.
+- **O que ficou de fora:** números que a Garena muda a cada atualização (dano, recarga, pontos de patente) e nomes de habilidade em que as fontes discordam.
+- **Pode envelhecer:** as perguntas do bloco de campeonatos valem até o mundial de 2026; as que contam títulos dizem isso no texto.
