@@ -25,7 +25,9 @@ O jogo precisa ser aberto por `localhost` (não clicando direto no `index.html`)
 ## O que tem aqui
 
 - `jogo/` — o jogo completo (HTML, CSS, JS, fontes, bandeiras e ícones). Detalhes em `jogo/LEIA-ME.md`.
-- `PROGRESSO.md` — histórico de tudo que já foi feito e próximos passos.
+- `PROGRESSO.md` — estado atual e pendências.
+- `docs/HISTORICO.md` — histórico do que já foi feito.
+- `docs/IDEIAS.md` — ideias para o futuro.
 - `NOMES-QUESTS.md` — nomes dos tópicos.
 - `Especificação ... .pdf` — especificação original de interface.
 - `serve_https.py` — servidor https em `localhost:8443` (só necessário para testar o login do Facebook; precisa de um certificado próprio em `.certs/`, que não vai para o GitHub).
