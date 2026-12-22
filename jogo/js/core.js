@@ -197,10 +197,19 @@
     return link ? `<a class="avatar ${cls}" style="${style}" href="#/perfil/${id}" aria-label="Perfil de ${esc(p.name)}">${inner}</a>`
       : `<span class="avatar ${cls}" style="${style}" aria-hidden="true">${inner}</span>`;
   }
-  function tile(t, sub) {
-    return `<a class="tile" href="#/t/${t.id}" style="--c:${t.color}" title="${esc(t.full || t.name)}"><span class="tile-ico">${icon(t.icon + '-fill')}</span><span>${esc(t.name)}</span>${sub ? `<small>${esc(sub)}</small>` : ''}</a>`;
+  // Quest de cor clara: o texto claro ficaria abaixo de 3:1, então o CSS (.tom-claro) usa texto escuro.
+  const tons = {};
+  function tom(color) {
+    if (!(color in tons)) {
+      const [r, g, b] = [1, 3, 5].map((i) => parseInt(color.slice(i, i + 2), 16) / 255).map((v) => (v <= .04045 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4));
+      tons[color] = 1.015 / (.2126 * r + .7152 * g + .0722 * b + .05) < 3 ? ' tom-claro' : '';
+    }
+    return tons[color];
   }
-  function badge(t, size) { return `<span class="topic-badge" style="--c:${t.color};${size ? `--sz:${size}px` : ''}">${icon(t.icon + '-fill')}</span>`; }
+  function tile(t, sub) {
+    return `<a class="tile${tom(t.color)}" href="#/t/${t.id}" style="--c:${t.color}" title="${esc(t.full || t.name)}"><span class="tile-ico">${icon(t.icon + '-fill')}</span><span>${esc(t.name)}</span>${sub ? `<small>${esc(sub)}</small>` : ''}</a>`;
+  }
+  function badge(t, size) { return `<span class="topic-badge${tom(t.color)}" style="--c:${t.color};${size ? `--sz:${size}px` : ''}">${icon(t.icon + '-fill')}</span>`; }
   function ago(ts) {
     const s = Math.max(1, Math.round((Date.now() - ts) / 1000));
     if (s < 60) return 'agora'; const m = Math.round(s / 60); if (m < 60) return `há ${m} min`;
@@ -208,7 +217,9 @@
     return new Date(ts).toLocaleDateString('pt-BR');
   }
   const fmt = (n) => Number(n).toLocaleString('pt-BR');
-  function followersOfTopic(tid) { const r = rng('f:' + tid)(); return Math.round(8000 + r * 120000) + (S.followsTopics.includes(tid) ? 1 : 0); }
+  // Total real de perguntas; 0 nas quests que geram as perguntas na hora (capitais, bandeiras, matemática).
+  const GERADAS = ['capitais', 'bandeiras', 'matematica'];
+  const questionCount = (tid) => (GERADAS.includes(tid) ? 0 : (D.Q[tid] || []).length);
 
   function toast(text, action) {
     let w = $('.toast-wrap'); if (!w) { w = document.createElement('div'); w.className = 'toast-wrap'; w.setAttribute('role', 'status'); document.body.append(w); }
@@ -234,6 +245,6 @@
     get S() { return S; }, load, save, reset, isGuest, startGuest, endGuest,
     levelInfo, xpStep, gStep, titleFor, globalTitle, myXp, myTotalXp, myGlobal, botXp,
     buildQuestions, play,
-    icon, flag, avatar, tile, badge, ago, fmt, initials, followersOfTopic, toast, notify, unreadNotifs, unreadChats
+    icon, flag, avatar, tile, badge, ago, fmt, initials, tom, questionCount, toast, notify, unreadNotifs, unreadChats
   };
 })();

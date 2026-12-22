@@ -6,7 +6,7 @@ Abra o arquivo `index.html` em qualquer navegador moderno (Chrome, Edge, Firefox
 
 - **Primeira abertura:** nome, país, escolha de pelo menos 3 tópicos (agrupados por categoria) e sugestões de jogadores para seguir.
 - **1004 tópicos** em 16 categorias (Filmes e TV, Música, Esportes, Ciência, Natureza e Animais, Tecnologia, Geografia, Brasil, Games, Arte e Cultura, Livros e Literatura, Idiomas, Estilo de vida, Comida e Bebida, História e Conhecimentos gerais), cada um com cor e ícone próprios e seis títulos temáticos por faixa de nível.
-- **Partida 1x1:** busca de oponente, tela de confronto com "VS", 7 perguntas de 10 segundos, pontos por velocidade (até 20), última pergunta em dobro, placar ao vivo, verde/vermelho na resposta e a escolha do rival marcada, transição com os pontos da rodada.
+- **Partida 1x1:** busca de oponente, tela de confronto com "VS", 7 perguntas de 10 segundos, pontos por velocidade (até 20), última pergunta em dobro, resposta afundada até a revelação (o placar só sobe nela), verde/vermelho na resposta e a escolha do rival marcada, transição com os pontos da rodada.
 - **Resultado:** vitória, derrota ou empate, XP com barra enchendo, subida de nível e de título, revanche, seguir, conversar e jogar de novo.
 - **Progressão:** nível e título por tópico, nível geral, conquistas e estatísticas.
 - **Social:** rankings (Amigos, País, Mundo), feed do início e de cada tópico com posts, curtidas e comentários, perfis com seguir/desafiar/mensagem, chat, notificações (desafios, seguidores, mensagens).

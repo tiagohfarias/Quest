@@ -294,3 +294,10 @@ Atualizado em 17/12/2026. Resume o que já foi feito no jogo e o que ficou pende
 
 - Criados `CLAUDE.md` (regras) e `docs/HISTORICO.md` (este arquivo). O `PROGRESSO.md` ficou só com o estado atual e as pendências.
 - 57 scripts de `jogo/js/perguntas/` (de `jardinagem.js` a `punk.js`) estavam com o `?v=` vazio no `jogo/index.html`. Agora usam `?v=2026122201`.
+
+### Revisão de design, etapa 1 (21/12/2026)
+
+- **Contraste:** `Q.tom(cor)` (em `core.js`) dá a classe `tom-claro` às quests em que o texto claro ficaria abaixo de 3:1 (232 de 1.004). O CSS troca `--on`, a cor do texto sobre a quest, para escuro.
+- **Resposta:** a opção tocada fica afundada (`.ans.presa`) e faz som. Os pontos dos dois só entram na revelação; um anel no avatar avisa que o rival respondeu.
+- **Números inventados:** saíram seguidores e "partidas hoje" da página da quest; entraram o total real de perguntas e o recorde do jogador. "Populares", que era sorteado, virou "Com mais perguntas".
+- **Faltam:** etapa 2 (Início como palco e amarelo sempre na ação principal) e etapa 3 (carta de jogador, medalhas e nível nos ícones).
