@@ -111,7 +111,6 @@
       <section class="entrada-jogo"><span class="logo"><span class="logo-mark" aria-hidden="true"></span>Quest</span>
         <h1><span>Sete perguntas. </span><span>Dez segundos cada. </span><span>A última vale o dobro.</span></h1>
         <p class="entrada-frase">Jogue, aprenda e evolua a cada pergunta.</p>
-        <p>São ${fmt(D.TOPICS.length)} quests, de Cinema a Egito Antigo. Os rivais são robôs, cada um bom em seus assuntos.</p>
         <button type="button" class="btn zap xl" data-guest>${icon('lightning-fill')}Jogar sem conta</button>
       </section>
       <section class="entrada-conta"><div>
