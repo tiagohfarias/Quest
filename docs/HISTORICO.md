@@ -318,8 +318,8 @@ Atualizado em 17/12/2026. Resume o que já foi feito no jogo e o que ficou pende
 
 ### Redesign de Quests e do menu lateral (21/12/2026)
 
-- **Peças das quests:** `piece()` em `core.js` desenha todo `.tile-ico`: gradiente na cor da quest, base sólida, sobe com o mouse e afunda no clique. Cada quest tem sempre o mesmo detalhe de fundo (`.d0` a `.d3`: anel, luz, cantos ou pontos).
+- **Peças das quests:** `piece()` em `core.js` desenha todo `.tile-ico`: cor lisa, base sólida, sobe com o mouse e afunda no clique. Uma versão com gradiente e detalhes de fundo foi testada e descartada: Tiago prefere ícones limpos.
 - **Quests:** cada seção é uma prateleira (`.shelf`) com "Ver mais" à direita: uma fileira no computador, duas no celular. "Suas quests" mostra nível e barra de XP (`tile(t, { prog: true })`).
 - **Faixas que rolam para o lado:** `faixa()` e `ligarFaixas()` em `screens.js` trocam a barra do navegador por setas nas pontas (categorias, Início e Mensagens).
-- **Menu lateral:** cartão na cor do jogador com XP, ícones em peças coloridas, item atual em relevo com peça amarela. Idioma e acessibilidade ficam em `.side-tools`, no rodapé.
+- **Menu lateral:** cartão na cor do jogador com XP, ícones em peças coloridas; o item atual fica em relevo e mantém a cor da peça. Idioma e acessibilidade ficam em `.side-tools`, no rodapé.
 - **Nomes de quest:** sem limite de linhas. Antes, 10 nomes de três linhas eram cortados no celular.

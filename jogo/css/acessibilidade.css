@@ -49,7 +49,6 @@ html.a11y-contrast[data-theme="dark"] { --ink-2: #F3F1EB; --ink-3: #DCD9E2; --li
 html.a11y-contrast :is(.muted, small, .hint, time) { opacity: 1; }
 html.a11y-contrast :is(.stage p, .stage small, .topic-hero .stats, .seek p, .fighter .meta, .result .sub, .q-count, .sb-player .name, .guest-note) { opacity: 1; }
 html.a11y-contrast .ans.dim { opacity: .75; }
-html.a11y-contrast .tile-ico::before { display: none; }
 html.a11y-contrast :is(.shelf, .cat-chips a, .side-tools button, .nav a[aria-current="page"]) { outline: 2px solid var(--line); outline-offset: -2px; }
 html.a11y-contrast :is(.cat-chips a, .side-tools button, .nav a):focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
 

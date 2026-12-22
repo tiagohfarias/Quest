@@ -207,8 +207,8 @@
     return tons[color];
   }
   const DOMINADA = 10; // nível em que a quest ganha moldura dourada
-  // A peça da quest: cor, ícone e um de quatro detalhes de fundo, sempre o mesmo para cada quest.
-  function piece(t, extra = '') { return `<span class="tile-ico d${hash('peca:' + t.id) % 4}${tom(t.color)}" style="--c:${t.color}">${icon(t.icon + '-fill')}${extra}</span>`; }
+  // A peça da quest: cor lisa e ícone.
+  function piece(t, extra = '') { return `<span class="tile-ico${tom(t.color)}" style="--c:${t.color}">${icon(t.icon + '-fill')}${extra}</span>`; }
   // prog: mostra nível e barra de XP embaixo do nome, no lugar do número sobre a peça.
   function tile(t, { prog = false } = {}) {
     const xp = myXp(t.id), l = levelInfo(xp), L = l.level, top = xp > 0 && L >= DOMINADA;
