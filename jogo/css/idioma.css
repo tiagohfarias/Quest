@@ -61,13 +61,8 @@
 
 /* Com o menu do jogo aberto na tela, o botão vai para o menu lateral. */
 body:has(.shell) .lang-fab { display: none; }
-.lang-side {
-  display: flex; align-items: center; gap: var(--s-3); width: 100%; margin-top: var(--s-4);
-  padding: 12px var(--s-3); border: 2px solid var(--line); border-radius: var(--r-sm); background: transparent;
-  font-weight: 650; color: var(--ink-2); text-align: left;
-}
-.lang-side:hover { background: var(--surface-2); color: var(--ink); }
-.lang-side .lang-now { margin-left: auto; font-weight: 700; color: var(--ink); font-size: var(--t-14); max-width: 50%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+/* No menu lateral o visual vem de .side-tools (styles.css); o valor atual fica só para leitor de tela. */
+.lang-side .lang-now { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 /* Aviso enquanto a tradução carrega */
 .lang-wait {
   position: fixed; left: 50%; bottom: 20px; translate: -50% 0; z-index: 95;

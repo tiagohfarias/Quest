@@ -171,7 +171,7 @@
       b.innerHTML = `${svg('access')}<span>Acessibilidade</span><b class="a11y-now"></b>`;
       b.addEventListener('click', open);
       const lang = side.querySelector('.lang-side'), foot = side.querySelector('.side-foot');
-      if (lang) lang.after(b); else if (foot) side.insertBefore(b, foot); else side.append(b);
+      if (lang) lang.after(b); else if (foot) foot.before(b); else side.append(b);
     }
     // O botão flutuante fica à esquerda do de idioma, qualquer que seja a largura dele.
     const lf = document.querySelector('.lang-fab');

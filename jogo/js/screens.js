@@ -5,16 +5,30 @@
   const S = () => Q.S;
 
   // ---------- Helpers de dados ----------
+  const calm = () => document.documentElement.classList.contains('a11y-calm') || matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // Faixa que rola para o lado sem barra do navegador: setas nas pontas, só quando há mais para aquele lado.
+  function faixa(html) {
+    const seta = (lado, n) => `<button type="button" class="seta ${lado}" data-seta="${n}" tabindex="-1" aria-hidden="true">${icon('caret-right')}</button>`;
+    return `<div class="faixa">${seta('antes', -1)}${html}${seta('depois', 1)}</div>`;
+  }
+  function ligarFaixas(root) {
+    $$('.faixa', root).forEach((f) => {
+      const p = f.children[1];
+      const fit = () => { f.classList.toggle('tem-antes', p.scrollLeft > 4); f.classList.toggle('tem-depois', p.scrollLeft < p.scrollWidth - p.clientWidth - 4); };
+      p.addEventListener('scroll', fit, { passive: true }); new ResizeObserver(fit).observe(p); fit();
+      f.addEventListener('click', (e) => { const b = e.target.closest('[data-seta]'); if (b) p.scrollBy({ left: b.dataset.seta * p.clientWidth * .7, behavior: calm() ? 'auto' : 'smooth' }); });
+    });
+  }
   function myTopics() { return S().followsTopics.map((id) => topicById[id]).filter(Boolean); }
   function recommended() {
     // tópicos das mesmas categorias dos seus interesses que você ainda não segue
     const cats = new Set(S().interests.map((id) => topicById[id].cat));
     const pool = D.TOPICS.filter((t) => !S().followsTopics.includes(t.id));
-    return pool.filter((t) => cats.has(t.cat)).concat(pool.filter((t) => !cats.has(t.cat))).slice(0, 8);
+    return pool.filter((t) => cats.has(t.cat)).concat(pool.filter((t) => !cats.has(t.cat))).slice(0, 24);
   }
   // Quest do dia: sorteada pela data, igual para todo mundo.
   function questOfDay() { const d = new Date(); return Q.pick(D.TOPICS, Q.rng(`dia:${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`)); }
-  function biggest() { return D.TOPICS.slice().sort((a, b) => Q.questionCount(b.id) - Q.questionCount(a.id)).slice(0, 8); }
+  function biggest() { return D.TOPICS.slice().sort((a, b) => Q.questionCount(b.id) - Q.questionCount(a.id)).slice(0, 24); }
   function postsFor({ topic, author, home } = {}) {
     const mine = S().posts;
     let list;
@@ -113,8 +127,8 @@
     const order = p.favs.map((id) => topicById[id]).concat(D.TOPICS.filter((t) => !p.favs.includes(t.id)));
     const dlg = document.createElement('dialog'); dlg.className = 'card';
     dlg.style.cssText = 'padding:24px;max-width:520px;width:calc(100% - 32px);border:0;border-radius:22px;background:var(--surface);color:var(--ink)';
-    dlg.innerHTML = `<div class="page-head" style="margin-bottom:16px"><h2 class="h-section">Desafiar ${esc(p.name.split(' ')[0])} em…</h2><button class="icon-btn" data-x aria-label="Fechar">${icon('x')}</button></div>
-      <div class="grid-tiles">${order.map((t) => `<button class="pick${Q.tom(t.color)}" data-t="${t.id}" title="${esc(t.full || t.name)}" style="--c:${t.color}" aria-pressed="false"><span class="tile-ico">${icon(t.icon + '-fill')}</span>${esc(t.name)}</button>`).join('')}</div>`;
+    dlg.innerHTML = `<div class="page-head" style="margin-bottom:16px;flex-wrap:nowrap"><h2 class="h-section">Desafiar ${esc(p.name.split(' ')[0])} em…</h2><button class="icon-btn" data-x aria-label="Fechar">${icon('x')}</button></div>
+      <div class="grid-tiles">${order.map((t) => `<button class="pick" data-t="${t.id}" title="${esc(t.full || t.name)}" style="--c:${t.color}" aria-pressed="false">${Q.piece(t)}${esc(t.name)}</button>`).join('')}</div>`;
     document.body.append(dlg); dlg.showModal();
     dlg.addEventListener('close', () => dlg.remove());
     dlg.addEventListener('click', (e) => {
@@ -167,7 +181,7 @@
       <div class="onb-hero"><span class="logo"><span class="logo-mark" aria-hidden="true"></span>Quest</span>
       <h1 class="h-display">Jogue, aprenda e evolua a cada pergunta.</h1>
       <p class="muted">Desafie outras pessoas, teste o que você sabe e aprenda algo novo a cada partida.</p></div>
-      <div class="welcome-topics" aria-hidden="true">${shown.map((t) => `<span class="tile-ico${Q.tom(t.color)}" style="--c:${t.color}">${icon(t.icon + '-fill')}</span>`).join('')}</div>
+      <div class="welcome-topics" aria-hidden="true">${shown.map((t) => `${Q.piece(t)}`).join('')}</div>
       <div class="card form welcome-actions">
         <h2 class="h-section">Crie sua conta ou entre</h2>
         ${socialBlock('ou')}
@@ -402,7 +416,7 @@
         root.innerHTML = `<div class="onb"><div class="onb-card">
           <div class="onb-hero"><h1 class="h-display">Do que você manja?</h1><p class="muted">Escolha pelo menos 3. Isso monta sua vitrine e seu feed.</p></div>
           ${steps(1)}${stepNav()}
-          ${D.CATEGORIES.map((c) => { const list = D.TOPICS.filter((t) => t.cat === c.id); if (!list.length) return ''; return `<section class="pick-cat"><h2 class="pick-cat-name">${esc(c.name)} <small class="muted">${list.length}</small></h2><div class="pick-grid">${list.map((t, i) => `<button class="pick${Q.tom(t.color)}" data-t="${t.id}" title="${esc(t.full || t.name)}" style="--c:${t.color}" aria-pressed="${draft.topics.includes(t.id)}"${i >= 9 && !draft.topics.includes(t.id) ? ' hidden' : ''}><span class="tile-ico">${icon(t.icon + '-fill')}</span>${esc(t.name)}<span class="tick">${icon('check')}</span></button>`).join('')}</div>${list.length > 9 ? `<button type="button" class="btn sm ghost more-btn" data-pick-more>Ver mais ${list.length - 9} ${list.length === 10 ? 'quest' : 'quests'}</button>` : ''}</section>`; }).join('')}
+          ${D.CATEGORIES.map((c) => { const list = D.TOPICS.filter((t) => t.cat === c.id); if (!list.length) return ''; return `<section class="pick-cat"><h2 class="pick-cat-name">${esc(c.name)} <small class="muted">${list.length}</small></h2><div class="pick-grid">${list.map((t, i) => `<button class="pick" data-t="${t.id}" title="${esc(t.full || t.name)}" style="--c:${t.color}" aria-pressed="${draft.topics.includes(t.id)}"${i >= 9 && !draft.topics.includes(t.id) ? ' hidden' : ''}>${Q.piece(t)}${esc(t.name)}<span class="tick">${icon('check')}</span></button>`).join('')}</div>${list.length > 9 ? `<button type="button" class="btn sm ghost more-btn" data-pick-more>Ver mais ${list.length - 9} ${list.length === 10 ? 'quest' : 'quests'}</button>` : ''}</section>`; }).join('')}
           <button class="btn zap xl block" data-next disabled>Escolha 3 quests</button></div></div>`;
         const next = $('[data-next]', root);
         const upd = () => { const n = draft.topics.length; next.disabled = n < 3; next.textContent = n < 3 ? `Escolha mais ${3 - n}` : `Continuar com ${n} quests`; };
@@ -497,13 +511,14 @@
       <section class="section"><div class="section-head"><h2 class="h-section">Como funciona uma partida</h2></div>
         <ol class="guest-steps">${steps.map(([ic, h, p], i) => `<li class="card"><span class="n">${i + 1}</span>${icon(ic)}<b>${h}</b><p class="muted">${p}</p></li>`).join('')}</ol></section>
       <section class="section"><div class="section-head"><h2 class="h-section">Escolha uma quest para testar</h2><a href="#/topicos">Ver todos</a></div>
-        <div class="rail">${D.TOPICS.filter((t) => GUEST_DEMO.includes(t.id) || S().followsTopics.includes(t.id)).map((t) => tile(t)).join('')}</div></section>
+        ${faixa(`<div class="rail">${D.TOPICS.filter((t) => GUEST_DEMO.includes(t.id) || S().followsTopics.includes(t.id)).map((t) => tile(t)).join('')}</div>`)}</section>
       <section class="section"><div class="section-head"><h2 class="h-section">Visitante ou conta?</h2></div>
         <div class="guest-compare">
           <div class="card"><h3>No modo visitante</h3><ul>${free.map((x) => `<li>${icon('check')}${esc(x)}</li>`).join('')}</ul><p class="muted">Nada fica salvo: ao fechar a aba, tudo recomeça.</p></div>
           <div class="card plus"><h3>Com uma conta</h3><ul>${free.concat(paid).map((x) => `<li>${icon('check')}${esc(x)}</li>`).join('')}</ul><button class="btn zap block" data-guest-exit>Criar conta</button></div>
         </div></section>`;
     root.querySelector('[data-quick]').addEventListener('click', () => Q.match.start(demo.id));
+    ligarFaixas(root);
   }
   const LOCKED = { perfil: 'Perfis', mensagens: 'Mensagens', notificacoes: 'Notificações', sugerir: 'Sugerir perguntas', ajustes: 'Ajustes' };
   screens.guestLocked = function (root, what) {
@@ -523,10 +538,11 @@
       ${stage(last, { kicker: s.lastTopic ? 'Continue de onde parou' : 'Comece por aqui', sub: Q.titleFor(last.id, lvl.level), lvl })}
       ${challenges.length ? `<section class="section" data-duels><div class="section-head"><h2 class="h-section">${challenges.length === 1 ? 'Você foi desafiado' : 'Desafios para você'}</h2></div><div class="duels">${challenges.map((n) => duel(n)).join('')}</div></section>` : ''}
       <section class="section"><div class="section-head"><h2 class="h-section">Suas quests</h2><a href="#/topicos">Ver todas</a></div>
-        <div class="rail">${myTopics().map((t) => tile(t)).join('') || '<p class="muted">Siga quests na vitrine.</p>'}</div></section>
+        ${faixa(`<div class="rail">${myTopics().map((t) => tile(t, { prog: true })).join('') || '<p class="muted">Siga quests na vitrine.</p>'}</div>`)}</section>
       <section class="section"><div class="section-head"><h2 class="h-section">Novidades</h2></div>
         ${feedHTML(postsFor({ home: true }), 'Siga jogadores e quests para encher o feed.')}</section>`;
     root.querySelector('[data-quick]').addEventListener('click', () => Q.match.start(last.id));
+    ligarFaixas(root);
     bindChallengeRows(root); bindPosts(root);
   };
   function challengeRow(n) {
@@ -551,21 +567,22 @@
       <form class="search" role="search"><label class="sr-only" for="srch">Buscar quests e jogadores</label>${icon('magnifying-glass')}<input id="srch" type="search" placeholder="Buscar quests, jogadores ou ID" value="${esc(q)}" autocomplete="off"></form>
       <div id="vit"></div>`;
     const vit = $('#vit', root), input = $('#srch', root);
-    const openCats = new Set();
-    // Cada categoria mostra só uma fileira: quantos ícones couberem na largura da tela.
+    const open = new Set();
+    // Cada prateleira mostra uma fileira (duas no celular); "Ver mais" abre o resto.
     function fitRows() {
-      vit.querySelectorAll('.grid-tiles[data-cat]').forEach((g) => {
-        const id = g.dataset.cat, tiles = [...g.children], btn = vit.querySelector(`[data-more="${id}"]`);
+      vit.querySelectorAll('.grid-tiles[data-row]').forEach((g) => {
+        const id = g.dataset.row, tiles = [...g.children], btn = vit.querySelector(`[data-more="${id}"]`);
         const cols = getComputedStyle(g).gridTemplateColumns.split(' ').filter(Boolean).length || 6;
-        const open = openCats.has(id), rest = tiles.length - cols;
-        tiles.forEach((t, i) => { t.hidden = !open && i >= cols; });
+        const show = cols < 5 ? cols * 2 : cols, isOpen = open.has(id), rest = tiles.length - show;
+        tiles.forEach((t, i) => { t.hidden = !isOpen && i >= show; });
         if (!btn) return;
         btn.hidden = rest <= 0;
-        btn.textContent = open ? 'Ver menos' : `Ver mais ${rest} ${rest === 1 ? 'quest' : 'quests'}`;
+        btn.textContent = isOpen ? 'Ver menos' : `Ver mais ${rest}`;
+        btn.setAttribute('aria-expanded', String(isOpen)); btn.setAttribute('aria-label', `${btn.textContent}: ${btn.dataset.nome}`);
       });
     }
     let fitCols = 0;
-    new ResizeObserver(() => { const g = vit.querySelector('.grid-tiles[data-cat]'); if (!g) return; const n = getComputedStyle(g).gridTemplateColumns.split(' ').length; if (n !== fitCols) { fitCols = n; fitRows(); } }).observe(vit);
+    new ResizeObserver(() => { const g = vit.querySelector('.grid-tiles[data-row]'); if (!g) return; const n = getComputedStyle(g).gridTemplateColumns.split(' ').length; if (n !== fitCols) { fitCols = n; fitRows(); } }).observe(vit);
     function draw() {
       const term = input.value.trim().toLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu, '');
       const norm = (s) => s.toLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu, '');
@@ -573,27 +590,26 @@
         const ts = D.TOPICS.filter((t) => norm(t.name).includes(term) || norm(t.full || '').includes(term) || norm(D.CATEGORIES.find((c) => c.id === t.cat).name).includes(term));
         const digits = term.replace(/[\s#]/g, '');
         const ps = D.PLAYERS.filter((p) => norm(p.name).includes(term) || (/^\d{3,}$/.test(digits) && Q.playerCode(p.id).includes(digits)));
-        vit.innerHTML = `<section class="section"><div class="section-head"><h2 class="h-section">Quests</h2></div>${ts.length ? `<div class="grid-tiles">${ts.map((t) => tile(t)).join('')}</div>` : '<p class="muted">Nenhuma quest com esse nome.</p>'}</section>
-          <section class="section"><div class="section-head"><h2 class="h-section">Jogadores</h2></div>${ps.length ? `<div class="card list" style="padding:8px">${ps.map((p) => `<a class="row-item" href="#/perfil/${p.id}" style="text-decoration:none">${avatar(p.id)}<p class="who"><span><b>${esc(p.name)} ${flag(p.country)}</b><small>${esc(Q.globalTitle(Q.personGlobal(p.id).level))} · nível ${Q.personGlobal(p.id).level}</small></span></p>${icon('caret-right')}</a>`).join('')}</div>` : '<p class="muted">Ninguém com esse nome.</p>'}</section>`;
+        vit.innerHTML = `<section class="shelf"><div class="section-head"><h2 class="h-section">Quests</h2></div>${ts.length ? `<div class="grid-tiles">${ts.map((t) => tile(t)).join('')}</div>` : '<p class="muted">Nenhuma quest com esse nome.</p>'}</section>
+          <section class="shelf"><div class="section-head"><h2 class="h-section">Jogadores</h2></div>${ps.length ? `<div class="list">${ps.map((p) => `<a class="row-item" href="#/perfil/${p.id}" style="text-decoration:none">${avatar(p.id)}<p class="who"><span><b>${esc(p.name)} ${flag(p.country)}</b><small>${esc(Q.globalTitle(Q.personGlobal(p.id).level))} · nível ${Q.personGlobal(p.id).level}</small></span></p>${icon('caret-right')}</a>`).join('')}</div>` : '<p class="muted">Ninguém com esse nome.</p>'}</section>`;
         return;
       }
-      const sec = (title, list, more) => list.length ? `<section class="section"><div class="section-head"><h2 class="h-section">${title}</h2>${more || ''}</div><div class="rail">${list.map((t) => tile(t)).join('')}</div></section>` : '';
+      const shelf = (id, title, list, { prog = false, lead = '', count = '' } = {}) => list.length ? `<section class="shelf" id="${id}"><div class="section-head"><h2 class="h-section">${lead}${esc(title)}${count}</h2><button type="button" class="btn sm ghost" data-more="${id}" data-nome="${esc(title)}" hidden></button></div><div class="grid-tiles" data-row="${id}">${list.map((t) => tile(t, { prog })).join('')}</div></section>` : '';
       const cats = D.CATEGORIES.map((c) => ({ c, list: D.TOPICS.filter((t) => t.cat === c.id) })).filter((x) => x.list.length);
-      const chips = `<nav class="cat-chips" aria-label="Ir para categoria">${cats.map(({ c, list }) => `<a href="#cat-${c.id}" data-jump="${c.id}">${esc(c.name)} <small>${list.length}</small></a>`).join('')}</nav>`;
+      const chips = faixa(`<nav class="cat-chips" aria-label="Ir para categoria">${cats.map(({ c, list }) => `<a href="#cat-${c.id}" data-jump="${c.id}">${badge(list[0], 26)}${esc(c.name)} <small>${list.length}</small></a>`).join('')}</nav>`);
       const totalQ = D.TOPICS.reduce((n, t) => n + ((D.Q[t.id] || []).length), 0);
       const day = questOfDay(), dayXp = Q.myXp(day.id), dayLvl = Q.levelInfo(dayXp), nDay = Q.questionCount(day.id);
-      vit.innerHTML = `<p class="muted cat-total">${D.TOPICS.length.toLocaleString('pt-BR')} quests para jogar · ${totalQ.toLocaleString('pt-BR')} perguntas</p>` + chips + stage(day, { kicker: 'Quest do dia', sub: dayXp ? Q.titleFor(day.id, dayLvl.level) : nDay ? `${nDay} perguntas para estrear` : 'Você ainda não jogou esta', lvl: dayXp ? dayLvl : null }) + sec('Suas quests', myTopics()) + sec('Recomendados para você', recommended()) + sec('Com mais perguntas', biggest()) +
-        cats.map(({ c, list }) => {
-          return `<section class="section" id="cat-${c.id}"><div class="section-head"><h2 class="h-section">${esc(c.name)} <small class="muted">${list.length}</small></h2></div><div class="grid-tiles" data-cat="${c.id}">${list.map((t) => tile(t)).join('')}</div><button class="btn sm ghost more-btn" data-more="${c.id}"></button></section>`;
-        }).join('');
+      vit.innerHTML = `<p class="muted cat-total">${D.TOPICS.length.toLocaleString('pt-BR')} quests para jogar · ${totalQ.toLocaleString('pt-BR')} perguntas</p>` + chips + stage(day, { kicker: 'Quest do dia', sub: dayXp ? Q.titleFor(day.id, dayLvl.level) : nDay ? `${nDay} perguntas para estrear` : 'Você ainda não jogou esta', lvl: dayXp ? dayLvl : null }) + shelf('sec-suas', 'Suas quests', myTopics(), { prog: true }) + shelf('sec-para-voce', 'Recomendados para você', recommended()) + shelf('sec-maiores', 'Com mais perguntas', biggest()) +
+        cats.map(({ c, list }) => shelf('cat-' + c.id, c.name, list, { lead: badge(list[0], 30), count: ` <small>${list.length}</small>` })).join('');
+      ligarFaixas(vit);
       fitRows();
     }
     vit.addEventListener('click', (e) => {
       const go = e.target.closest('[data-quick]'); if (go) { Q.match.start(go.dataset.quick); return; }
       const m = e.target.closest('[data-more]');
-      if (m) { const id = m.dataset.more; if (openCats.has(id)) openCats.delete(id); else openCats.add(id); fitRows(); if (!openCats.has(id)) { const sc = vit.querySelector('#cat-' + id); if (sc) sc.scrollIntoView({ block: 'start' }); } return; }
+      if (m) { const id = m.dataset.more; if (open.has(id)) open.delete(id); else open.add(id); fitRows(); if (!open.has(id)) m.closest('.shelf').scrollIntoView({ block: 'nearest' }); return; }
       const j = e.target.closest('[data-jump]');
-      if (j) { e.preventDefault(); const sc = vit.querySelector('#cat-' + j.dataset.jump); if (sc) sc.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+      if (j) { e.preventDefault(); const sc = vit.querySelector('#cat-' + j.dataset.jump); if (sc) sc.scrollIntoView({ behavior: calm() ? 'auto' : 'smooth', block: 'start' }); }
     });
     input.addEventListener('input', () => { draw(); history.replaceState(null, '', '#/topicos' + (input.value ? '?q=' + encodeURIComponent(input.value) : '')); });
     $('form', root).addEventListener('submit', (e) => e.preventDefault());
@@ -708,7 +724,8 @@
       ${ids.length ? `<div class="card inbox" style="padding:8px">${ids.map((id) => { const p = person(id), last = s.chats[id].at(-1), unread = last.from !== 'me' && last.ts > (s.chatRead[id] || 0);
         return `<a href="#/mensagens/${id}" class="${unread ? 'unread' : ''}">${avatar(id)}<span class="who" style="flex:1"><span><b>${esc(p.name)} ${flag(p.country)}</b><span class="preview">${last.from === 'me' ? 'Você: ' : ''}${esc(last.text)}</span></span></span><time>${ago(last.ts)}</time></a>`; }).join('')}</div>`
         : `<div class="card empty">${icon('chats-circle')}<p>Nenhuma conversa ainda.</p></div>`}
-      ${others.length ? `<section class="section"><div class="section-head"><h2 class="h-section">Começar conversa</h2></div><div class="rail" style="grid-auto-columns:88px">${others.map((id) => `<a class="tile" href="#/mensagens/${id}">${avatar(id, { size: 64 })}<span>${esc(person(id).name.split(' ')[0])}</span></a>`).join('')}</div></section>` : ''}`;
+      ${others.length ? `<section class="section"><div class="section-head"><h2 class="h-section">Começar conversa</h2></div>${faixa(`<div class="rail" style="grid-auto-columns:88px">${others.map((id) => `<a class="tile" href="#/mensagens/${id}">${avatar(id, { size: 64 })}<span>${esc(person(id).name.split(' ')[0])}</span></a>`).join('')}</div>`)}</section>` : ''}`;
+    ligarFaixas(root);
   };
   screens.chat = function (root, params, id) {
     const s = S(); const p = playerById[id]; if (!p) return screens.notFound(root);

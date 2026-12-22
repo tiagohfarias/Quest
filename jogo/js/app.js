@@ -5,19 +5,22 @@
   const app = {};
   let root, main;
 
+  // rota, ícone, nome, cor da peça e contador
   const NAV = [
-    ['#/inicio', 'house', 'Início'],
-    ['#/topicos', 'squares-four', 'Quests'],
-    ['#/perfil/me', 'user', 'Perfil'],
-    ['#/mensagens', 'chat-circle', 'Mensagens', 'chats'],
-    ['#/notificacoes', 'bell', 'Notificações', 'notifs'],
-    ['#/sugerir', 'lightbulb', 'Sugerir pergunta'],
-    ['#/ajustes', 'gear', 'Ajustes']
+    ['#/inicio', 'house', 'Início', '#3E63DD'],
+    ['#/topicos', 'squares-four', 'Quests', '#E5484D'],
+    ['#/perfil/me', 'user', 'Perfil', '#2B9A66'],
+    ['#/mensagens', 'chat-circle', 'Mensagens', '#8E4EC6', 'chats'],
+    ['#/notificacoes', 'bell', 'Notificações', '#C2570C', 'notifs']
   ];
+  const NAV_MAIS = [['#/sugerir', 'lightbulb', 'Sugerir pergunta'], ['#/ajustes', 'gear', 'Ajustes']];
+  const navLink = ([h, ic, l, c, k]) => `<a href="${h}" data-nav="${h}"><span class="nav-ico"${c ? ` style="--c:${c}"` : ''}>${icon(ic)}</span>${l}${k ? `<span class="count" data-count="${k}" hidden></span>` : ''}</a>`;
+  // Idioma e acessibilidade entram aqui (js/idioma.js e js/acessibilidade.js)
+  const SIDE_TOOLS = '<div class="side-tools"><p class="side-foot" aria-hidden="true"></p></div>';
 
   // No modo visitante só Início e Quests ficam abertos; o resto pede conta.
   const GUEST_OPEN = ['inicio', 'topicos', 't'];
-  const GUEST_NAV = [['#/inicio', 'house', 'Início'], ['#/topicos', 'squares-four', 'Quests']];
+  const GUEST_NAV = NAV.slice(0, 2);
 
   function shell() {
     const guest = Q.isGuest();
@@ -64,16 +67,17 @@
       $('#side').innerHTML = `
       <div class="side-head"><a class="logo" href="#/inicio"><span class="logo-mark" aria-hidden="true"></span>Quest</a><button class="icon-btn side-close" data-x aria-label="Fechar menu">${icon('x')}</button></div>
       <div class="me-card">${avatar('me')}<span><b>Visitante</b><small>Modo visitante · nada fica salvo</small></span></div>
-      <div class="nav">${GUEST_NAV.map(([h, ic, l]) => `<a href="${h}" data-nav="${h}">${icon(ic)}${l}</a>`).join('')}</div>
+      <div class="nav">${GUEST_NAV.map(navLink).join('')}</div>
       <div class="side-guest"><p>Com uma conta você joga contra outras pessoas, salva seu nível, segue jogadores e conversa.</p><button class="btn zap block" data-guest-exit>Criar conta ou entrar</button></div>
-      <p class="side-foot" aria-hidden="true"></p>`;
+      ${SIDE_TOOLS}`;
       markNav(); return;
     }
     $('#side').innerHTML = `
       <div class="side-head"><a class="logo" href="#/inicio"><span class="logo-mark" aria-hidden="true"></span>Quest</a><button class="icon-btn side-close" data-x aria-label="Fechar menu">${icon('x')}</button></div>
-      <a class="me-card" href="#/perfil/me">${avatar('me', { lvl: G.level })}<span><b>${esc(s.me.name)} ${flag(s.me.country)}</b><small>${esc(Q.globalTitle(G.level))} · nível ${G.level}</small></span></a>
-      <div class="nav">${NAV.map(([h, ic, l, k]) => `<a href="${h}" data-nav="${h}">${icon(ic)}${l}${k ? `<span class="count" data-count="${k}" hidden></span>` : ''}</a>`).join('')}</div>
-      <p class="side-foot" aria-hidden="true"></p>`;
+      <a class="me-card cor on-color${Q.tom(s.me.color)}" style="--topic:${s.me.color}" href="#/perfil/me">${avatar('me')}<span><b>${esc(s.me.name)} ${flag(s.me.country)}</b><small>${esc(Q.globalTitle(G.level))} · nível ${G.level}</small><i class="mini-xp" aria-hidden="true"><i style="width:${(G.pct * 100).toFixed(1)}%"></i></i></span></a>
+      <div class="nav">${NAV.map(navLink).join('')}</div>
+      <div class="nav mais">${NAV_MAIS.map(navLink).join('')}</div>
+      ${SIDE_TOOLS}`;
     markNav(); app.refreshBadges();
   };
   function markNav() {

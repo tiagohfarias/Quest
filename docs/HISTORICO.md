@@ -315,3 +315,11 @@ Atualizado em 17/12/2026. Resume o que já foi feito no jogo e o que ficou pende
 - **Ícones:** `tile()` mostra o nível de cada quest já jogada. No nível 10 (`DOMINADA`, em `core.js`) ela ganha moldura dourada e estrela.
 - **Quest do dia:** destaque no topo de Quests, sorteado pela data (`questOfDay()`).
 - **Correção:** avatares ovais em "Começar conversa", na tela de Mensagens.
+
+### Redesign de Quests e do menu lateral (21/12/2026)
+
+- **Peças das quests:** `piece()` em `core.js` desenha todo `.tile-ico`: gradiente na cor da quest, base sólida, sobe com o mouse e afunda no clique. Cada quest tem sempre o mesmo detalhe de fundo (`.d0` a `.d3`: anel, luz, cantos ou pontos).
+- **Quests:** cada seção é uma prateleira (`.shelf`) com "Ver mais" à direita: uma fileira no computador, duas no celular. "Suas quests" mostra nível e barra de XP (`tile(t, { prog: true })`).
+- **Faixas que rolam para o lado:** `faixa()` e `ligarFaixas()` em `screens.js` trocam a barra do navegador por setas nas pontas (categorias, Início e Mensagens).
+- **Menu lateral:** cartão na cor do jogador com XP, ícones em peças coloridas, item atual em relevo com peça amarela. Idioma e acessibilidade ficam em `.side-tools`, no rodapé.
+- **Nomes de quest:** sem limite de linhas. Antes, 10 nomes de três linhas eram cortados no celular.
