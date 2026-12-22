@@ -206,8 +206,10 @@
     }
     return tons[color];
   }
+  const DOMINADA = 10; // nível em que a quest ganha moldura dourada
   function tile(t, sub) {
-    return `<a class="tile${tom(t.color)}" href="#/t/${t.id}" style="--c:${t.color}" title="${esc(t.full || t.name)}"><span class="tile-ico">${icon(t.icon + '-fill')}</span><span>${esc(t.name)}</span>${sub ? `<small>${esc(sub)}</small>` : ''}</a>`;
+    const xp = myXp(t.id), L = xp ? levelInfo(xp).level : 0, top = L >= DOMINADA;
+    return `<a class="tile${tom(t.color)}${top ? ' dominada' : ''}" href="#/t/${t.id}" style="--c:${t.color}" title="${esc(t.full || t.name)}"><span class="tile-ico">${icon(t.icon + '-fill')}${L ? `<b class="tile-lvl"><span class="sr-only">Nível </span>${L}${top ? icon('star-fill') + '<span class="sr-only">, dominada</span>' : ''}</b>` : ''}</span><span>${esc(t.name)}</span>${sub ? `<small>${esc(sub)}</small>` : ''}</a>`;
   }
   function badge(t, size) { return `<span class="topic-badge${tom(t.color)}" style="--c:${t.color};${size ? `--sz:${size}px` : ''}">${icon(t.icon + '-fill')}</span>`; }
   function ago(ts) {
