@@ -83,3 +83,27 @@ QMAIS('sistemasolar', [
   ['O que acontece em um eclipse lunar?', 'A Terra faz sombra na Lua', 'A Lua cobre o Sol', 'A Lua some de vez', 'O Sol cobre a Terra'],
   ['Em qual galáxia fica o Sistema Solar?', 'Via Láctea', 'Andrômeda', 'Sombreiro', 'Triângulo']
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('sistemasolar', [
+  ['Qual planeta tem o maior número de luas conhecidas?', 'Saturno', 'Júpiter', 'Urano', 'Netuno'],
+  ['Qual é a maior lua do Sistema Solar?', 'Ganimedes', 'Titã', 'Lua', 'Calisto'],
+  ['Qual é a maior lua de Netuno?', 'Tritão', 'Titânia', 'Nereida', 'Proteu'],
+  ['Qual é a maior lua de Plutão?', 'Caronte', 'Nix', 'Hidra', 'Estige'],
+  ['Qual planeta foi descoberto por William Herschel em 1781?', 'Urano', 'Netuno', 'Saturno', 'Plutão'],
+  ['Qual planeta foi achado primeiro por cálculos, em 1846?', 'Netuno', 'Urano', 'Plutão', 'Mercúrio'],
+  ['Quem descobriu Plutão em 1930?', 'Clyde Tombaugh', 'Edwin Hubble', 'Percival Lowell', 'Carl Sagan'],
+  ['O que aparece em forma de coração na superfície de Plutão?', 'Uma planície de gelo', 'Um vulcão', 'Um lago', 'Uma cratera escura'],
+  ['Qual planeta tem quase o tamanho da Terra?', 'Vênus', 'Marte', 'Netuno', 'Mercúrio'],
+  ['Qual planeta tem a temperatura que mais varia entre dia e noite?', 'Mercúrio', 'Vênus', 'Terra', 'Júpiter'],
+  ['Quanto dura um ano em Mercúrio?', '88 dias', '365 dias', '12 anos', '30 dias'],
+  ['Quanto dura um ano em Júpiter?', 'Cerca de 12 anos', '1 ano', '30 anos', '165 anos'],
+  ['Quanto dura um ano em Netuno?', 'Cerca de 165 anos', '12 anos', '30 anos', '84 anos'],
+  ['Quanto dura um dia em Júpiter?', 'Cerca de 10 horas', '24 horas', '3 dias', '1 mês'],
+  ['Qual cinturão de corpos gelados fica depois de Netuno?', 'Cinturão de Kuiper', 'Cinturão de Van Allen', 'Anel de Saturno', 'Cinturão de Órion'],
+  ['Qual nuvem distante seria a origem de muitos cometas?', 'Nuvem de Oort', 'Nuvem de Magalhães', 'Nuvem de Júpiter', 'Nuvem Negra'],
+  ['Qual missão da NASA desviou um asteroide em 2022?', 'DART', 'Juno', 'Artemis', 'Dawn'],
+  ['Qual sonda pousou em um cometa em 2014?', 'Philae', 'Cassini', 'Opportunity', 'Huygens'],
+  ['Qual sonda estuda Júpiter desde 2016?', 'Juno', 'Cassini', 'Dawn', 'Messenger'],
+  ['Qual programa da NASA quer levar pessoas de volta à Lua?', 'Artemis', 'Apollo', 'Gemini', 'Orion X']
+]);
