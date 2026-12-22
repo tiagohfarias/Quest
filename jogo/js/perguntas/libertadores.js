@@ -90,3 +90,11 @@ QMAIS('libertadores', [
   ['O que o terceiro lugar do grupo ganha?', 'Vaga na Sul-Americana', 'Vaga na semifinal', 'Nada', 'Uma medalha'],
   ['Qual tradição marca a entrada dos times na Argentina?', 'Papel picado', 'Balões azuis', 'Fogueira', 'Silêncio']
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('libertadores', [
+  ['Quantos gols valem o recorde de Alberto Spencer?', '54', '30', '41', '67'],
+  ['Qual técnico do River venceu em 2015 e 2018?', 'Marcelo Gallardo', 'Ramón Díaz', 'Bianchi', 'Demichelis'],
+  ['Qual colombiano do River fez um golaço na final de 2018?', 'Juan Fernando Quintero', 'James Rodríguez', 'Borré', 'Falcao'],
+  ['Qual país tem mais títulos da Libertadores no fim de 2026?', 'Brasil', 'Argentina', 'Uruguai', 'Paraguai']
+]);

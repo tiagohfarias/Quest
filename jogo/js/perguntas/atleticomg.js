@@ -88,3 +88,12 @@ QMAIS('atleticomg', [
   ['Quantos Mineiros seguidos o Atlético venceu de 2020 a 2025?', '6', '3', '4', '8'],
   ['Quem escreveu que o atleticano torce contra o vento se houver uma camisa no varal?', 'Roberto Drummond', 'Carlos Drummond', 'Fernando Sabino', 'Rubem Braga']
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('atleticomg', [
+  ['Quem é o maior goleador da história do Mineirão?', 'Reinaldo', 'Tostão', 'Dario', 'Éder'],
+  ['Qual é o clássico do Atlético contra o América?', 'Clássico das Multidões', 'Clássico Mineiro', 'Clássico da Paz', 'Clássico das Montanhas'],
+  ['Qual uniforme é a marca do Atlético?', 'Listras pretas e brancas', 'Faixa diagonal', 'Metade e metade', 'Listras horizontais azuis'],
+  ['Qual zagueiro paraguaio foi campeão em 2021 e capitão do Galo?', 'Júnior Alonso', 'Gustavo Gómez', 'Balbuena', 'Rojas'],
+  ['Qual goleiro foi campeão com o Galo em 2021?', 'Everson', 'Victor', 'Rafael', 'Cleiton']
+]);

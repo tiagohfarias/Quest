@@ -54,3 +54,42 @@ QMAIS('selecaobr', [
   ['Onde fica o centro de treinamento da Seleção?', 'Granja Comary, em Teresópolis', 'Toca da Raposa, em BH', 'Ninho do Urubu, no Rio', 'Cotia, em São Paulo'],
   ['Quando o Brasil ganhou o primeiro ouro olímpico no futebol masculino?', 'Rio 2016', 'Londres 2012', 'Pequim 2008', 'Tóquio 2020']
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('selecaobr', [
+  ['Em que ano o Brasil disputou sua primeira Copa?', '1930', '1934', '1950', '1938'],
+  ['Quem foi o artilheiro da Copa de 1938, brasileiro?', 'Leônidas da Silva', 'Friedenreich', 'Zizinho', 'Ademir'],
+  ['Quem foi o artilheiro da Copa de 1950?', 'Ademir de Menezes', 'Zizinho', 'Ghiggia', 'Jair'],
+  ['Qual foi o placar da final de 1958?', '5 a 2', '1 a 0', '3 a 1', '4 a 1'],
+  ['Qual foi o placar da final de 1962?', '3 a 1', '2 a 0', '5 a 2', '1 a 0'],
+  ['Quem fez dois gols na final de 1958, com 17 anos?', 'Pelé', 'Vavá', 'Garrincha', 'Zagallo'],
+  ['Contra qual seleção o Brasil perdeu na semifinal de 2014?', 'Alemanha', 'Holanda', 'Argentina', 'Espanha'],
+  ['Para quem o Brasil perdeu a disputa do terceiro lugar em 2014?', 'Holanda', 'Alemanha', 'Colômbia', 'Bélgica'],
+  ['Quem era o técnico do Brasil no 7 a 1?', 'Luiz Felipe Scolari', 'Mano Menezes', 'Dunga', 'Tite'],
+  ['Quem foi o técnico do Brasil nas Copas de 2018 e 2022?', 'Tite', 'Dunga', 'Felipão', 'Mano Menezes'],
+  ['Quem foi o técnico do Brasil na Copa de 2010?', 'Dunga', 'Parreira', 'Mano Menezes', 'Tite'],
+  ['Quem fez o gol de bicicleta (voleio) mais bonito da Copa de 2022?', 'Richarlison', 'Neymar', 'Vinícius', 'Raphinha'],
+  ['Contra qual seleção Richarlison fez o golaço de 2022?', 'Sérvia', 'Suíça', 'Camarões', 'Coreia do Sul'],
+  ['Quem perdeu o último pênalti do Brasil contra a Croácia em 2022?', 'Marquinhos', 'Rodrygo', 'Casemiro', 'Pedro'],
+  ['Quem fez os gols da Noruega contra o Brasil em 2026?', 'Haaland', 'Ødegaard', 'Sørloth', 'Nusa'],
+  ['Quantas Copas América o Brasil tem?', '9', '5', '15', '12'],
+  ['Em que ano o Brasil venceu a Copa América em casa pela última vez?', '2019', '2021', '1989', '2007'],
+  ['Quem o Brasil venceu na final da Copa América de 2019?', 'Peru', 'Argentina', 'Chile', 'Uruguai'],
+  ['Para quem o Brasil perdeu a final da Copa América de 2021?', 'Argentina', 'Uruguai', 'Colômbia', 'Chile'],
+  ['Quem fez o gol da Argentina no Maracanã em 2021?', 'Di María', 'Messi', 'Lautaro', 'De Paul'],
+  ['Quem fez de falta o gol que passou por cima do goleiro Seaman em 2002?', 'Ronaldinho Gaúcho', 'Rivaldo', 'Roberto Carlos', 'Ronaldo'],
+  ['Qual falta com curva Roberto Carlos fez em 1997?', 'Contra a França', 'Contra a Itália', 'Contra a Inglaterra', 'Contra o Uruguai'],
+  ['Quem fez o gol da vitória contra a Turquia na semifinal de 2002?', 'Ronaldo', 'Rivaldo', 'Ronaldinho', 'Kaká'],
+  ['Qual número Ronaldo usava na Copa de 2002?', '9', '10', '11', '7'],
+  ['Qual número Rivaldo usava em 2002?', '10', '9', '11', '8'],
+  ['Quem o Brasil venceu nas quartas da Copa de 1994, por 3 a 2?', 'Holanda', 'Estados Unidos', 'Suécia', 'Camarões'],
+  ['Quem deu a cotovelada e foi expulso contra os EUA em 1994?', 'Leonardo', 'Dunga', 'Branco', 'Jorginho'],
+  ['Quem substituiu Leonardo e fez gol decisivo em 1994?', 'Branco', 'Cafu', 'Zinho', 'Viola'],
+  ['Qual homenagem a Seleção fez em 1994 com uma faixa?', 'A Ayrton Senna', 'A Pelé', 'A Garrincha', 'A Telê Santana'],
+  ['Quem criou o gesto de erguer a taça acima da cabeça, em 1958?', 'Bellini', 'Mauro', 'Orlando', 'Djalma Santos'],
+  ['O que foi roubado da CBF em 1983?', 'A taça Jules Rimet', 'A bola de 1970', 'A camisa de Pelé', 'A Copa das Confederações'],
+  ['Quantas vezes o Brasil venceu a Copa das Confederações?', '4', '2', '3', '1'],
+  ['Qual lateral é o jogador que mais vestiu a camisa da Seleção masculina?', 'Cafu', 'Roberto Carlos', 'Daniel Alves', 'Djalma Santos'],
+  ['Em qual cidade foi a final da Copa de 1994?', 'Pasadena', 'Nova York', 'Dallas', 'Miami'],
+  ['Em qual cidade foi a final da Copa de 2002?', 'Yokohama', 'Tóquio', 'Seul', 'Osaka']
+]);

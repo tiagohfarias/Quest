@@ -86,3 +86,14 @@ QMAIS('cruzeiro', [
   ['Qual meia camisa 10 foi destaque do Cruzeiro de 2023 a 2025?', 'Matheus Pereira', 'Bruno Rodrigues', 'Alex', 'Ricardo Goulart'],
   ['Qual atacante foi o artilheiro do Cruzeiro em 2025?', 'Kaio Jorge', 'Gabigol', 'Dudu', 'Lautaro Díaz']
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('cruzeiro', [
+  ['Qual lateral pentacampeão foi revelado no Cruzeiro?', 'Belletti', 'Cafu', 'Roberto Carlos', 'Júnior'],
+  ['Qual meia da Tríplice Coroa fazia gols de letra e virou comentarista?', 'Alex', 'Wendell', 'Maldonado', 'Martinez'],
+  ['Qual volante chileno foi campeão em 2003 pelo Cruzeiro?', 'Maldonado', 'Vidal', 'Medel', 'Valdivia'],
+  ['Qual goleiro defendeu o Cruzeiro na Tríplice Coroa?', 'Gomes', 'Dida', 'Fábio', 'Bosco'],
+  ['Qual personagem azul os rivais usam para provocar o Cruzeiro?', 'Smurf', 'Sonic', 'Dory', 'Gênio'],
+  ['Em qual bairro de BH fica a sede histórica do Cruzeiro?', 'Barro Preto', 'Savassi', 'Pampulha', 'Lourdes'],
+  ['Qual zagueiro campeão em 2013 e 2014 fazia muitos gols de cabeça?', 'Dedé', 'Cris', 'Gladstone', 'Thiago Heleno']
+]);

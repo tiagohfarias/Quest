@@ -88,3 +88,12 @@ QMAIS('botafogo', [
   ['Qual cantora, madrinha do samba, torcia pelo Botafogo?', 'Beth Carvalho', 'Gal Costa', 'Elis Regina', 'Clara Nunes'],
   ['O que a estrela do Botafogo representa na origem?', 'O planeta Vênus', 'O Sol', 'A estrela de Belém', 'A Lua']
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('botafogo', [
+  ['Qual meia uruguaio jogou ao lado de Seedorf no Botafogo?', 'Lodeiro', 'Forlán', 'Arrascaeta', 'Abreu'],
+  ['Qual atacante do tetra de 1994 jogou no Botafogo no fim da carreira?', 'Bebeto', 'Romário', 'Müller', 'Viola'],
+  ['Qual ídolo do Botafogo é pai do técnico e ex-jogador Jair Ventura?', 'Jairzinho', 'Garrincha', 'Zagallo', 'Gérson'],
+  ['Quantas estrelas aparecem no escudo do Botafogo?', '1', '3', '5', '2'],
+  ['Qual rival faz com o Botafogo o "Clássico Vovô"?', 'Fluminense', 'Flamengo', 'Vasco', 'América']
+]);
