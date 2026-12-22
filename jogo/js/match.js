@@ -1,7 +1,7 @@
-/* Quest — a partida 1x1: busca de oponente, confronto, 7 perguntas, resultado. */
+/* Quest — a partida 1x1: sorteio do rival, confronto, 7 perguntas, resultado e revisão dos erros. */
 (function () {
   'use strict';
-  const { D, $, $$, esc, icon, flag, avatar, badge, topicById, playerById, person, clamp } = Q;
+  const { D, $, $$, esc, icon, flag, avatar, badge, trilha, topicById, playerById, person, clamp } = Q;
 
   const DURATION = 10000;        // ms por pergunta
   const ROUNDS = 7;
@@ -49,24 +49,20 @@
   }
   function bindQuit() { const b = $('[data-quit]', M.inner); if (b) b.onclick = () => askQuit(); }
 
-  // ---------- 1. Busca ----------
+  // ---------- 1. Sorteio do rival ----------
+  // Os rivais são robôs, então a espera é curta e o texto diz isso.
   async function seek() {
-    const me = M; const direct = me.opts.direct && !me.opts.accepted && !(me.opp && me.opp.bot);
+    const me = M, nome = me.opp && esc(me.opp.name.split(' ')[0]);
     me.inner.innerHTML = `${topBar()}
       <div class="seek" aria-live="polite">
-        <div class="radar"><span class="ring"></span><span class="ring"></span><span class="ring"></span><span class="orbit"><i></i></span><span class="core">${icon(me.t.icon + '-fill')}</span></div>
-        <div><h2>${me.opp && me.opp.bot ? 'Preparando o Robô de Treino' : direct ? `Esperando ${esc(me.opp.name.split(' ')[0])} aceitar` : me.opp ? `Chamando ${esc(me.opp.name.split(' ')[0])}` : 'Procurando oponente'}</h2>
-        <p>${me.opp && me.opp.bot ? 'No modo visitante você joga contra um robô.' : direct ? 'O desafio foi enviado.' : 'Alguém do seu nível, em ' + esc(me.t.name)}</p><p class="timer" data-secs>0:00</p></div>
+        ${Q.orbi('pensa', { size: 168, cls: 'orbi-float' })}
+        <div><h2>${me.opp && me.opp.bot ? 'Preparando o Robô de Treino' : me.opp ? `Chamando ${nome}` : 'Sorteando um rival'}</h2>
+        <p>${me.opp && me.opp.bot ? 'No modo visitante, o rival é sempre ele.' : `Um robô para enfrentar você em ${esc(me.t.name)}`}</p></div>
         <button class="btn light" data-cancel>Cancelar</button>
       </div>`;
     bindQuit(); $('[data-cancel]', me.inner).onclick = () => close();
     $('[data-cancel]', me.inner).focus();
-    const t0 = performance.now();
-    const secs = $('[data-secs]', me.inner);
-    const iv = setInterval(() => { if (!secs.isConnected) return clearInterval(iv); const s = Math.floor((performance.now() - t0) / 1000); secs.textContent = `0:${String(s).padStart(2, '0')}`; }, 250);
-    me.timers.push(iv);
-    await wait(me.opp && me.opp.bot ? 1200 : direct ? 2200 + Math.random() * 1200 : 1500 + Math.random() * 2200);
-    clearInterval(iv);
+    await wait(1300);
     if (!me.alive) return;
     if (!me.opp) me.opp = chooseOpponent();
     Q.play('found');
@@ -76,14 +72,14 @@
   // ---------- 2. Confronto ----------
   function fighter(id, side) {
     const p = person(id), L = Q.levelInfo(Q.personXp(id, M.t.id)).level;
-    return `<div class="fighter ${side}">${avatar(id, { size: 112, lvl: p.bot ? 0 : L })}<h3>${esc(id === 'me' ? p.name : p.name)} ${flag(p.country, true)}</h3>
-      <span class="meta">${p.bot ? 'Adversário de treino' : `Nível ${L} · ${esc(Q.countryName(p.country))}`}</span>${p.bot ? '' : `<span class="title-tag">${esc(Q.titleFor(M.t.id, L))}</span>`}</div>`;
+    return `<div class="fighter ${side}">${avatar(id, { size: 128 })}<h3>${esc(p.name)} ${flag(p.country, true)}</h3>
+      <span class="meta">${p.bot ? 'Adversário de treino' : `${id === 'me' ? 'Nível' : 'Robô, nível'} ${L}`}</span>${p.bot ? '' : `<span class="title-tag">${esc(Q.titleFor(M.t.id, L))}</span>`}</div>`;
   }
   async function versus() {
     const me = M; me.phase = 'vs';
     me.inner.innerHTML = `${topBar()}<div class="versus" aria-live="polite">${fighter('me', 'l')}<span class="vs" aria-label="contra">VS</span>${fighter(me.opp.id, 'r')}</div>`;
     bindQuit(); Q.play('whoosh');
-    await wait(3000);
+    await wait(2400);
     if (!me.alive) return;
     me.qs = Q.buildQuestions(me.t.id, ROUNDS); Q.save();
     me.my = 0; me.their = 0; me.i = 0; me.log = [];
@@ -95,15 +91,17 @@
     const me = M;
     me.inner.innerHTML = `${topBar()}
       <div class="scorebar">
-        <div class="sb-player">${avatar('me')}<div><div class="name">Você</div><div class="score" data-my aria-live="polite">0</div></div></div>
-        <div class="q-count">${Q.orbi('pensa', { size: 54, cls: 'orbi-match' })}<span class="sr-only">Pergunta</span><b data-qn>1</b>de ${ROUNDS}</div>
+        <div class="sb-player eu">${avatar('me')}<div><div class="name">Você</div><div class="score" data-my aria-live="polite">0</div></div></div>
+        <div class="relogio" aria-hidden="true" data-secs>10</div>
         <div class="sb-player r">${avatar(me.opp.id)}<div><div class="name">${esc(me.opp.name.split(' ')[0])}</div><div class="score" data-their>0</div></div></div>
       </div>
       <div class="timebar" aria-hidden="true"><i></i></div>
+      <div data-trilha></div>
       <div class="question" aria-live="polite"></div>
       <div class="answers"></div>`;
     bindQuit();
   }
+  function drawTrilha(vez) { $('[data-trilha]', M.inner).innerHTML = trilha(M.log.map((x) => [x.got, x.opp]), { vez, rival: M.opp.name.split(' ')[0] }); }
   function setScore(which, val) {
     const el = $(which === 'my' ? '[data-my]' : '[data-their]', M.inner); if (!el) return;
     el.textContent = val; el.classList.remove('bump'); void el.offsetWidth; el.classList.add('bump');
@@ -120,12 +118,11 @@
       me.root.append(b); await wait(1500); b.remove(); if (!me.alive) return;
     }
     me.phase = 'q';
-    Q.orbiSet($('.orbi-match', me.inner), 'pensa');
-    $('[data-qn]', me.inner).textContent = me.i + 1;
-    $('.question', me.inner).innerHTML = `${last ? `<span class="double-tag">${icon('lightning-fill')}Pontos em dobro</span>` : ''}${q.img ? `<div class="q-img"><img src="${q.img}" alt="${esc(q.imgAlt || '')}"></div>` : ''}<h2>${esc(q.q)}</h2>`;
-    $('.answers', me.inner).innerHTML = q.opts.map((o, k) => `<button class="ans" data-k="${k}"><span class="sr-only">Opção ${k + 1}: </span>${esc(o.text)}</button>`).join('');
-    const bar = $('.timebar', me.inner), fill = $('.timebar i', me.inner);
-    bar.classList.remove('low'); $('.sb-player.r', me.inner).classList.remove('pronto'); fill.style.transform = 'scaleX(1)';
+    drawTrilha(me.i);
+    $('.question', me.inner).innerHTML = `<span class="sr-only">Pergunta ${me.i + 1} de ${ROUNDS}${last ? ', vale o dobro' : ''}</span>${q.img ? `<div class="q-img"><img src="${q.img}" alt="${esc(q.imgAlt || '')}"></div>` : ''}<h2>${esc(q.q)}</h2>`;
+    $('.answers', me.inner).innerHTML = q.opts.map((o, k) => `<button class="ans" data-k="${k}"><span class="sr-only">Opção ${k + 1}: </span><kbd class="tecla" aria-hidden="true">${k + 1}</kbd>${esc(o.text)}</button>`).join('');
+    const bar = $('.timebar', me.inner), fill = $('.timebar i', me.inner), clock = $('[data-secs]', me.inner);
+    bar.classList.remove('low'); clock.classList.remove('low'); clock.textContent = D / 1000; $('.sb-player.r', me.inner).classList.remove('pronto'); fill.style.transform = 'scaleX(1)';
 
     // plano do oponente para esta pergunta
     const sk = me.opp.skill;
@@ -174,8 +171,9 @@
       if (!me.alive || st.revealed) return;
       const el = performance.now() - t0, left = Math.max(0, D - el);
       fill.style.transform = `scaleX(${left / D})`;
-      if (left < 3000) bar.classList.add('low');
-      const sec = Math.ceil(left / 1000); if (sec <= 3 && sec < lastTick && st.mine === null) { lastTick = sec; Q.play('tick'); }
+      const sec = Math.ceil(left / 1000); if (clock.textContent !== String(sec)) clock.textContent = sec;
+      if (left < 3000) { bar.classList.add('low'); clock.classList.add('low'); }
+      if (sec <= 3 && sec < lastTick && st.mine === null) { lastTick = sec; Q.play('tick'); }
       if (left <= 0) { if (!st.oppDone) { st.oppDone = true; } maybeReveal(true); return; }
       me.raf = requestAnimationFrame(loop);
     };
@@ -191,13 +189,9 @@
       if (st.mine !== null && st.mine !== q.correct) { const w = btns[st.mine]; w.classList.add('wrong'); w.insertAdjacentHTML('afterbegin', `<span class="mark">${icon('x')}</span>`); }
       if (!oppSkip) { const ob = btns[oppChoice]; ob.classList.remove('dim'); ob.insertAdjacentHTML('beforeend', avatar(me.opp.id, { size: 34, cls: 'opp' })); }
       Q.play(st.mine === q.correct ? 'right' : 'wrong');
-      Q.orbiSet($('.orbi-match', me.inner), st.mine === q.correct ? 'feliz' : 'triste');
-      me.log.push({ right: st.mine === q.correct, got: st.got || 0, opp: oppPts });
-      await wait(1500); if (!me.alive) return;
-      // transição rápida com os pontos da rodada
-      const f = document.createElement('div'); f.className = 'round-flash';
-      f.innerHTML = `<div class="box"><div class="side">${avatar('me')}<span class="pts ${st.got ? '' : 'zero'}">+${st.got || 0}</span></div><span class="label">Rodada<br>${me.i + 1}/${ROUNDS}</span><div class="side">${avatar(me.opp.id)}<span class="pts ${oppPts ? '' : 'zero'}">+${oppPts}</span></div></div>`;
-      me.root.append(f); await wait(950); f.remove(); if (!me.alive) return;
+      me.log.push({ right: st.mine === q.correct, got: st.got || 0, opp: oppPts, q, mine: st.mine });
+      drawTrilha();
+      await wait(2000); if (!me.alive) return;
       me.i++;
       if (me.i < ROUNDS) round(); else finish();
     }
@@ -218,14 +212,12 @@
     if (res === 'win') { st.wins++; st.streak++; st.bestStreak = Math.max(st.bestStreak, st.streak); } else { st.streak = 0; res === 'lose' ? st.losses++ : st.draws++; }
     if (perfect) st.perfect++;
     const ts = s.topicStats[tid] = s.topicStats[tid] || { played: 0, wins: 0, best: 0 }; ts.played++; if (res === 'win') ts.wins++; ts.best = Math.max(ts.best, me.my);
-    s.history.unshift({ topic: tid, opp: me.opp.id, my: me.my, their: me.their, res, ts: Date.now() }); s.history = s.history.slice(0, 50);
+    s.history.unshift({ topic: tid, opp: me.opp.id, my: me.my, their: me.their, res, rounds: me.log.map((x) => [x.got, x.opp]), ts: Date.now() }); s.history = s.history.slice(0, 50);
+    if (!me.opp.bot) Q.contaRival(me.opp.id, res);
     s.lastTopic = tid;
     if (!s.followsTopics.includes(tid)) s.followsTopics.push(tid);
     const guest = Q.isGuest();
-    if (!guest && after.level > before.level) s.posts.push({ id: 'm:' + Q.uid(), author: 'me', topic: tid, type: 'level', level: after.level, title: Q.titleFor(tid, after.level), ts: Date.now(), likesBase: 0, comments: [] });
-    if (!guest && res === 'win') s.posts.push({ id: 'm:' + Q.uid(), author: 'me', topic: tid, type: 'win', opp: me.opp.id, score: [me.my, me.their], ts: Date.now() - 1, likesBase: 0, comments: [] });
-    // reações da comunidade
-    if (!guest && !s.followers.includes(me.opp.id) && Math.random() < .35) setTimeout(() => { s.followers.push(me.opp.id); Q.notify('follow', { from: me.opp.id }); Q.save(); Q.app.refreshBadges(); }, 5000);
+    // de vez em quando, outro rival manda um desafio
     if (!guest && Math.random() < .3) { const c = Q.pick(D.PLAYERS.filter((p) => p.id !== me.opp.id)); setTimeout(() => { Q.notify('challenge', { from: c.id, topic: Q.pick(c.favs) }); Q.save(); Q.app.refreshBadges(); }, 9000); }
     Q.save();
 
@@ -233,35 +225,33 @@
     if (res === 'lose') me.root.classList.add('lose');
     const H = { win: 'Vitória!', lose: 'Derrota', draw: 'Empate' }[res];
     const sub = { win: `Você venceu ${me.opp.name.split(' ')[0]} em ${me.t.name}`, lose: `${me.opp.name.split(' ')[0]} levou essa em ${me.t.name}`, draw: 'Ninguém cedeu um ponto' }[res];
-    const following = Q.isFollowing(me.opp.id);
+    const erros = me.log.filter((x) => !x.right), nome = esc(me.opp.name.split(' ')[0]);
+    const revisao = erros.length ? `<section class="revisao"><h2>${erros.length === 1 ? 'A que você errou' : `As ${erros.length} que você errou`}</h2><ol>${erros.map((x) => `<li>${x.q.img ? `<img src="${x.q.img}" alt="">` : ''}<div><p>${esc(x.q.q)}</p><b>${icon('check')}${esc(x.q.opts[x.q.correct].text)}</b><small>${x.mine === null ? 'O tempo acabou' : `Você marcou ${esc(x.q.opts[x.mine].text)}`}</small></div></li>`).join('')}</ol></section>` : '';
     me.inner.innerHTML = `${topBar()}
       <div class="result">
         ${res === 'win' ? '<div class="confetti" aria-hidden="true"></div>' : ''}
         ${Q.orbi(res === 'win' ? 'feliz' : res === 'lose' ? 'triste' : 'normal', { size: 120, cls: 'orbi-float orbi-result' })}
-        <div><h1>${H}</h1><p class="sub">${esc(sub)} · ${rights} de ${ROUNDS} certas</p></div>
+        <div><h1>${H}</h1><p class="sub">${esc(sub)}. Você acertou ${rights} de ${ROUNDS}.</p></div>
         <div class="final-scores">
           <div class="side ${me.my >= me.their ? 'win' : ''}">${avatar('me', { size: 64 })}<span class="n">Você</span><span class="s">${me.my}</span></div>
-          <span class="dash">×</span>
+          <span class="dash" aria-hidden="true">×</span>
           <div class="side ${me.their >= me.my ? 'win' : ''}">${avatar(me.opp.id, { size: 64 })}<span class="n">${esc(me.opp.name.split(' ')[0])} ${flag(me.opp.country)}</span><span class="s">${me.their}</span></div>
+          ${trilha(me.log.map((x) => [x.got, x.opp]), { rival: me.opp.name.split(' ')[0] })}
+        </div>
+        <div class="result-actions">
+          <button class="btn zap xl" ${guest ? 'data-again' : 'data-rematch'}>${icon('arrows-clockwise')}${guest ? 'Jogar de novo' : 'Revanche'}</button>
+          ${guest ? '' : '<button class="btn light" data-again>Outro rival</button>'}
+          <button class="btn light" data-topics>Outra quest</button>
+          ${guest ? '<button class="btn light" data-guest-exit>Criar conta</button>' : ''}
         </div>
         <div class="xp-box" style="--topic:${me.t.color}">
-          <div class="top"><span><span class="eyebrow">XP ganho</span><br><b>Nível <span data-lv>${before.level}</span></b> · <span data-tt>${esc(Q.titleFor(tid, before.level))}</span></span><span class="gain">+${gain}</span></div>
+          <div class="top"><span><b>Nível <span data-lv>${before.level}</span></b><br><span data-tt>${esc(Q.titleFor(tid, before.level))}</span></span><span class="gain">+${gain} XP</span></div>
           <div class="bar" role="progressbar" aria-label="Progresso do nível" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.round(after.pct * 100)}"><i style="width:${(before.pct * 100).toFixed(1)}%"></i></div>
           <div class="lines"><div><span>Pontos na partida</span><b>${me.my}</b></div><div><span>Partida concluída</span><b>10</b></div>${bonus ? `<div><span>${res === 'win' ? 'Bônus de vitória' : 'Bônus de empate'}</span><b>${bonus}</b></div>` : ''}${perfect ? '<div><span>Gabarito: 7 de 7</span><b>30</b></div>' : ''}</div>
           <div data-up></div>
           ${guest ? '<p class="guest-note">No modo visitante o XP some quando você fecha a aba. Crie uma conta para guardar seu nível.</p>' : ''}
         </div>
-        ${guest ? `<div class="result-actions">
-          <button class="btn zap xl" data-again>${icon('arrows-clockwise')}Jogar de novo</button>
-          <button class="btn light" data-topics>${icon('squares-four')}Outra quest</button>
-          <button class="btn light" data-guest-exit>${icon('user-plus')}Criar conta</button>
-          <p class="guest-note" style="grid-column:1/-1">Com uma conta você joga contra outras pessoas, sobe no ranking, segue jogadores e conversa com eles.</p>
-        </div>` : `<div class="result-actions">
-          <button class="btn zap xl" data-rematch>${icon('arrows-clockwise')}Revanche</button>
-          <button class="btn light" data-follow aria-pressed="${following}">${following ? icon('check') + 'Seguindo' : icon('user-plus') + 'Seguir'}</button>
-          <button class="btn light" data-chat>${icon('chat-circle')}Conversar</button>
-          <button class="btn light" data-again style="grid-column:1/-1">${icon('lightning')}Jogar de novo com outra pessoa</button>
-        </div>`}
+        ${revisao}
       </div>`;
     $('[data-quit]', me.inner).onclick = () => close();
     $('[data-quit]', me.inner).setAttribute('aria-label', 'Fechar resultado');
@@ -283,23 +273,16 @@
       }, 1250);
     }, 450);
     const opp = me.opp;
-    if (guest) {
-      $('[data-again]', me.inner).onclick = () => { close('#/t/' + tid); start(tid); };
-      $('[data-topics]', me.inner).onclick = () => close('#/topicos');
-      $('[data-guest-exit]', me.inner).onclick = () => Q.app.leaveGuest();
-      $('[data-again]', me.inner).focus();
-      return;
-    }
-    $('[data-rematch]', me.inner).onclick = () => { close('#/t/' + tid); start(tid, { opponent: opp.id, direct: true }); };
+    $('[data-topics]', me.inner).onclick = () => close('#/topicos');
     $('[data-again]', me.inner).onclick = () => { close('#/t/' + tid); start(tid); };
-    $('[data-chat]', me.inner).onclick = () => close('#/mensagens/' + opp.id);
-    $('[data-follow]', me.inner).onclick = (e) => { Q.toggleFollow(opp.id); const on = Q.isFollowing(opp.id); e.currentTarget.innerHTML = on ? icon('check') + 'Seguindo' : icon('user-plus') + 'Seguir'; e.currentTarget.setAttribute('aria-pressed', String(on)); };
-    $('[data-rematch]', me.inner).focus();
+    me.root.scrollTop = 0; $('.btn.zap', me.inner).focus({ preventScroll: true });
+    if (guest) { $('[data-guest-exit]', me.inner).onclick = () => Q.app.leaveGuest(); return; }
+    $('[data-rematch]', me.inner).onclick = () => { close('#/t/' + tid); start(tid, { opponent: opp.id }); };
   }
 
   function confetti(box) {
     if (!box || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    const colors = ['#FFC61A', '#FCFBF8', '#1C1B22', '#E5484D', '#3E63DD'];
+    const colors = ['#FFC61A', '#FBFCFF', '#17204A', '#3E63DD'];
     box.innerHTML = Array.from({ length: 70 }, () => `<i style="left:${Math.random() * 100}%;background:${Q.pick(colors)};animation-duration:${1.8 + Math.random() * 2}s;animation-delay:${Math.random() * .6}s;transform:rotate(${Math.random() * 360}deg)"></i>`).join('');
   }
 
@@ -309,7 +292,7 @@
     if (M.phase !== 'q' && M.phase !== 'reveal') return close();
     if ($('.quit-ask', M.inner)) return;
     const d = document.createElement('div'); d.className = 'quit-ask';
-    d.style.cssText = 'position:fixed;inset:0;z-index:80;display:grid;place-items:center;background:rgb(28 27 34 / .55);padding:16px';
+    d.style.cssText = 'position:fixed;inset:0;z-index:80;display:grid;place-items:center;background:rgb(23 32 74 / .6);padding:16px';
     d.innerHTML = `<div class="card" role="alertdialog" aria-labelledby="qa-t" style="padding:24px;max-width:360px;color:var(--ink);display:grid;gap:16px;text-align:center"><h2 id="qa-t" class="h-section">Sair da partida?</h2><p class="muted">O tempo continua correndo. Sair agora conta como derrota.</p><div style="display:grid;gap:8px"><button class="btn zap" data-stay>Continuar jogando</button><button class="btn ghost" data-leave>Sair</button></div></div>`;
     M.inner.append(d); $('[data-stay]', d).focus();
     $('[data-stay]', d).onclick = () => d.remove();

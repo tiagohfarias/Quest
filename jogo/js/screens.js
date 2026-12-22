@@ -1,7 +1,7 @@
 /* Quest — telas (exceto a partida): vitrine, início, tópico, perfil, mensagens, notificações, ajustes. */
 (function () {
   'use strict';
-  const { D, $, $$, esc, icon, flag, avatar, tile, badge, ago, fmt, topicById, playerById, person, countryName } = Q;
+  const { D, $, $$, esc, icon, flag, avatar, trilha, tile, badge, ago, fmt, topicById, playerById, person, countryName } = Q;
   const S = () => Q.S;
 
   // ---------- Helpers de dados ----------
@@ -29,22 +29,23 @@
   // Quest do dia: sorteada pela data, igual para todo mundo.
   function questOfDay() { const d = new Date(); return Q.pick(D.TOPICS, Q.rng(`dia:${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`)); }
   function biggest() { return D.TOPICS.slice().sort((a, b) => Q.questionCount(b.id) - Q.questionCount(a.id)).slice(0, 24); }
-  function postsFor({ topic, author, home } = {}) {
-    const mine = S().posts;
-    let list;
-    if (topic) list = Q.social.seedPosts(topic).concat(mine.filter((p) => p.topic === topic));
-    else if (author) list = author === 'me' ? mine.slice() : Q.social.allSeeded().filter((p) => p.author === author);
-    else if (home) {
-      const fp = new Set(S().followsPlayers), ft = new Set(S().followsTopics);
-      list = Q.social.allSeeded().filter((p) => fp.has(p.author) || ft.has(p.topic)).concat(mine);
-    }
-    return list.sort((a, b) => b.ts - a.ts);
+  // ---------- Partidas jogadas ----------
+  const RES = { win: 'Vitória', lose: 'Derrota', draw: 'Empate' };
+  // Cada partida é uma faixa na cor da quest, com o placar e a régua das sete rodadas.
+  function partidas(list, vazio) {
+    if (!list.length) return `<p class="vazio">${vazio}</p>`;
+    return `<ul class="partidas">${list.map((h) => { const t = topicById[h.topic], p = playerById[h.opp]; if (!t || !p) return '';
+      const nome = p.name.split(' ')[0];
+      return `<li><a class="partida on-color${Q.tom(t.color)}" href="#/t/${t.id}" style="--topic:${t.color}">
+        <span class="partida-nome"><b>${esc(t.name)}</b><small>${RES[h.res]} contra ${esc(nome)}, ${ago(h.ts)}</small></span>
+        <span class="partida-placar"><span class="sr-only">Placar: </span>${h.my} <i aria-hidden="true">×</i><span class="sr-only"> a </span> ${h.their}</span>
+        ${h.rounds ? trilha(h.rounds, { rival: nome }) : ''}</a></li>`; }).join('')}</ul>`;
   }
   function isFollowing(pid) { return S().followsPlayers.includes(pid); }
   function toggleFollow(pid) {
     const s = S(); const i = s.followsPlayers.indexOf(pid);
     if (i >= 0) s.followsPlayers.splice(i, 1);
-    else { s.followsPlayers.push(pid); if (Math.random() < .5 && !s.followers.includes(pid)) setTimeout(() => { s.followers.push(pid); Q.notify('follow', { from: pid }); Q.save(); Q.app.refreshBadges(); }, 4000); }
+    else s.followsPlayers.push(pid);
     Q.save();
   }
   function toggleTopic(tid) {
@@ -53,80 +54,12 @@
     Q.save();
   }
 
-  // ---------- Post ----------
-  function postHTML(p) {
-    const s = S(); const a = person(p.author); const t = topicById[p.topic];
-    const liked = !!s.likes[p.id];
-    const comments = (p.comments || []).concat(s.extraComments[p.id] || []);
-    const likes = (p.likesBase || 0) + (liked ? 1 : 0);
-    let body = '';
-    if (p.type === 'text') body = `<p class="post-body">${esc(p.text)}</p>`;
-    else if (p.type === 'level') body = `<div class="post-event" style="--topic:${t.color}">${badge(t)}<div><b>Subiu para o nível ${p.level} em ${esc(t.name)}</b><span class="muted">Novo título: ${esc(p.title)}</span></div></div>`;
-    else if (p.type === 'win') { const o = person(p.opp); body = `<div class="post-event" style="--topic:${t.color}">${badge(t)}<div><b>Venceu ${esc(o.name)} em ${esc(t.name)}</b><span class="muted">${p.score[0]} a ${p.score[1]}</span></div></div>`; }
-    return `<article class="card post" data-post="${esc(p.id)}">
-      <div class="post-head">
-        <a class="who" href="#/perfil/${a.id}" style="text-decoration:none">${avatar(a.id)}<div><b>${esc(a.name)} ${flag(a.country)}</b><small>${ago(p.ts)}</small></div></a>
-        <a class="topic-link" href="#/t/${t.id}" style="--c:${t.color}"><i></i>${esc(t.name)}</a>
-      </div>
-      ${body}
-      <div class="post-actions">
-        <button data-like aria-pressed="${liked}" aria-label="Curtir">${icon(liked ? 'heart-fill' : 'heart')}<span>${likes}</span></button>
-        <button data-cmt aria-expanded="false">${icon('chat-teardrop')}<span>${comments.length}</span><span class="sr-only">comentários</span></button>
-      </div>
-      <div class="comments" hidden>
-        ${comments.map((c) => `<div class="comment">${avatar(c.author, { size: 30, link: true })}<p><b>${esc(person(c.author).name.split(' ')[0])}</b> ${esc(c.text)}</p></div>`).join('')}
-        <div class="comment">${avatar('me', { size: 30 })}<form data-cform><label class="sr-only" for="c-${esc(p.id)}">Escreva um comentário</label><input id="c-${esc(p.id)}" maxlength="240" placeholder="Comentar…" autocomplete="off"><button class="btn sm" type="submit">Enviar</button></form></div>
-      </div>
-    </article>`;
-  }
-  function bindPosts(root) {
-    root.addEventListener('click', (e) => {
-      const art = e.target.closest('[data-post]'); if (!art) return;
-      const id = art.dataset.post;
-      if (e.target.closest('[data-like]')) {
-        const s = S(); if (s.likes[id]) delete s.likes[id]; else { s.likes[id] = true; Q.play('tap'); }
-        Q.save(); const fresh = findPost(id); if (fresh) art.outerHTML = postHTML(fresh);
-      } else if (e.target.closest('[data-cmt]')) {
-        const b = e.target.closest('[data-cmt]'), c = art.querySelector('.comments');
-        c.hidden = !c.hidden; b.setAttribute('aria-expanded', String(!c.hidden)); if (!c.hidden) c.querySelector('input').focus();
-      }
-    });
-    root.addEventListener('submit', (e) => {
-      const f = e.target.closest('[data-cform]'); if (!f) return; e.preventDefault();
-      const art = f.closest('[data-post]'), id = art.dataset.post, text = f.querySelector('input').value.trim(); if (!text) return;
-      const s = S(); (s.extraComments[id] = s.extraComments[id] || []).push({ author: 'me', text, ts: Date.now() }); Q.save();
-      art.outerHTML = postHTML(findPost(id));
-      const again = root.querySelector(`[data-post="${CSS.escape(id)}"]`); again.querySelector('.comments').hidden = false; again.querySelector('[data-cmt]').setAttribute('aria-expanded', 'true');
-    });
-  }
-  function findPost(id) { return S().posts.find((p) => p.id === id) || Q.social.allSeeded().find((p) => p.id === id); }
-  function feedHTML(list, emptyText) {
-    return list.length ? `<div class="feed">${list.slice(0, 30).map(postHTML).join('')}</div>` : `<div class="card empty">${icon('chats-circle')}<p>${esc(emptyText)}</p></div>`;
-  }
-  function composer(topic) {
-    const opts = topic ? '' : `<label class="sr-only" for="cp-topic">Quest do post</label><select id="cp-topic">${(myTopics().length ? myTopics() : D.TOPICS).map((t) => `<option value="${t.id}">${esc(t.name)}</option>`).join('')}</select>`;
-    return `<form class="card composer" data-composer="${topic || ''}">
-      <label class="sr-only" for="cp-text">Escreva um post</label>
-      <textarea id="cp-text" maxlength="400" placeholder="${topic ? `Fale com a comunidade de ${esc(topicById[topic].name)}…` : 'Conte para quem te segue…'}"></textarea>
-      <div class="row">${opts}<button class="btn sm" type="submit">${icon('paper-plane-right')}Publicar</button></div>
-    </form>`;
-  }
-  function bindComposer(root, after) {
-    const f = root.querySelector('[data-composer]'); if (!f) return;
-    f.addEventListener('submit', (e) => {
-      e.preventDefault(); const text = f.querySelector('textarea').value.trim(); if (!text) { f.querySelector('textarea').focus(); return; }
-      const topic = f.dataset.composer || f.querySelector('select').value;
-      S().posts.push({ id: 'm:' + Q.uid(), author: 'me', topic, type: 'text', text, ts: Date.now(), likesBase: 0, comments: [] });
-      Q.save(); Q.toast('Post publicado'); after();
-    });
-  }
-
   // ---------- Desafiar: escolha de tópico ----------
   function challengeDialog(pid) {
     const p = playerById[pid];
     const order = p.favs.map((id) => topicById[id]).concat(D.TOPICS.filter((t) => !p.favs.includes(t.id)));
     const dlg = document.createElement('dialog'); dlg.className = 'card';
-    dlg.style.cssText = 'padding:24px;max-width:520px;width:calc(100% - 32px);border:0;border-radius:22px;background:var(--surface);color:var(--ink)';
+    dlg.style.cssText = 'padding:24px;max-width:520px;width:calc(100% - 32px);border:0;border-radius:var(--r-lg);background:var(--surface);color:var(--ink)';
     dlg.innerHTML = `<div class="page-head" style="margin-bottom:16px;flex-wrap:nowrap"><h2 class="h-section">Desafiar ${esc(p.name.split(' ')[0])} em…</h2><button class="icon-btn" data-x aria-label="Fechar">${icon('x')}</button></div>
       <div class="grid-tiles">${order.map((t) => `<button class="pick" data-t="${t.id}" title="${esc(t.full || t.name)}" style="--c:${t.color}" aria-pressed="false">${Q.piece(t)}${esc(t.name)}</button>`).join('')}</div>`;
     document.body.append(dlg); dlg.showModal();
@@ -170,27 +103,27 @@
   const screens = {};
 
   // ----- Entrada: primeira tela, para criar a conta ou entrar -----
-  // Google e Facebook primeiro, como na maioria dos apps; e-mail e visitante logo abaixo.
+  // De um lado, o que é o jogo e o botão para jogar já; do outro, a conta.
   const MAIL_ICO = '<svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224 48H32a8 8 0 0 0-8 8v136a16 16 0 0 0 16 16h176a16 16 0 0 0 16-16V56a8 8 0 0 0-8-8Zm-20.57 16L128 133.15 52.57 64ZM216 192H40V74.19l82.59 75.71a8 8 0 0 0 10.82 0L216 74.19Z"/></svg>';
-  const WELCOME_TOPICS = ['capitais', 'cinema', 'futebol', 'animais', 'espaco', 'series'];
+  const EXEMPLO = [[18, 0], [0, 15], [14, 16], [17, 12], [0, 0], [15, 0]]; // 64 a 43, com a última por jogar
+  const exemplo = () => `<div class="exemplo" aria-hidden="true"><div><b>Você</b><b>64</b></div><div><b>Rival</b><b>43</b></div>${trilha(EXEMPLO, { vez: 6 })}</div>`;
   screens.welcome = function (root) {
     if (S().me) { screens.login(root); return; }
     document.body.classList.add('onb-mode'); window.scrollTo(0, 0);
-    const shown = WELCOME_TOPICS.map((id) => topicById[id]).filter(Boolean);
-    root.innerHTML = `<div class="onb welcome"><div class="onb-card">
-      <div class="onb-hero"><span class="logo"><span class="logo-mark" aria-hidden="true"></span>Quest</span>
-      <h1 class="h-display">Jogue, aprenda e evolua a cada pergunta.</h1>
-      <p class="muted">Desafie outras pessoas, teste o que você sabe e aprenda algo novo a cada partida.</p></div>
-      <div class="welcome-topics" aria-hidden="true">${shown.map((t) => `${Q.piece(t)}`).join('')}</div>
-      <div class="card form welcome-actions">
-        <h2 class="h-section">Crie sua conta ou entre</h2>
+    root.innerHTML = `<div class="entrada">
+      <section class="entrada-jogo"><span class="logo"><span class="logo-mark" aria-hidden="true"></span>Quest</span>
+        <h1><span>Sete perguntas. </span><span>Dez segundos cada. </span><span>A última vale o dobro.</span></h1>
+        ${exemplo()}
+        <p>São ${fmt(D.TOPICS.length)} quests, de Cinema a Egito Antigo. Os rivais são robôs, cada um bom em seus assuntos.</p>
+        <button type="button" class="btn zap xl" data-guest>${icon('lightning-fill')}Jogar sem conta</button>
+      </section>
+      <section class="entrada-conta"><div>
+        <h2>Entre para guardar seu nível</h2>
         ${socialBlock('ou')}
-        <button type="button" class="btn ghost block" data-email>${MAIL_ICO}Continuar com e-mail</button>
-      </div>
-      <p class="onb-alt">Já tem uma conta com e-mail? <button type="button" class="link-btn" data-login>Entrar</button></p>
-      ${testButton()}
-      <div class="guest-entry"><span>ou</span><button type="button" class="btn ghost block" data-guest>${icon('lightning')}Jogar sem conta</button><small>Uma prévia contra um robô, sem e-mail e sem salvar nada.</small></div>
-      </div></div>`;
+        <button type="button" class="btn ghost block" data-email>${MAIL_ICO}Criar conta com e-mail</button>
+        <p class="onb-alt">Já tem uma conta com e-mail? <button type="button" class="link-btn" data-login>Entrar</button></p>
+        ${testButton()}
+      </div></section></div>`;
     $('[data-email]', root).addEventListener('click', () => screens.onboarding(root));
     $('[data-login]', root).addEventListener('click', () => screens.login(root));
     // Google/Facebook: a conta é criada com nome, e-mail e foto do provedor; falta só nascimento e país.
@@ -211,9 +144,9 @@
         ${a.password ? `
           ${field('l-id', 'E-mail ou ID', `<input id="l-id" required autocomplete="username" autocapitalize="none" spellcheck="false" value="${esc(a.email)}">`)}
           ${field('l-pass', 'Senha', `<div class="input-affix pass"><input id="l-pass" type="password" required autocomplete="current-password"><button type="button" class="reveal" data-reveal aria-controls="l-pass" aria-pressed="false">Mostrar</button></div>`)}
-          <button class="btn zap xl block" type="submit">Entrar</button>`
+          <button class="btn xl block" type="submit">Entrar</button>`
         : socialBlock('', a.provider)}
-        <button type="button" class="btn ghost block" data-guest>${icon('lightning')}Jogar sem conta (modo visitante)</button>
+        <button type="button" class="btn ghost block" data-guest>${icon('lightning')}Jogar sem conta</button>
         ${testButton()}
         <details class="forgot"><summary>Esqueceu a senha ou não é você?</summary>
           <p class="muted">Como o jogo ainda não tem servidor, não dá para recuperar a senha por e-mail. O jeito é criar uma conta nova, o que apaga o progresso salvo neste navegador.</p>
@@ -258,11 +191,11 @@
           <p><b>Não encontramos essa conta neste navegador.</b></p>
           <p class="muted">Por enquanto o jogo não tem servidor, então a conta fica guardada só no navegador e no endereço em que foi criada (aqui é <b>${esc(here)}</b>).${other ? ` Se você criou a conta em <a href="${other}/">${esc(other.replace(/^https?:\/\//, ''))}</a>, abra o jogo por lá.` : ''} Em outro navegador ou aparelho, ela não aparece.</p>
         </div>
-        <button class="btn zap xl block" type="submit">Entrar</button>
+        <button class="btn xl block" type="submit">Entrar</button>
       </form>
       <p class="onb-alt">Ainda não tem conta? <button type="button" class="link-btn" data-signup>Criar conta</button></p>
       ${testButton()}
-      <div class="guest-entry"><span>ou</span><button type="button" class="btn ghost block" data-guest>${icon('lightning')}Jogar sem conta</button><small>Uma prévia contra um robô, sem e-mail e sem salvar nada.</small></div>
+      <div class="guest-entry"><button type="button" class="btn ghost block" data-guest>${icon('lightning')}Jogar sem conta</button><small>Contra um robô de treino. Nada fica salvo.</small></div>
       </div></div>`;
     revealToggle(root);
     const f = $('form', root), box = $('#l-missing', root);
@@ -286,7 +219,7 @@
     const a = S().account; return !S().me || (a && a.code === T.code);
   }
   function testButton() {
-    return testAvailable() ? `<div class="guest-entry test-entry"><span>para testes</span><button type="button" class="btn ghost block" data-test-account>${icon('lightning')}Entrar com a conta de teste</button><small>Cria ou abre uma conta pronta neste navegador. Só aparece no computador local.</small></div>` : '';
+    return testAvailable() ? `<div class="guest-entry test-entry"><button type="button" class="btn ghost block" data-test-account>Entrar com a conta de teste</button><small>Cria ou abre uma conta pronta neste navegador. Só aparece no computador local.</small></div>` : '';
   }
   async function enterTestAccount() {
     const T = window.QTEST, s = S(), A = Q.account;
@@ -381,7 +314,7 @@
               ${field('o-birth', 'Data de nascimento', `<div class="input-affix date"><input id="o-birth" required inputmode="numeric" placeholder="DD/MM/AAAA" maxlength="10" autocomplete="bday" value="${esc(isoToBr(draft.birth))}"><button type="button" class="cal-btn" data-cal aria-label="Escolher a data no calendário">${icon('calendar-blank')}</button><input type="date" id="o-birth-cal" class="cal-native" tabindex="-1" aria-hidden="true" max="${maxBirth}" min="1900-01-01" value="${esc(draft.birth)}"></div>`)}
               ${field('o-country', 'País', `<select id="o-country" autocomplete="country">${countries}</select>`)}
             </div>
-            <button class="btn zap xl block" type="submit">Continuar</button>
+            <button class="btn xl block" type="submit">Continuar</button>
           </form>
           <p class="onb-alt">Já tem uma conta? <button type="button" class="link-btn" data-login>Entrar</button></p></div></div>`;
         const f = $('form', root);
@@ -414,10 +347,10 @@
         (social && !draft.name ? nameIn : social ? $('#o-birth') : nameIn).focus();
       } else if (step === 1) {
         root.innerHTML = `<div class="onb"><div class="onb-card">
-          <div class="onb-hero"><h1 class="h-display">Do que você manja?</h1><p class="muted">Escolha pelo menos 3. Isso monta sua vitrine e seu feed.</p></div>
+          <div class="onb-hero"><h1 class="h-display">Do que você manja?</h1><p class="muted">Escolha pelo menos 3. Elas aparecem primeiro no seu Início.</p></div>
           ${steps(1)}${stepNav()}
           ${D.CATEGORIES.map((c) => { const list = D.TOPICS.filter((t) => t.cat === c.id); if (!list.length) return ''; return `<section class="pick-cat"><h2 class="pick-cat-name">${esc(c.name)} <small class="muted">${list.length}</small></h2><div class="pick-grid">${list.map((t, i) => `<button class="pick" data-t="${t.id}" title="${esc(t.full || t.name)}" style="--c:${t.color}" aria-pressed="${draft.topics.includes(t.id)}"${i >= 9 && !draft.topics.includes(t.id) ? ' hidden' : ''}>${Q.piece(t)}${esc(t.name)}<span class="tick">${icon('check')}</span></button>`).join('')}</div>${list.length > 9 ? `<button type="button" class="btn sm ghost more-btn" data-pick-more>Ver mais ${list.length - 9} ${list.length === 10 ? 'quest' : 'quests'}</button>` : ''}</section>`; }).join('')}
-          <button class="btn zap xl block" data-next disabled>Escolha 3 quests</button></div></div>`;
+          <button class="btn xl block" data-next disabled>Escolha 3 quests</button></div></div>`;
         const next = $('[data-next]', root);
         const upd = () => { const n = draft.topics.length; next.disabled = n < 3; next.textContent = n < 3 ? `Escolha mais ${3 - n}` : `Continuar com ${n} quests`; };
         upd();
@@ -436,9 +369,9 @@
         const sugg = (byTopic.length ? byTopic : D.PLAYERS).slice(0, 8);
         if (!draft.followSet) { draft.follow = sugg.slice(0, 4).map((p) => p.id); draft.followSet = true; }
         root.innerHTML = `<div class="onb"><div class="onb-card">
-          <div class="onb-hero"><h1 class="h-display">Gente que joga o mesmo que você</h1><p class="muted">Siga para ver as partidas e os posts dessas pessoas no seu feed.</p></div>
+          <div class="onb-hero"><h1 class="h-display">Rivais das suas quests</h1><p class="muted">São robôs, cada um bom em alguns assuntos. Siga os que você quer ter por perto no ranking.</p></div>
           ${steps(2)}${stepNav()}
-          <div class="card list" style="padding:8px">${sugg.map((p) => `<div class="row-item">${avatar(p.id)}<p class="who"><span><b>${esc(p.name)} ${flag(p.country)}</b><small>${p.favs.map((f) => esc(topicById[f].name)).join(' · ')}</small></span></p><button class="btn sm ${draft.follow.includes(p.id) ? 'on' : ''}" data-f="${p.id}" aria-pressed="${draft.follow.includes(p.id)}">${draft.follow.includes(p.id) ? 'Seguindo' : 'Seguir'}</button></div>`).join('')}</div>
+          <div class="card list" style="padding:8px">${sugg.map((p) => `<div class="row-item">${avatar(p.id)}<p class="who"><span><b>${esc(p.name)} ${flag(p.country)}</b><small>${p.favs.map((f) => esc(topicById[f].name)).join(', ')}</small></span></p><button class="btn sm ${draft.follow.includes(p.id) ? 'on' : ''}" data-f="${p.id}" aria-pressed="${draft.follow.includes(p.id)}">${draft.follow.includes(p.id) ? 'Seguindo' : 'Seguir'}</button></div>`).join('')}</div>
           <button class="btn zap xl block" data-done>Começar a jogar</button></div></div>`;
         $('.onb', root).addEventListener('click', (e) => {
           const b = e.target.closest('[data-f]'); if (!b || step !== 2) return;
@@ -456,20 +389,16 @@
       s.account = { code: draft.code, email: draft.email, provider: draft.provider, providerId: draft.providerId, password: draft.password, createdAt: Date.now() };
       Q.account.startSession();
       s.interests = draft.topics.slice(); s.followsTopics = draft.topics.slice(); s.followsPlayers = draft.follow.slice();
-      // boas-vindas: alguns seguidores, um desafio e uma mensagem
-      const fans = Q.shuffle(D.PLAYERS.filter((p) => !draft.follow.includes(p.id))).slice(0, 2);
-      fans.forEach((p, i) => { s.followers.push(p.id); Q.notify('follow', { from: p.id }); s.notifs[0].ts -= (i + 1) * 60e3; });
+      // boas-vindas: um primeiro desafio
       const chPool = D.PLAYERS.filter((p) => p.favs.some((f) => draft.topics.includes(f)));
       const ch = Q.pick(chPool.length ? chPool : D.PLAYERS);
       Q.notify('challenge', { from: ch.id, topic: ch.favs.find((f) => draft.topics.includes(f)) || ch.favs[0] });
-      const m = fans[0]; s.chats[m.id] = [{ from: m.id, text: Q.social.opener(m.id), ts: Date.now() - 120e3 }];
-      Q.notify('message', { from: m.id });
       Q.save(); document.body.classList.remove('onb-mode'); Q.app.boot('#/inicio');
     }
     render();
   };
 
-  // ----- Início: palco da quest + duelos + novidades -----
+  // ----- Início: palco da quest + desafios + quests + partidas -----
   function xpBar(l) {
     return `<div class="stage-xp"><b><span class="sr-only">Nível </span>${l.level}</b><div class="bar" role="progressbar" aria-label="XP até o próximo nível" aria-valuemin="0" aria-valuemax="${l.need}" aria-valuenow="${l.into}"><i style="width:${(l.pct * 100).toFixed(1)}%"></i></div><b aria-hidden="true">${l.level + 1}</b><small>Faltam ${fmt(l.need - l.into)} XP para o nível ${l.level + 1}</small></div>`;
   }
@@ -497,34 +426,26 @@
   const GUEST_DEMO = ['capitais', 'cinema', 'futebol', 'animais', 'espaco', 'series'];
   function guestHome(root) {
     const demo = topicById[Q.pick(GUEST_DEMO)];
-    const steps = [
-      ['timer', '7 perguntas, 10 segundos', 'Cada rodada tem uma pergunta de múltipla escolha e um cronômetro.'],
-      ['lightning', 'Rapidez vale ponto', 'Acertou rápido, ganha até 20 pontos. Errou ou demorou, fica com zero.'],
-      ['fire', 'A última vale o dobro', 'Dá para virar o placar na pergunta final.'],
-      ['trophy', 'Resultado e XP', 'No fim você vê quem venceu e quanto XP ganhou na quest.']
-    ];
-    const free = ['Partidas contra o Robô de Treino', 'Todas as ' + D.TOPICS.length + ' quests', 'Ver rankings e o feed da comunidade'];
-    const paid = ['Jogar contra outras pessoas', 'Guardar nível, títulos e conquistas', 'Seguir jogadores, conversar e postar', 'Receber e mandar desafios'];
     root.innerHTML = `
-      <div class="page-head"><h1 class="h-display">Conheça o Quest</h1></div>
+      <h1 class="sr-only">Início</h1>
       ${stage(demo, { kicker: 'Partida de demonstração', sub: 'Contra o Robô de Treino, em cerca de 2 minutos' })}
-      <section class="section"><div class="section-head"><h2 class="h-section">Como funciona uma partida</h2></div>
-        <ol class="guest-steps">${steps.map(([ic, h, p], i) => `<li class="card"><span class="n">${i + 1}</span>${icon(ic)}<b>${h}</b><p class="muted">${p}</p></li>`).join('')}</ol></section>
-      <section class="section"><div class="section-head"><h2 class="h-section">Escolha uma quest para testar</h2><a href="#/topicos">Ver todos</a></div>
+      <section class="section regras"><div><h2 class="h-section">Como funciona</h2>
+        <p>Cada partida tem sete perguntas, com dez segundos para cada uma.</p>
+        <p>Quanto antes você acertar, mais pontos leva: até 20. Errar não tira nada.</p>
+        <p>A sétima vale o dobro, então dá para virar no fim.</p></div>${exemplo()}</section>
+      <section class="section"><div class="section-head"><h2 class="h-section">Escolha uma quest para testar</h2><a href="#/topicos">Ver todas</a></div>
         ${faixa(`<div class="rail">${D.TOPICS.filter((t) => GUEST_DEMO.includes(t.id) || S().followsTopics.includes(t.id)).map((t) => tile(t)).join('')}</div>`)}</section>
-      <section class="section"><div class="section-head"><h2 class="h-section">Visitante ou conta?</h2></div>
-        <div class="guest-compare">
-          <div class="card"><h3>No modo visitante</h3><ul>${free.map((x) => `<li>${icon('check')}${esc(x)}</li>`).join('')}</ul><p class="muted">Nada fica salvo: ao fechar a aba, tudo recomeça.</p></div>
-          <div class="card plus"><h3>Com uma conta</h3><ul>${free.concat(paid).map((x) => `<li>${icon('check')}${esc(x)}</li>`).join('')}</ul><button class="btn zap block" data-guest-exit>Criar conta</button></div>
-        </div></section>`;
+      <section class="section convite"><div><h2 class="h-section">Quer guardar seu nível?</h2>
+        <p>Com uma conta, o jogo salva XP, títulos e medalhas, e sorteia entre ${D.PLAYERS.length} rivais em vez de um só. A conta fica neste navegador.</p></div>
+        <button class="btn" data-guest-exit>Criar conta</button></section>`;
     root.querySelector('[data-quick]').addEventListener('click', () => Q.match.start(demo.id));
     ligarFaixas(root);
   }
-  const LOCKED = { perfil: 'Perfis', mensagens: 'Mensagens', notificacoes: 'Notificações', sugerir: 'Sugerir perguntas', ajustes: 'Ajustes' };
+  const LOCKED = { perfil: 'Perfis', mensagens: 'Mensagens', notificacoes: 'Avisos', sugerir: 'Sugerir perguntas', ajustes: 'Ajustes' };
   screens.guestLocked = function (root, what) {
     root.innerHTML = `<div class="card empty">${icon('user-plus')}<h1 class="h-section">${esc(LOCKED[what] || 'Esta página')} só com uma conta</h1>
       <p class="muted">No modo visitante dá para jogar contra o Robô de Treino e ver as quests. Perfis, mensagens, desafios e o resto ficam liberados quando você cria uma conta.</p>
-      <p style="margin-top:16px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap"><button class="btn zap" data-guest-exit>Criar conta</button><a class="btn ghost" href="#/inicio">Voltar ao início</a></p></div>`;
+      <p style="margin-top:16px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap"><button class="btn" data-guest-exit>Criar conta</button><a class="btn ghost" href="#/inicio">Voltar ao início</a></p></div>`;
   };
 
   screens.home = function (root) {
@@ -538,12 +459,11 @@
       ${stage(last, { kicker: s.lastTopic ? 'Continue de onde parou' : 'Comece por aqui', sub: Q.titleFor(last.id, lvl.level), lvl })}
       ${challenges.length ? `<section class="section" data-duels><div class="section-head"><h2 class="h-section">${challenges.length === 1 ? 'Você foi desafiado' : 'Desafios para você'}</h2></div><div class="duels">${challenges.map((n) => duel(n)).join('')}</div></section>` : ''}
       <section class="section"><div class="section-head"><h2 class="h-section">Suas quests</h2><a href="#/topicos">Ver todas</a></div>
-        ${faixa(`<div class="rail">${myTopics().map((t) => tile(t, { prog: true })).join('') || '<p class="muted">Siga quests na vitrine.</p>'}</div>`)}</section>
-      <section class="section"><div class="section-head"><h2 class="h-section">Novidades</h2></div>
-        ${feedHTML(postsFor({ home: true }), 'Siga jogadores e quests para encher o feed.')}</section>`;
+        ${faixa(`<div class="rail">${myTopics().map((t) => tile(t, { prog: true })).join('') || '<p class="muted">As quests que você seguir ficam aqui.</p>'}</div>`)}</section>
+      ${s.history.length ? `<section class="section"><div class="section-head"><h2 class="h-section">Últimas partidas</h2></div>${partidas(s.history.slice(0, 5))}</section>` : ''}`;
     root.querySelector('[data-quick]').addEventListener('click', () => Q.match.start(last.id));
     ligarFaixas(root);
-    bindChallengeRows(root); bindPosts(root);
+    bindChallengeRows(root);
   };
   function challengeRow(n) {
     const p = person(n.from), t = topicById[n.topic];
@@ -563,8 +483,8 @@
   screens.topics = function (root, params) {
     const q = (params.get('q') || '').trim();
     root.innerHTML = `
-      <div class="page-head"><h1 class="h-display">Quests</h1><a class="btn sm ghost" href="#/sugerir">${icon('lightbulb')}Sugerir pergunta</a></div>
-      <form class="search" role="search"><label class="sr-only" for="srch">Buscar quests e jogadores</label>${icon('magnifying-glass')}<input id="srch" type="search" placeholder="Buscar quests, jogadores ou ID" value="${esc(q)}" autocomplete="off"></form>
+      <div class="page-head"><h1 class="h-display">Quests</h1></div>
+      <form class="search" role="search"><label class="sr-only" for="srch">Buscar quests e rivais</label>${icon('magnifying-glass')}<input id="srch" type="search" placeholder="Buscar quests ou rivais" value="${esc(q)}" autocomplete="off"></form>
       <div id="vit"></div>`;
     const vit = $('#vit', root), input = $('#srch', root);
     const open = new Set();
@@ -590,17 +510,17 @@
         const ts = D.TOPICS.filter((t) => norm(t.name).includes(term) || norm(t.full || '').includes(term) || norm(D.CATEGORIES.find((c) => c.id === t.cat).name).includes(term));
         const digits = term.replace(/[\s#]/g, '');
         const ps = D.PLAYERS.filter((p) => norm(p.name).includes(term) || (/^\d{3,}$/.test(digits) && Q.playerCode(p.id).includes(digits)));
-        vit.innerHTML = `<section class="shelf"><div class="section-head"><h2 class="h-section">Quests</h2></div>${ts.length ? `<div class="grid-tiles">${ts.map((t) => tile(t)).join('')}</div>` : '<p class="muted">Nenhuma quest com esse nome.</p>'}</section>
-          <section class="shelf"><div class="section-head"><h2 class="h-section">Jogadores</h2></div>${ps.length ? `<div class="list">${ps.map((p) => `<a class="row-item" href="#/perfil/${p.id}" style="text-decoration:none">${avatar(p.id)}<p class="who"><span><b>${esc(p.name)} ${flag(p.country)}</b><small>${esc(Q.globalTitle(Q.personGlobal(p.id).level))} · nível ${Q.personGlobal(p.id).level}</small></span></p>${icon('caret-right')}</a>`).join('')}</div>` : '<p class="muted">Ninguém com esse nome.</p>'}</section>`;
+        vit.innerHTML = `<section class="shelf"><div class="section-head"><h2 class="h-section">Quests</h2></div>${ts.length ? `<div class="grid-tiles">${ts.map((t) => tile(t)).join('')}</div>` : '<p class="vazio">Nenhuma quest com esse nome. <a href="#/sugerir">Sugira uma pergunta</a> ou busque por um assunto mais amplo.</p>'}</section>
+          <section class="shelf"><div class="section-head"><h2 class="h-section">Rivais</h2></div>${ps.length ? `<div class="list">${ps.map((p) => `<a class="row-item" href="#/perfil/${p.id}" style="text-decoration:none">${avatar(p.id)}<p class="who"><span><b>${esc(p.name)} ${flag(p.country)}</b><small>${p.favs.map((f) => esc(topicById[f].name)).join(', ')}</small></span></p>${icon('caret-right')}</a>`).join('')}</div>` : '<p class="vazio">Nenhum rival com esse nome.</p>'}</section>`;
         return;
       }
-      const shelf = (id, title, list, { prog = false, lead = '', count = '' } = {}) => list.length ? `<section class="shelf" id="${id}"><div class="section-head"><h2 class="h-section">${lead}${esc(title)}${count}</h2><button type="button" class="btn sm ghost" data-more="${id}" data-nome="${esc(title)}" hidden></button></div><div class="grid-tiles" data-row="${id}">${list.map((t) => tile(t, { prog })).join('')}</div></section>` : '';
+      const shelf = (id, title, list, { prog = false, count = '' } = {}) => list.length ? `<section class="shelf" id="${id}"><div class="section-head"><h2 class="h-section">${esc(title)}${count}</h2><button type="button" class="btn sm ghost" data-more="${id}" data-nome="${esc(title)}" hidden></button></div><div class="grid-tiles" data-row="${id}">${list.map((t) => tile(t, { prog })).join('')}</div></section>` : '';
       const cats = D.CATEGORIES.map((c) => ({ c, list: D.TOPICS.filter((t) => t.cat === c.id) })).filter((x) => x.list.length);
-      const chips = faixa(`<nav class="cat-chips" aria-label="Ir para categoria">${cats.map(({ c, list }) => `<a href="#cat-${c.id}" data-jump="${c.id}">${badge(list[0], 26)}${esc(c.name)} <small>${list.length}</small></a>`).join('')}</nav>`);
+      const chips = faixa(`<nav class="cat-chips" aria-label="Ir para categoria">${cats.map(({ c, list }) => `<a href="#cat-${c.id}" data-jump="${c.id}">${esc(c.name)} <small>${list.length}</small></a>`).join('')}</nav>`);
       const totalQ = D.TOPICS.reduce((n, t) => n + ((D.Q[t.id] || []).length), 0);
       const day = questOfDay(), dayXp = Q.myXp(day.id), dayLvl = Q.levelInfo(dayXp), nDay = Q.questionCount(day.id);
-      vit.innerHTML = `<p class="muted cat-total">${D.TOPICS.length.toLocaleString('pt-BR')} quests para jogar · ${totalQ.toLocaleString('pt-BR')} perguntas</p>` + chips + stage(day, { kicker: 'Quest do dia', sub: dayXp ? Q.titleFor(day.id, dayLvl.level) : nDay ? `${nDay} perguntas para estrear` : 'Você ainda não jogou esta', lvl: dayXp ? dayLvl : null }) + shelf('sec-suas', 'Suas quests', myTopics(), { prog: true }) + shelf('sec-para-voce', 'Recomendados para você', recommended()) + shelf('sec-maiores', 'Com mais perguntas', biggest()) +
-        cats.map(({ c, list }) => shelf('cat-' + c.id, c.name, list, { lead: badge(list[0], 30), count: ` <small>${list.length}</small>` })).join('');
+      vit.innerHTML = `<p class="muted cat-total">${D.TOPICS.length.toLocaleString('pt-BR')} quests e ${totalQ.toLocaleString('pt-BR')} perguntas</p>` + chips + `<section class="dia on-color${Q.tom(day.color)}" style="--topic:${day.color}" aria-label="Quest do dia">${icon(day.icon + '-fill')}<div><p>Quest do dia</p><h2><a href="#/t/${day.id}">${esc(day.name)}</a></h2><p>${dayXp ? `${esc(Q.titleFor(day.id, dayLvl.level))}, nível ${dayLvl.level}` : nDay ? `${nDay} perguntas para estrear` : 'Você ainda não jogou esta'}</p></div><button type="button" class="btn zap" data-quick="${day.id}">${icon('lightning-fill')}Jogar</button></section>` + shelf('sec-suas', 'Suas quests', myTopics(), { prog: true }) + shelf('sec-para-voce', 'Recomendados para você', recommended()) + shelf('sec-maiores', 'Com mais perguntas', biggest()) +
+        cats.map(({ c, list }) => shelf('cat-' + c.id, c.name, list, { count: ` <small>${list.length}</small>` })).join('');
       ligarFaixas(vit);
       fitRows();
     }
@@ -614,6 +534,7 @@
     input.addEventListener('input', () => { draw(); history.replaceState(null, '', '#/topicos' + (input.value ? '?q=' + encodeURIComponent(input.value) : '')); });
     $('form', root).addEventListener('submit', (e) => e.preventDefault());
     draw();
+    if (params.has('buscar')) setTimeout(() => input.focus(), 0);
   };
 
   // ----- Página do tópico -----
@@ -626,8 +547,8 @@
     const top = rows.slice(0, 10); const myPos = rows.findIndex((r) => r.id === 'me');
     if (myPos >= 10) top.push(rows[myPos]);
     return `<ol class="rank-list">${top.map((r) => { const p = person(r.id), pos = rows.indexOf(r) + 1, L = Q.levelInfo(r.xp).level;
-      return `<li class="${r.id === 'me' ? 'me' : ''}"><a href="#/perfil/${r.id}"><span class="pos">${pos}</span>${avatar(r.id, { lvl: L })}<span class="who"><span><b>${esc(r.id === 'me' ? 'Você' : p.name)} ${flag(p.country)}</b><small>${esc(Q.titleFor(tid, L))}</small></span></span><span class="pts">${fmt(r.xp)}</span></a></li>`; }).join('')}</ol>
-      ${tab === 'amigos' && ids.length === 0 ? '<p class="muted" style="padding:8px">Você ainda não segue ninguém. Siga jogadores para competir com eles aqui.</p>' : ''}`;
+      return `<li class="${r.id === 'me' ? 'me' : ''}"><a href="#/perfil/${r.id}"><span class="pos">${pos}</span>${avatar(r.id)}<span class="who"><span><b>${esc(r.id === 'me' ? 'Você' : p.name)} ${flag(p.country)}</b><small>${esc(Q.titleFor(tid, L))}, nível ${L}</small></span></span><span class="pts">${fmt(r.xp)}</span></a></li>`; }).join('')}</ol>
+      ${tab === 'amigos' && ids.length === 0 ? '<p class="vazio">Você ainda não segue ninguém. Siga rivais para comparar seus pontos com os deles.</p>' : ''}`;
   }
   screens.topic = function (root, params, tid) {
     const t = topicById[tid]; if (!t) return screens.notFound(root);
@@ -638,27 +559,26 @@
     let tab = params.get('r') || 'mundo';
     root.innerHTML = `
       <header class="topic-hero on-color${Q.tom(t.color)}">
-        <div class="row">${badge(t)}<div><span class="eyebrow" style="color:inherit;opacity:.8">${esc(D.CATEGORIES.find((c) => c.id === t.cat).name)}</span><h1>${esc(t.full || t.name)}</h1>
+        <div class="row">${badge(t)}<div><p>${esc(D.CATEGORIES.find((c) => c.id === t.cat).name)}</p><h1>${esc(t.full || t.name)}</h1>
           <div class="stats"><span>${nq ? `${fmt(nq)} perguntas` : 'Perguntas geradas na hora'}</span><span>${ts.best ? `Seu recorde: ${ts.best} pontos` : 'Sem recorde ainda'}</span></div></div></div>
         <div class="actions"><button class="btn zap xl" data-play>${icon('lightning-fill')}Jogar</button>
           <button class="btn follow ${following ? 'on' : ''}" data-follow aria-pressed="${following}">${following ? icon('check') + 'Seguindo' : icon('plus') + 'Seguir'}</button></div>
       </header>
       <section class="card progress-card" aria-label="Seu progresso">
-        <div class="top"><div><span class="eyebrow">Seu nível</span><div style="display:flex;align-items:center;gap:12px;margin-top:6px"><span class="lvl-num">${L.level}</span><span class="title-pill">${esc(Q.titleFor(tid, L.level))}</span></div></div>
+        <div class="top"><div class="lvl-row"><span class="lvl-num"><span class="sr-only">Seu nível: </span>${L.level}</span><b>${esc(Q.titleFor(tid, L.level))}</b></div>
           <div style="text-align:right"><b>${ts.wins}</b> <span class="muted">${ts.wins === 1 ? 'vitória' : 'vitórias'}</span><br><b>${ts.played}</b> <span class="muted">${ts.played === 1 ? 'partida' : 'partidas'}</span></div></div>
         <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="${L.need}" aria-valuenow="${L.into}" aria-label="XP até o próximo nível"><i style="width:${(L.pct * 100).toFixed(1)}%"></i></div>
-        <small class="muted">${fmt(L.need - L.into)} XP para o nível ${L.level + 1}${L.level < 22 ? ` · próximo título no nível ${D.TITLE_BANDS.find((b) => b > L.level) || ''}` : ''}</small>
+        <small class="muted">${fmt(L.need - L.into)} XP para o nível ${L.level + 1}${L.level < 22 ? `. Próximo título no nível ${D.TITLE_BANDS.find((b) => b > L.level)}` : ''}</small>
       </section>
       <div class="two-col section">
-        <section><div class="section-head"><h2 class="h-section">Ranking</h2></div>
-          <div class="tabs" role="tablist">${[['amigos', 'Amigos'], ['pais', countryName(s.me.country)], ['mundo', 'Mundo']].map(([k, l]) => `<button role="tab" data-tab="${k}" aria-selected="${k === tab}">${esc(l)}</button>`).join('')}</div>
+        <section><div class="section-head"><h2 class="h-section">Ranking</h2></div><p class="muted nota">Você contra os ${D.PLAYERS.length} robôs do jogo.</p>
+          <div class="tabs" role="tablist">${[['amigos', 'Seguidos'], ['pais', countryName(s.me.country)], ['mundo', 'Mundo']].map(([k, l]) => `<button role="tab" data-tab="${k}" aria-selected="${k === tab}">${esc(l)}</button>`).join('')}</div>
           <div id="rank">${rankingRows(tid, tab)}</div></section>
-        <section><div class="section-head"><h2 class="h-section">Comunidade</h2></div>${composer(tid)}<div id="tfeed">${feedHTML(postsFor({ topic: tid }), 'Seja o primeiro a postar aqui.')}</div></section>
+        <section><div class="section-head"><h2 class="h-section">Suas partidas</h2></div>${partidas(s.history.filter((h) => h.topic === tid).slice(0, 8), 'Sua primeira partida nesta quest aparece aqui, rodada por rodada.')}</section>
       </div>`;
     $('[data-play]', root).addEventListener('click', () => Q.match.start(tid));
     $('[data-follow]', root).addEventListener('click', () => { toggleTopic(tid); screens.topic(root, params, tid); });
     $$('[data-tab]', root).forEach((b) => b.addEventListener('click', () => { tab = b.dataset.tab; $$('[data-tab]', root).forEach((x) => x.setAttribute('aria-selected', String(x === b))); $('#rank', root).innerHTML = rankingRows(tid, tab); }));
-    bindPosts(root); bindComposer(root, () => { $('#tfeed', root).innerHTML = feedHTML(postsFor({ topic: tid }), ''); $('[data-composer] textarea', root).value = ''; });
   };
 
   // ----- Perfil -----
@@ -679,51 +599,55 @@
       <ul class="medals">${list.map(([ic, metal, n, d, has, need]) => { const ok = has >= need;
         return `<li class="medal ${ok ? metal : 'falta'}"><span class="disc" aria-hidden="true">${icon(ic)}</span><b>${n}</b><small>${ok ? 'Conquistada' : d}</small>${!ok && need > 1 ? `<span class="medal-prog"><span class="bar" aria-hidden="true"><i style="width:${(has / need * 100).toFixed(0)}%"></i></span>${has} de ${need}</span>` : ''}</li>`; }).join('')}</ul></section>`;
   }
+  // Retrospecto real contra um rival.
+  function retrospecto(id) {
+    const [v, d, e] = S().rivais[id] || [0, 0, 0], n = (q, um, varios) => `<p><b>${fmt(q)}</b> ${q === 1 ? um : varios}</p>`;
+    return v + d + e ? n(v, 'vitória sua', 'vitórias suas') + n(d, 'derrota sua', 'derrotas suas') + (e ? n(e, 'empate', 'empates') : '') : '<p>Vocês ainda não se enfrentaram.</p>';
+  }
   screens.profile = function (root, params, id) {
     const s = S(); id = id || 'me'; const p = person(id); if (!p || (id === 'me' && !s.me)) return screens.notFound(root);
-    const mine = id === 'me'; const G = Q.personGlobal(id); const st = Q.personStats(id);
+    const mine = id === 'me', G = Q.myGlobal(), st = s.stats, nome = esc(p.name.split(' ')[0]);
     const tops = D.TOPICS.map((t) => ({ t, xp: Q.personXp(id, t.id) })).filter((x) => x.xp > 0).sort((a, b) => b.xp - a.xp);
     const best = tops.length ? Q.levelInfo(tops[0].xp).level : 0;
-    const followers = mine ? s.followers.length : Math.round(40 + Q.rng('fo:' + id)() * 900) + (isFollowing(id) ? 1 : 0);
-    const following = mine ? s.followsPlayers.length : Math.round(20 + Q.rng('fi:' + id)() * 300);
-    const rate = st.played ? Math.round((st.wins / st.played) * 100) : 0;
+    const rate = st.played ? Math.round((st.wins / st.played) * 100) : 0, n = s.followsPlayers.length;
+    const foot = !mine ? retrospecto(id) : st.played ? `<p><b>${fmt(st.wins)}</b> ${st.wins === 1 ? 'vitória' : 'vitórias'}</p><p><b>${fmt(st.played)}</b> ${st.played === 1 ? 'partida' : 'partidas'}</p><p><b>${rate}%</b> de vitórias</p><p><b>${st.bestStreak}</b> ${st.bestStreak === 1 ? 'melhor sequência' : 'seguidas no recorde'}</p>` : '<p>Nenhuma partida ainda. <a href="#/inicio">Jogue a primeira</a> e a carta começa a contar.</p>';
+    const jogos = s.history.filter((h) => mine || h.opp === id).slice(0, 8);
     root.innerHTML = `
-      <section class="stage pcard on-color${Q.tom(p.color)}" style="--topic:${p.color}" aria-label="Carta de jogador">
-        <div class="stage-body">${avatar(id)}<div><p class="pcard-title">${esc(Q.globalTitle(G.level))}</p><h1>${esc(p.name)}</h1>
-          <p>${flag(p.country, true)} ${esc(countryName(p.country))}${Q.playerCode(id) ? ` · ID ${esc(Q.account.fmtCode(Q.playerCode(id)))}` : ''}</p></div></div>
-        <span class="stage-art pcard-lvl${G.level > 99 ? ' cem' : ''}"><small>Nível</small>${G.level}</span>
-        ${p.bio ? `<p class="pcard-bio">${esc(p.bio)}</p>` : mine ? '<p class="pcard-bio"><a href="#/ajustes">Adicione uma bio</a></p>' : ''}
-        ${xpBar(G)}
-        <div class="pcard-acts">${mine ? `<a class="btn follow" href="#/ajustes">${icon('pencil-simple')}Editar perfil</a>` :
+      <section class="pcard on-color${Q.tom(p.color)}" style="--topic:${p.color}" aria-label="Carta de jogador">
+        ${avatar(id)}<div class="pcard-id"><h1>${esc(p.name)}</h1>
+          <p>${flag(p.country, true)} ${esc(countryName(p.country))}</p>
+          ${p.bio ? `<p>${esc(p.bio)}</p>` : mine ? '<p><a href="#/ajustes">Adicione uma bio</a></p>' : ''}</div>
+        <p class="pcard-lvl"><span>${mine ? esc(Q.globalTitle(G.level)) : 'Robô, melhor nível'}</span><b>${mine ? '<span class="sr-only">Nível </span>' : ''}${mine ? G.level : best}</b></p>
+        ${mine ? xpBar(G) : ''}
+        <div class="pcard-acts">${mine ? `<a class="btn follow" href="#/ajustes">${icon('pencil-simple')}Editar perfil</a><span>ID ${esc(Q.account.fmtCode(Q.playerCode(id)))}</span><span>Você segue ${n} ${n === 1 ? 'rival' : 'rivais'}</span>` :
           `<button class="btn zap" data-challenge>${icon('sword')}Desafiar</button>
            <button class="btn follow ${isFollowing(id) ? 'on' : ''}" data-follow aria-pressed="${isFollowing(id)}">${isFollowing(id) ? icon('check') + 'Seguindo' : icon('user-plus') + 'Seguir'}</button>
-           <a class="btn follow" href="#/mensagens/${id}">${icon('chat-circle')}Mensagem</a>`}
-          <span><b>${fmt(followers)}</b> ${followers === 1 ? 'seguidor' : 'seguidores'} · <b>${fmt(following)}</b> seguindo</span></div>
-        <div class="pcard-foot">${st.played ? `<p class="big"><b>${fmt(st.wins)}</b> ${st.wins === 1 ? 'vitória' : 'vitórias'}</p><p><b>${fmt(st.played)}</b> ${st.played === 1 ? 'partida' : 'partidas'}</p><p><b>${rate}%</b> de vitórias</p><p><b>${st.bestStreak}</b> ${st.bestStreak === 1 ? 'melhor sequência' : 'seguidas no recorde'}</p>` : `<p>${mine ? 'Nenhuma partida ainda. <a href="#/inicio">Jogue a primeira</a> e a carta começa a contar.' : 'Nenhuma partida ainda.'}</p>`}</div>
+           <a class="btn follow" href="#/mensagens/${id}">${icon('chat-circle')}Mensagem</a>`}</div>
+        <div class="pcard-foot">${foot}</div>
       </section>
-      ${medals(st, best)}
       <div class="two-col section">
-        <section><div class="section-head"><h2 class="h-section">Melhores quests</h2></div>
-          <div class="card best-topics" style="padding:8px">${tops.slice(0, 6).map(({ t, xp }) => { const L = Q.levelInfo(xp).level; return `<a class="best-topic" href="#/t/${t.id}" style="--c:${t.color}">${badge(t)}<span><b>${esc(t.name)}</b><br><span class="muted">${esc(Q.titleFor(t.id, L))}</span></span><span class="lv">${L}</span></a>`; }).join('') || '<p class="muted" style="padding:12px">Nenhuma partida ainda.</p>'}</div>
+        <section><div class="section-head"><h2 class="h-section">${mine ? 'Últimas partidas' : `Suas partidas contra ${nome}`}</h2></div>
+          ${partidas(jogos, mine ? 'Suas partidas aparecem aqui, rodada por rodada.' : `Desafie ${nome} e o placar aparece aqui.`)}</section>
+        <section><div class="section-head"><h2 class="h-section">${mine ? 'Melhores quests' : 'Onde é mais forte'}</h2></div>
+          <div class="best-topics">${tops.slice(0, 6).map(({ t, xp }) => { const L = Q.levelInfo(xp).level; return `<a class="best-topic" href="#/t/${t.id}" style="--c:${t.color}">${badge(t)}<span><b>${esc(t.name)}</b><br><span class="muted">${esc(Q.titleFor(t.id, L))}</span></span><span class="lv"><span class="sr-only">Nível </span>${L}</span></a>`; }).join('') || '<p class="vazio">As quests em que você tem mais nível ficam aqui.</p>'}</div>
         </section>
-        <section><div class="section-head"><h2 class="h-section">Posts</h2></div>${mine ? composer() : ''}<div id="pfeed">${feedHTML(postsFor({ author: id }), mine ? 'Você ainda não postou nada.' : 'Nenhum post ainda.')}</div></section>
-      </div>`;
+      </div>
+      ${mine ? medals(st, best) : ''}`;
     if (!mine) {
       $('[data-follow]', root).addEventListener('click', () => { toggleFollow(id); screens.profile(root, params, id); });
       $('[data-challenge]', root).addEventListener('click', () => challengeDialog(id));
     }
-    bindPosts(root); bindComposer(root, () => screens.profile(root, params, id));
   };
 
   // ----- Mensagens -----
   screens.inbox = function (root) {
     const s = S();
-    const ids = Object.keys(s.chats).sort((a, b) => s.chats[b].at(-1).ts - s.chats[a].at(-1).ts);
-    const others = s.followsPlayers.filter((id) => !s.chats[id]);
-    root.innerHTML = `<div class="page-head"><h1 class="h-display">Mensagens</h1></div>
+    const ids = Object.keys(s.chats).filter((id) => s.chats[id].length).sort((a, b) => s.chats[b].at(-1).ts - s.chats[a].at(-1).ts);
+    const others = s.followsPlayers.filter((id) => !ids.includes(id));
+    root.innerHTML = `<div class="page-head"><h1 class="h-display">Mensagens</h1></div><p class="muted nota">Os rivais são robôs e respondem com frases prontas.</p>
       ${ids.length ? `<div class="card inbox" style="padding:8px">${ids.map((id) => { const p = person(id), last = s.chats[id].at(-1), unread = last.from !== 'me' && last.ts > (s.chatRead[id] || 0);
         return `<a href="#/mensagens/${id}" class="${unread ? 'unread' : ''}">${avatar(id)}<span class="who" style="flex:1"><span><b>${esc(p.name)} ${flag(p.country)}</b><span class="preview">${last.from === 'me' ? 'Você: ' : ''}${esc(last.text)}</span></span></span><time>${ago(last.ts)}</time></a>`; }).join('')}</div>`
-        : `<div class="card empty">${icon('chats-circle')}<p>Nenhuma conversa ainda.</p></div>`}
+        : `<p class="vazio">${others.length ? 'Nenhuma conversa ainda. Escolha um rival para começar.' : 'Nenhuma conversa ainda. <a href="#/topicos">Busque um rival</a> e mande a primeira mensagem.'}</p>`}
       ${others.length ? `<section class="section"><div class="section-head"><h2 class="h-section">Começar conversa</h2></div>${faixa(`<div class="rail" style="grid-auto-columns:88px">${others.map((id) => `<a class="tile" href="#/mensagens/${id}">${avatar(id, { size: 64 })}<span>${esc(person(id).name.split(' ')[0])}</span></a>`).join('')}</div>`)}</section>` : ''}`;
     ligarFaixas(root);
   };
@@ -731,7 +655,7 @@
     const s = S(); const p = playerById[id]; if (!p) return screens.notFound(root);
     s.chats[id] = s.chats[id] || []; s.chatRead[id] = Date.now(); Q.save(); Q.app.refreshBadges();
     root.innerHTML = `<section class="card chat">
-      <div class="chat-head"><a class="icon-btn" href="#/mensagens" aria-label="Voltar">${icon('arrow-left')}</a><a class="who" href="#/perfil/${id}">${avatar(id)}<div><b>${esc(p.name)} ${flag(p.country)}</b><small>${esc(Q.globalTitle(Q.personGlobal(id).level))}</small></div></a><button class="btn sm zap" data-challenge>${icon('sword')}Desafiar</button></div>
+      <div class="chat-head"><a class="icon-btn" href="#/mensagens" aria-label="Voltar">${icon('arrow-left')}</a><a class="who" href="#/perfil/${id}">${avatar(id)}<div><b>${esc(p.name)} ${flag(p.country)}</b><small>Respostas prontas</small></div></a><button class="btn sm zap" data-challenge>${icon('sword')}Desafiar</button></div>
       <div class="chat-log" id="log" aria-live="polite"></div>
       <form class="chat-form"><label class="sr-only" for="msg">Mensagem</label><input id="msg" autocomplete="off" maxlength="500" placeholder="Escreva uma mensagem"><button class="btn" type="submit" aria-label="Enviar">${icon('paper-plane-right')}</button></form></section>`;
     const log = $('#log', root);
@@ -752,36 +676,34 @@
     $('#msg', root).focus();
   };
 
-  // ----- Notificações -----
+  // ----- Avisos (rota #/notificacoes) -----
   screens.notifs = function (root) {
     const s = S();
     const row = (n) => {
       const p = person(n.from);
       if (n.type === 'challenge') return n.done ? `<div class="row-item">${avatar(p.id, { link: true })}<p><b>${esc(p.name)}</b> te desafiou em ${esc(topicById[n.topic].name)}<time>${ago(n.ts)}</time></p></div>` : challengeRow(n);
-      if (n.type === 'follow') return `<div class="row-item ${n.read ? '' : 'unread'}">${avatar(p.id, { link: true })}<p><b>${esc(p.name)}</b> começou a te seguir<time>${ago(n.ts)}</time></p>${isFollowing(p.id) ? '' : `<span class="acts"><button class="btn sm" data-fb="${p.id}">Seguir de volta</button></span>`}</div>`;
       if (n.type === 'message') return `<a class="row-item ${n.read ? '' : 'unread'}" href="#/mensagens/${p.id}" style="text-decoration:none">${avatar(p.id)}<p><b>${esc(p.name)}</b> te mandou uma mensagem<time>${ago(n.ts)}</time></p>${icon('caret-right')}</a>`;
       return '';
     };
-    root.innerHTML = `<div class="page-head"><h1 class="h-display">Notificações</h1></div>
-      ${s.notifs.length ? `<div class="card list" style="padding:8px">${s.notifs.map(row).join('')}</div>` : `<div class="card empty">${icon('bell')}<p>Nada por aqui ainda.</p></div>`}`;
+    root.innerHTML = `<div class="page-head"><h1 class="h-display">Avisos</h1></div>
+      ${s.notifs.length ? `<div class="card list" style="padding:8px">${s.notifs.map(row).join('')}</div>` : '<p class="vazio">Nenhum aviso. Desafios e mensagens dos rivais aparecem aqui.</p>'}`;
     bindChallengeRows(root);
-    root.addEventListener('click', (e) => { const b = e.target.closest('[data-fb]'); if (b) { toggleFollow(b.dataset.fb); b.closest('.acts').remove(); Q.toast('Seguindo ' + person(b.dataset.fb).name.split(' ')[0]); } });
     s.notifs.forEach((n) => { if (n.type !== 'challenge' || n.done) n.read = true; }); Q.save(); Q.app.refreshBadges();
   };
 
   // ----- Sugerir pergunta -----
   screens.suggest = function (root) {
     const s = S();
-    root.innerHTML = `<div class="page-head"><h1 class="h-display">Sugerir pergunta</h1></div>
+    root.innerHTML = `<div class="page-head"><h1 class="h-display">Sugerir pergunta</h1></div><p class="muted nota">O jogo ainda não tem servidor: a sugestão fica guardada só neste navegador.</p>
       <form class="card form" style="padding:24px" novalidate>
         <div class="field"><label for="sg-t">Quest</label><select id="sg-t">${D.TOPICS.map((t) => `<option value="${t.id}">${esc(t.name)}</option>`).join('')}</select></div>
         <div class="field"><label for="sg-q">Pergunta</label><textarea id="sg-q" rows="2" maxlength="160" required></textarea><span class="hint">Curta e direta: é lida em 10 segundos.</span></div>
         <div class="field"><label for="sg-a">Resposta certa</label><input id="sg-a" maxlength="60" required></div>
         ${[1, 2, 3].map((i) => `<div class="field"><label for="sg-w${i}">Alternativa errada ${i}</label><input id="sg-w${i}" maxlength="60" required></div>`).join('')}
         <p class="err" id="sg-err" role="alert" hidden></p>
-        <button class="btn zap" type="submit">Enviar para revisão</button>
+        <button class="btn" type="submit">Guardar sugestão</button>
       </form>
-      ${s.suggestions.length ? `<section class="section"><div class="section-head"><h2 class="h-section">Suas sugestões</h2></div><div class="card list" style="padding:8px">${s.suggestions.slice().reverse().map((x) => `<div class="row-item">${badge(topicById[x.topic])}<p><b>${esc(x.q)}</b><time>${esc(x.a)} · em revisão pela comunidade</time></p></div>`).join('')}</div></section>` : ''}`;
+      ${s.suggestions.length ? `<section class="section"><div class="section-head"><h2 class="h-section">Suas sugestões</h2></div><div class="card list" style="padding:8px">${s.suggestions.slice().reverse().map((x) => `<div class="row-item">${badge(topicById[x.topic])}<p><b>${esc(x.q)}</b><time>Resposta: ${esc(x.a)}</time></p></div>`).join('')}</div></section>` : ''}`;
     $('form', root).addEventListener('submit', (e) => {
       e.preventDefault(); const v = (id) => $('#' + id, root).value.trim();
       const vals = { topic: v('sg-t'), q: v('sg-q'), a: v('sg-a'), w: [v('sg-w1'), v('sg-w2'), v('sg-w3')] };
@@ -789,7 +711,7 @@
       const missing = [['sg-q', 'a pergunta'], ['sg-a', 'a resposta certa'], ['sg-w1', 'a alternativa errada 1'], ['sg-w2', 'a alternativa errada 2'], ['sg-w3', 'a alternativa errada 3']].find(([id]) => !v(id));
       if (missing) { err.textContent = `Preencha ${missing[1]}.`; err.hidden = false; $('#' + missing[0], root).focus(); return; }
       if (new Set([vals.a, ...vals.w].map((x) => x.toLowerCase())).size < 4) { err.textContent = 'As quatro alternativas precisam ser diferentes.'; err.hidden = false; return; }
-      s.suggestions.push({ ...vals, ts: Date.now() }); Q.save(); Q.toast('Sugestão enviada para revisão'); screens.suggest(root);
+      s.suggestions.push({ ...vals, ts: Date.now() }); Q.save(); Q.toast('Sugestão guardada'); screens.suggest(root);
     });
   };
 
@@ -803,16 +725,16 @@
           <div class="field"><label for="st-country">País</label><select id="st-country">${Object.entries(D.COUNTRIES).sort((a, b) => a[1][0].localeCompare(b[1][0])).map(([c, v]) => `<option value="${c}" ${c === s.me.country ? 'selected' : ''}>${esc(v[0])}</option>`).join('')}</select></div>
           <div class="field"><label for="st-bio">Bio</label><textarea id="st-bio" rows="2" maxlength="120">${esc(s.me.bio)}</textarea></div>
           <fieldset class="field" style="border:0;padding:0;margin:0"><legend style="font-weight:750;font-size:var(--t-14);margin-bottom:6px">Cor do avatar</legend><div class="colors">${colors.map((c) => `<label><input type="radio" name="clr" value="${c}" ${c === s.me.color ? 'checked' : ''}><span style="--c:${c}"></span><span class="sr-only">${c}</span></label>`).join('')}</div></fieldset>
-          <button class="btn zap" type="submit">Salvar perfil</button>
+          <button class="btn" type="submit">Salvar perfil</button>
         </form></section>
-      <section class="card section" style="padding:8px 24px"><h2 class="h-section" style="margin:16px 0 0">Som e notificações</h2>
-        ${[['sound', 'Efeitos sonoros', 'Acerto, erro, tempo e vitória'], ['nChallenges', 'Desafios', 'Quando alguém te desafiar'], ['nFollowers', 'Novos seguidores', ''], ['nMessages', 'Mensagens', '']].map(([k, l, d]) => `<div class="switch-row"><label for="sw-${k}"><b>${l}</b>${d ? `<br><span class="muted">${d}</span>` : ''}</label><input class="switch" type="checkbox" id="sw-${k}" data-k="${k}" ${s.settings[k] ? 'checked' : ''}></div>`).join('')}
+      <section class="card section" style="padding:8px 24px"><h2 class="h-section" style="margin:16px 0 0">Som e avisos</h2>
+        ${[['sound', 'Efeitos sonoros', 'Acerto, erro, tempo e vitória'], ['nChallenges', 'Desafios', 'Quando um rival desafiar você'], ['nMessages', 'Mensagens', 'Quando um rival responder']].map(([k, l, d]) => `<div class="switch-row"><label for="sw-${k}"><b>${l}</b>${d ? `<br><span class="muted">${d}</span>` : ''}</label><input class="switch" type="checkbox" id="sw-${k}" data-k="${k}" ${s.settings[k] ? 'checked' : ''}></div>`).join('')}
       </section>
       <section class="card section a11y-card" style="padding:24px"><h2 class="h-section" style="margin-bottom:8px">Aparência e acessibilidade</h2>
         <p class="muted">Modo escuro, tamanho do texto, alto contraste, fonte para dislexia, cores para daltonismo, leitura em voz alta e atalhos de teclado.</p>
         <button type="button" class="btn ghost" data-a11y-open>Abrir painel de acessibilidade</button></section>
       <section class="card section" style="padding:24px"><h2 class="h-section" style="margin-bottom:8px">Conta</h2>
-        ${s.account ? `<dl class="acct"><div><dt>ID</dt><dd>${esc(Q.account.fmtCode(s.account.code))}</dd></div><div><dt>E-mail</dt><dd>${esc(s.account.email || '—')}</dd></div><div><dt>Entra com</dt><dd>${s.account.provider ? (s.account.provider === 'google' ? 'Google' : 'Facebook') : 'E-mail e senha'}</dd></div></dl>` : ''}
+        ${s.account ? `<dl class="acct"><div><dt>ID</dt><dd>${esc(Q.account.fmtCode(s.account.code))}</dd></div><div><dt>E-mail</dt><dd>${esc(s.account.email || 'Sem e-mail')}</dd></div><div><dt>Entra com</dt><dd>${s.account.provider ? (s.account.provider === 'google' ? 'Google' : 'Facebook') : 'E-mail e senha'}</dd></div></dl>` : ''}
         ${s.account && s.account.password ? `<details class="forgot" style="margin-bottom:16px"><summary>Trocar senha</summary><form class="form" id="pw" novalidate style="margin-top:12px">
           ${field('pw-cur', 'Senha atual', '<div class="input-affix pass"><input id="pw-cur" type="password" autocomplete="current-password"><button type="button" class="reveal" data-reveal aria-controls="pw-cur" aria-pressed="false">Mostrar</button></div>')}
           ${field('pw-new', 'Nova senha', '<div class="input-affix pass"><input id="pw-new" type="password" autocomplete="new-password"><button type="button" class="reveal" data-reveal aria-controls="pw-new" aria-pressed="false">Mostrar</button></div>', 'Pelo menos 8 caracteres, com letras e números.')}

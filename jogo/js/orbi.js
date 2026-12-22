@@ -3,7 +3,7 @@
    Q.orbiSet(el, expr) troca a expressão de um Orbi já na tela, com um pulinho. */
 (function () {
   const Q = window.Q = window.Q || {};
-  const BLUE = '#3E63DD', BLUE_D = '#2A47A8', SPOT = '#5677E6', ZAP = '#FFC61A', DIM = '#C9BE96', EYE = '#FCFBF8';
+  const BLUE = '#3E63DD', BLUE_D = '#2A47A8', SPOT = '#5677E6', ZAP = '#FFC61A', DIM = '#C9BE96', EYE = '#FBFCFF';
 
   const spark = (cx, cy, r) => `<path class="orbi-spark" d="M${cx} ${cy - r}Q${cx} ${cy} ${cx + r} ${cy}Q${cx} ${cy} ${cx} ${cy + r}Q${cx} ${cy} ${cx - r} ${cy}Q${cx} ${cy} ${cx} ${cy - r}Z" fill="${ZAP}"/>`;
 

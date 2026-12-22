@@ -1,20 +1,20 @@
 /* Quest — casca do app: menu lateral, rotas e inicialização. */
 (function () {
   'use strict';
-  const { $, $$, esc, icon, avatar, flag } = Q;
+  const { $, $$, esc, icon, avatar } = Q;
   const app = {};
   let root, main;
 
-  // rota, ícone, nome, cor da peça e contador
+  // rota, ícone, nome e contador
   const NAV = [
-    ['#/inicio', 'house', 'Início', '#3E63DD'],
-    ['#/topicos', 'squares-four', 'Quests', '#E5484D'],
-    ['#/perfil/me', 'user', 'Perfil', '#2B9A66'],
-    ['#/mensagens', 'chat-circle', 'Mensagens', '#8E4EC6', 'chats'],
-    ['#/notificacoes', 'bell', 'Notificações', '#C2570C', 'notifs']
+    ['#/inicio', 'house-fill', 'Início'],
+    ['#/topicos', 'squares-four-fill', 'Quests'],
+    ['#/perfil/me', 'user-fill', 'Perfil'],
+    ['#/mensagens', 'chat-circle-fill', 'Mensagens', 'chats'],
+    ['#/notificacoes', 'bell-fill', 'Avisos', 'notifs']
   ];
-  const NAV_MAIS = [['#/sugerir', 'lightbulb', 'Sugerir pergunta'], ['#/ajustes', 'gear', 'Ajustes']];
-  const navLink = ([h, ic, l, c, k]) => `<a href="${h}" data-nav="${h}"><span class="nav-ico"${c ? ` style="--c:${c}"` : ''}>${icon(ic)}</span>${l}${k ? `<span class="count" data-count="${k}" hidden></span>` : ''}</a>`;
+  const NAV_MAIS = [['#/sugerir', 'lightbulb-fill', 'Sugerir pergunta'], ['#/ajustes', 'gear-fill', 'Ajustes']];
+  const navLink = ([h, ic, l, k]) => `<a href="${h}" data-nav="${h}">${icon(ic)}<span>${l}</span>${k ? `<span class="count" data-count="${k}" hidden></span>` : ''}</a>`;
   // Idioma e acessibilidade entram aqui (js/idioma.js e js/acessibilidade.js)
   const SIDE_TOOLS = '<div class="side-tools"><p class="side-foot" aria-hidden="true"></p></div>';
 
@@ -29,14 +29,14 @@
       <a class="skip" href="#main" data-skip>Pular para o conteúdo</a>
       <div class="shell">
         <header class="topbar">
-          <button class="icon-btn" data-open aria-label="Abrir menu" aria-controls="side" aria-expanded="false">${icon('list')}</button>
           <a class="logo" href="#/inicio" aria-label="Quest, início"><span class="logo-mark" aria-hidden="true"></span>Quest</a>
-          <a class="icon-btn" href="#/topicos" aria-label="Buscar">${icon('magnifying-glass')}</a>
-          ${guest ? `<button class="btn zap sm" data-guest-exit>Criar conta</button>` : `<a class="icon-btn" href="#/notificacoes" aria-label="Notificações" data-bell>${icon('bell')}</a>`}
+          ${guest ? `<button class="btn sm" data-guest-exit>Criar conta</button>` : `<a class="icon-btn" href="#/topicos?buscar=1" aria-label="Buscar quests">${icon('magnifying-glass')}</a>`}
         </header>
         <div class="scrim" data-close></div>
         <nav class="sidebar" id="side" aria-label="Menu principal"></nav>
         <div class="app-main"><main id="main" tabindex="-1"></main></div>
+        <nav class="tabbar" aria-label="Navegação">${(guest ? GUEST_NAV : NAV.filter((n) => n[0] !== '#/mensagens')).map(navLink).join('')}
+          <button type="button" data-open aria-controls="side" aria-expanded="false">${icon('list')}<span>Mais</span>${guest ? '' : '<span class="count" data-count="chats" hidden></span>'}</button></nav>
       </div>`;
     main = $('#main');
     $('[data-skip]').addEventListener('click', (e) => { e.preventDefault(); main.focus(); });
@@ -51,11 +51,11 @@
   app.leaveGuest = function () {
     if (Q.match.active) Q.match.close('#/');
     Q.endGuest(); document.body.classList.remove('guest');
-    history.replaceState(null, '', location.pathname); document.title = 'Quest — quiz 1x1'; app.boot();
+    history.replaceState(null, '', location.pathname); document.title = 'Quest: duelo de sete perguntas'; app.boot();
   };
   function guestBanner() {
     const b = document.createElement('div'); b.className = 'guest-banner'; b.setAttribute('role', 'note');
-    b.innerHTML = `${icon('user')}<p><b>Modo visitante.</b> Você joga contra um robô de treino e nada fica salvo.</p><button class="btn sm zap" data-guest-exit>Criar conta</button>`;
+    b.innerHTML = `${icon('user')}<p><b>Modo visitante.</b> Você joga contra um robô de treino e nada fica salvo.</p><button class="btn sm" data-guest-exit>Criar conta</button>`;
     return b;
   }
   document.addEventListener('keydown', (e) => { const sd = $('#side'); if (e.key === 'Escape' && sd && sd.classList.contains('open')) closeSide(); });
@@ -66,15 +66,15 @@
     if (Q.isGuest()) {
       $('#side').innerHTML = `
       <div class="side-head"><a class="logo" href="#/inicio"><span class="logo-mark" aria-hidden="true"></span>Quest</a><button class="icon-btn side-close" data-x aria-label="Fechar menu">${icon('x')}</button></div>
-      <div class="me-card">${avatar('me')}<span><b>Visitante</b><small>Modo visitante · nada fica salvo</small></span></div>
+      <div class="me-card">${avatar('me')}<span><b>Visitante</b><small>Nada fica salvo</small></span></div>
       <div class="nav">${GUEST_NAV.map(navLink).join('')}</div>
-      <div class="side-guest"><p>Com uma conta você joga contra outras pessoas, salva seu nível, segue jogadores e conversa.</p><button class="btn zap block" data-guest-exit>Criar conta ou entrar</button></div>
+      <div class="side-guest"><p>Com uma conta, o jogo guarda seu nível e sorteia entre ${Q.D.PLAYERS.length} rivais.</p><button class="btn light block" data-guest-exit>Criar conta</button></div>
       ${SIDE_TOOLS}`;
       markNav(); return;
     }
     $('#side').innerHTML = `
       <div class="side-head"><a class="logo" href="#/inicio"><span class="logo-mark" aria-hidden="true"></span>Quest</a><button class="icon-btn side-close" data-x aria-label="Fechar menu">${icon('x')}</button></div>
-      <a class="me-card cor on-color${Q.tom(s.me.color)}" style="--topic:${s.me.color}" href="#/perfil/me">${avatar('me')}<span><b>${esc(s.me.name)} ${flag(s.me.country)}</b><small>${esc(Q.globalTitle(G.level))} · nível ${G.level}</small><i class="mini-xp" aria-hidden="true"><i style="width:${(G.pct * 100).toFixed(1)}%"></i></i></span></a>
+      <a class="me-card" href="#/perfil/me">${avatar('me')}<span><b>${esc(s.me.name)}</b><small>${esc(Q.globalTitle(G.level))}, nível ${G.level}</small><i class="mini-xp" aria-hidden="true"><i style="width:${(G.pct * 100).toFixed(1)}%"></i></i></span></a>
       <div class="nav">${NAV.map(navLink).join('')}</div>
       <div class="nav mais">${NAV_MAIS.map(navLink).join('')}</div>
       ${SIDE_TOOLS}`;
@@ -91,12 +91,6 @@
     if (!Q.S.me || Q.isGuest()) return;
     const n = Q.unreadNotifs(), c = Q.unreadChats();
     $$('[data-count]').forEach((el) => { const v = el.dataset.count === 'notifs' ? n : c; el.hidden = !v; el.textContent = v; });
-    const bell = $('[data-bell]');
-    if (bell) {
-      let d = bell.querySelector('.dot');
-      if (n + c) { if (!d) { d = document.createElement('span'); d.className = 'dot'; bell.append(d); } d.textContent = n + c; }
-      else if (d) d.remove();
-    }
   };
 
   let lastFocus = null;
@@ -118,7 +112,7 @@
   }
 
   // ---------- Rotas ----------
-  const TITLES = { inicio: 'Início', topicos: 'Quests', mensagens: 'Mensagens', notificacoes: 'Notificações', ajustes: 'Ajustes', sugerir: 'Sugerir pergunta' };
+  const TITLES = { inicio: 'Início', topicos: 'Quests', mensagens: 'Mensagens', notificacoes: 'Avisos', ajustes: 'Ajustes', sugerir: 'Sugerir pergunta' };
   app.route = function () {
     if (!Q.S.me || !main) return;
     const raw = (location.hash || '#/inicio').slice(1);
@@ -140,7 +134,7 @@
     else if (a === 'sugerir') sc.suggest(main);
     else if (a === 'ajustes') sc.settings(main);
     else sc.notFound(main);
-    document.title = title === 'Quest' ? 'Quest — quiz 1x1' : `${title} · Quest`;
+    document.title = title === 'Quest' ? 'Quest: duelo de sete perguntas' : `${title} · Quest`;
     if (Q.isGuest()) main.prepend(guestBanner());
     markNav(); app.refreshBadges(); renderSideIfStale();
   };
@@ -151,7 +145,7 @@
   window.addEventListener('hashchange', () => {
     if (!Q.S.me || !main || !Q.account.loggedIn()) return;
     const p = location.hash.split('?')[0];
-    if (p === lastPath && p === '#/topicos') return; // a busca só atualiza a query
+    if (p === lastPath && p === '#/topicos') { if (/[?&]buscar/.test(location.hash)) $('#srch').focus(); return; } // a busca só atualiza a query
     lastPath = p; app.route();
     if (!Q.match.active) { window.scrollTo(0, 0); main.focus({ preventScroll: true }); }
   });

@@ -18,8 +18,8 @@
   // ---------- Lookups ----------
   const topicById = Object.fromEntries(D.TOPICS.map((t) => [t.id, t]));
   const playerById = Object.fromEntries(D.PLAYERS.map((p) => [p.id, p]));
-  // Adversário do modo visitante: fora de D.PLAYERS, então não aparece em rankings, buscas nem feed.
-  const ROBOT = { id: 'robo', name: 'Robô de Treino', country: '', color: '#1C1B22', skill: .6, bio: 'Adversário do modo visitante.', favs: [], bot: true };
+  // Adversário do modo visitante: fora de D.PLAYERS, então não aparece em rankings nem buscas.
+  const ROBOT = { id: 'robo', name: 'Robô de Treino', country: '', color: '#17204A', skill: .6, bio: 'Adversário do modo visitante.', favs: [], bot: true };
   playerById[ROBOT.id] = ROBOT;
   const countryName = (c) => (D.COUNTRIES[c] || ['—'])[0];
 
@@ -28,11 +28,11 @@
   let S = null;
   function blank() {
     return {
-      me: null, interests: [], followsTopics: [], followsPlayers: [], followers: [],
+      me: null, interests: [], followsTopics: [], followsPlayers: [],
       xp: {}, stats: { played: 0, wins: 0, losses: 0, draws: 0, streak: 0, bestStreak: 0, perfect: 0, correct: 0, answered: 0 },
-      topicStats: {}, posts: [], likes: {}, extraComments: {}, chats: {}, chatRead: {}, notifs: [],
-      settings: { sound: true, nChallenges: true, nFollowers: true, nMessages: true },
-      suggestions: [], history: [], seenQ: {}, lastTopic: null
+      topicStats: {}, chats: {}, chatRead: {}, notifs: [],
+      settings: { sound: true, nChallenges: true, nMessages: true },
+      suggestions: [], history: [], rivais: {}, seenQ: {}, lastTopic: null
     };
   }
   // ---------- Modo visitante ----------
@@ -51,8 +51,12 @@
   function load() {
     if (isGuest()) { S = guestState(); return S; }
     try { S = Object.assign(blank(), JSON.parse(localStorage.getItem(KEY)) || {}); } catch { S = blank(); }
+    S.notifs = S.notifs.filter((n) => n.type !== 'follow'); // versões antigas inventavam seguidores
+    if (!Object.keys(S.rivais).length) S.history.forEach((h) => contaRival(h.opp, h.res));
     return S;
   }
+  // Retrospecto contra cada rival: { id: [vitórias, derrotas, empates] }
+  function contaRival(id, res) { const r = S.rivais[id] = S.rivais[id] || [0, 0, 0]; r[{ win: 0, lose: 1, draw: 2 }[res]]++; }
   function save() { if (isGuest()) return; try { localStorage.setItem(KEY, JSON.stringify(S)); } catch { /* armazenamento cheio ou bloqueado */ } }
   function reset() { localStorage.removeItem(KEY); S = blank(); }
 
@@ -74,20 +78,12 @@
   const myTotalXp = () => Object.values(S.xp).reduce((a, b) => a + b, 0);
   const myGlobal = () => levelInfo(myTotalXp(), gStep);
 
-  // XP simulado dos jogadores da comunidade em cada tópico
+  // XP simulado dos rivais (robôs) em cada tópico
   function botXp(p, tid) {
     const r = rng(p.id + ':' + tid)();
     const fav = p.favs.includes(tid) ? 1 : 0;
     const base = fav ? 2200 + r * 7000 : r < .45 ? r * 400 : 200 + r * 2600;
     return Math.round(base * (0.55 + p.skill));
-  }
-  function botTotalXp(p) { return D.TOPICS.reduce((a, t) => a + botXp(p, t.id), 0); }
-  function personStats(id) {
-    if (id === 'me') return { ...S.stats };
-    const p = playerById[id]; const r = rng('stats:' + id);
-    const played = Math.round(180 + r() * 1400);
-    const wins = Math.round(played * (0.3 + p.skill * 0.45));
-    return { played, wins, losses: played - wins, bestStreak: Math.round(3 + p.skill * 14 * r()), perfect: Math.round(played * 0.05 * p.skill) };
   }
   function playerCode(id) {
     if (id === 'me') return (S.me && S.me.code) || '';
@@ -98,7 +94,6 @@
     return playerById[id];
   }
   function personXp(id, tid) { return id === 'me' ? myXp(tid) : botXp(playerById[id], tid); }
-  function personGlobal(id) { return levelInfo(id === 'me' ? myTotalXp() : botTotalXp(playerById[id]), gStep); }
 
   // ---------- Perguntas ----------
   function genCapital(r) {
@@ -132,6 +127,19 @@
     else { const a = 4 + Math.floor(r() * 12); q = `${a}²`; ans = a * a; spread = 2 * a; }
     return { q: `Quanto é ${q}?`, a: [String(ans), ...near(ans, r, 3, spread).map(String)] };
   }
+  // A resposta certa costuma ser a mais comprida, e isso entrega o jogo: em cada partida, no máximo uma
+  // pergunta assim. As outras ficam para as próximas partidas.
+  const entrega = (a) => String(a[0]).length > Math.max(...a.slice(1).map((x) => String(x).length));
+  function equilibra(filas, n) {
+    const out = [], usadas = new Set(); let longas = 0;
+    const poe = (x) => { out.push(x); usadas.add(x.i); };
+    filas.forEach((fila) => fila.forEach((x) => {
+      if (out.length >= n || usadas.has(x.i) || (entrega(x.a) && longas++ >= 1)) return;
+      poe(x);
+    }));
+    filas.forEach((fila) => fila.forEach((x) => { if (out.length < n && !usadas.has(x.i)) poe(x); })); // quest pequena: completa com o que houver
+    return shuffle(out);
+  }
   function buildQuestions(tid, n = 7) {
     const r = rand;
     let list;
@@ -142,10 +150,10 @@
       // prioriza perguntas ainda não vistas pelo jogador
       const seen = new Set(S.seenQ[tid] || []);
       const all = D.Q[tid].map((row, i) => ({ i, q: row[0], a: row.slice(1) }));
-      let fresh = shuffle(all.filter((x) => !seen.has(x.i)));
-      if (fresh.length < n) { S.seenQ[tid] = []; fresh = fresh.concat(shuffle(all.filter((x) => !fresh.includes(x)))); }
-      list = fresh.slice(0, n);
-      S.seenQ[tid] = (S.seenQ[tid] || []).concat(list.map((x) => x.i));
+      const novas = shuffle(all.filter((x) => !seen.has(x.i))), vistas = shuffle(all.filter((x) => seen.has(x.i)));
+      if (novas.length < n) S.seenQ[tid] = [];
+      list = equilibra([novas, vistas], n);
+      S.seenQ[tid] = [...new Set((S.seenQ[tid] || []).concat(list.map((x) => x.i)))];
     }
     // remove repetidas (perguntas geradas) e embaralha as alternativas
     const out = [], keys = new Set();
@@ -188,14 +196,37 @@
   // ---------- Componentes (HTML) ----------
   function icon(name, cls = 'ico') { const p = window.QICONS[name]; return p ? `<svg class="${cls}" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">${p}</svg>` : ''; }
   function flag(code, lg) { const src = window.QFLAGS[code]; return src ? `<img class="flag${lg ? ' lg' : ''}" src="${src}" alt="${esc(countryName(code))}" title="${esc(countryName(code))}" width="20" height="15">` : ''; }
-  function initials(name) { const p = String(name || '?').trim().split(/\s+/); return ((p[0] || '?')[0] + (p.length > 1 ? p[p.length - 1][0] : '')).toUpperCase(); }
-  function avatar(id, { size, lvl, link = false, cls = '' } = {}) {
+  // Emblema: o ícone da quest preferida, na cor do jogador. Entre os rivais não há dois iguais.
+  const EMBLEMAS = {};
+  { const usados = new Set();
+    D.PLAYERS.forEach((p) => { const f = p.favs.find((id) => !usados.has(topicById[id].icon + p.color)) || p.favs[0]; usados.add(topicById[f].icon + p.color); EMBLEMAS[p.id] = topicById[f].icon + '-fill'; }); }
+  function emblema(id) {
+    if (id !== 'me') return EMBLEMAS[id] || 'robot-fill';
+    if (S.me.guest) return 'user-fill';
+    const melhor = Object.entries(S.xp).sort((a, b) => b[1] - a[1])[0], t = topicById[melhor ? melhor[0] : S.followsTopics[0]];
+    return t ? t.icon + '-fill' : 'user-fill';
+  }
+  function avatar(id, { size, link = false, cls = '' } = {}) {
     const p = person(id); if (!p) return '';
     const photo = p.photo && /^https:\/\//.test(p.photo) ? `background-image:url(&quot;${esc(p.photo)}&quot;);background-size:cover;background-position:center;color:transparent;` : '';
-    const style = `--c:${p.color};${size ? `--sz:${size}px;` : ''}${photo}`;
-    const inner = `${esc(initials(p.name))}${lvl ? `<span class="lvl" aria-label="nível ${lvl}">${lvl}</span>` : ''}`;
-    return link ? `<a class="avatar ${cls}" style="${style}" href="#/perfil/${id}" aria-label="Perfil de ${esc(p.name)}">${inner}</a>`
-      : `<span class="avatar ${cls}" style="${style}" aria-hidden="true">${inner}</span>`;
+    const style = `--c:${p.color};${size ? `--sz:${size}px;` : ''}${photo}`, k = `avatar${tom(p.color)} ${cls}`, inner = icon(emblema(id));
+    return link ? `<a class="${k}" style="${style}" href="#/perfil/${id}" aria-label="Perfil de ${esc(p.name)}">${inner}</a>`
+      : `<span class="${k}" style="${style}" aria-hidden="true">${inner}</span>`;
+  }
+  // A régua da partida: sete casas, a última mais larga porque vale o dobro. Clara: rodada sua; escura: do rival.
+  // rodadas: [[seus pontos, pontos do rival], ...]; vez: índice da casa em jogo.
+  function trilha(rodadas, { vez = -1, rival = 'rival', cls = '' } = {}) {
+    let eu = 0, ele = 0;
+    const casas = Array.from({ length: 7 }, (_, i) => {
+      const r = rodadas[i]; let k = i === vez ? 'vez' : '', txt = i === 6 ? '2×' : '';
+      if (r) {
+        k = r[0] > r[1] ? 'eu' : r[1] > r[0] ? 'ele' : r[0] ? 'par' : 'nada';
+        txt = k === 'nada' ? '0' : k === 'par' ? '=' : '+' + Math.max(r[0], r[1]);
+        if (k === 'eu') eu++; if (k === 'ele') ele++;
+      }
+      return `<i class="casa ${k}">${txt}</i>`;
+    }).join('');
+    return `<div class="trilha ${cls}" role="img" aria-label="Rodadas vencidas: você ${eu}, ${esc(rival)} ${ele}">${casas}</div>`;
   }
   // Quest de cor clara: o texto claro ficaria abaixo de 3:1, então o CSS (.tom-claro) usa texto escuro.
   const tons = {};
@@ -237,7 +268,7 @@
 
   // ---------- Notificações ----------
   function notify(type, data) {
-    const map = { challenge: 'nChallenges', follow: 'nFollowers', message: 'nMessages' };
+    const map = { challenge: 'nChallenges', message: 'nMessages' };
     if (map[type] && !S.settings[map[type]]) return;
     S.notifs.unshift({ id: uid(), type, ts: Date.now(), read: false, ...data });
     S.notifs = S.notifs.slice(0, 60);
@@ -247,10 +278,10 @@
 
   window.Q = {
     D, $, $$, esc, rng, rand, pick, shuffle, clamp, uid, hash,
-    topicById, playerById, countryName, person, playerCode, personXp, personGlobal, personStats,
+    topicById, playerById, countryName, person, playerCode, personXp, contaRival,
     get S() { return S; }, load, save, reset, isGuest, startGuest, endGuest,
     levelInfo, xpStep, gStep, titleFor, globalTitle, myXp, myTotalXp, myGlobal, botXp,
     buildQuestions, play,
-    icon, flag, avatar, piece, tile, badge, ago, fmt, initials, tom, questionCount, toast, notify, unreadNotifs, unreadChats
+    icon, flag, avatar, trilha, piece, tile, badge, ago, fmt, tom, questionCount, toast, notify, unreadNotifs, unreadChats
   };
 })();

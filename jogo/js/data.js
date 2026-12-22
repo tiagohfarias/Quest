@@ -682,7 +682,7 @@
     ]
   };
 
-  // Jogadores da comunidade (simulados; as partidas contra eles são controladas pelo jogo)
+  // Rivais: robôs com nome, país e assuntos preferidos; as partidas deles são controladas pelo jogo
   // [id, nome, país, cor do avatar, habilidade 0-1, bio, tópicos preferidos]
   const P = [
     ['marina', 'Marina Costa', 'br', '#E5484D', .82, 'Professora de geografia e viciada em bandeira.', ['bandeiras', 'capitais', 'brasil']],
