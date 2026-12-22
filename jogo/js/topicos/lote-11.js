@@ -5,7 +5,7 @@ QTOPICOS([
     ['Qual argentino marcou "La Mano de Dios" em 1986?', 'Diego Maradona', 'Lionel Messi', 'Mario Kempes', 'Gabriel Batistuta'],
     ['Qual ponta brasileiro, das pernas tortas, era chamado de "Alegria do Povo"?', 'Garrincha', 'Jairzinho', 'Rivellino', 'Didi'],
     ['Qual craque do Flamengo era o "Galinho de Quintino"?', 'Zico', 'Júnior', 'Adílio', 'Romário'],
-    ['Quantas Bolas de Ouro Lionel Messi ganhou até 2023?', '8', '5', '6', '10'],
+    ['Quantas Bolas de Ouro Lionel Messi ganhou?', '8', '5', '6', '10'],
     ['Qual holandês é símbolo do "futebol total" dos anos 1970?', 'Johan Cruyff', 'Marco van Basten', 'Ruud Gullit', 'Dennis Bergkamp'],
     ['Qual português é o maior artilheiro de seleções da história?', 'Cristiano Ronaldo', 'Eusébio', 'Luís Figo', 'Nani'],
     ['Qual brasileiro foi eleito melhor do mundo pela FIFA em 1996, 1997 e 2002?', 'Ronaldo Fenômeno', 'Romário', 'Rivaldo', 'Ronaldinho'],
