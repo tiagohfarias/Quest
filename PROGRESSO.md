@@ -4,7 +4,7 @@ Ao concluir uma pendência, tire-a daqui e registre o que foi feito no fim de `d
 
 ## Estado atual (22/12/2026)
 
-- 215 quests em 16 categorias e cerca de 19.300 perguntas. Eram 1.004: a redução está explicada em `docs/ANALISE-QUESTS.md`, e as 519 retiradas estão em `quests-guardadas/`.
+- 215 quests em 16 categorias e cerca de 19.600 perguntas. Eram 1.004: a redução está explicada em `docs/ANALISE-QUESTS.md`, e as 519 retiradas estão em `quests-guardadas/`.
 - Funcionam: partida 1x1 contra robôs, histórico de partidas, modo visitante, conta local, 249 idiomas (tradução automática), modo escuro e acessibilidade.
 - Sem servidor e sem deploy: a conta existe só no navegador em que foi criada.
 
@@ -12,12 +12,11 @@ Ao concluir uma pendência, tire-a daqui e registre o que foi feito no fim de `d
 
 ### Mais perguntas por quest
 
-- Meta: 100 ou mais por quest, com imagens. 113 das 215 já chegaram lá; 77 ainda têm só 12.
+- Meta: 100 ou mais por quest, com imagens. 114 das 215 já chegaram lá; 76 ainda têm só 12.
 - Formato: `jogo/js/perguntas/<id>.js` com `QMAIS('<id>', [...])`, e a tag dele no `index.html`.
 - Próximas: a primeira leva está em `docs/ANALISE-QUESTS.md`, na seção "Por onde começar a encher".
 - Perguntas com imagem: o formato está em `js/topicos/registrar.js`. Já usam: Bandeiras e Trânsito e Placas.
 - Capitais ainda sorteia só 56 países: falta escrever a capital dos outros em `js/data.js`.
-- "Free Fire e Battle Royale" ainda tem poucas perguntas de Free Fire.
 - Pokémon já tem 1.508, todas em texto: os desenhos dos Pokémon têm direitos autorais, e falta decidir se o jogo vai usá-los.
 
 ### Respostas certas compridas demais
