@@ -307,4 +307,11 @@ Atualizado em 17/12/2026. Resume o que já foi feito no jogo e o que ficou pende
 - **Feed:** no Início virou "Novidades", só leitura, no fim da página. Publicar continua na página da quest e no perfil.
 - **Botão principal:** sempre amarelo. Sobre quest de cor clara ele inverte (preto com texto amarelo).
 - **Raios de borda:** agora só cinco valores: `--r-xs`, `--r-sm`, `--r-md`, `--r-lg` e `--r-pill`.
-- **Falta:** etapa 3 (carta de jogador, medalhas e nível nos ícones).
+
+### Revisão de design, etapa 3 (21/12/2026)
+
+- **Perfil:** virou carta de jogador (`.pcard`, sobre a base do palco) na cor do jogador, com título, nível, barra de XP e números reais no rodapé.
+- **Medalhas:** `medals()` em `screens.js`: bronze, prata e ouro em relevo; as que faltam mostram o progresso ("14 de 50").
+- **Ícones:** `tile()` mostra o nível de cada quest já jogada. No nível 10 (`DOMINADA`, em `core.js`) ela ganha moldura dourada e estrela.
+- **Quest do dia:** destaque no topo de Quests, sorteado pela data (`questOfDay()`).
+- **Correção:** avatares ovais em "Começar conversa", na tela de Mensagens.
