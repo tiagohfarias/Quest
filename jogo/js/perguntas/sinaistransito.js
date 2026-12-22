@@ -96,3 +96,9 @@ QMAIS('sinaistransito', [
   ['Qual telefone chama os bombeiros?', '193', '190', '192', '181'],
   ['Que documento de carro comprova o licenciamento?', 'CRLV', 'CPF', 'CTPS', 'RG']
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('sinaistransito', [
+  ['O que é uma rotatória?', 'Cruzamento em forma de círculo', 'Rua sem saída', 'Ponte', 'Túnel'],
+  ['O que é uma rua "sem saída"?', 'Rua que termina e não continua', 'Rua só de pedestres', 'Rua de mão dupla', 'Rua de terra']
+]);

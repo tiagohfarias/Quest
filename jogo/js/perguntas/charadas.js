@@ -77,3 +77,30 @@ QMAIS('charadas', [
   ['Quantas letras tem a palavra "resposta"?', '8', '7', '9', '6'],
   ['O irmão do meu tio, que não é meu tio, é quem?', 'Meu pai', 'Meu primo', 'Meu avô', 'Meu sobrinho']
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('charadas', [
+  ['O que é, o que é: tem cabeça e tem dente, mas não é bicho nem gente?', 'O alho', 'O martelo', 'O prego', 'A cebola'],
+  ['O que é, o que é: tem agulha mas não costura?', 'A bússola', 'O alfinete', 'A linha', 'O dedal'],
+  ['O que é, o que é: tem cama mas não dorme?', 'O rio', 'O hotel', 'O bebê', 'O gato'],
+  ['O que é, o que é: tem braços mas não abraça?', 'A poltrona', 'A cobra', 'A porta', 'A panela'],
+  ['O que é, o que é: vive caindo e nunca se machuca?', 'A cachoeira', 'O bebê', 'A bola de vidro', 'O ovo'],
+  ['O que é, o que é: dá um pulo e se veste de noiva?', 'A pipoca', 'A rã', 'A neve', 'A borboleta'],
+  ['O que é, o que é: tem barba mas não é homem?', 'O bode', 'O gato', 'A cobra', 'O pato'],
+  ['O que é, o que é: quanto mais quente, mais fresco é?', 'O pão', 'O gelo', 'O suco', 'O vento'],
+  ['O que é, o que é: enche uma casa, mas não enche uma mão?', 'O botão', 'A água', 'A areia', 'O ar'],
+  ['O que é, o que é: tem oito letras e tirando quatro fica oito?', 'Biscoito', 'Quatorze', 'Dezoito', 'Oitavado'],
+  ['O que é, o que é: nunca volta, mesmo que nunca tenha ido?', 'O passado', 'O vento', 'O rio', 'O trem'],
+  ['O que é, o que é: vai até a porta e não entra?', 'A rua', 'O gato', 'A chave', 'O vento'],
+  ['O que é, o que é: você segura sem usar as mãos?', 'A respiração', 'A bola', 'O copo', 'O lápis'],
+  ['O que é, o que é: se compra para comer, mas não se come?', 'O garfo', 'O pão', 'O arroz', 'O bolo'],
+  ['O que é, o que é: tem rabo de porco, pé de porco e não é porco?', 'A feijoada', 'O javali', 'O cofrinho', 'O boi'],
+  ['Quantos meses do ano têm 31 dias?', '7', '6', '5', '8'],
+  ['Quantos quadrados há em um tabuleiro de 2 por 2, contando o grande?', '5', '4', '6', '8'],
+  ['Qual é o próximo da sequência: 1, 3, 5, 7...?', '9', '8', '10', '11'],
+  ['Qual é o próximo da sequência: 1, 8, 27, 64...?', '125', '100', '81', '128'],
+  ['Qual é o próximo da sequência: 81, 27, 9...?', '3', '6', '1', '0'],
+  ['Qual palavra se lê igual de trás para a frente?', 'Arara', 'Banana', 'Escola', 'Janela'],
+  ['Como se chama a palavra que se lê igual dos dois lados?', 'Palíndromo', 'Anagrama', 'Sinônimo', 'Acróstico'],
+  ['Qual palavra usa as mesmas letras de "amor"?', 'Roma', 'Rima', 'Mapa', 'Remo']
+]);

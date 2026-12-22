@@ -66,3 +66,40 @@ QMAIS('fastfood', [
   ['Qual salgado brasileiro tem forma de gota e recheio de frango?', 'Coxinha', 'Kibe', 'Risole', 'Empada'],
   ['Qual documentário mostra um homem comendo só McDonald\'s por 30 dias?', 'Super Size Me', 'Fome de Poder', 'Cowspiracy', 'Food, Inc.']
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('fastfood', [
+  ['Em que ano o McDonald\'s chegou ao Brasil?', '1979', '1960', '1990', '2000'],
+  ['Em qual cidade abriu o primeiro McDonald\'s do Brasil?', 'Rio de Janeiro', 'São Paulo', 'Curitiba', 'Brasília'],
+  ['Quais irmãos abriram o McDonald\'s original?', 'Richard e Maurice', 'Ray e Joe', 'Tom e James', 'Orville e Wilbur'],
+  ['Quem transformou o McDonald\'s em rede mundial?', 'Ray Kroc', 'Harland Sanders', 'Dave Thomas', 'Fred DeLuca'],
+  ['Como se chamam os pedacinhos de frango do McDonald\'s?', 'McNuggets', 'McFish', 'McRib', 'McCafé'],
+  ['Que apelido os brasileiros dão ao McDonald\'s?', 'Méqui', 'Donald', 'Macão', 'Mecão'],
+  ['Qual evento do McDonald\'s no Brasil ajuda crianças com câncer?', 'McDia Feliz', 'Black Friday', 'Teleton', 'Criança Esperança'],
+  ['Qual índice compara moedas pelo preço de um sanduíche?', 'Índice Big Mac', 'Índice Whopper', 'Índice Bauru', 'Índice Subway'],
+  ['Qual revista criou o Índice Big Mac?', 'The Economist', 'Time', 'Forbes', 'Veja'],
+  ['Como o Burger King diz que grelha a carne?', 'No fogo', 'Na água', 'No vapor', 'No micro-ondas'],
+  ['Qual rede dá coroas de papel às crianças?', 'Burger King', 'KFC', 'Subway', 'Bob\'s'],
+  ['De qual estado americano vem o KFC?', 'Kentucky', 'Texas', 'Flórida', 'Ohio'],
+  ['Em que o KFC serve sua porção famosa de frango?', 'Balde', 'Tigela de barro', 'Folha de bananeira', 'Lata'],
+  ['Em qual país é costume comer KFC no Natal?', 'Japão', 'Brasil', 'Itália', 'México'],
+  ['Quantos centímetros tem o sanduíche grande do Subway?', '30', '10', '50', '20'],
+  ['Qual rede americana é famosa por rosquinhas e café?', 'Dunkin\'', 'Subway', 'KFC', 'Taco Bell'],
+  ['Qual rede vende cafés com o nome do cliente no copo?', 'Starbucks', 'Dunkin\'', 'Burger King', 'Bob\'s'],
+  ['Em qual cidade nasceu a Starbucks?', 'Seattle', 'Nova York', 'Chicago', 'Boston'],
+  ['Qual rede é famosa pela cebola gigante empanada?', 'Outback', 'Madero', 'Spoleto', 'Habib\'s'],
+  ['Qual país inspira a decoração do Outback?', 'Austrália', 'México', 'Canadá', 'Inglaterra'],
+  ['Qual rede curitibana vende "o melhor hambúrguer do mundo"?', 'Madero', 'Bob\'s', 'Giraffas', 'Outback'],
+  ['Qual aplicativo vermelho brasileiro entrega comida?', 'iFood', 'Waze', 'Nubank', 'Shopee'],
+  ['Qual rede brasileira tem um gênio de barba e fez?', 'Habib\'s', 'Ragazzo', 'Bob\'s', 'Giraffas'],
+  ['Qual salgado é o carro-chefe do Ragazzo?', 'Coxinha', 'Esfiha', 'Pastel', 'Empada'],
+  ['Qual sorvete barato do McDonald\'s vem em um cone?', 'Casquinha', 'Sundae', 'McFlurry', 'Picolé'],
+  ['Qual molho amarelo é clássico no cachorro-quente?', 'Mostarda', 'Maionese verde', 'Shoyu', 'Pesto'],
+  ['O que é o "cheddar"?', 'Um queijo inglês', 'Uma carne', 'Um pão', 'Um molho de tomate'],
+  ['O que é o "smash burger"?', 'Hambúrguer fino prensado na chapa', 'Hambúrguer cru', 'Hambúrguer de peixe', 'Hambúrguer doce'],
+  ['O que é o "blend" do hambúrguer?', 'A mistura de carnes', 'O tipo de pão', 'O molho', 'A salada'],
+  ['Qual massa frita em espiral é vendida com açúcar e canela?', 'Churros', 'Pretzel salgado', 'Nhoque', 'Waffle'],
+  ['O que são "onion rings"?', 'Anéis de cebola', 'Anéis de lula', 'Batatas', 'Rosquinhas doces'],
+  ['De onde vem o nacho?', 'México', 'Itália', 'China', 'Grécia'],
+  ['Qual massa fina com queijo e tomate nasceu em Nápoles?', 'Pizza', 'Lasanha', 'Panqueca', 'Crepe']
+]);
