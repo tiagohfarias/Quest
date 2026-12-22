@@ -12,7 +12,7 @@
     const pool = D.TOPICS.filter((t) => !S().followsTopics.includes(t.id));
     return pool.filter((t) => cats.has(t.cat)).concat(pool.filter((t) => !cats.has(t.cat))).slice(0, 8);
   }
-  function popular() { return D.TOPICS.slice().sort((a, b) => Q.followersOfTopic(b.id) - Q.followersOfTopic(a.id)).slice(0, 8); }
+  function biggest() { return D.TOPICS.slice().sort((a, b) => Q.questionCount(b.id) - Q.questionCount(a.id)).slice(0, 8); }
   function postsFor({ topic, author, home } = {}) {
     const mine = S().posts;
     let list;
@@ -112,7 +112,7 @@
     const dlg = document.createElement('dialog'); dlg.className = 'card';
     dlg.style.cssText = 'padding:24px;max-width:520px;width:calc(100% - 32px);border:0;border-radius:22px;background:var(--surface);color:var(--ink)';
     dlg.innerHTML = `<div class="page-head" style="margin-bottom:16px"><h2 class="h-section">Desafiar ${esc(p.name.split(' ')[0])} em…</h2><button class="icon-btn" data-x aria-label="Fechar">${icon('x')}</button></div>
-      <div class="grid-tiles">${order.map((t) => `<button class="pick" data-t="${t.id}" title="${esc(t.full || t.name)}" style="--c:${t.color}" aria-pressed="false"><span class="tile-ico">${icon(t.icon + '-fill')}</span>${esc(t.name)}</button>`).join('')}</div>`;
+      <div class="grid-tiles">${order.map((t) => `<button class="pick${Q.tom(t.color)}" data-t="${t.id}" title="${esc(t.full || t.name)}" style="--c:${t.color}" aria-pressed="false"><span class="tile-ico">${icon(t.icon + '-fill')}</span>${esc(t.name)}</button>`).join('')}</div>`;
     document.body.append(dlg); dlg.showModal();
     dlg.addEventListener('close', () => dlg.remove());
     dlg.addEventListener('click', (e) => {
@@ -165,7 +165,7 @@
       <div class="onb-hero"><span class="logo"><span class="logo-mark" aria-hidden="true"></span>Quest</span>
       <h1 class="h-display">Jogue, aprenda e evolua a cada pergunta.</h1>
       <p class="muted">Desafie outras pessoas, teste o que você sabe e aprenda algo novo a cada partida.</p></div>
-      <div class="welcome-topics" aria-hidden="true">${shown.map((t) => `<span class="tile-ico" style="--c:${t.color}">${icon(t.icon + '-fill')}</span>`).join('')}</div>
+      <div class="welcome-topics" aria-hidden="true">${shown.map((t) => `<span class="tile-ico${Q.tom(t.color)}" style="--c:${t.color}">${icon(t.icon + '-fill')}</span>`).join('')}</div>
       <div class="card form welcome-actions">
         <h2 class="h-section">Crie sua conta ou entre</h2>
         ${socialBlock('ou')}
@@ -400,7 +400,7 @@
         root.innerHTML = `<div class="onb"><div class="onb-card">
           <div class="onb-hero"><h1 class="h-display">Do que você manja?</h1><p class="muted">Escolha pelo menos 3. Isso monta sua vitrine e seu feed.</p></div>
           ${steps(1)}${stepNav()}
-          ${D.CATEGORIES.map((c) => { const list = D.TOPICS.filter((t) => t.cat === c.id); if (!list.length) return ''; return `<section class="pick-cat"><h2 class="pick-cat-name">${esc(c.name)} <small class="muted">${list.length}</small></h2><div class="pick-grid">${list.map((t, i) => `<button class="pick" data-t="${t.id}" title="${esc(t.full || t.name)}" style="--c:${t.color}" aria-pressed="${draft.topics.includes(t.id)}"${i >= 9 && !draft.topics.includes(t.id) ? ' hidden' : ''}><span class="tile-ico">${icon(t.icon + '-fill')}</span>${esc(t.name)}<span class="tick">${icon('check')}</span></button>`).join('')}</div>${list.length > 9 ? `<button type="button" class="btn sm ghost more-btn" data-pick-more>Ver mais ${list.length - 9} ${list.length === 10 ? 'quest' : 'quests'}</button>` : ''}</section>`; }).join('')}
+          ${D.CATEGORIES.map((c) => { const list = D.TOPICS.filter((t) => t.cat === c.id); if (!list.length) return ''; return `<section class="pick-cat"><h2 class="pick-cat-name">${esc(c.name)} <small class="muted">${list.length}</small></h2><div class="pick-grid">${list.map((t, i) => `<button class="pick${Q.tom(t.color)}" data-t="${t.id}" title="${esc(t.full || t.name)}" style="--c:${t.color}" aria-pressed="${draft.topics.includes(t.id)}"${i >= 9 && !draft.topics.includes(t.id) ? ' hidden' : ''}><span class="tile-ico">${icon(t.icon + '-fill')}</span>${esc(t.name)}<span class="tick">${icon('check')}</span></button>`).join('')}</div>${list.length > 9 ? `<button type="button" class="btn sm ghost more-btn" data-pick-more>Ver mais ${list.length - 9} ${list.length === 10 ? 'quest' : 'quests'}</button>` : ''}</section>`; }).join('')}
           <button class="btn zap xl block" data-next disabled>Escolha 3 quests</button></div></div>`;
         const next = $('[data-next]', root);
         const upd = () => { const n = draft.topics.length; next.disabled = n < 3; next.textContent = n < 3 ? `Escolha mais ${3 - n}` : `Continuar com ${n} quests`; };
@@ -468,7 +468,7 @@
     const paid = ['Jogar contra outras pessoas', 'Guardar nível, títulos e conquistas', 'Seguir jogadores, conversar e postar', 'Receber e mandar desafios'];
     root.innerHTML = `
       <div class="page-head"><h1 class="h-display">Conheça o Quest</h1></div>
-      <a class="hero-play" href="#/t/${demo.id}" style="--c:${demo.color}" data-quick="${demo.id}">
+      <a class="hero-play${Q.tom(demo.color)}" href="#/t/${demo.id}" style="--c:${demo.color}" data-quick="${demo.id}">
         ${badge(demo)}<div><p>Partida de demonstração</p><h2 class="h-section">${esc(demo.name)} contra o Robô de Treino</h2><p>Leva cerca de 2 minutos</p></div>
         <span class="btn light">${icon('lightning-fill')}Jogar agora</span>
       </a>
@@ -498,7 +498,7 @@
     const challenges = s.notifs.filter((n) => n.type === 'challenge' && !n.done).slice(0, 3);
     root.innerHTML = `
       <div class="page-head"><h1 class="h-display">Início</h1></div>
-      <a class="hero-play" href="#/t/${last.id}" style="--c:${last.color}" data-quick="${last.id}">
+      <a class="hero-play${Q.tom(last.color)}" href="#/t/${last.id}" style="--c:${last.color}" data-quick="${last.id}">
         ${badge(last)}<div><p>${s.lastTopic ? 'Continue de onde parou' : 'Comece por aqui'}</p><h2 class="h-section">${esc(last.name)}</h2><p>Nível ${lvl.level} · ${esc(Q.titleFor(last.id, lvl.level))}</p></div>
         <span class="btn light">${icon('lightning-fill')}Jogar agora</span>
       </a>
@@ -562,7 +562,7 @@
       const cats = D.CATEGORIES.map((c) => ({ c, list: D.TOPICS.filter((t) => t.cat === c.id) })).filter((x) => x.list.length);
       const chips = `<nav class="cat-chips" aria-label="Ir para categoria">${cats.map(({ c, list }) => `<a href="#cat-${c.id}" data-jump="${c.id}">${esc(c.name)} <small>${list.length}</small></a>`).join('')}</nav>`;
       const totalQ = D.TOPICS.reduce((n, t) => n + ((D.Q[t.id] || []).length), 0);
-      vit.innerHTML = `<p class="muted cat-total">${D.TOPICS.length.toLocaleString('pt-BR')} quests para jogar · ${totalQ.toLocaleString('pt-BR')} perguntas</p>` + chips + sec('Suas quests', myTopics()) + sec('Recomendados para você', recommended()) + sec('Populares', popular()) +
+      vit.innerHTML = `<p class="muted cat-total">${D.TOPICS.length.toLocaleString('pt-BR')} quests para jogar · ${totalQ.toLocaleString('pt-BR')} perguntas</p>` + chips + sec('Suas quests', myTopics()) + sec('Recomendados para você', recommended()) + sec('Com mais perguntas', biggest()) +
         cats.map(({ c, list }) => {
           return `<section class="section" id="cat-${c.id}"><div class="section-head"><h2 class="h-section">${esc(c.name)} <small class="muted">${list.length}</small></h2></div><div class="grid-tiles" data-cat="${c.id}">${list.map((t) => tile(t)).join('')}</div><button class="btn sm ghost more-btn" data-more="${c.id}"></button></section>`;
         }).join('');
@@ -597,11 +597,12 @@
     const s = S(); document.documentElement.style.setProperty('--topic', t.color);
     const L = Q.levelInfo(Q.myXp(tid)); const following = s.followsTopics.includes(tid);
     const ts = s.topicStats[tid] || { played: 0, wins: 0 };
+    const nq = Q.questionCount(tid);
     let tab = params.get('r') || 'mundo';
     root.innerHTML = `
-      <header class="topic-hero on-color">
+      <header class="topic-hero on-color${Q.tom(t.color)}">
         <div class="row">${badge(t)}<div><span class="eyebrow" style="color:inherit;opacity:.8">${esc(D.CATEGORIES.find((c) => c.id === t.cat).name)}</span><h1>${esc(t.full || t.name)}</h1>
-          <div class="stats"><span>${fmt(Q.followersOfTopic(tid))} seguidores</span><span>${fmt(Math.round(Q.followersOfTopic(tid) * 2.7))} partidas hoje</span></div></div></div>
+          <div class="stats"><span>${nq ? `${fmt(nq)} perguntas` : 'Perguntas geradas na hora'}</span><span>${ts.best ? `Seu recorde: ${ts.best} pontos` : 'Sem recorde ainda'}</span></div></div></div>
         <div class="actions"><button class="btn light xl" data-play>${icon('lightning-fill')}Jogar</button>
           <button class="btn follow ${following ? 'on' : ''}" data-follow aria-pressed="${following}">${following ? icon('check') + 'Seguindo' : icon('plus') + 'Seguir'}</button></div>
       </header>

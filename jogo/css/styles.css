@@ -18,6 +18,7 @@
   --surface: #FCFBF8;
   --surface-2: #ECE9E1;
   --paper: #FCFBF8;
+  --on: var(--paper); /* texto sobre a cor da quest; escuro em .tom-claro */
   --zap: #FFC61A;
   --zap-deep: #C99500;
   --ok: #1F9D55;
@@ -55,7 +56,7 @@ button { cursor: pointer; }
 a { color: inherit; }
 img, svg { display: block; }
 :focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; border-radius: 6px; }
-.on-color :focus-visible, .match :focus-visible { outline-color: var(--paper); }
+.on-color :focus-visible, .match :focus-visible { outline-color: var(--on); }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .skip { position: absolute; left: -999px; top: 8px; z-index: 100; background: var(--ink); color: var(--paper); padding: 8px 14px; border-radius: 8px; }
 .skip:focus { left: 8px; }
@@ -187,7 +188,7 @@ main { padding: var(--s-4) var(--s-4) var(--s-16); max-width: 1000px; margin: 0 
 :root { --tile-w: 104px; --tile-ico: 88px; --tile-gap: var(--s-3); }
 .tile .tile-ico, .pick .tile-ico { width: var(--tile-ico); height: var(--tile-ico); flex: none; }
 .tile-ico {
-  width: 100%; aspect-ratio: 1; border-radius: var(--r-icon); background: var(--c); color: var(--paper);
+  width: 100%; aspect-ratio: 1; border-radius: var(--r-icon); background: var(--c); color: var(--on);
   display: grid; place-items: center; transition: transform .15s var(--ease);
   box-shadow: 0 4px 0 color-mix(in oklab, var(--c) 70%, #000);
 }
@@ -198,7 +199,7 @@ main { padding: var(--s-4) var(--s-4) var(--s-16); max-width: 1000px; margin: 0 
   display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; overflow-wrap: break-word; hyphens: manual;
 }
 .tile small { color: var(--ink-3); font-size: var(--t-12); font-weight: 600; margin-top: -4px; }
-.topic-badge { width: var(--sz, 40px); height: var(--sz, 40px); border-radius: var(--r-icon); background: var(--c); color: var(--paper); display: grid; place-items: center; flex: none; }
+.topic-badge { width: var(--sz, 40px); height: var(--sz, 40px); border-radius: var(--r-icon); background: var(--c); color: var(--on); display: grid; place-items: center; flex: none; }
 .topic-badge svg { width: 56%; height: 56%; }
 .grid-tiles { display: grid; grid-template-columns: repeat(auto-fill, var(--tile-w)); justify-content: start; gap: var(--s-4) var(--tile-gap); }
 .rail { display: grid; grid-auto-flow: column; grid-auto-columns: var(--tile-w); align-items: start; gap: var(--tile-gap); overflow-x: auto; padding: 4px 2px 10px; scroll-snap-type: x mandatory; scrollbar-width: thin; }
@@ -214,17 +215,17 @@ main { padding: var(--s-4) var(--s-4) var(--s-16); max-width: 1000px; margin: 0 
 .search .ico { position: absolute; left: 16px; top: 50%; translate: 0 -50%; width: 22px; height: 22px; color: var(--ink-3); }
 .hero-play {
   --c: var(--topic); display: grid; grid-template-columns: auto 1fr; gap: var(--s-4); align-items: center;
-  padding: var(--s-5); border-radius: var(--r-lg); background: var(--c); color: var(--paper); text-decoration: none; margin-top: var(--s-5);
+  padding: var(--s-5); border-radius: var(--r-lg); background: var(--c); color: var(--on); text-decoration: none; margin-top: var(--s-5);
 }
 .hero-play .topic-badge { --sz: 72px; background: rgb(255 255 255 / .18); }
 .hero-play p { opacity: .9; font-size: var(--t-14); }
-.hero-play .h-section { color: var(--paper); font-size: var(--t-20); }
+.hero-play .h-section { color: var(--on); font-size: var(--t-20); }
 .hero-play .btn { grid-column: 1 / -1; }
 @media (min-width: 640px) { .hero-play { grid-template-columns: auto 1fr auto; } .hero-play .btn { grid-column: auto; } }
 
 /* ---------- Página do tópico ----------------------------------------- */
 .topic-hero {
-  background: var(--topic); color: var(--paper); border-radius: var(--r-lg); padding: var(--s-6) var(--s-5) var(--s-5);
+  background: var(--topic); color: var(--on); border-radius: var(--r-lg); padding: var(--s-6) var(--s-5) var(--s-5);
   display: grid; gap: var(--s-4); position: relative; overflow: hidden;
 }
 .topic-hero::after { /* padrão de fundo com o próprio ícone, recortado */
@@ -236,7 +237,7 @@ main { padding: var(--s-4) var(--s-4) var(--s-16); max-width: 1000px; margin: 0 
 .topic-hero h1 { font: 800 clamp(1.5rem, 1.2rem + 1.5vw, 2.25rem)/1.05 var(--f-display); letter-spacing: -.02em; }
 .topic-hero .stats { display: flex; gap: var(--s-4); flex-wrap: wrap; font-weight: 650; opacity: .92; font-size: var(--t-14); margin-top: 6px; }
 .topic-hero .actions { display: grid; grid-template-columns: 1fr auto; gap: var(--s-3); position: relative; z-index: 1; }
-.topic-hero .btn.follow { --b: rgb(255 255 255 / .16); --b-deep: rgb(0 0 0 / .18); --fg: var(--paper); }
+.topic-hero .btn.follow { --b: rgb(255 255 255 / .16); --b-deep: rgb(0 0 0 / .18); --fg: var(--on); }
 .topic-hero .btn.follow.on { --b: var(--paper); --fg: var(--ink); }
 
 .progress-card { display: grid; gap: var(--s-3); padding: var(--s-4) var(--s-5); margin-top: var(--s-4); }
@@ -397,14 +398,14 @@ main { padding: var(--s-4) var(--s-4) var(--s-16); max-width: 1000px; margin: 0 
    PARTIDA — tela cheia na cor do tópico
    ========================================================================== */
 .match {
-  position: fixed; inset: 0; z-index: 60; background: var(--topic); color: var(--paper);
+  position: fixed; inset: 0; z-index: 60; background: var(--topic); color: var(--on);
   display: flex; flex-direction: column; overflow-y: auto; overscroll-behavior: contain;
 }
 .match-inner { width: min(100%, 620px); margin: 0 auto; padding: var(--s-4); flex: 1; display: flex; flex-direction: column; }
 .match .bar-top { display: flex; align-items: center; justify-content: space-between; gap: var(--s-3); min-height: 48px; }
 .match .bar-top .t { display: flex; align-items: center; gap: var(--s-2); font: 700 var(--t-14)/1 var(--f-display); }
 .match .bar-top .topic-badge { --sz: 30px; background: rgb(255 255 255 / .2); }
-.match .icon-btn { color: var(--paper); }
+.match .icon-btn { color: var(--on); }
 
 /* Busca de oponente */
 .seek { flex: 1; display: grid; place-items: center; text-align: center; gap: var(--s-8); align-content: center; }
@@ -444,7 +445,7 @@ main { padding: var(--s-4) var(--s-4) var(--s-16); max-width: 1000px; margin: 0 
 .q-count { text-align: center; font: 700 var(--t-12)/1.2 var(--f-display); opacity: .9; }
 .q-count b { display: block; font-size: var(--t-20); }
 .timebar { height: 10px; border-radius: 5px; background: rgb(0 0 0 / .2); overflow: hidden; }
-.timebar i { display: block; height: 100%; width: 100%; background: var(--paper); border-radius: 5px; transform-origin: left; }
+.timebar i { display: block; height: 100%; width: 100%; background: var(--on); border-radius: 5px; transform-origin: left; }
 .timebar.low i { background: var(--zap); }
 .question { flex: 1; display: grid; align-content: center; gap: var(--s-4); padding: var(--s-6) 0; min-height: 180px; text-align: center; }
 .question h2 { font: 700 var(--t-q)/1.25 var(--f-body); letter-spacing: -.01em; }
@@ -456,11 +457,15 @@ main { padding: var(--s-4) var(--s-4) var(--s-16); max-width: 1000px; margin: 0 
   --b: var(--paper); --b-deep: color-mix(in oklab, var(--topic) 55%, #000); --fg: var(--ink);
   position: relative; width: 100%; min-height: 60px; padding: 12px 56px; border: 0; border-radius: 16px;
   background: var(--b); color: var(--fg); font-weight: 750; font-size: var(--t-18); line-height: 1.2;
-  box-shadow: 0 5px 0 var(--b-deep); margin-bottom: 5px; transition: transform .08s, box-shadow .08s, background .15s;
+  box-shadow: 0 5px 0 var(--b-deep); margin-bottom: 5px; transition: transform .08s, translate .08s, box-shadow .08s, background .15s;
 }
 .ans:hover:not(:disabled) { background: color-mix(in oklab, var(--paper) 90%, var(--topic)); }
 .ans:active:not(:disabled) { transform: translateY(5px); box-shadow: 0 0 0 var(--b-deep); }
 .ans:disabled { cursor: default; }
+/* A escolhida fica afundada até a revelação ("translate" para não brigar com o tremor, que usa "transform"). */
+.ans.presa { translate: 0 5px; box-shadow: 0 0 0 var(--b-deep); background: color-mix(in oklab, var(--paper) 82%, var(--topic)); }
+/* O rival já respondeu, sem dizer se acertou. */
+.sb-player.pronto .avatar { box-shadow: 0 0 0 3px var(--on); }
 .ans.dim { opacity: .55; }
 .ans.right { --b: var(--ok); --b-deep: var(--ok-deep); --fg: var(--paper); opacity: 1; }
 .ans.wrong { --b: var(--bad); --b-deep: var(--bad-deep); --fg: var(--paper); opacity: 1; animation: shake .35s; }
@@ -480,6 +485,18 @@ main { padding: var(--s-4) var(--s-4) var(--s-16); max-width: 1000px; margin: 0 
 .final-banner { position: fixed; inset: 0; z-index: 70; display: grid; place-items: center; pointer-events: none; }
 .final-banner div { background: var(--zap); color: var(--ink); padding: var(--s-5) var(--s-8); border-radius: 20px; text-align: center; font: 900 var(--t-24)/1.1 var(--f-display); transform: rotate(-3deg); animation: slam .4s var(--ease) both; box-shadow: 0 6px 0 var(--zap-deep); }
 .final-banner small { display: block; font: 800 var(--t-14)/1.3 var(--f-body); margin-top: 6px; }
+
+/* Quests de cor clara: texto escuro sobre a cor (a classe vem de Q.tom, em core.js) */
+.tom-claro { --on: #1C1B22; }
+html:not([data-theme="dark"]) .topic-hero.tom-claro ~ .progress-card :is(.lvl-num, .title-pill) { color: color-mix(in oklab, var(--topic) 45%, #1C1B22); }
+.match.lose, .match.lose .tom-claro { --on: var(--paper); }
+.match.tom-claro :is(.radar .core, .xp-box .gain) { color: color-mix(in oklab, var(--topic) 45%, #1C1B22); }
+.match.tom-claro .radar .ring { border-color: rgb(28 27 34 / .4); }
+.match.tom-claro .radar .orbit i { background: #1C1B22; }
+.match.tom-claro .timebar.low i { background: var(--bad-deep); }
+.match.tom-claro .double-tag { background: #1C1B22; color: var(--zap); }
+.match.tom-claro:not(.lose) .final-scores .side.win .s { color: var(--on); }
+.match.tom-claro:not(.lose) .final-scores .side:not(.win) .s { opacity: .65; }
 
 /* Resultado */
 .result { flex: 1; display: grid; align-content: center; gap: var(--s-6); text-align: center; padding: var(--s-6) 0; position: relative; }

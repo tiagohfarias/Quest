@@ -21,7 +21,7 @@
     if (M) return;
     const t = topicById[tid]; if (!t) return;
     const root = document.createElement('div');
-    root.className = 'match on-color'; root.setAttribute('role', 'dialog'); root.setAttribute('aria-modal', 'true'); root.setAttribute('aria-label', `Partida de ${t.full || t.name}`);
+    root.className = 'match on-color' + Q.tom(t.color); root.setAttribute('role', 'dialog'); root.setAttribute('aria-modal', 'true'); root.setAttribute('aria-label', `Partida de ${t.full || t.name}`);
     root.style.setProperty('--topic', t.color);
     root.innerHTML = '<div class="match-inner"></div>';
     document.body.append(root); document.body.style.overflow = 'hidden';
@@ -125,7 +125,7 @@
     $('.question', me.inner).innerHTML = `${last ? `<span class="double-tag">${icon('lightning-fill')}Pontos em dobro</span>` : ''}${q.img ? `<div class="q-img"><img src="${q.img}" alt="${esc(q.imgAlt || '')}"></div>` : ''}<h2>${esc(q.q)}</h2>`;
     $('.answers', me.inner).innerHTML = q.opts.map((o, k) => `<button class="ans" data-k="${k}"><span class="sr-only">Opção ${k + 1}: </span>${esc(o.text)}</button>`).join('');
     const bar = $('.timebar', me.inner), fill = $('.timebar i', me.inner);
-    bar.classList.remove('low'); fill.style.transform = 'scaleX(1)';
+    bar.classList.remove('low'); $('.sb-player.r', me.inner).classList.remove('pronto'); fill.style.transform = 'scaleX(1)';
 
     // plano do oponente para esta pergunta
     const sk = me.opp.skill;
@@ -142,7 +142,8 @@
 
     const oppAnswer = () => {
       if (st.oppDone || !me.alive) return; st.oppDone = true;
-      if (oppPts) { me.their += oppPts; setScore('their', me.their); }
+      // só avisa que o rival respondeu; os pontos dos dois aparecem juntos na revelação
+      $('.sb-player.r', me.inner).classList.add('pronto');
       Q.play('opp');
       maybeReveal();
     };
@@ -153,9 +154,9 @@
       if (st.mine !== null || st.revealed) return;
       st.mine = k; st.mineAt = performance.now() - t0;
       $$('.ans', me.inner).forEach((b) => { b.disabled = true; if (+b.dataset.k !== k) b.classList.add('dim'); });
-      const mb = $(`.ans[data-k="${k}"]`, me.inner); mb.classList.remove('dim'); mb.insertAdjacentHTML('beforeend', avatar('me', { size: 34, cls: 'mine' }));
+      const mb = $(`.ans[data-k="${k}"]`, me.inner); mb.classList.remove('dim'); mb.classList.add('presa'); mb.insertAdjacentHTML('beforeend', avatar('me', { size: 34, cls: 'mine' }));
       const got = k === q.correct ? pts(st.mineAt) : 0;
-      st.got = got; if (got) { me.my += got; setScore('my', me.my); }
+      st.got = got; Q.play('tap');
       // o oponente "termina de pensar" logo depois (os pontos dele seguem o tempo planejado)
       if (!st.oppDone) scheduleOpp(Math.min(oppAt, st.mineAt + 700 + Math.random() * 500) - st.mineAt);
       maybeReveal();
@@ -183,7 +184,9 @@
     async function reveal() {
       me.phase = 'reveal'; me.choose = null;
       const btns = $$('.ans', me.inner);
-      btns.forEach((b) => { b.disabled = true; });
+      btns.forEach((b) => { b.disabled = true; b.classList.remove('presa'); });
+      if (st.got) { me.my += st.got; setScore('my', me.my); }
+      if (oppPts) { me.their += oppPts; setScore('their', me.their); }
       const right = btns[q.correct]; right.classList.remove('dim'); right.classList.add('right'); right.insertAdjacentHTML('afterbegin', `<span class="mark">${icon('check')}</span>`);
       if (st.mine !== null && st.mine !== q.correct) { const w = btns[st.mine]; w.classList.add('wrong'); w.insertAdjacentHTML('afterbegin', `<span class="mark">${icon('x')}</span>`); }
       if (!oppSkip) { const ob = btns[oppChoice]; ob.classList.remove('dim'); ob.insertAdjacentHTML('beforeend', avatar(me.opp.id, { size: 34, cls: 'opp' })); }
