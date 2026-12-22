@@ -37,3 +37,63 @@ QMAIS('vasco', [
   ['Contra qual time o Vasco perdeu a final da Copa do Brasil de 2025?', 'Corinthians', 'Fluminense', 'Cruzeiro', 'Palmeiras'],
   ['Qual título carioca marcou a entrada de negros e operários no time campeão?', '1923', '1910', '1950', '1934']
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('vasco', [
+  ['Em que mês o Vasco comemora o aniversário?', 'Agosto', 'Janeiro', 'Abril', 'Novembro'],
+  ['Em qual bairro carioca o Vasco foi fundado?', 'Saúde', 'Tijuca', 'Copacabana', 'Botafogo'],
+  ['Por que o clube recebeu o nome de Vasco da Gama?', 'Pelos 400 anos da viagem às Índias', 'Era o nome do fundador', 'Pelo nome da rua', 'Por um navio brasileiro'],
+  ['Como era chamado o time campeão de 1923?', 'Camisas Negras', 'Expresso da Vitória', 'Trem Bala', 'Máquina'],
+  ['Quem assinou a Resposta Histórica de 1924?', 'José Augusto Prestes', 'Eurico Miranda', 'Ciro Aranha', 'Antônio Soares Calçada'],
+  ['O que a liga exigiu do Vasco em 1924?', 'Excluir 12 jogadores', 'Trocar de nome', 'Mudar de cidade', 'Pagar multa em ouro'],
+  ['Quem ajudou a construir São Januário?', 'Os próprios torcedores, com doações', 'O governo francês', 'A família real', 'Uma empresa inglesa'],
+  ['Qual presidente anunciava leis trabalhistas em São Januário?', 'Getúlio Vargas', 'Juscelino', 'Dutra', 'Jânio Quadros'],
+  ['Quantos jogadores do Vasco foram à Copa de 1950?', '8', '2', '4', '11'],
+  ['Qual técnico do Vasco comandou o Brasil em 1950?', 'Flávio Costa', 'Ondino Viera', 'Zezé Moreira', 'Gentil Cardoso'],
+  ['Como ficou conhecido o jogo de 1951 contra o Peñarol, em Montevidéu?', 'Revanche do Maracanaço', 'Batalha do Prata', 'Jogo da Paz', 'Clássico dos Vices'],
+  ['Qual gigante europeu o Vasco venceu no Torneio de Paris de 1957?', 'Real Madrid', 'Barcelona', 'Milan', 'Benfica'],
+  ['Qual zagueiro capitão da Copa de 1958 era do Vasco?', 'Bellini', 'Mauro', 'Djalma Santos', 'Zózimo'],
+  ['Qual centroavante do Vasco fez dois gols na final de 1958?', 'Vavá', 'Mazzola', 'Pelé', 'Dida'],
+  ['Qual apelido tinha Vavá?', 'Leão da Copa', 'Peito de Aço', 'Furacão', 'Diamante'],
+  ['Em que ano o Vasco ganhou seu primeiro Brasileirão?', '1974', '1971', '1980', '1989'],
+  ['Contra qual time foi a final do Brasileirão de 1974?', 'Cruzeiro', 'Internacional', 'Santos', 'Botafogo'],
+  ['Quem foi o artilheiro do Brasileirão de 1974?', 'Roberto Dinamite', 'Jorginho Carvoeiro', 'Zico', 'Reinaldo'],
+  ['De onde veio o apelido "Dinamite"?', 'De uma manchete de jornal', 'Do avô militar', 'De um desenho', 'De uma marca'],
+  ['Qual recorde Roberto Dinamite tem no Brasileirão?', 'Maior artilheiro da história', 'Mais cartões', 'Mais jogos seguidos', 'Mais assistências'],
+  ['Qual goleiro do Vasco ficou 1.816 minutos sem sofrer gol?', 'Mazarópi', 'Acácio', 'Andrada', 'Carlos Germano'],
+  ['Qual goleiro argentino do Vasco sofreu o milésimo gol de Pelé?', 'Andrada', 'Fillol', 'Gatti', 'Cejas'],
+  ['Qual atacante baixinho surgiu no Vasco nos anos 1980?', 'Romário', 'Bebeto', 'Müller', 'Edmundo'],
+  ['Qual atacante tetracampeão trocou o Flamengo pelo Vasco em 1989?', 'Bebeto', 'Romário', 'Zinho', 'Jorginho'],
+  ['Contra qual time o Vasco venceu o Brasileirão de 1989?', 'São Paulo', 'Palmeiras', 'Botafogo', 'Cruzeiro'],
+  ['Em qual estádio o Vasco foi campeão em 1989?', 'Morumbi', 'Maracanã', 'São Januário', 'Pacaembu'],
+  ['Contra qual time o Vasco venceu o Brasileirão de 1997?', 'Palmeiras', 'Flamengo', 'Santos', 'Internacional'],
+  ['Quantos gols Edmundo fez no Brasileirão de 1997?', '29', '15', '40', '20'],
+  ['Contra qual time o Vasco venceu a Copa João Havelange de 2000?', 'São Caetano', 'Cruzeiro', 'Palmeiras', 'Grêmio'],
+  ['O que caiu durante a final de 2000 em São Januário?', 'Parte do alambrado', 'A cobertura', 'O placar', 'A trave'],
+  ['Qual presidente polêmico comandou o Vasco por anos?', 'Eurico Miranda', 'Calçada', 'Alexandre Campello', 'Jorge Salgado'],
+  ['Qual zagueiro capitão ergueu a Libertadores de 1998?', 'Mauro Galvão', 'Odvan', 'Júnior Baiano', 'Alex Pinho'],
+  ['Qual meia era o "Reizinho de São Januário"?', 'Juninho Pernambucano', 'Pedrinho', 'Felipe', 'Ramon'],
+  ['Em qual clube francês Juninho foi sete vezes campeão?', 'Lyon', 'PSG', 'Monaco', 'Marselha'],
+  ['Para qual time o Vasco perdeu o Mundial de 2000, nos pênaltis?', 'Corinthians', 'Real Madrid', 'Manchester United', 'Necaxa'],
+  ['Qual gigante inglês o Vasco venceu por 3 a 1 no Mundial de 2000?', 'Manchester United', 'Liverpool', 'Arsenal', 'Chelsea'],
+  ['Quem fez dois gols no Manchester United em 2000?', 'Romário', 'Edmundo', 'Juninho', 'Donizete'],
+  ['Quem humilhou o zagueiro Silvestre com um drible em 2000?', 'Edmundo', 'Romário', 'Felipe', 'Ramon'],
+  ['Quantos Campeonatos Cariocas seguidos o Vasco venceu entre 1992 e 1994?', '3', '2', '4', '5'],
+  ['Qual meia talentoso do Vasco morreu em acidente em 1994?', 'Dener', 'Geovani', 'Bismarck', 'Valdir'],
+  ['Qual meia, o "Pequeno Príncipe", foi ídolo nos anos 1980?', 'Geovani', 'Mazinho', 'Tita', 'Dunga'],
+  ['Qual volante e lateral do Vasco foi campeão em 1994 e é pai de Thiago Alcântara?', 'Mazinho', 'Jorginho', 'Zinho', 'Branco'],
+  ['Qual treinador do Vasco sofreu um AVC em 2011?', 'Ricardo Gomes', 'Cristóvão Borges', 'PC Gusmão', 'Dorival'],
+  ['Qual zagueiro era chamado de "Mito" em 2011?', 'Dedé', 'Anderson Martins', 'Rodrigo', 'Luan'],
+  ['Qual empresa comprou a SAF do Vasco em 2022?', '777 Partners', 'City Football Group', 'Red Bull', 'Eagle Football'],
+  ['Qual volante do Vasco foi vendido muito jovem ao Chelsea?', 'Andrey Santos', 'Talles Magno', 'Marrony', 'Paulinho'],
+  ['Qual jovem atacante do Vasco brilhou em 2025 e foi para a Inglaterra?', 'Rayan', 'GB', 'Alex Teixeira', 'Eder Luis'],
+  ['Qual torcida organizada é a maior do Vasco?', 'Força Jovem', 'Raça', 'Fúria', 'Young Flu'],
+  ['Qual cantor da Jovem Guarda é vascaíno famoso?', 'Erasmo Carlos', 'Roberto Carlos', 'Wanderley Cardoso', 'Jerry Adriani'],
+  ['Qual cor tem a faixa diagonal na camisa preta?', 'Branca', 'Vermelha', 'Dourada', 'Prateada'],
+  ['Que símbolo cristão o Vasco leva no peito?', 'Uma cruz', 'Um peixe', 'Uma âncora', 'Uma coroa']
+]);
+
+// Escritas em 22/12/2026.
+QMAIS('vasco', [
+  ['Qual é o maior artilheiro da história do Vasco depois de Roberto Dinamite?', 'Romário', 'Edmundo', 'Vavá', 'Valdir Bigode']
+]);

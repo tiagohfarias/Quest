@@ -37,3 +37,63 @@ QMAIS('corinthians', [
   ['Como é chamado o time feminino do Corinthians, multicampeão?', 'As Brabas', 'As Sereias', 'As Leoas', 'As Guerreiras'],
   ['Qual goleiro foi campeão do mundo em 2000 e agarrou pênalti de Anelka?', 'Dida', 'Ronaldo Giovanelli', 'Cássio', 'Felipe']
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('corinthians', [
+  ['Quem foi o primeiro presidente do Corinthians, um alfaiate?', 'Miguel Battaglia', 'Vicente Matheus', 'Alberto Dualib', 'Andrés Sanchez'],
+  ['Qual é a frase do primeiro presidente sobre o clube?', 'O time do povo', 'O time dos reis', 'O time do futuro', 'O time dos doutores'],
+  ['Em que mês o Corinthians comemora o aniversário?', 'Setembro', 'Maio', 'Janeiro', 'Dezembro'],
+  ['Qual foi o primeiro título do Corinthians, em 1914?', 'Campeonato Paulista', 'Brasileirão', 'Taça Brasil', 'Rio-São Paulo'],
+  ['Quem foi o primeiro grande ídolo do Corinthians, artilheiro em 1914?', 'Neco', 'Teleco', 'Baltazar', 'Cláudio'],
+  ['Qual atacante dos anos 1930 e 1940 era famoso pelas viradas?', 'Teleco', 'Neco', 'Rato', 'Servílio'],
+  ['Qual atacante era o "Cabecinha de Ouro" dos anos 1950?', 'Baltazar', 'Luizinho', 'Cláudio', 'Carbone'],
+  ['Qual baixinho driblador dos anos 1950 era o "Pequeno Polegar"?', 'Luizinho', 'Baltazar', 'Rafael', 'Simão'],
+  ['Qual goleiro bicampeão mundial em 1958 e 1962 jogou no Corinthians?', 'Gilmar', 'Félix', 'Barbosa', 'Manga'],
+  ['De que ano é o título paulista do Quarto Centenário?', '1954', '1951', '1960', '1948'],
+  ['O que o Quarto Centenário de 1954 comemorava?', 'Os 400 anos de São Paulo', 'Os 400 gols do time', 'Os 40 anos do clube', 'A nova capital'],
+  ['Quantos anos durou o jejum de títulos paulistas que acabou em 1977?', '23', '10', '15', '30'],
+  ['Qual craque bicampeão mundial chegou ao Corinthians em 1966?', 'Garrincha', 'Didi', 'Vavá', 'Zagallo'],
+  ['Qual jornal ajudou a criar o apelido "Timão" em 1966?', 'A Gazeta Esportiva', 'Folha de S.Paulo', 'O Globo', 'Placar'],
+  ['Como ficou conhecida a viagem de milhares de corintianos ao Maracanã em 1976?', 'Invasão Corintiana', 'Marcha Fiel', 'Caravana do Povo', 'Noite Alvinegra'],
+  ['Contra qual time foi a semifinal da invasão de 1976?', 'Fluminense', 'Flamengo', 'Botafogo', 'Vasco'],
+  ['Como o Corinthians venceu a semifinal de 1976?', 'Nos pênaltis', 'Na prorrogação', 'Por 3 a 0', 'Por W.O.'],
+  ['Para qual time o Corinthians perdeu a final do Brasileirão de 1976?', 'Internacional', 'Cruzeiro', 'Atlético-MG', 'Grêmio'],
+  ['Qual presidente folclórico dizia frases engraçadas?', 'Vicente Matheus', 'Wadih Helu', 'Andrés Sanchez', 'Mário Gobbi'],
+  ['Qual frase é atribuída a Vicente Matheus?', '"Quem entra na chuva é para se queimar"', '"Clássico é clássico"', '"Treino é treino"', '"O futebol é uma caixinha"'],
+  ['Quem foi a primeira mulher a presidir o Corinthians?', 'Marlene Matheus', 'Leila Pereira', 'Patrícia Amorim', 'Rosella Sensi'],
+  ['De qual cidade do interior veio Sócrates, revelado em outro Botafogo?', 'Ribeirão Preto', 'Campinas', 'Bauru', 'Sorocaba'],
+  ['Qual era a jogada marcante de Sócrates?', 'O passe de calcanhar', 'A bicicleta', 'O chute de bico', 'O drible da vaca'],
+  ['Contra qual time o Corinthians foi campeão paulista em 1982 e 1983?', 'São Paulo', 'Palmeiras', 'Santos', 'Ponte Preta'],
+  ['Qual foi o placar da maior goleada corintiana em Brasileiros, contra o Tiradentes-PI?', '10 a 1', '7 a 0', '9 a 0', '12 a 3'],
+  ['Contra qual time o Corinthians venceu o Brasileirão de 1990?', 'São Paulo', 'Palmeiras', 'Bragantino', 'Grêmio'],
+  ['Quem era o técnico do Corinthians campeão brasileiro de 1990?', 'Nelsinho Baptista', 'Tite', 'Luxemburgo', 'Oswaldo de Oliveira'],
+  ['Contra qual time o Corinthians venceu a Copa do Brasil de 1995?', 'Grêmio', 'Flamengo', 'Cruzeiro', 'Vasco'],
+  ['Contra qual time o Corinthians venceu o Brasileirão de 1998?', 'Cruzeiro', 'Atlético-MG', 'Santos', 'Palmeiras'],
+  ['Contra qual time o Corinthians venceu o Brasileirão de 1999?', 'Atlético-MG', 'Cruzeiro', 'São Paulo', 'Vitória'],
+  ['Qual colombiano comandava o meio-campo campeão de 1998 a 2000?', 'Freddy Rincón', 'Valderrama', 'Asprilla', 'Aristizábal'],
+  ['Qual volante e qual meia formavam o meio campeão com Rincón?', 'Vampeta e Marcelinho', 'Dunga e Raí', 'Mauro Silva e Zinho', 'César Sampaio e Alex'],
+  ['Qual atacante fazia embaixadinhas que irritaram o Palmeiras em 1999?', 'Edílson', 'Luizão', 'Viola', 'Dinei'],
+  ['Qual atacante era o "Capetinha"?', 'Edílson', 'Luizão', 'Gil', 'Dinei'],
+  ['Qual atacante imitou um porco ao comemorar contra o Palmeiras em 1993?', 'Viola', 'Neto', 'Tupãzinho', 'Paulo Sérgio'],
+  ['Contra qual time o Corinthians venceu a Copa do Brasil de 2002?', 'Brasiliense', 'Fluminense', 'Santo André', 'Sport'],
+  ['Contra qual time o Corinthians venceu a Copa do Brasil de 2009, com Ronaldo?', 'Internacional', 'Vasco', 'Coritiba', 'Flamengo'],
+  ['Quem era o técnico do Corinthians na Copa do Brasil de 2009?', 'Mano Menezes', 'Tite', 'Adílson Batista', 'Geninho'],
+  ['Qual empresa estrangeira bancou o time de Tevez em 2005?', 'MSI', 'Hicks Muse', 'Parmalat', 'ISL'],
+  ['Qual jogo de 2011 marcou o título brasileiro e a morte de Sócrates no mesmo dia?', 'Contra o Palmeiras', 'Contra o Santos', 'Contra o Vasco', 'Contra o Flamengo'],
+  ['Quem fez o gol de empate contra o Boca na Bombonera em 2012?', 'Romarinho', 'Emerson', 'Paulinho', 'Danilo'],
+  ['Quem fez o gol de cabeça contra o Vasco nas quartas de 2012?', 'Paulinho', 'Ralf', 'Chicão', 'Alessandro'],
+  ['Qual defesa de Cássio ficou famosa em 2012?', 'No chute de Diego Souza', 'No pênalti de Riquelme', 'Na falta de Neymar', 'Na cabeçada de Palermo'],
+  ['Qual capitão ergueu a Libertadores de 2012?', 'Alessandro', 'Chicão', 'Cássio', 'Fábio Santos'],
+  ['Qual meia foi eleito o craque do Brasileirão de 2015?', 'Renato Augusto', 'Elias', 'Danilo', 'Rodriguinho'],
+  ['Quem era o técnico do Corinthians campeão brasileiro de 2017?', 'Fábio Carille', 'Tite', 'Mano Menezes', 'Osmar Loss'],
+  ['Qual centroavante revelado no clube foi artilheiro em 2017?', 'Jô', 'Pato', 'Liedson', 'Romero'],
+  ['De qual país é Ángel Romero, atacante do clube?', 'Paraguai', 'Argentina', 'Uruguai', 'Chile'],
+  ['Qual torcida organizada do Corinthians foi fundada em 1969?', 'Gaviões da Fiel', 'Camisa 12', 'Mancha Verde', 'Independente'],
+  ['Qual presidente do Brasil é corintiano famoso?', 'Lula', 'Juscelino', 'Collor', 'FHC'],
+  ['Quem fez o gol do título da Copa do Brasil de 2025, no Maracanã?', 'Memphis Depay', 'Yuri Alberto', 'Rodrigo Garro', 'Carrillo']
+]);
+
+// Escritas em 22/12/2026.
+QMAIS('corinthians', [
+  ['Qual lateral pentacampeão jogou no Corinthians em 2010?', 'Roberto Carlos', 'Cafu', 'Belletti', 'Júnior']
+]);

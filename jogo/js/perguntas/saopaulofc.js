@@ -36,3 +36,65 @@ QMAIS('saopaulofc', [
   ['Quantos títulos brasileiros o São Paulo tem?', '6', '3', '8', '5'],
   ['Qual arquiteto projetou o estádio do Morumbi?', 'Vilanova Artigas', 'Oscar Niemeyer', 'Lina Bo Bardi', 'Lúcio Costa']
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('saopaulofc', [
+  ['Em que dia, junto com a cidade, o clube comemora aniversário?', '25 de janeiro', '9 de julho', '1º de maio', '12 de outubro'],
+  ['Qual apelido tem a fase do clube entre 1930 e 1935?', 'São Paulo da Floresta', 'São Paulo do Bosque', 'São Paulo Velho', 'São Paulo do Rio'],
+  ['De quais clubes vieram as cores do São Paulo?', 'Paulistano e A.A. das Palmeiras', 'Corinthians e Santos', 'Germânia e Ypiranga', 'Portuguesa e Juventus'],
+  ['Em que ano o São Paulo parou e voltou às atividades?', '1935', '1942', '1950', '1960'],
+  ['Qual apelido o clube recebeu ao recomeçar com garra?', 'Clube da Fé', 'Clube do Bronze', 'Clube da Paz', 'Clube do Povo'],
+  ['Quem compôs o hino do São Paulo?', 'Porfírio da Paz', 'Lamartine Babo', 'Adoniran Barbosa', 'Ary Barroso'],
+  ['Quem as estrelas douradas do escudo homenageiam?', 'Adhemar Ferreira da Silva', 'Pelé', 'Leônidas', 'Telê Santana'],
+  ['Em qual esporte Adhemar Ferreira da Silva foi campeão olímpico?', 'Salto triplo', 'Natação', 'Boxe', 'Judô'],
+  ['O que as três estrelas vermelhas do escudo representam?', 'Os títulos mundiais', 'As Libertadores', 'Os três estados', 'Os fundadores'],
+  ['Qual é o nome oficial do Morumbi?', 'Cícero Pompeu de Toledo', 'Paulo Machado de Carvalho', 'Urbano Caldeira', 'Conde Rodolfo Crespi'],
+  ['Em que ano o Morumbi foi inaugurado, ainda parcial?', '1960', '1950', '1970', '1945'],
+  ['Qual argentino comandou a conquista do Paulista de 1943 em diante?', 'Antonio Sastre', 'Di Stéfano', 'Sívori', 'Labruna'],
+  ['Qual técnico húngaro influenciou o futebol no São Paulo dos anos 1950?', 'Béla Guttmann', 'Puskás', 'Kubala', 'Dori Kürschner'],
+  ['Qual craque veterano foi campeão paulista em 1957 pelo São Paulo?', 'Zizinho', 'Leônidas', 'Didi', 'Pepe'],
+  ['Qual meia, o "Canhotinha de Ouro", jogou no São Paulo em 1970?', 'Gérson', 'Rivellino', 'Tostão', 'Dirceu'],
+  ['Contra qual time o São Paulo venceu o primeiro Brasileirão, em 1977?', 'Atlético-MG', 'Corinthians', 'Operário', 'Internacional'],
+  ['Como foi decidida a final de 1977?', 'Nos pênaltis', 'Por 3 a 1', 'Na prorrogação', 'Em jogo extra'],
+  ['Qual goleiro foi herói na final de 1977?', 'Waldir Peres', 'Gilmar', 'Zetti', 'Leão'],
+  ['Contra qual time o São Paulo venceu o Brasileirão de 1986?', 'Guarani', 'Corinthians', 'Cruzeiro', 'Vasco'],
+  ['Quem empatou nos segundos finais da prorrogação de 1986?', 'Careca', 'Müller', 'Silas', 'Pita'],
+  ['Como era chamado o time jovem de Silas, Müller e Careca?', 'Menudos do Morumbi', 'Meninos da Vila', 'Os Galácticos', 'Os Garotos de Ouro'],
+  ['Contra qual time o São Paulo venceu o Brasileirão de 1991?', 'Bragantino', 'Santos', 'Corinthians', 'Atlético-MG'],
+  ['Contra qual time o São Paulo venceu a Libertadores de 1992?', 'Newell\'s Old Boys', 'Boca Juniors', 'River Plate', 'Olimpia'],
+  ['Quem era o goleiro do São Paulo em 1992 e 1993?', 'Zetti', 'Rogério Ceni', 'Gilmar', 'Ronaldo'],
+  ['Quem defendeu o pênalti decisivo da Libertadores de 1992?', 'Zetti', 'Taffarel', 'Rogério Ceni', 'Dida'],
+  ['Contra qual time o São Paulo venceu a Libertadores de 1993?', 'Universidad Católica', 'Colo-Colo', 'Peñarol', 'América de Cali'],
+  ['Qual placar abriu a final da Libertadores de 1993?', '5 a 1', '1 a 0', '3 a 2', '2 a 0'],
+  ['Para qual time o São Paulo perdeu a final da Libertadores de 1994?', 'Vélez Sarsfield', 'Boca Juniors', 'River Plate', 'Independiente'],
+  ['Contra qual time o São Paulo venceu a Libertadores de 2005?', 'Athletico-PR', 'Grêmio', 'Internacional', 'Boca Juniors'],
+  ['Qual foi o placar do segundo jogo da final de 2005?', '4 a 0', '1 a 0', '2 a 1', '3 a 3'],
+  ['Quem era o técnico do São Paulo campeão mundial de 2005?', 'Paulo Autuori', 'Muricy Ramalho', 'Emerson Leão', 'Cuca'],
+  ['Para qual time o São Paulo perdeu a final da Libertadores de 2006?', 'Internacional', 'Boca Juniors', 'Chivas', 'Santos'],
+  ['Quantos Brasileirões seguidos o São Paulo venceu a partir de 2006?', '3', '2', '4', '5'],
+  ['Qual time do São Paulo quase não levou gols no Brasileirão?', 'O de 2007', 'O de 1999', 'O de 2013', 'O de 2017'],
+  ['Qual meia canhoto, "Profeta", foi ídolo e campeão em 2008?', 'Hernanes', 'Jorge Wagner', 'Danilo', 'Souza'],
+  ['Qual lateral-esquerdo campeão em 2005 jogou no Palmeiras antes?', 'Júnior', 'Fábio Aurélio', 'Serginho', 'Gustavo Nery'],
+  ['Qual jogador vendido ao PSG em 2013 voltou dez anos depois?', 'Lucas Moura', 'Oscar', 'Casemiro', 'Hernanes'],
+  ['Qual volante do Real Madrid foi revelado no São Paulo?', 'Casemiro', 'Camavinga', 'Xabi Alonso', 'Fernando Redondo'],
+  ['Qual atacante revelado no clube brilhou no Ajax e no Manchester United?', 'Antony', 'David Neres', 'Brenner', 'Luiz Araújo'],
+  ['Qual meia revelado no clube jogou no Chelsea e na China e voltou em 2025?', 'Oscar', 'Kaká', 'Lucas', 'Sandro'],
+  ['Contra qual time argentino houve a confusão da Sul-Americana de 2012?', 'Tigre', 'Lanús', 'Vélez', 'Arsenal de Sarandí'],
+  ['Contra qual rival o São Paulo ganhou o Paulista de 2021?', 'Palmeiras', 'Corinthians', 'Santos', 'Bragantino'],
+  ['Quem era o técnico do Paulista de 2021?', 'Hernán Crespo', 'Fernando Diniz', 'Rogério Ceni', 'Diego Aguirre'],
+  ['Qual torneio o São Paulo venceu em 2024 contra o Palmeiras, nos pênaltis?', 'Supercopa do Brasil', 'Recopa', 'Paulista', 'Copa do Brasil'],
+  ['Qual feito o São Paulo alcançou em 2024 entre os clubes brasileiros?', 'Ter todos os títulos em disputa', 'Nunca ter perdido final', 'Vencer 100 jogos', 'Ter três estádios'],
+  ['Contra qual time Rogério Ceni fez dois gols em 2006 e bateu recorde de Chilavert?', 'Cruzeiro', 'Santos', 'Internacional', 'Grêmio'],
+  ['Que tipo de gols Rogério Ceni fazia?', 'De falta e de pênalti', 'De cabeça', 'De bicicleta', 'De letra'],
+  ['Qual técnico foi multicampeão e tem busto no clube?', 'Telê Santana', 'Zagallo', 'Joel Santana', 'Parreira'],
+  ['Qual zagueiro do bi mundial de 1992 e 1993 foi à Copa de 1994?', 'Ronaldão', 'Válber', 'Adílson', 'Antônio Carlos']
+]);
+
+// Escritas em 22/12/2026.
+QMAIS('saopaulofc', [
+  ['Qual meia pentacampeão foi eleito melhor do mundo e revelado no clube?', 'Kaká', 'Rivaldo', 'Ronaldinho', 'Juninho Paulista'],
+  ['Qual lateral do São Paulo no Mundial de 2005 foi para o Real Madrid?', 'Cicinho', 'Belletti', 'Cafu', 'Ilsinho'],
+  ['Quem fez dois gols na semifinal do Mundial de 2005?', 'Amoroso', 'Aloísio', 'Grafite', 'Luizão'],
+  ['Qual time saudita o São Paulo venceu na semifinal do Mundial de 2005?', 'Al-Ittihad', 'Al-Hilal', 'Al-Nassr', 'Al-Ahli'],
+  ['Em qual cidade japonesa o São Paulo venceu o Liverpool em 2005?', 'Yokohama', 'Tóquio', 'Osaka', 'Kobe']
+]);

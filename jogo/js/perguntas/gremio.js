@@ -35,3 +35,66 @@ QMAIS('gremio', [
   ['O que representa a estrela dourada na bandeira do Grêmio?', 'Everaldo, campeão em 1970', 'O Mundial de 1983', 'A Libertadores de 1995', 'A fundação do clube'],
   ['Para qual time o Grêmio perdeu a final da Copa do Brasil de 2026?', 'Palmeiras', 'Flamengo', 'Corinthians', 'Cruzeiro']
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('gremio', [
+  ['Quem levou a bola que inspirou a fundação do Grêmio?', 'Candido Dias', 'Charles Miller', 'Oscar Cox', 'Hans Nobiling'],
+  ['Em que mês o Grêmio comemora o aniversário?', 'Setembro', 'Abril', 'Janeiro', 'Junho'],
+  ['Em que ano foi inaugurado o Estádio Olímpico?', '1954', '1940', '1969', '1980'],
+  ['Quantos Gauchões seguidos o Grêmio venceu entre 1962 e 1968?', '7', '3', '5', '10'],
+  ['Quem compôs o hino do Grêmio?', 'Lupicínio Rodrigues', 'Teixeirinha', 'Lamartine Babo', 'Elis Regina'],
+  ['Qual verso abre o hino do Grêmio?', 'Até a pé nós iremos', 'Glória do desporto nacional', 'Salve o tricolor paulista', 'Uma vez Flamengo'],
+  ['Contra qual time o Grêmio venceu o Brasileirão de 1981?', 'São Paulo', 'Flamengo', 'Ponte Preta', 'Botafogo'],
+  ['Quem fez o gol do título de 1981, de voleio, no Morumbi?', 'Baltazar', 'Tarciso', 'Paulo Isidoro', 'Renato'],
+  ['Qual apelido tinha o centroavante Baltazar?', 'Artilheiro de Deus', 'Diabo Loiro', 'Matador', 'Flecha Negra'],
+  ['Qual ponta veloz era a "Flecha Negra"?', 'Tarciso', 'Renato', 'Odair', 'César'],
+  ['Quem fez o gol do título da Libertadores de 1983?', 'César', 'Renato', 'Tita', 'Caio'],
+  ['Quem era o técnico do Grêmio campeão do mundo em 1983?', 'Valdir Espinosa', 'Ênio Andrade', 'Felipão', 'Telê Santana'],
+  ['De qual país é o Hamburgo, vencido em 1983?', 'Alemanha', 'Áustria', 'Suíça', 'Holanda'],
+  ['Qual foi o placar da final do Mundial de 1983?', '2 a 1', '1 a 0', '3 a 1', '0 a 0'],
+  ['Qual camisa Renato usou na final de 1983?', '7', '10', '9', '11'],
+  ['Qual ídolo sangrou no rosto ao erguer a Libertadores de 1983?', 'Hugo De León', 'Renato', 'Mazarópi', 'Baidek'],
+  ['Para qual time o Grêmio perdeu a final da Libertadores de 1984?', 'Independiente', 'Boca Juniors', 'Peñarol', 'Argentinos Juniors'],
+  ['Em que ano o Grêmio venceu a primeira Copa do Brasil?', '1989', '1994', '1997', '2001'],
+  ['Contra qual time o Grêmio venceu a primeira Copa do Brasil?', 'Sport', 'Flamengo', 'Vasco', 'Ceará'],
+  ['Quem foi o primeiro campeão da história da Copa do Brasil?', 'Grêmio', 'Flamengo', 'Cruzeiro', 'Criciúma'],
+  ['Em que ano o Grêmio foi rebaixado pela primeira vez?', '1991', '2004', '1985', '2021'],
+  ['Contra qual time o Grêmio venceu a Copa do Brasil de 1994?', 'Ceará', 'Vasco', 'Corinthians', 'Flamengo'],
+  ['Contra qual time o Grêmio venceu a Copa do Brasil de 1997?', 'Flamengo', 'Corinthians', 'Palmeiras', 'Cruzeiro'],
+  ['Contra qual time o Grêmio venceu a Copa do Brasil de 2001?', 'Corinthians', 'São Paulo', 'Flamengo', 'Ponte Preta'],
+  ['Quem era o técnico do Grêmio na Copa do Brasil de 2001?', 'Tite', 'Felipão', 'Mano Menezes', 'Celso Roth'],
+  ['Qual zagueiro paraguaio era a muralha de 1995?', 'Rivarola', 'Gamarra', 'Ayala', 'Balbuena'],
+  ['Qual zagueiro capitão de 1995 virou técnico depois?', 'Adílson Batista', 'Luciano', 'Rivarola', 'Goiano'],
+  ['Qual lateral-esquerdo de 1995 virou técnico do clube?', 'Roger Machado', 'Branco', 'Lucio', 'Zinho'],
+  ['Em que ano o Grêmio venceu o Grenal por 5 a 0 no Brasileirão?', '2015', '1997', '2009', '2003'],
+  ['Qual capitão do tetra levou um drible famoso de Ronaldinho no Grenal de 1999?', 'Dunga', 'Taffarel', 'Branco', 'Raí'],
+  ['Por que a torcida ficou magoada com Ronaldinho em 2011?', 'Ele acertou com o Flamengo', 'Ele foi para o Inter', 'Ele se aposentou', 'Ele vaiou o time'],
+  ['Quantos jogadores do Grêmio foram expulsos na Batalha dos Aflitos?', '4', '1', '2', '6'],
+  ['Quem era o técnico do Grêmio na Batalha dos Aflitos?', 'Mano Menezes', 'Tite', 'Adílson Batista', 'Vagner Mancini'],
+  ['Para qual time o Grêmio perdeu a final da Libertadores de 2007?', 'Boca Juniors', 'Santos', 'LDU', 'River Plate'],
+  ['Qual craque do Boca decidiu a final de 2007?', 'Riquelme', 'Tevez', 'Palermo', 'Maradona'],
+  ['Contra qual time o Grêmio venceu a Copa do Brasil de 2016?', 'Atlético-MG', 'Cruzeiro', 'Internacional', 'Palmeiras'],
+  ['Quem fez dois gols no Mineirão na final da Copa do Brasil de 2016?', 'Pedro Rocha', 'Luan', 'Everton', 'Bolaños'],
+  ['Quem fez os gols do Grêmio na final de volta contra o Lanús em 2017?', 'Fernandinho e Luan', 'Cícero e Barrios', 'Everton e Arthur', 'Jael e Ramiro'],
+  ['Quem fez o gol no jogo de ida contra o Lanús?', 'Cícero', 'Luan', 'Barrios', 'Geromel'],
+  ['Qual zagueiro é chamado de "Gerogod"?', 'Pedro Geromel', 'Kannemann', 'Bressan', 'Paulo Miranda'],
+  ['De qual país é o zagueiro Kannemann?', 'Argentina', 'Alemanha', 'Uruguai', 'Chile'],
+  ['Quem fez o gol do Real Madrid no Mundial de 2017?', 'Cristiano Ronaldo', 'Benzema', 'Bale', 'Isco'],
+  ['Renato foi o primeiro brasileiro a ganhar a Libertadores como quê?', 'Jogador e técnico', 'Goleiro e capitão', 'Técnico e presidente', 'Árbitro e jogador'],
+  ['Em que ano a Arena do Grêmio foi inaugurada?', '2012', '2005', '2014', '2018'],
+  ['Quantos Gauchões seguidos o Grêmio venceu entre 2018 e 2024?', '7', '3', '5', '10'],
+  ['Quantos gols Suárez fez no Brasileirão de 2023, aproximadamente?', '17', '5', '30', '10'],
+  ['Contra qual time Suárez fez três gols na estreia da Recopa Gaúcha?', 'São Luiz', 'Caxias', 'Internacional', 'Juventude'],
+  ['O que faz a torcida "Geral do Grêmio" nos gols?', 'Fazia a avalanche', 'Jogava serpentina', 'Soltava balões', 'Fazia silêncio'],
+  ['Qual cor o Grêmio evita por causa do rival?', 'Vermelho', 'Verde', 'Amarelo', 'Roxo']
+]);
+
+// Escritas em 22/12/2026.
+QMAIS('gremio', [
+  ['Qual capitão cortado às vésperas da Copa de 2002 foi revelado no Grêmio?', 'Emerson', 'Gilberto Silva', 'Vampeta', 'Kléberson'],
+  ['Para qual país foi vendido o meia Bitello em 2023?', 'Rússia', 'França', 'Inglaterra', 'Portugal'],
+  ['Quem é o maior artilheiro da história do Grêmio?', 'Alcindo', 'Tarciso', 'Jardel', 'Renato'],
+  ['Qual atacante revelado no Grêmio jogou no Bayern e na Juventus?', 'Douglas Costa', 'Everton', 'Luan', 'Pedro Rocha'],
+  ['Em qual bairro de Porto Alegre fica a Arena do Grêmio?', 'Humaitá', 'Azenha', 'Menino Deus', 'Moinhos de Vento'],
+  ['Em qual bairro ficava o Estádio Olímpico?', 'Azenha', 'Humaitá', 'Cristal', 'Sarandi']
+]);
