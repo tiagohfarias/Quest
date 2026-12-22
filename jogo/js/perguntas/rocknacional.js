@@ -88,3 +88,12 @@ QMAIS('rocknacional', [
   ['Qual banda de Paula Toller gravou "Como Eu Quero"?', 'Kid Abelha', 'Blitz', 'Metrô', 'Absyntho'],
   ['Quem compôs "O Segundo Sol", sucesso de Cássia Eller?', 'Nando Reis', 'Arnaldo Antunes', 'Lulu Santos', 'Frejat']
 ]);
+
+// Veio da quest "Rock Brasileiro dos Anos 80", juntada em 22/12/2026.
+QMAIS('rocknacional', [
+  ['Qual música da Legião conta o namoro de um casal muito diferente?', 'Eduardo e Mônica', 'Faroeste Caboclo', 'Índios', 'Geração Coca-Cola'],
+  ['Qual banda paulista tinha oito integrantes e lançou "Sonífera Ilha"?', 'Titãs', 'Ira!', 'Ultraje a Rigor', 'RPM'],
+  ['Qual álbum dos Titãs de 1987 tem "Comida" e "Polícia"?', 'Cabeça Dinossauro', 'Jesus Não Tem Dentes', 'Õ Blésq Blom', 'Acústico'],
+  ['Qual banda de Brasília tem Dinho Ouro Preto nos vocais?', 'Capital Inicial', 'Legião Urbana', 'Plebe Rude', 'Titãs'],
+  ['Qual festival de 1985 no Rio reuniu Queen, Paralamas e Barão Vermelho?', 'Rock in Rio', 'Lollapalooza', 'Hollywood Rock', 'Live Aid']
+]);

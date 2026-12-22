@@ -91,3 +91,44 @@ QMAIS('asia', [
   ['Qual é a capital do Laos?', 'Vientiane', 'Phnom Penh', 'Luang Prabang', 'Bangkok'],
   ['Qual cidade de Mianmar tem milhares de templos antigos numa planície?', 'Bagan', 'Yangon', 'Mandalay', 'Naypyidaw']
 ]);
+
+// Veio da quest "Índia", juntada em 22/12/2026.
+QMAIS('asia', [
+  ['Qual é a capital da Índia?', 'Nova Délhi', 'Mumbai', 'Calcutá', 'Bangalore'],
+  ['Qual mausoléu de mármore branco fica em Agra?', 'Taj Mahal', 'Forte Vermelho', 'Qutub Minar', 'Palácio dos Ventos'],
+  ['Em qual rio os peregrinos se banham em Varanasi?', 'Ganges', 'Indo', 'Brahmaputra', 'Narmada'],
+  ['Qual moeda se usa para comprar um chai em Délhi?', 'Rúpia', 'Taka', 'Dinar', 'Rupia indonésia'],
+  ['Quem liderou a independência indiana com a resistência pacífica?', 'Mahatma Gandhi', 'Nehru', 'Indira Gandhi', 'Buda'],
+  ['Em que ano a Índia se tornou independente do Reino Unido?', '1947', '1922', '1960', '1857'],
+  ['Como se chama a indústria de cinema de Mumbai?', 'Bollywood', 'Tollywood', 'Nollywood', 'Kollywood'],
+  ['Qual esporte é uma paixão nacional na Índia?', 'Críquete', 'Futebol', 'Basquete', 'Beisebol'],
+  ['Qual festival das luzes celebra a vitória do bem sobre o mal?', 'Diwali', 'Holi', 'Onam', 'Eid'],
+  ['Qual ex-colônia portuguesa fica na costa oeste da Índia?', 'Goa', 'Kerala', 'Chennai', 'Gujarat'],
+  ['Qual animal é sagrado para os hindus?', 'Vaca', 'Elefante', 'Macaco', 'Tigre']
+]);
+
+// Veio da quest "Coreia do Sul", juntada em 22/12/2026.
+QMAIS('asia', [
+  ['Qual é a capital da Coreia do Sul?', 'Seul', 'Busan', 'Incheon', 'Daegu'],
+  ['Qual prato coreano é feito de acelga fermentada e pimenta?', 'Kimchi', 'Bibimbap', 'Bulgogi', 'Tteokbokki'],
+  ['Qual empresa coreana é gigante dos celulares e TVs?', 'Samsung', 'Sony', 'Huawei', 'Xiaomi'],
+  ['Qual arte marcial coreana é olímpica, com muitos chutes?', 'Taekwondo', 'Karatê', 'Judô', 'Kung fu'],
+  ['Qual é o alfabeto coreano?', 'Hangul', 'Kanji', 'Hiragana', 'Pinyin'],
+  ['Qual cidade sediou as Olimpíadas de 1988?', 'Seul', 'Busan', 'Pyeongchang', 'Incheon'],
+  ['Qual é a moeda sul-coreana?', 'Won', 'Iene', 'Yuan', 'Ringgit'],
+  ['Coreia do Sul: qual prato tem arroz com legumes, carne e ovo numa tigela?', 'Bibimbap', 'Kimchi', 'Japchae', 'Mandu'],
+  ['Qual montadora sul-coreana tem a fábrica em Piracicaba, no Brasil?', 'Hyundai', 'Kia', 'Toyota', 'Honda'],
+  ['Qual cidade sediou as Olimpíadas de Inverno de 2018?', 'Pyeongchang', 'Seul', 'Busan', 'Jeju']
+]);
+
+// Veio da quest "Tailândia e Sudeste Asiático", juntada em 22/12/2026.
+QMAIS('asia', [
+  ['Qual é a capital da Tailândia?', 'Bangkok', 'Phuket', 'Chiang Mai', 'Pattaya'],
+  ['Qual arte marcial tailandesa usa cotovelos e joelhos?', 'Muay thai', 'Kung fu', 'Taekwondo', 'Krav maga'],
+  ['Qual é a capital do Vietnã?', 'Hanói', 'Ho Chi Minh', 'Da Nang', 'Hue'],
+  ['Qual baía vietnamita tem milhares de ilhas de calcário?', 'Ha Long', 'Phang Nga', 'Baía de Bengala', 'Bali Bay'],
+  ['Qual animal é símbolo nacional da Tailândia?', 'Elefante', 'Tigre', 'Panda', 'Dragão'],
+  ['Qual país tem as Torres Petronas?', 'Malásia', 'Indonésia', 'Tailândia', 'Filipinas'],
+  ['Qual país do Sudeste Asiático foi colônia da Espanha e dos EUA?', 'Filipinas', 'Vietnã', 'Tailândia', 'Camboja'],
+  ['A Tailândia foi colonizada por europeus?', 'Não, nunca foi colônia', 'Sim, pela França', 'Sim, pela Inglaterra', 'Sim, por Portugal']
+]);

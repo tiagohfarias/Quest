@@ -97,3 +97,47 @@ QMAIS('anime', [
   ['Qual é a maior plataforma de streaming de anime?', 'Crunchyroll', 'Funimation', 'Netflix', 'Pluto TV'],
   ['Qual é o termo para fãs muito dedicados de anime?', 'Otaku', 'Senpai', 'Kawaii', 'Chibi']
 ]);
+
+// Veio da quest "Studio Ghibli", juntada em 22/12/2026.
+QMAIS('anime', [
+  ['Qual filme do Ghibli ganhou o Oscar de animação em 2003?', 'A Viagem de Chihiro', 'Meu Amigo Totoro', 'Princesa Mononoke', 'O Castelo Animado'],
+  ['Qual criatura gigante e peluda é o mascote do Ghibli?', 'Totoro', 'Sem-Rosto', 'Calcifer', 'Jiji'],
+  ['Em "O Serviço de Entregas da Kiki", o que Kiki é?', 'Uma bruxa aprendiz', 'Uma princesa', 'Uma piloto', 'Uma sereia'],
+  ['Como se chama o gato preto falante de Kiki?', 'Jiji', 'Gatobus', 'Luna', 'Salem'],
+  ['Em "A Viagem de Chihiro", em que os pais de Chihiro são transformados?', 'Porcos', 'Sapos', 'Pássaros', 'Pedras'],
+  ['Studio Ghibli: qual filme fala de um peixinho que quer ser humana?', 'Ponyo', 'Arrietty', 'Porco Rosso', 'Nausicaä'],
+  ['Qual demônio de fogo vive no castelo de Howl?', 'Calcifer', 'Kamaji', 'Haku', 'Yubaba'],
+  ['Qual veículo com forma de gato aparece em "Meu Amigo Totoro"?', 'Gatobus', 'Gatotrem', 'Gatomóvel', 'Gatonave'],
+  ['Em qual país fica o Studio Ghibli?', 'Japão', 'Coreia do Sul', 'China', 'Taiwan']
+]);
+
+// Veio da quest "Mangás", juntada em 22/12/2026.
+QMAIS('anime', [
+  ['Em que sentido se lê um mangá tradicional?', 'Da direita para a esquerda', 'Da esquerda para a direita', 'De baixo para cima', 'Em espiral'],
+  ['Como se chama o autor de mangás?', 'Mangaká', 'Otaku', 'Senpai', 'Seiyuu'],
+  ['Qual revista semanal japonesa publicou Dragon Ball, Naruto e One Piece?', 'Weekly Shōnen Jump', 'Shōnen Magazine', 'Ribon', 'Young Jump'],
+  ['Qual mangá de Eiichiro Oda é o mais vendido da história?', 'One Piece', 'Dragon Ball', 'Naruto', 'Detective Conan'],
+  ['Qual mangá tem um caderno que mata quem tiver o nome escrito?', 'Death Note', 'Bleach', 'Tokyo Ghoul', 'Jujutsu Kaisen'],
+  ['Qual mangá de Hajime Isayama tem titãs e muralhas?', 'Attack on Titan', 'Claymore', 'Berserk', 'Vinland Saga'],
+  ['Qual mangá de guerreiro sombrio de Kentaro Miura é cultuado?', 'Berserk', 'Vagabond', 'Claymore', 'Hellsing'],
+  ['Como se chama o mangá voltado para meninos adolescentes?', 'Shōnen', 'Shōjo', 'Seinen', 'Josei'],
+  ['Como se chama o mangá voltado para meninas?', 'Shōjo', 'Shōnen', 'Seinen', 'Kodomo'],
+  ['Qual mangá de Akira Toriyama tem a garota-robô Arale?', 'Dr. Slump', 'Dragon Ball', 'Sand Land', 'Cowa!'],
+  ['Qual mangá de detetive tem um garoto encolhido chamado Conan?', 'Detective Conan', 'Kindaichi', 'Death Note', 'Spy x Family']
+]);
+
+// Veio da quest "Power Rangers e Tokusatsu", juntada em 22/12/2026.
+QMAIS('anime', [
+  ['Como se chamam as séries japonesas de heróis com efeitos especiais e roupas?', 'Tokusatsu', 'Anime', 'Dorama', 'Mangá'],
+  ['Qual série americana adaptou os Super Sentai japoneses?', 'Power Rangers', 'Thundercats', 'He-Man', 'Voltron'],
+  ['Qual cor era o líder dos primeiros Power Rangers?', 'Vermelho', 'Azul', 'Verde', 'Preto'],
+  ['Qual vilã dos Power Rangers vivia na Lua?', 'Rita Repulsa', 'Malévola', 'Bellatrix', 'Esqueleto'],
+  ['Power Rangers: como se chama o robô gigante formado pelos zords?', 'Megazord', 'Voltron', 'Gundam', 'Mazinger'],
+  ['Qual herói metálico japonês fez sucesso enorme no Brasil nos anos 80?', 'Jaspion', 'Ultraman', 'Kamen Rider', 'Goku'],
+  ['Qual era o nome do gigante robô de Jaspion?', 'Daileon', 'Megazord', 'Gundam', 'Mazinger'],
+  ['Qual vilão espacial perseguia Jaspion?', 'Satan Goss', 'Rita Repulsa', 'Lord Zedd', 'Mestre Vile'],
+  ['Qual série tem cinco heróis coloridos e era da Manchete, com "Changeman"?', 'Esquadrão Relâmpago Changeman', 'Flashman', 'Maskman', 'Bioman'],
+  ['Qual herói japonês de moto e máscara de inseto existe desde 1971?', 'Kamen Rider', 'Ultraman', 'Jiraiya', 'Spectreman'],
+  ['Qual ninja tokusatsu dizia ser o "incrível ninja"?', 'Jiraiya', 'Jaspion', 'Black Kamen Rider', 'Changeman'],
+  ['Qual emissora brasileira exibiu muitos tokusatsus nos anos 80 e 90?', 'Rede Manchete', 'Globo', 'Cultura', 'Band']
+]);

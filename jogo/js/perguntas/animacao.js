@@ -99,3 +99,61 @@ QMAIS('animacao', [
   ['Qual desenho tem filhotes de cachorro de resgate liderados por Ryder?', 'Patrulha Canina', 'Bluey', 'PJ Masks', 'Pocoyo'],
   ['Qual estúdio criou "Bob Esponja"?', 'Nickelodeon', 'Cartoon Network', 'Disney', 'DreamWorks']
 ]);
+
+// Veio da quest "Desenhos dos Anos 90", juntada em 22/12/2026.
+QMAIS('animacao', [
+  ['Qual é o nome do laboratório secreto de um garoto gênio?', 'O Laboratório de Dexter', 'A Oficina de Jimmy', 'O Porão de Timmy', 'A Base de Ben'],
+  ['Quais ratos de laboratório querem dominar o mundo?', 'Pinky e Cérebro', 'Tom e Jerry', 'Chip e Dale', 'Timão e Pumba'],
+  ['Quais irmãos e uma irmã moram numa caixa d\'água da Warner?', 'Animaniacs (Yakko, Wakko e Dot)', 'Tiny Toons', 'Os Thornberrys', 'Rugrats'],
+  ['Qual desenho mostra bebês que conversam entre si?', 'Rugrats: Os Anjinhos', 'Doug', 'Hey Arnold!', 'As Aventuras de Babar'],
+  ['Qual garoto tem cabeça em forma de bola de futebol americano?', 'Arnold', 'Doug', 'Johnny Bravo', 'Charlie Brown'],
+  ['Qual programa da Globo exibia desenhos com bonecos de cachorros?', 'TV Colosso', 'Xou da Xuxa', 'Bom Dia & Cia', 'TV Globinho'],
+  ['Qual desenho tem dois amigos burros, um em cada lado de um sofá, assistindo clipes?', 'Beavis and Butt-Head', 'Ren & Stimpy', 'Dois Cachorros Pancadas', 'Eu Sou o Máximo'],
+  ['Qual desenho japonês mostra guerreiras de uniforme de marinheira?', 'Sailor Moon', 'Pokémon', 'Digimon', 'Sakura Card Captors'],
+  ['Qual desenho mostra crianças digitais e seus monstrinhos parceiros?', 'Digimon', 'Pokémon', 'Yu-Gi-Oh!', 'Beyblade'],
+  ['Qual vaca e frango estrelaram um desenho do Cartoon Network?', 'A Vaca e o Frango', 'Eu Sou o Máximo', 'Ed, Edd n Eddy', 'Mansão Foster']
+]);
+
+// Veio da quest "Desenhos Clássicos", juntada em 22/12/2026.
+QMAIS('animacao', [
+  ['Qual gato e rato vivem brigando num desenho clássico da MGM?', 'Tom e Jerry', 'Frajola e Piu-Piu', 'Comichão e Coçadinha', 'Manda-Chuva e Gatão'],
+  ['Qual coiote vive tentando pegar o Papa-Léguas com produtos ACME?', 'Coiote', 'Taz', 'Frajola', 'Pateta'],
+  ['Qual porquinho gago encerra os Looney Tunes?', 'Gaguinho', 'Pernalonga', 'Patolino', 'Hortelino'],
+  ['Qual família vive na Idade da Pedra com Fred e Wilma?', 'Os Flintstones', 'Os Jetsons', 'Os Simpsons', 'Os Croods'],
+  ['Qual estúdio criou Flintstones, Jetsons e Scooby-Doo?', 'Hanna-Barbera', 'Disney', 'Warner', 'Pixar'],
+  ['Qual urso vive no Parque Jellystone roubando cestas de piquenique?', 'Zé Colmeia', 'Baloo', 'Ursinho Pooh', 'Urso do Cabelo Duro'],
+  ['Qual canal de desenhos tem Johnny Bravo, Meninas Superpoderosas e Laboratório de Dexter?', 'Cartoon Network', 'Nickelodeon', 'Disney Channel', 'Discovery Kids'],
+  ['Quem criou o Snoopy e Charlie Brown?', 'Charles Schulz', 'Walt Disney', 'Jim Davis', 'Bill Watterson'],
+  ['Qual gato laranja preguiçoso adora lasanha?', 'Garfield', 'Frajola', 'Tom', 'Félix']
+]);
+
+// Veio da quest "Avatar: A Lenda de Aang", juntada em 22/12/2026.
+QMAIS('animacao', [
+  ['Quantos elementos o Avatar consegue dominar?', '4', '2', '3', '5'],
+  ['Qual nação Aang representa?', 'Nômades do Ar', 'Tribo da Água', 'Reino da Terra', 'Nação do Fogo'],
+  ['Qual bisão voador acompanha Aang?', 'Appa', 'Momo', 'Naga', 'Druk'],
+  ['Qual lêmure voador é mascote de Aang?', 'Momo', 'Appa', 'Pabu', 'Bosco'],
+  ['Qual príncipe da Nação do Fogo com cicatriz caça Aang no início?', 'Zuko', 'Ozai', 'Iroh', 'Sokka'],
+  ['Qual tio sábio adora chá e ajuda Zuko?', 'Iroh', 'Ozai', 'Roku', 'Pakku'],
+  ['Avatar, a Lenda de Aang: qual dobradora de terra cega se junta ao grupo?', 'Toph', 'Katara', 'Suki', 'Azula'],
+  ['Qual irmã de Sokka é dobradora de água?', 'Katara', 'Toph', 'Yue', 'Suki'],
+  ['Avatar, a Lenda de Aang: qual é o nome da série sequência, com uma nova Avatar?', 'A Lenda de Korra', 'A Lenda de Zuko', 'Avatar Kyoshi', 'A Lenda de Roku'],
+  ['Qual vilão quer dominar o mundo como Senhor do Fogo?', 'Ozai', 'Zuko', 'Zhao', 'Iroh'],
+  ['Por quanto tempo Aang ficou congelado num iceberg?', '100 anos', '10 anos', '50 anos', '1.000 anos'],
+  ['Avatar, a Lenda de Aang: em qual plataforma saiu a série live-action de 2024?', 'Netflix', 'Disney+', 'Prime Video', 'Max']
+]);
+
+// Veio da quest "Desenhos para Crianças Pequenas", juntada em 22/12/2026.
+QMAIS('animacao', [
+  ['Qual é o nome do irmão mais novo da Peppa?', 'George', 'Richard', 'Danny', 'Pedro'],
+  ['Qual grupo de filhotes resgatistas é liderado pelo menino Ryder?', 'Patrulha Canina', 'PJ Masks', 'Bluey', 'Os Backyardigans'],
+  ['Qual cadela australiana azul vive brincando com a irmã Bingo?', 'Bluey', 'Peppa', 'Lady', 'Clifford'],
+  ['Qual galinha brasileira azul canta músicas infantis e é sucesso no YouTube?', 'Galinha Pintadinha', 'Galinha Pintada', 'Pintinho Amarelinho', 'Galinha Ruiva'],
+  ['Qual garotinha russa vive aprontando com um urso?', 'Masha', 'Peppa', 'Dora', 'Lili'],
+  ['Qual exploradora latina viaja com o macaco Botas?', 'Dora', 'Masha', 'Lola', 'Luna'],
+  ['Qual dupla de crianças vira heróis à noite com pijamas?', 'PJ Masks', 'Patrulha Canina', 'Super Wings', 'Lego City'],
+  ['Qual trem azul com rosto é amigo de outros trens na ilha de Sodor?', 'Thomas', 'Percy', 'Gordon', 'James'],
+  ['Qual programa americano tem Elmo, Garibaldo e o Come-Come?', 'Vila Sésamo', 'Os Muppets', 'Barney', 'Teletubbies'],
+  ['Qual dinossauro roxo cantava "eu te amo, você me ama"?', 'Barney', 'Dino', 'Littlefoot', 'Rex'],
+  ['Quais bonecos coloridos tinham TVs na barriga?', 'Teletubbies', 'Backyardigans', 'Fraggles', 'Smurfs']
+]);

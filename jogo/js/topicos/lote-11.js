@@ -1,31 +1,5 @@
 /* Quest — tópicos extras, lote 11: esportes e games específicos. */
 QTOPICOS([
-  { id: 'ginastica', name: 'Ginástica', cat: 'esportes', color: '#C94A8C', icon: 'person-arms-spread', titles: ['Alongamento', 'Estrelinha', 'Rodante', 'Duplo Twist', 'Medalhista', 'Rainha da Ginástica'], q: [
-    ['Qual ginasta brasileira ganhou o ouro olímpico no salto em Tóquio 2020?', 'Rebeca Andrade', 'Daiane dos Santos', 'Flávia Saraiva', 'Jade Barbosa'],
-    ['Qual movimento de Daiane dos Santos ganhou seu nome?', 'Duplo twist carpado', 'Mortal grupado', 'Estrela simples', 'Parafuso de costas'],
-    ['Qual ginasta americana tem o maior número de medalhas em Mundiais?', 'Simone Biles', 'Gabby Douglas', 'Aly Raisman', 'Shawn Johnson'],
-    ['Quem fez a primeira nota 10 perfeita da história olímpica, em 1976?', 'Nadia Comăneci', 'Olga Korbut', 'Larisa Latynina', 'Mary Lou Retton'],
-    ['Qual aparelho da ginástica feminina tem 10 cm de largura?', 'Trave', 'Barras assimétricas', 'Solo', 'Salto'],
-    ['Qual ginasta brasileiro ganhou ouro nas argolas em Londres 2012?', 'Arthur Zanetti', 'Diego Hypólito', 'Arthur Nory', 'Caio Souza'],
-    ['Qual modalidade usa fitas, bolas, arcos e maças?', 'Ginástica rítmica', 'Ginástica artística', 'Trampolim', 'Ginástica acrobática'],
-    ['Qual aparelho masculino tem duas alças em cima de um "cavalo"?', 'Cavalo com alças', 'Barra fixa', 'Paralelas', 'Argolas'],
-    ['Quantas medalhas olímpicas Rebeca Andrade tem, sendo a maior medalhista do Brasil?', '6', '3', '4', '8'],
-    ['Em Paris 2024, Rebeca Andrade ganhou ouro em qual aparelho?', 'Solo', 'Trave', 'Salto', 'Barras'],
-    ['Qual país domina historicamente a ginástica rítmica?', 'Rússia', 'Brasil', 'Japão', 'Estados Unidos']
-  ] },
-  { id: 'boxe', name: 'Boxe', cat: 'esportes', color: '#B32E2E', icon: 'hand-fist', titles: ['Saco de Pancada', 'Peso-Pena', 'Peso-Médio', 'Desafiante', 'Campeão', 'Peso-Pesado'], q: [
-    ['Qual pugilista dizia "flutuar como borboleta e picar como abelha"?', 'Muhammad Ali', 'Mike Tyson', 'Joe Frazier', 'George Foreman'],
-    ['Muhammad Ali nasceu com qual nome?', 'Cassius Clay', 'Joe Louis', 'Sonny Liston', 'Floyd Patterson'],
-    ['Qual brasileiro foi campeão mundial dos pesos-pena e galo, o "Galinho de Ouro"?', 'Éder Jofre', 'Acelino Popó Freitas', 'Maguila', 'Esquiva Falcão'],
-    ['Qual pugilista baiano foi tetracampeão mundial com o apelido "Popó"?', 'Acelino Freitas', 'Robson Conceição', 'Hebert Conceição', 'Servílio de Oliveira'],
-    ['Qual pugilista mordeu a orelha de Evander Holyfield em 1997?', 'Mike Tyson', 'Lennox Lewis', 'Riddick Bowe', 'Larry Holmes'],
-    ['Qual lutador filipino foi campeão em oito categorias de peso?', 'Manny Pacquiao', 'Oscar De La Hoya', 'Floyd Mayweather', 'Canelo Álvarez'],
-    ['O que significa KO no boxe?', 'Nocaute', 'Vitória por pontos', 'Desclassificação', 'Empate'],
-    ['Quantos rounds tem uma luta de título mundial profissional?', '12', '10', '15', '8'],
-    ['Qual ex-campeão virou garoto-propaganda de uma famosa grelha?', 'George Foreman', 'Mike Tyson', 'Joe Frazier', 'Larry Holmes'],
-    ['Qual brasileira ganhou prata em Tóquio 2020 e bronze em Paris 2024 no boxe?', 'Beatriz Ferreira', 'Adriana Araújo', 'Jucielen Romeu', 'Viviane Pereira'],
-    ['Qual filme de 1976, com Sylvester Stallone, ganhou o Oscar de melhor filme?', 'Rocky: Um Lutador', 'Touro Indomável', 'Menina de Ouro', 'O Lutador']
-  ] },
   { id: 'lendasfutebol', name: 'Lendas do Futebol', cat: 'esportes', color: '#2E8B3E', icon: 'soccer-ball', titles: ['Gandula', 'Reserva', 'Titular', 'Craque', 'Bola de Ouro', 'Rei do Futebol'], q: [
     ['Qual jogador é chamado de "Rei do Futebol"?', 'Pelé', 'Maradona', 'Garrincha', 'Zico'],
     ['Qual argentino marcou "La Mano de Dios" em 1986?', 'Diego Maradona', 'Lionel Messi', 'Mario Kempes', 'Gabriel Batistuta'],
@@ -39,58 +13,6 @@ QTOPICOS([
     ['Qual francês deu uma cabeçada em Materazzi na final de 2006?', 'Zinédine Zidane', 'Thierry Henry', 'Michel Platini', 'Patrick Vieira'],
     ['Qual brasileiro foi o melhor do mundo em 2007, último antes da era Messi-Cristiano?', 'Kaká', 'Ronaldinho', 'Adriano', 'Robinho'],
     ['Qual baixinho foi o craque do tetra em 1994?', 'Romário', 'Bebeto', 'Dunga', 'Raí']
-  ] },
-  { id: 'inverno', name: 'Esportes de Inverno', cat: 'esportes', color: '#5FA8D3', icon: 'mountains', titles: ['Boneco de Neve', 'Esquiador de Fim de Semana', 'Patinador', 'Snowboarder', 'Medalhista', 'Rei da Neve'], q: [
-    ['Qual esporte usa vassouras para guiar uma pedra no gelo?', 'Curling', 'Bobsled', 'Luge', 'Biatlo'],
-    ['Qual esporte combina esqui cross-country e tiro?', 'Biatlo', 'Combinado nórdico', 'Skeleton', 'Slalom'],
-    ['Qual país lidera o quadro histórico de medalhas dos Jogos de Inverno?', 'Noruega', 'Canadá', 'Suíça', 'Rússia'],
-    ['Qual filme conta a história da equipe de bobsled da Jamaica?', 'Jamaica Abaixo de Zero', 'Desafio no Gelo', 'Eddie the Eagle', 'Milagre no Gelo'],
-    ['No skeleton, como o atleta desce a pista?', 'De bruços, com a cabeça na frente', 'De costas, pés na frente', 'Sentado', 'Em pé'],
-    ['Qual brasileiro ganhou a primeira medalha do Brasil em Jogos de Inverno, no esqui alpino em 2026?', 'Lucas Pinheiro Braathen', 'Isabel Clark', 'Jaqueline Mourão', 'Edson Bindilatti'],
-    ['Qual esporte de inverno é chamado de "Fórmula 1 do gelo"?', 'Bobsled', 'Curling', 'Patinação artística', 'Hóquei'],
-    ['Em qual cidade foram os Jogos de Inverno de 2026?', 'Milão-Cortina', 'Pequim', 'Sochi', 'Salt Lake City'],
-    ['Qual esporte coletivo de inverno usa taco e disco?', 'Hóquei no gelo', 'Curling', 'Bandy de areia', 'Polo'],
-    ['Qual salto da patinação artística começa de frente e tem meia volta a mais?', 'Axel', 'Lutz', 'Flip', 'Toe loop'],
-    ['Qual esquiadora americana é uma das maiores da história, com mais de 100 vitórias em Copa do Mundo?', 'Mikaela Shiffrin', 'Lindsey Vonn', 'Picabo Street', 'Julia Mancuso']
-  ] },
-  { id: 'golfe', name: 'Golfe', cat: 'esportes', color: '#3E8E41', icon: 'flag-pennant', titles: ['Caddie', 'Amador', 'Handicap Alto', 'Profissional', 'Campeão do Major', 'Jaqueta Verde'], q: [
-    ['Qual país é considerado o berço do golfe?', 'Escócia', 'Estados Unidos', 'Irlanda', 'Japão'],
-    ['O que é um "birdie"?', 'Um golpe abaixo do par', 'Dois golpes acima do par', 'Acertar a água', 'Bola fora'],
-    ['Como se chama acertar o buraco com uma tacada só?', 'Hole in one', 'Eagle', 'Bogey', 'Albatross'],
-    ['Qual torneio dá uma jaqueta verde ao campeão?', 'Masters de Augusta', 'US Open', 'The Open', 'PGA Championship'],
-    ['Qual golfista americano venceu 15 majors?', 'Tiger Woods', 'Phil Mickelson', 'Arnold Palmer', 'Rory McIlroy'],
-    ['Quem tem o recorde de 18 majors?', 'Jack Nicklaus', 'Tiger Woods', 'Ben Hogan', 'Gary Player'],
-    ['Quantos buracos tem uma volta completa de golfe?', '18', '9', '12', '24'],
-    ['O que é um "bogey"?', 'Um golpe acima do par', 'Um golpe abaixo do par', 'Hole in one', 'Tacada perfeita'],
-    ['Qual competição opõe Europa e Estados Unidos?', 'Ryder Cup', 'Davis Cup', 'Solheim Open', 'Presidents Cup'],
-    ['Onde fica o campo de golfe olímpico da Rio 2016?', 'Barra da Tijuca', 'Copacabana', 'Niterói', 'Petrópolis'],
-    ['Qual taco é usado na tacada inicial longa?', 'Driver', 'Putter', 'Wedge', 'Ferro 9']
-  ] },
-  { id: 'paralimpicos', name: 'Esporte Paralímpico', cat: 'esportes', color: '#2E6FB5', icon: 'medal', titles: ['Torcedor', 'Atleta', 'Velocista', 'Recordista', 'Medalhista', 'Lenda Paralímpica'], q: [
-    ['Qual nadador brasileiro é um dos maiores medalhistas paralímpicos do país?', 'Daniel Dias', 'Clodoaldo Silva', 'André Brasil', 'Gabriel Araújo'],
-    ['Qual esporte paralímpico é jogado por atletas cegos com uma bola que tem guizo?', 'Goalball', 'Bocha', 'Vôlei sentado', 'Rúgbi'],
-    ['No futebol de 5 para cegos, qual jogador enxerga?', 'O goleiro', 'O capitão', 'O pivô', 'Nenhum'],
-    ['Qual corredor sul-africano ficou conhecido como "Blade Runner"?', 'Oscar Pistorius', 'Usain Bolt', 'Wayde van Niekerk', 'Caster Semenya'],
-    ['Qual velocista brasileira cega tem vários ouros paralímpicos e corre com guia?', 'Terezinha Guilhermina', 'Verônica Hipólito', 'Jerusa Geber', 'Silvânia Costa'],
-    ['Qual esporte paralímpico, de precisão, lança bolas próximas a uma bola-alvo?', 'Bocha', 'Goalball', 'Tiro com arco', 'Halterofilismo'],
-    ['Onde acontecem os Jogos Paralímpicos em relação aos Olímpicos?', 'Na mesma cidade, logo depois', 'Em outra cidade no mesmo ano', 'Dois anos depois', 'Antes dos Olímpicos'],
-    ['Qual é o símbolo paralímpico?', 'Três "agitos" coloridos', 'Cinco anéis', 'Uma tocha', 'Uma estrela'],
-    ['Qual nadador brasileiro, que nasceu sem braços, ganhou ouros em Tóquio e Paris?', 'Gabriel Araújo (Gabrielzinho)', 'Daniel Dias', 'Phelipe Rodrigues', 'Talisson Glock'],
-    ['Em qual cidade foram os primeiros Jogos Paralímpicos, em 1960?', 'Roma', 'Londres', 'Tóquio', 'Paris'],
-    ['Qual modalidade usa cadeira de rodas e tem contato físico intenso, apelidada de "murderball"?', 'Rúgbi em cadeira de rodas', 'Basquete em cadeira de rodas', 'Tênis em cadeira de rodas', 'Esgrima']
-  ] },
-  { id: 'esgrimaarco', name: 'Tiro com Arco e Esgrima', cat: 'esportes', color: '#6B5B95', icon: 'target', titles: ['Aprendiz', 'Arqueiro', 'Espadachim', 'Atirador de Elite', 'Mestre de Armas', 'Robin Hood'], q: [
-    ['Quais são as três armas da esgrima olímpica?', 'Florete, espada e sabre', 'Katana, sabre e adaga', 'Florete, lança e espada', 'Sabre, machado e espada'],
-    ['Como se chama a pontuação máxima, o centro do alvo no tiro com arco?', 'X ou 10', 'Bullseye 50', 'Ás', 'Strike'],
-    ['Qual país domina o tiro com arco olímpico?', 'Coreia do Sul', 'Estados Unidos', 'Brasil', 'Itália'],
-    ['Qual arqueiro brasileiro é o principal nome do país no recurvo, com medalhas em Copas do Mundo?', 'Marcus D\'Almeida', 'Bernardo Oliveira', 'Ane Marcelle', 'Daniel Xavier'],
-    ['A que distância fica o alvo no tiro com arco recurvo olímpico?', '70 m', '10 m', '100 m', '30 m'],
-    ['Que tipo de arco é usado nas Olimpíadas?', 'Recurvo', 'Composto', 'Longbow', 'Besta'],
-    ['Na esgrima, como se chama o ataque com avanço rápido e perna estendida?', 'Afundo (fleche/lunge)', 'Parada', 'Esquiva', 'Salto'],
-    ['Como a esgrima registra os toques modernamente?', 'Por sensores elétricos', 'Pelo juiz a olho', 'Por câmeras só', 'Por manchas de tinta'],
-    ['Qual lendário arqueiro roubava dos ricos para dar aos pobres?', 'Robin Hood', 'Guilherme Tell', 'Legolas', 'Hawkeye'],
-    ['Qual herói suíço acertou uma maçã na cabeça do filho com uma besta?', 'Guilherme Tell', 'Robin Hood', 'Ulisses', 'Arjuna'],
-    ['Qual esgrimista brasileira foi campeã mundial de espada em 2019?', 'Nathalie Moellhausen', 'Ana Marcela Cunha', 'Mayra Aguiar', 'Rafaela Silva']
   ] },
   { id: 'nba', name: 'NBA', cat: 'esportes', color: '#C9082A', icon: 'basketball', titles: ['Gandula', 'Reserva', 'Sexto Homem', 'All-Star', 'MVP', 'GOAT'], q: [
     ['Qual jogador vestia a camisa 23 no Chicago Bulls?', 'Michael Jordan', 'Scottie Pippen', 'Dennis Rodman', 'LeBron James'],
@@ -217,19 +139,5 @@ QTOPICOS([
     ['Qual jogo de 1996 levou Mario ao 3D?', 'Super Mario 64', 'Super Mario Sunshine', 'Super Mario Galaxy', 'Super Mario World'],
     ['Qual item dá invencibilidade temporária?', 'Estrela', 'Moeda', 'Flor de fogo', 'Pena'],
     ['Qual é o rival vilão de bigode amarelo e roupa roxa e amarela?', 'Wario', 'Waluigi', 'Bowser Jr.', 'Kamek']
-  ] },
-  { id: 'gamesbr', name: 'Games no Brasil', full: 'Games e Cultura Gamer BR', cat: 'games', color: '#2E9B5E', icon: 'joystick', titles: ['Jogador de Lan House', 'Camelô de Cartucho', 'Gamer', 'Streamer', 'Pro Player', 'Lenda Gamer'], q: [
-    ['Qual empresa brasileira lançou o Master System e o Mega Drive no país?', 'Tectoy', 'Gradiente', 'Dynacom', 'Polyvox'],
-    ['Qual jogo do Master System estrelava a Turma da Mônica?', 'Mônica no Castelo do Dragão', 'Cebolinha no Mundo Mágico', 'Turma da Mônica Kart', 'Magali e a Melancia'],
-    ['Qual console da Gradiente era um "clone" do Nintendinho?', 'Phantom System', 'Dynavision', 'Top Game', 'Polystation'],
-    ['Qual jogo brasileiro independente tem uma garota com uma vassoura em busca da mãe?', 'Dandara', 'Celeste', 'Horizon Chase', 'Chroma Squad'],
-    ['Qual jogo de corrida brasileiro homenageia os clássicos dos anos 1990?', 'Horizon Chase', 'Top Gear', 'Need for Speed', 'Rush'],
-    ['Qual battle royale de celular é o mais popular no Brasil?', 'Free Fire', 'PUBG Mobile', 'Fortnite', 'Call of Duty Mobile'],
-    ['Qual famosa "lan house" virou hábito nos anos 2000 para jogar em rede?', 'Lan house', 'Fliperama', 'Arcade', 'Cyber café 24h'],
-    ['Qual jogo de futebol japonês foi o mais modificado por fãs brasileiros nos anos 2000?', 'PES (Winning Eleven)', 'FIFA', 'Elifoot', 'Football Manager'],
-    ['Como era chamado o PES modificado com times e jogadores brasileiros?', 'Bomba Patch', 'Brasil Patch', 'Pirata Futebol', 'Mega Futebol'],
-    ['Qual time brasileiro de esports é conhecido pela pantera?', 'FURIA', 'LOUD', 'paiN', 'MIBR'],
-    ['Qual estúdio de Belo Horizonte criou o jogo Dandara?', 'Long Hat House', 'Aquiris', 'Behold Studios', 'Swordtales'],
-    ['Qual jogo brasileiro de gerenciamento de futebol é popular no PC e no celular?', 'Brasfoot', 'Football Manager', 'Elifoot', 'Championship Manager']
   ] }
 ]);

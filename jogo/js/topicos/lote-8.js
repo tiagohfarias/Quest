@@ -51,23 +51,6 @@ QTOPICOS([
     ['Qual é o maior primata das Américas, da Mata Atlântica?', 'Muriqui', 'Bugio', 'Macaco-aranha', 'Mico-leão-dourado'],
     ['Qual destes animais é um marsupial brasileiro?', 'Gambá', 'Tatu', 'Quati', 'Ouriço']
   ] },
-  { id: 'cavalos', name: 'Cavalos', cat: 'natureza', color: '#8B5A2B', icon: 'horse', titles: ['Potro', 'Cavaleiro de Domingo', 'Peão', 'Ginete', 'Cavaleiro', 'Mestre da Hípica'], q: [
-    ['Como se chama o filhote do cavalo?', 'Potro', 'Bezerro', 'Cabrito', 'Leitão'],
-    ['Como se chama a fêmea do cavalo?', 'Égua', 'Jumenta', 'Vaca', 'Potra'],
-    ['Qual raça brasileira é famosa pela marcha confortável?', 'Mangalarga Marchador', 'Puro-sangue inglês', 'Árabe', 'Quarto de milha'],
-    ['Qual animal nasce do cruzamento de jumento com égua?', 'Mula ou burro', 'Pônei', 'Zebra', 'Lhama'],
-    ['Para que servem as ferraduras?', 'Proteger os cascos', 'Fazer barulho', 'Correr mais rápido', 'Enfeitar'],
-    ['O cavalo árabe é originário de onde?', 'Península Arábica', 'Espanha', 'Mongólia', 'Inglaterra'],
-    ['Os cavalos conseguem dormir em pé?', 'Sim', 'Não', 'Só os filhotes', 'Só no inverno'],
-    ['Como se chama o esporte olímpico de saltos e adestramento com cavalos?', 'Hipismo', 'Turfe', 'Rodeio', 'Polo'],
-    ['Qual raça domina as corridas de turfe?', 'Puro-sangue inglês', 'Mangalarga', 'Crioulo', 'Pônei'],
-    ['A zebra pertence à mesma família do cavalo?', 'Sim, os equídeos', 'Não, é um bovino', 'Não, é um felino', 'Não, é um antílope'],
-    ['Quanto tempo vive, em média, um cavalo?', 'De 25 a 30 anos', 'De 5 a 8 anos', 'De 60 a 70 anos', 'De 10 a 12 anos'],
-    ['O que é um pônei?', 'Um cavalo de porte pequeno', 'Um filhote de cavalo', 'Um cruzamento com zebra', 'Um cavalo selvagem'],
-    ['Como se chamam os pelos longos do pescoço do cavalo?', 'Crina', 'Juba', 'Cauda', 'Topete'],
-    ['Como se chamava o famoso cavalo de Napoleão?', 'Marengo', 'Bucéfalo', 'Rocinante', 'Pégaso'],
-    ['Qual raça é típica dos gaúchos e do pampa?', 'Crioulo', 'Árabe', 'Frísio', 'Shire']
-  ] },
   { id: 'peconhentos', name: 'Animais Peçonhentos', cat: 'natureza', color: '#7A2E5C', icon: 'bug', titles: ['Desavisado', 'Cuidadoso', 'Caçador de Escorpião', 'Herpetólogo', 'Toxicologista', 'Imune a Tudo'], q: [
     ['Qual é a diferença entre um animal peçonhento e um venenoso?', 'O peçonhento injeta o veneno', 'São a mesma coisa', 'O venenoso morde', 'O peçonhento só vive na água'],
     ['Qual escorpião causa mais acidentes graves no Brasil?', 'Escorpião-amarelo', 'Escorpião-imperador', 'Escorpião-preto', 'Escorpião-azul'],
@@ -101,40 +84,6 @@ QTOPICOS([
     ['Qual ave amazônica é famosa pelo canto lendário e raro?', 'Uirapuru', 'Tucano', 'Arara', 'Gavião-real'],
     ['O peixe-boi-da-amazônia é...', 'Um mamífero aquático herbívoro', 'Um peixe carnívoro', 'Um réptil', 'Um anfíbio'],
     ['Qual fruto amazônico, parente do cacau, tem polpa ácida usada em sucos?', 'Cupuaçu', 'Açaí', 'Bacuri', 'Taperebá']
-  ] },
-  { id: 'primatas', name: 'Primatas', cat: 'natureza', color: '#7B5B3A', icon: 'paw-print', titles: ['Sagui', 'Macaco-prego', 'Babuíno', 'Orangotango', 'Gorila', 'Rei dos Primatas'], q: [
-    ['Qual é um dos parentes vivos mais próximos do ser humano?', 'Chimpanzé', 'Babuíno', 'Lêmure', 'Macaco-prego'],
-    ['Qual é o maior primata do mundo?', 'Gorila', 'Orangotango', 'Chimpanzé', 'Mandril'],
-    ['Em quais ilhas vivem os orangotangos?', 'Bornéu e Sumatra', 'Java e Bali', 'Madagascar e Maurício', 'Filipinas e Taiwan'],
-    ['Jane Goodall ficou famosa por estudar qual primata?', 'Chimpanzé', 'Gorila', 'Orangotango', 'Bonobo'],
-    ['Dian Fossey dedicou a vida a estudar qual primata?', 'Gorila-das-montanhas', 'Chimpanzé', 'Orangotango', 'Gibão'],
-    ['Como se chama a cauda que agarra galhos, comum em macacos das Américas?', 'Cauda preênsil', 'Cauda curta', 'Cauda escamosa', 'Cauda plana'],
-    ['Os lêmures vivem naturalmente em qual lugar?', 'Madagascar', 'Amazônia', 'Índia', 'Austrália'],
-    ['Qual macaco japonês ficou famoso por tomar banho em fontes termais?', 'Macaco-japonês', 'Gibão', 'Babuíno', 'Mandril'],
-    ['O bonobo vive em qual país?', 'República Democrática do Congo', 'Brasil', 'Indonésia', 'Quênia'],
-    ['Qual é o menor macaco do mundo?', 'Sagui-pigmeu', 'Mico-leão-dourado', 'Macaco-prego', 'Gibão'],
-    ['Qual primata de Bornéu tem um nariz enorme?', 'Macaco-narigudo', 'Orangotango', 'Társio', 'Gibão'],
-    ['Os seres humanos são primatas?', 'Sim', 'Não', 'Só na infância', 'Depende da classificação do país'],
-    ['Qual primata tem o rosto colorido de vermelho e azul?', 'Mandril', 'Gorila', 'Chimpanzé', 'Bugio'],
-    ['Pelo que os gibões são conhecidos?', 'Balançar-se nos galhos e cantar', 'Nadar no mar', 'Viver em cavernas', 'Comer só insetos'],
-    ['Qual gorila ficou famosa por aprender centenas de sinais de comunicação?', 'Koko', 'Harambe', 'Bokito', 'Kong']
-  ] },
-  { id: 'extintos', name: 'Animais Extintos', cat: 'natureza', color: '#6E6A5A', icon: 'bone', titles: ['Curioso', 'Colecionador de Fósseis', 'Escavador', 'Paleontólogo', 'Guardião da Memória', 'Último Dodô'], q: [
-    ['Em qual ilha vivia o dodô?', 'Maurício', 'Madagascar', 'Galápagos', 'Sri Lanka'],
-    ['O mamute-lanoso era parente de qual animal atual?', 'Elefante', 'Rinoceronte', 'Hipopótamo', 'Urso'],
-    ['Qual é o gênero do famoso tigre-dentes-de-sabre?', 'Smilodon', 'Panthera', 'Felis', 'Tyrannosaurus'],
-    ['Em que ano morreu o último tilacino (tigre-da-tasmânia) conhecido?', '1936', '1850', '1990', '1910'],
-    ['Qual ave americana, que formava bandos de bilhões, foi extinta em 1914?', 'Pombo-passageiro', 'Dodô', 'Moa', 'Grande alca'],
-    ['O que era o megatério?', 'Uma preguiça-gigante', 'Um tatu-gigante', 'Um tubarão', 'Um dinossauro voador'],
-    ['Há quanto tempo, aproximadamente, os dinossauros não avianos foram extintos?', '66 milhões de anos', '10 mil anos', '1 bilhão de anos', '6 milhões de anos'],
-    ['Qual é a causa mais aceita da extinção dos dinossauros?', 'O impacto de um asteroide', 'Uma era do gelo curta', 'Doenças', 'Caça por humanos'],
-    ['Qual ave brasileira foi declarada extinta na natureza e reintroduzida na Bahia em 2022?', 'Ararinha-azul', 'Tucano', 'Mutum', 'Jacutinga'],
-    ['A moa era uma ave gigante de qual país?', 'Nova Zelândia', 'Austrália', 'África do Sul', 'Chile'],
-    ['Qual mamífero marinho foi extinto pela caça apenas 27 anos depois de ser descrito, em 1768?', 'Vaca-marinha-de-steller', 'Baleia-azul', 'Foca-monge', 'Lontra-marinha'],
-    ['Há quanto tempo, aproximadamente, os neandertais desapareceram?', 'Cerca de 40 mil anos', 'Cerca de 4 mil anos', 'Cerca de 4 milhões de anos', 'Cerca de 400 anos'],
-    ['O auroque, extinto em 1627, era o ancestral de qual animal?', 'Gado bovino', 'Cavalo', 'Porco', 'Ovelha'],
-    ['O que era o quagga?', 'Uma subespécie de zebra', 'Um tipo de pinguim', 'Um lobo', 'Um peixe'],
-    ['Qual organização publica a Lista Vermelha de espécies ameaçadas?', 'IUCN', 'Unesco', 'OMS', 'FAO']
   ] },
   { id: 'italiana', name: 'Cozinha Italiana', cat: 'comida', color: '#2F8A4A', icon: 'bowl-food', titles: ['Comedor de Pizza', 'Ajudante de Cantina', 'Pizzaiolo', 'Cozinheiro', 'Chef Italiano', 'Nonna'], q: [
     ['As cores da pizza margherita lembram a bandeira de qual país?', 'Itália', 'México', 'Irlanda', 'Hungria'],
@@ -170,23 +119,6 @@ QTOPICOS([
     ['O mochi é um doce feito com quê?', 'Arroz glutinoso', 'Farinha de trigo', 'Batata-doce', 'Feijão-preto'],
     ['O que é o matcha?', 'Chá verde em pó', 'Pasta de soja', 'Vinagre de arroz', 'Alga em flocos']
   ] },
-  { id: 'mexicana', name: 'Cozinha Mexicana', cat: 'comida', color: '#D45D1E', icon: 'bowl-food', titles: ['Provador', 'Fã de Nachos', 'Taqueiro', 'Cozinheiro', 'Mestre do Mole', 'Lenda Picante'], q: [
-    ['A tortilla tradicional mexicana é feita principalmente com quê?', 'Milho', 'Arroz', 'Mandioca', 'Batata'],
-    ['Qual é o ingrediente principal do guacamole?', 'Abacate', 'Tomate', 'Feijão', 'Pimentão'],
-    ['O chipotle é qual tipo de pimenta?', 'Jalapeño seco e defumado', 'Pimenta-do-reino', 'Pimenta biquinho', 'Páprica doce'],
-    ['O que são os nachos?', 'Pedaços de tortilla fritos com queijo', 'Panquecas doces', 'Bolinhos de carne', 'Sopas de feijão'],
-    ['Qual bebida mexicana é feita do agave azul?', 'Tequila', 'Rum', 'Cachaça', 'Pisco'],
-    ['Qual ingrediente surpreendente vai no molho mole poblano?', 'Chocolate', 'Leite condensado', 'Café', 'Banana'],
-    ['Qual é o recheio principal da quesadilla?', 'Queijo', 'Peixe', 'Chocolate', 'Ovo'],
-    ['O chili con carne nasceu de qual tradição?', 'Tex-mex, no sul dos EUA', 'Espanhola', 'Asteca antiga', 'Argentina'],
-    ['O que é o pico de gallo?', 'Um molho fresco de tomate, cebola, pimenta e coentro', 'Um frango assado', 'Um doce de milho', 'Uma bebida'],
-    ['A cidade que deu nome à tequila fica em qual estado mexicano?', 'Jalisco', 'Oaxaca', 'Yucatán', 'Chihuahua'],
-    ['O que é o elote?', 'Milho na espiga com temperos', 'Um tipo de burrito', 'Um queijo', 'Uma sopa fria'],
-    ['Em que os tamales são cozidos?', 'Em folhas de milho ou de bananeira', 'Em latas', 'Em espetos', 'Em pedras quentes'],
-    ['Qual pão é típico do Dia dos Mortos?', 'Pan de muerto', 'Pan dulce de Reyes', 'Bolillo', 'Concha'],
-    ['Qual pimenta verde mexicana é a mais conhecida no mundo?', 'Jalapeño', 'Habanero', 'Dedo-de-moça', 'Malagueta'],
-    ['Como os astecas consumiam o cacau?', 'Como bebida amarga com especiarias', 'Em barras doces', 'Em bombons', 'Como sorvete']
-  ] },
   { id: 'frutas', name: 'Frutas', cat: 'comida', color: '#E0532F', icon: 'orange-slice', titles: ['Semente', 'Feirante', 'Fruticultor', 'Pomicultor', 'Rei do Pomar', 'Mestre das Frutas'], q: [
     ['Qual fruta tem as sementes do lado de fora?', 'Morango', 'Amora', 'Framboesa', 'Kiwi'],
     ['Botanicamente, o tomate é...', 'Um fruto', 'Um legume de raiz', 'Uma folha', 'Um caule'],
@@ -203,23 +135,6 @@ QTOPICOS([
     ['Como é chamada a flor do maracujá?', 'Flor-da-paixão', 'Flor-de-lis', 'Flor-de-maio', 'Copo-de-leite'],
     ['Quanto da melancia é água, aproximadamente?', 'Cerca de 92%', 'Cerca de 50%', 'Cerca de 70%', 'Cerca de 30%'],
     ['Qual enzima do mamão também amacia carnes?', 'Papaína', 'Bromelina', 'Pepsina', 'Lipase']
-  ] },
-  { id: 'queijos', name: 'Queijos', cat: 'comida', color: '#D9A520', icon: 'cheese', titles: ['Beliscador', 'Fã de Queijo Quente', 'Queijeiro', 'Afinador', 'Mestre Queijeiro', 'Rei do Queijo'], q: [
-    ['Qual queijo suíço é famoso pelos grandes buracos?', 'Emmental', 'Brie', 'Gorgonzola', 'Cheddar'],
-    ['Brie e camembert são queijos de qual país?', 'França', 'Itália', 'Suíça', 'Holanda'],
-    ['O roquefort é feito com leite de qual animal?', 'Ovelha', 'Vaca', 'Cabra', 'Búfala'],
-    ['O que dá as veias azuis aos queijos azuis?', 'Fungos do gênero Penicillium', 'Corante', 'Mirtilo', 'Tinta de lula'],
-    ['O gouda é um queijo de qual país?', 'Holanda', 'Alemanha', 'Dinamarca', 'Bélgica'],
-    ['Em qual estado foi criado o Catupiry, em 1911?', 'Minas Gerais', 'São Paulo', 'Rio de Janeiro', 'Goiás'],
-    ['O queijo coalho, assado na brasa, é típico de qual região?', 'Nordeste', 'Sul', 'Norte', 'Centro-Oeste'],
-    ['Qual queijo grego é conservado em salmoura?', 'Feta', 'Halloumi', 'Pecorino', 'Manchego'],
-    ['O queijo cheddar é originário de qual país?', 'Inglaterra', 'Estados Unidos', 'Irlanda', 'Escócia'],
-    ['O queijo canastra é produzido em qual estado?', 'Minas Gerais', 'Bahia', 'Paraná', 'Pará'],
-    ['Para que serve o coalho na fabricação de queijo?', 'Para coagular o leite', 'Para dar cor', 'Para adoçar', 'Para defumar'],
-    ['A ricota é feita a partir de quê?', 'Do soro do leite', 'Do creme de leite', 'Da manteiga', 'Do iogurte'],
-    ['O fondue de queijo é um prato típico de qual país?', 'Suíça', 'França', 'Áustria', 'Itália'],
-    ['O queijo do reino brasileiro foi inspirado em qual queijo holandês?', 'Edam', 'Gouda', 'Leerdammer', 'Maasdam'],
-    ['O manchego é um queijo de qual país?', 'Espanha', 'México', 'Portugal', 'Argentina']
   ] },
   { id: 'chocolate', name: 'Chocolate', cat: 'comida', color: '#5C3A21', icon: 'cookie', titles: ['Formiguinha', 'Chocólatra', 'Confeiteiro', 'Chocolatier', 'Mestre Cacaueiro', 'Willy Wonka'], q: [
     ['Qual povo usava sementes de cacau como moeda?', 'Astecas', 'Incas', 'Egípcios', 'Vikings'],
@@ -238,23 +153,6 @@ QTOPICOS([
     ['O cacaueiro é nativo de qual região?', 'Da América tropical', 'Da África Ocidental', 'Da Ásia', 'Da Europa'],
     ['Qual cidade gaúcha é famosa pelas fábricas de chocolate?', 'Gramado', 'Pelotas', 'Bento Gonçalves', 'Santa Maria']
   ] },
-  { id: 'especiarias', name: 'Temperos e Especiarias', cat: 'comida', color: '#B5461C', icon: 'pepper', titles: ['Sal e Pimenta', 'Temperador', 'Mercador', 'Mestre das Ervas', 'Rota das Especiarias', 'Rei do Sabor'], q: [
-    ['Qual é a especiaria mais cara do mundo?', 'Açafrão', 'Baunilha', 'Canela', 'Cravo'],
-    ['De qual parte da árvore vem a canela?', 'Da casca', 'Das folhas', 'Das raízes', 'Das flores'],
-    ['O que é o cravo-da-índia?', 'O botão seco de uma flor', 'Uma semente', 'Uma raiz', 'Uma casca'],
-    ['Qual especiaria dá a cor amarela a muitos curries?', 'Cúrcuma', 'Páprica', 'Cominho', 'Canela'],
-    ['A baunilha é o fruto de qual planta?', 'Uma orquídea', 'Uma palmeira', 'Um cacto', 'Uma árvore frutífera'],
-    ['De que é feita a páprica?', 'De pimentão seco e moído', 'De tomate seco', 'De cenoura', 'De gengibre'],
-    ['Qual erva é a base do tabule?', 'Salsinha', 'Manjericão', 'Alecrim', 'Orégano'],
-    ['Qual erva tem gosto de "sabão" para algumas pessoas, por causa dos genes?', 'Coentro', 'Salsinha', 'Hortelã', 'Cebolinha'],
-    ['Que parte do gengibre usamos na cozinha?', 'O rizoma (caule subterrâneo)', 'A flor', 'A folha', 'O fruto'],
-    ['Na Grécia antiga, coroas de folhas de louro simbolizavam o quê?', 'A vitória', 'O luto', 'O casamento', 'A pobreza'],
-    ['Qual escala mede a ardência das pimentas?', 'Scoville', 'Richter', 'Mohs', 'Beaufort'],
-    ['Qual especiaria tem forma de estrela?', 'Anis-estrelado', 'Cravo', 'Cardamomo', 'Zimbro'],
-    ['Qual mistura indiana de especiarias significa "mistura quente"?', 'Garam masala', 'Za\'atar', 'Ras el hanout', 'Chimichurri'],
-    ['Qual substância faz a pimenta arder?', 'Capsaicina', 'Cafeína', 'Mentol', 'Piperina doce'],
-    ['A busca por qual especiaria, vinda das Ilhas Banda, causou guerras entre europeus?', 'Noz-moscada', 'Orégano', 'Alecrim', 'Tomilho']
-  ] },
   { id: 'churrasco', name: 'Churrasco', cat: 'comida', color: '#9B2D20', icon: 'fire', titles: ['Comedor de Pão de Alho', 'Ajudante da Grelha', 'Assador de Domingo', 'Churrasqueiro', 'Assador Gaúcho', 'Mestre do Fogo'], q: [
     ['Em qual parte do boi fica a picanha?', 'Na traseira, junto à alcatra', 'No pescoço', 'No peito', 'Na costela dianteira'],
     ['O churrasco é uma tradição forte de qual estado?', 'Rio Grande do Sul', 'Amazonas', 'Bahia', 'Espírito Santo'],
@@ -271,22 +169,5 @@ QTOPICOS([
     ['Como se chama a carne selada por fora e bem vermelha por dentro?', 'Mal passada', 'Bem passada', 'Ao ponto para bem', 'Cozida'],
     ['Como se chama o churrasco americano lento e defumado?', 'Barbecue', 'Asado', 'Braai', 'Yakiniku'],
     ['Qual corte também é chamado de "vazio" na Argentina?', 'Fraldinha', 'Picanha', 'Cupim', 'Contrafilé']
-  ] },
-  { id: 'cha', name: 'Chás', cat: 'comida', color: '#5C8A3A', icon: 'leaf', titles: ['Tomador de Chá', 'Fã de Camomila', 'Mestre da Chaleira', 'Sommelier de Chá', 'Mestre do Chá', 'Imperador do Chá'], q: [
-    ['O chá verde e o chá preto vêm da mesma planta?', 'Sim, da Camellia sinensis', 'Não, são plantas diferentes', 'Só o verde vem de planta', 'Só o preto vem de planta'],
-    ['Em qual país o chá se originou?', 'China', 'Índia', 'Inglaterra', 'Japão'],
-    ['O costume do "chá das cinco" é associado a qual país?', 'Reino Unido', 'França', 'China', 'Rússia'],
-    ['Qual rainha portuguesa levou o hábito do chá para a corte inglesa?', 'Catarina de Bragança', 'Maria I', 'Leonor de Avis', 'Isabel de Aragão'],
-    ['O que é o tereré?', 'Mate gelado, típico do Paraguai e do Mato Grosso do Sul', 'Chá-preto com leite', 'Chá de hibisco', 'Café gelado'],
-    ['Qual chá é famoso pelo efeito calmante?', 'Camomila', 'Mate', 'Chá-preto', 'Guaraná'],
-    ['Em que ano aconteceu a Festa do Chá de Boston, protesto que antecedeu a independência dos EUA?', '1773', '1776', '1750', '1812'],
-    ['O que diferencia o chá-preto do chá-verde?', 'A oxidação das folhas', 'A planta', 'O país', 'A cor da xícara'],
-    ['O bubble tea, com pérolas de tapioca, nasceu em qual lugar?', 'Taiwan', 'Japão', 'Tailândia', 'Coreia do Sul'],
-    ['O que é o chai indiano?', 'Chá-preto com especiarias e leite', 'Chá-verde gelado', 'Chá de hortelã', 'Chá de arroz'],
-    ['O rooibos, chá avermelhado, vem de qual país?', 'África do Sul', 'Marrocos', 'Quênia', 'Egito'],
-    ['A "teína" do chá é, na verdade, a mesma substância que...', 'A cafeína', 'O açúcar', 'A vitamina C', 'O ferro'],
-    ['O chá oolong é...', 'Parcialmente oxidado', 'Não oxidado', 'Feito de flores', 'Feito de frutas'],
-    ['Qual chá-mate gelado é tradição nas praias do Rio de Janeiro?', 'Mate de galão vendido na areia', 'Chá de boldo', 'Chá de hibisco', 'Chai'],
-    ['Na cerimônia do chá japonesa, qual chá é usado?', 'Matcha', 'Chá-preto', 'Rooibos', 'Camomila']
   ] }
 ]);

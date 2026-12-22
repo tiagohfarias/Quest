@@ -88,3 +88,33 @@ QMAIS('maravilhas', [
   ['Qual gruta baiana tem um lago de água azul intensa?', 'Poço Encantado', 'Gruta do Lago Azul', 'Gruta da Lapinha', 'Gruta de Maquiné'],
   ['Qual gruta de Bonito tem um lago azul famoso?', 'Gruta do Lago Azul', 'Poço Encantado', 'Gruta de Maquiné', 'Gruta Rei do Mato']
 ]);
+
+// Veio da quest "Patrimônios da Humanidade", juntada em 22/12/2026.
+QMAIS('maravilhas', [
+  ['Qual órgão da ONU declara os Patrimônios Mundiais?', 'Unesco', 'Unicef', 'OMS', 'FAO'],
+  ['Qual cidadela inca nos Andes peruanos é patrimônio mundial?', 'Machu Picchu', 'Cusco', 'Nazca', 'Tiwanaku'],
+  ['Qual mausoléu de mármore branco fica em Agra, na Índia?', 'Taj Mahal', 'Templo Dourado', 'Forte Vermelho', 'Qutub Minar'],
+  ['Qual monumento pré-histórico de pedras em círculo fica na Inglaterra?', 'Stonehenge', 'Carnac', 'Newgrange', 'Avebury'],
+  ['Qual recife de corais gigante fica na costa da Austrália?', 'Grande Barreira de Corais', 'Recife de Belize', 'Abrolhos', 'Mar Vermelho'],
+  ['Qual conjunto de estátuas de guerreiros de barro fica na China?', 'Exército de Terracota', 'Muralha da China', 'Cidade Proibida', 'Buda de Leshan'],
+  ['Qual cidade histórica brasileira mineira é patrimônio mundial desde 1980?', 'Ouro Preto', 'Tiradentes', 'Paraty', 'Diamantina'],
+  ['Qual centro histórico brasileiro com o Pelourinho é patrimônio mundial?', 'Salvador', 'São Luís', 'Olinda', 'Recife'],
+  ['Quais estátuas gigantes de pedra ficam na Ilha de Páscoa?', 'Moais', 'Olmecas', 'Colossos', 'Esfinges'],
+  ['Qual templo-montanha indonésio é o maior templo budista do mundo?', 'Borobudur', 'Angkor Wat', 'Prambanan', 'Shwedagon']
+]);
+
+// Veio da quest "Estátuas e Monumentos", juntada em 22/12/2026.
+QMAIS('maravilhas', [
+  ['Qual país deu a Estátua da Liberdade aos EUA?', 'França', 'Inglaterra', 'Espanha', 'Itália'],
+  ['Qual engenheiro fez a estrutura interna da Estátua da Liberdade?', 'Gustave Eiffel', 'Bartholdi', 'Brunel', 'Otis'],
+  ['Qual estátua de bronze de uma menina é símbolo de Copenhague?', 'A Pequena Sereia', 'Manneken Pis', 'Menina Destemida', 'Juliet'],
+  ['Qual estatueta de um menino fazendo xixi é símbolo de Bruxelas?', 'Manneken Pis', 'Pequena Sereia', 'Davi', 'Pensador'],
+  ['Qual escultura de Rodin mostra um homem sentado com o queixo na mão?', 'O Pensador', 'O Beijo', 'Davi', 'Moisés'],
+  ['Qual estátua gigante de uma mulher com espada, em Volgogrado, homenageia a Batalha de Stalingrado?', 'A Mãe Pátria Chama', 'Estátua da Liberdade', 'Anjo do Norte', 'Cristo Rei'],
+  ['Qual estátua gigante de um anjo de aço fica no norte da Inglaterra?', 'Anjo do Norte', 'Colosso de Rodes', 'Cristo Rei', 'Mãe Pátria Chama'],
+  ['Qual é uma das estátuas mais altas do mundo, de um líder indiano, com 182 metros?', 'Estátua da Unidade', 'Buda de Leshan', 'Cristo Redentor', 'Colosso de Rodes'],
+  ['Qual monumento rochoso nos EUA tem os rostos de quatro presidentes?', 'Monte Rushmore', 'Monte Vernon', 'Yosemite', 'Monte Santa Helena'],
+  ['Qual estátua gigante de Buda foi esculpida num penhasco na China?', 'Buda de Leshan', 'Buda de Bamiyan', 'Buda de Kamakura', 'Buda Esmeralda'],
+  ['Qual touro de bronze é símbolo de Wall Street?', 'Charging Bull', 'Touro de Osborne', 'Touro de Creta', 'Touro Bandido'],
+  ['Qual estátua religiosa gigante fica em Santa Cruz, no Rio Grande do Norte?', 'Santa Rita de Cássia', 'Cristo Redentor', 'Padre Cícero', 'Frei Damião']
+]);

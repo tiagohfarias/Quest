@@ -103,3 +103,22 @@ QMAIS('egito', [
   ['Qual instrumento de irrigação com balde e contrapeso era usado no Nilo?', 'Shaduf', 'Nora', 'Moinho', 'Aqueduto'],
   ['Qual animal os egípcios mumificavam em grande número como oferenda a Bastet?', 'Gatos', 'Cavalos', 'Peixes', 'Cachorros']
 ]);
+
+// Veio da quest "Faraós Famosos", juntada em 22/12/2026.
+QMAIS('egito', [
+  ['Com quantos anos, aproximadamente, Tutancâmon virou faraó?', '9', '25', '40', '15'],
+  ['Qual faraó reinou 66 anos e construiu Abu Simbel?', 'Ramsés II', 'Tutancâmon', 'Seti I', 'Tutmés III'],
+  ['Qual foi a última faraó do Egito, aliada de Júlio César e Marco Antônio?', 'Cleópatra VII', 'Nefertiti', 'Hatshepsut', 'Berenice'],
+  ['Em qual vale ficam as tumbas de muitos faraós do Novo Império?', 'Vale dos Reis', 'Vale do Nilo', 'Vale da Lua', 'Vale das Pirâmides'],
+  ['O que se guardava nos vasos canópicos das múmias?', 'Os órgãos internos', 'Ouro', 'Comida', 'Cartas'],
+  ['Qual "maldição" ficou famosa após a abertura da tumba de Tutancâmon?', 'A maldição do faraó', 'A maldição da múmia azul', 'A maldição do Nilo', 'A maldição de Rá']
+]);
+
+// Veio da quest "Mitologia Egípcia", juntada em 22/12/2026.
+QMAIS('egito', [
+  ['Qual era o deus-sol egípcio?', 'Rá', 'Osíris', 'Anúbis', 'Set'],
+  ['Qual deus do caos matou o irmão Osíris?', 'Set', 'Hórus', 'Anúbis', 'Khnum'],
+  ['Qual deusa usava uma pena para pesar os corações dos mortos?', 'Maat', 'Ísis', 'Néftis', 'Hathor'],
+  ['O disco solar Aton foi o deus único imposto por qual faraó?', 'Akhenaton', 'Ramsés II', 'Tutancâmon', 'Quéops'],
+  ['Qual serpente gigante era inimiga de Rá?', 'Apep (Apófis)', 'Jörmungandr', 'Píton', 'Quetzalcóatl']
+]);

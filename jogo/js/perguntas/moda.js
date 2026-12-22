@@ -95,3 +95,22 @@ QMAIS('moda', [
   ['Qual cor foi eleita pela Pantone como "cor do ano" de 2025?', 'Mocha Mousse', 'Peach Fuzz', 'Viva Magenta', 'Very Peri'],
   ['Qual empresa define cores oficiais e escolhe a "cor do ano"?', 'Pantone', 'Suvinil', 'Coral', 'Adobe']
 ]);
+
+// Veio da quest "Grifes e Estilistas", juntada em 22/12/2026.
+QMAIS('moda', [
+  ['Qual cidade sedia uma das semanas de moda mais famosas, ao lado de Paris e Nova York?', 'Milão', 'Madri', 'Berlim', 'Tóquio'],
+  ['Qual tecido é feito com fibras do bicho-da-seda?', 'Seda', 'Linho', 'Algodão', 'Lã'],
+  ['Qual tecido grosso azul é usado nas calças jeans?', 'Denim', 'Veludo', 'Cetim', 'Tricoline'],
+  ['Qual marca italiana de luxo tem dois Gs entrelaçados?', 'Gucci', 'Prada', 'Versace', 'Armani'],
+  ['Qual marca tem a cabeça da Medusa como símbolo?', 'Versace', 'Gucci', 'Dior', 'Fendi'],
+  ['Qual marca esportiva tem o símbolo "swoosh"?', 'Nike', 'Adidas', 'Puma', 'Reebok']
+]);
+
+// Veio da quest "Grandes Estilistas", juntada em 22/12/2026.
+QMAIS('moda', [
+  ['Qual estilista órfã de Saumur libertou as mulheres do espartilho e criou uma bolsa matelassê?', 'Coco Chanel', 'Christian Dior', 'Yves Saint Laurent', 'Elsa Schiaparelli'],
+  ['Qual estilista italiano tem a Medusa como símbolo?', 'Gianni Versace', 'Giorgio Armani', 'Valentino', 'Gucci'],
+  ['Qual estilista britânica é ligada ao visual punk dos anos 70?', 'Vivienne Westwood', 'Stella McCartney', 'Mary Quant', 'Alexander McQueen'],
+  ['Qual estilista francês criou o sutiã cônico de Madonna?', 'Jean Paul Gaultier', 'Dior', 'Lagerfeld', 'Saint Laurent'],
+  ['Qual estilista de moda praia criou a Osklen, inspirada no Rio?', 'Oskar Metsavaht', 'Alexandre Herchcovitch', 'Ronaldo Fraga', 'Pedro Lourenço']
+]);

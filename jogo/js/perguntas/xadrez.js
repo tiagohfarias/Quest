@@ -102,3 +102,15 @@ QMAIS('xadrez', [
   ['Qual livro de Lewis Carroll tem Alice como peão num grande tabuleiro?', 'Através do Espelho', 'Alice no País das Maravilhas', 'Peter Pan', 'O Mágico de Oz'],
   ['Qual personagem de Harry Potter joga xadrez bruxo muito bem?', 'Rony Weasley', 'Harry Potter', 'Hermione Granger', 'Neville Longbottom']
 ]);
+
+// Veio da quest "Lendas do Xadrez", juntada em 22/12/2026.
+QMAIS('xadrez', [
+  ['Qual enxadrista norueguês dominou o xadrez mundial a partir de 2013?', 'Magnus Carlsen', 'Garry Kasparov', 'Hikaru Nakamura', 'Ding Liren'],
+  ['Qual campeão americano venceu o soviético Spassky em 1972, na Guerra Fria?', 'Bobby Fischer', 'Kasparov', 'Carlsen', 'Morphy'],
+  ['Qual campeão russo perdeu para o computador Deep Blue em 1997?', 'Garry Kasparov', 'Anatoly Karpov', 'Spassky', 'Kramnik'],
+  ['Qual computador da IBM venceu Kasparov?', 'Deep Blue', 'Watson', 'AlphaZero', 'Stockfish'],
+  ['Qual série da Netflix de 2020 sobre uma prodígio do xadrez aumentou a venda de tabuleiros?', 'O Gambito da Rainha', 'Xeque-Mate', 'Rainha do Tabuleiro', 'Fischer'],
+  ['Qual é o título máximo de um jogador de xadrez, abaixo do de campeão mundial?', 'Grande Mestre', 'Mestre FIDE', 'Mestre Nacional', 'Candidato'],
+  ['Qual enxadrista indiano virou campeão mundial em 2024 aos 18 anos?', 'Gukesh Dommaraju', 'Viswanathan Anand', 'Praggnanandhaa', 'Arjun Erigaisi'],
+  ['Qual é o mate mais rápido possível no xadrez, em dois lances?', 'Mate do louco', 'Mate pastor', 'Mate de Legal', 'Mate do corredor']
+]);

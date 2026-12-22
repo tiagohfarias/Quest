@@ -98,3 +98,13 @@ QMAIS('grecia', [
   ['Qual cientista e filósofa de Alexandria foi morta por uma multidão em 415?', 'Hipátia', 'Safo', 'Aspásia', 'Cleópatra'],
   ['Qual instituição de Alexandria reunia sábios e a famosa biblioteca?', 'Museu (Mouseion)', 'Academia', 'Liceu', 'Ágora']
 ]);
+
+// Veio da quest "Alexandre, o Grande", juntada em 22/12/2026.
+QMAIS('grecia', [
+  ['Qual império Alexandre derrotou, vencendo o rei Dario III?', 'Persa', 'Romano', 'Egípcio', 'Chinês'],
+  ['Qual cidade egípcia Alexandre fundou, com seu nome?', 'Alexandria', 'Cairo', 'Mênfis', 'Tebas'],
+  ['Até qual região Alexandre chegou no leste, onde o exército se recusou a seguir?', 'Índia', 'China', 'Japão', 'Sibéria'],
+  ['Com quantos anos Alexandre morreu?', '32', '50', '25', '45'],
+  ['Como se chamava a formação de lanças longas do exército macedônio?', 'Falange', 'Legião', 'Tartaruga', 'Cunha'],
+  ['Qual era o famoso farol de Alexandria, uma das Sete Maravilhas?', 'Farol de Alexandria', 'Colosso de Rodes', 'Mausoléu', 'Templo de Ártemis']
+]);

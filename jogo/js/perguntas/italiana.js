@@ -105,3 +105,33 @@ QMAIS('italiana', [
   ['Qual organização certifica a autêntica pizza napolitana?', 'Associazione Verace Pizza Napoletana', 'Slow Food', 'Michelin', 'Unesco'],
   ['A arte do pizzaiolo napolitano foi reconhecida como Patrimônio Imaterial da Humanidade em que ano?', '2017', '1990', '2005', '2023']
 ]);
+
+// Veio da quest "Pizza", juntada em 22/12/2026.
+QMAIS('italiana', [
+  ['Qual pizza tem as cores da bandeira italiana: tomate, muçarela e manjericão?', 'Margherita', 'Calabresa', 'Portuguesa', 'Quatro queijos'],
+  ['Para qual rainha a pizza margherita teria sido batizada?', 'Margarida de Saboia', 'Maria Antonieta', 'Elizabeth II', 'Vitória'],
+  ['Qual cidade brasileira é uma das que mais consome pizza no mundo?', 'São Paulo', 'Salvador', 'Manaus', 'Recife'],
+  ['Qual pizza leva presunto, ovo, cebola e ervilha no Brasil?', 'Portuguesa', 'Calabresa', 'Napolitana', 'Toscana'],
+  ['Qual pizza de abacaxi com presunto divide opiniões?', 'Havaiana', 'Tropical', 'Caribe', 'Polinésia'],
+  ['Em qual país foi inventada a pizza havaiana?', 'Canadá', 'Havaí', 'Itália', 'Brasil'],
+  ['Qual cidade americana é famosa pela pizza alta de forma funda?', 'Chicago', 'Nova York', 'Boston', 'Detroit'],
+  ['Qual dia é o Dia da Pizza no Brasil?', '10 de julho', '1º de maio', '15 de novembro', '20 de março'],
+  ['Qual queijo é o mais tradicional da pizza?', 'Muçarela', 'Parmesão', 'Cheddar', 'Gorgonzola'],
+  ['Qual forno é o tradicional da pizza napolitana?', 'Forno a lenha', 'Micro-ondas', 'Forno elétrico', 'Air fryer'],
+  ['Qual Tartaruga Ninja de faixa laranja é a mais brincalhona e louca por pizza?', 'Michelangelo', 'Leonardo', 'Raphael', 'Donatello']
+]);
+
+// Veio da quest "Massas e Macarrão", juntada em 22/12/2026.
+QMAIS('italiana', [
+  ['Como se diz o ponto da massa "firme ao dente" em italiano?', 'Al dente', 'Ben cotto', 'Molto morbido', 'Crudo'],
+  ['Qual massa em forma de gravata-borboleta?', 'Farfalle', 'Penne', 'Fusilli', 'Rigatoni'],
+  ['Qual massa recheada em formato de travesseirinho quadrado?', 'Ravioli', 'Capeletti', 'Nhoque', 'Lasanha'],
+  ['Qual macarrão de Roma leva ovo, queijo pecorino e guanciale, sem creme?', 'Carbonara', 'Bolonhesa', 'Alfredo', 'Pesto'],
+  ['Qual molho genovês verde leva manjericão, pinhão e queijo?', 'Pesto', 'Sugo', 'Bechamel', 'Puttanesca'],
+  ['Qual molho de carne é típico de Bolonha?', 'Ragù', 'Carbonara', 'Pesto', 'Amatriciana'],
+  ['Qual "macarrão" de batata é comido no dia 29 no Brasil?', 'Nhoque', 'Lasanha', 'Ravioli', 'Talharim'],
+  ['Qual macarrão instantâneo foi inventado no Japão em 1958?', 'Lámen instantâneo', 'Udon', 'Soba', 'Yakisoba'],
+  ['Qual massa japonesa grossa é feita de trigo?', 'Udon', 'Soba', 'Somen', 'Lámen'],
+  ['Qual massa japonesa é feita de trigo-sarraceno?', 'Soba', 'Udon', 'Lámen', 'Harusame'],
+  ['Qual prato tailandês de macarrão de arroz frito leva amendoim?', 'Pad thai', 'Pho', 'Lámen', 'Laksa']
+]);

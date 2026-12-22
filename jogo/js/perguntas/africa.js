@@ -90,3 +90,41 @@ QMAIS('africa', [
   ['Qual cidade nigeriana dá nome à indústria de cinema do país, "Nollywood"?', 'Lagos', 'Abuja', 'Kano', 'Ibadan'],
   ['Qual escritor moçambicano é um dos maiores da língua portuguesa, autor de "Terra Sonâmbula"?', 'Mia Couto', 'José Eduardo Agualusa', 'Pepetela', 'Paulina Chiziane']
 ]);
+
+// Veio da quest "África do Sul", juntada em 22/12/2026.
+QMAIS('africa', [
+  ['Quem foi o primeiro presidente negro da África do Sul?', 'Nelson Mandela', 'Desmond Tutu', 'Thabo Mbeki', 'Jacob Zuma'],
+  ['Qual montanha de topo plano domina a Cidade do Cabo?', 'Montanha da Mesa', 'Kilimanjaro', 'Drakensberg', 'Lion\'s Head'],
+  ['Qual é a moeda sul-africana?', 'Rand', 'Xelim', 'Naira', 'Kwacha'],
+  ['Qual país sediou a Copa de 2010, a primeira na África?', 'África do Sul', 'Egito', 'Marrocos', 'Nigéria'],
+  ['Qual instrumento barulhento virou símbolo da Copa de 2010?', 'Vuvuzela', 'Corneta', 'Apito', 'Tambor'],
+  ['Qual cabo no extremo sul foi contornado por Bartolomeu Dias?', 'Cabo da Boa Esperança', 'Cabo Horn', 'Cabo Verde', 'Cabo Bojador'],
+  ['Qual pedra preciosa tornou Kimberley famosa?', 'Diamante', 'Esmeralda', 'Rubi', 'Safira']
+]);
+
+// Veio da quest "Egito Hoje", juntada em 22/12/2026.
+QMAIS('africa', [
+  ['Qual é a capital do Egito?', 'Cairo', 'Alexandria', 'Luxor', 'Gizé'],
+  ['Qual canal liga o Mediterrâneo ao Mar Vermelho?', 'Canal de Suez', 'Canal do Panamá', 'Canal de Corinto', 'Bósforo'],
+  ['Qual grande represa egípcia forma o Lago Nasser?', 'Represa de Assuã', 'Três Gargantas', 'Itaipu', 'Hoover'],
+  ['Qual península egípcia tem o Monte Sinai?', 'Sinai', 'Arábica', 'Anatólia', 'Somália'],
+  ['Qual é a língua oficial do Egito?', 'Árabe', 'Copta', 'Inglês', 'Turco'],
+  ['Qual é a moeda do Egito?', 'Libra egípcia', 'Dinar', 'Rial', 'Dirham'],
+  ['Egito: qual grande museu novo foi inaugurado perto das pirâmides?', 'Grande Museu Egípcio', 'Museu do Cairo antigo', 'Louvre Abu Dhabi', 'Museu Britânico'],
+  ['Qual jogador egípcio é ídolo do Liverpool?', 'Mohamed Salah', 'Mohamed Elneny', 'Ahmed Hegazi', 'Trezeguet'],
+  ['Qual mar banha o litoral norte do Egito?', 'Mediterrâneo', 'Mar Vermelho', 'Mar Negro', 'Mar Cáspio'],
+  ['Qual movimento de 2011 derrubou o presidente Hosni Mubarak?', 'Primavera Árabe', 'Revolução Verde', 'Revolução Laranja', 'Revolução de Veludo']
+]);
+
+// Veio da quest "Marrocos e Norte da África", juntada em 22/12/2026.
+QMAIS('africa', [
+  ['Qual é a capital do Marrocos?', 'Rabat', 'Casablanca', 'Marrakech', 'Fez'],
+  ['Qual cidade marroquina é famosa pela praça Jemaa el-Fna?', 'Marrakech', 'Tânger', 'Rabat', 'Agadir'],
+  ['Qual panela de barro com tampa cônica dá nome a um prato marroquino?', 'Tajine', 'Wok', 'Paella', 'Cuscuzeira'],
+  ['Qual deserto cobre boa parte do sul do Marrocos e da Argélia?', 'Saara', 'Kalahari', 'Atacama', 'Namibe'],
+  ['Qual cordilheira atravessa o Marrocos?', 'Atlas', 'Andes', 'Alpes', 'Himalaia'],
+  ['Qual país do norte da África tem a cidade de Cartago?', 'Tunísia', 'Argélia', 'Líbia', 'Egito'],
+  ['Como se chamam os mercados tradicionais do mundo árabe?', 'Souks', 'Feiras livres', 'Bazares europeus', 'Shoppings'],
+  ['Qual estreito separa o Marrocos da Espanha?', 'Gibraltar', 'Bósforo', 'Ormuz', 'Magalhães'],
+  ['Qual país vai sediar a Copa de 2030 junto com Espanha e Portugal?', 'Marrocos', 'Egito', 'Argélia', 'Tunísia']
+]);

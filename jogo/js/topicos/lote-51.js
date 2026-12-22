@@ -1,33 +1,5 @@
 /* Quest — tópicos extras, lote 51: craques e esportes pelo mundo. */
 QTOPICOS([
-  { id: 'maradona', name: 'Maradona', cat: 'esportes', color: '#6CACE4', icon: 'soccer-ball', titles: ['Torcedor', 'Fã do Pibe', 'Napolitano', 'Barrilete Cósmico', 'Lenda', 'D10S'], q: [
-    ['Qual gol de mão de Maradona ficou famoso na Copa de 1986?', 'A Mão de Deus', 'O Gol do Século', 'O Gol de Placa', 'A Mão Santa'],
-    ['Contra qual seleção Maradona fez a "Mão de Deus" e o "Gol do Século"?', 'Inglaterra', 'Alemanha', 'Brasil', 'Itália'],
-    ['Em que ano Maradona foi campeão do mundo?', '1986', '1978', '1990', '1994'],
-    ['Em qual clube italiano Maradona virou ídolo e ganhou dois títulos?', 'Napoli', 'Juventus', 'Milan', 'Roma'],
-    ['Em qual clube argentino Maradona é ídolo, com a Bombonera?', 'Boca Juniors', 'River Plate', 'Argentinos Juniors', 'Racing'],
-    ['Qual era o apelido de Maradona?', 'El Pibe de Oro', 'La Pulga', 'El Matador', 'El Burrito'],
-    ['Qual estádio de Nápoles hoje leva o nome de Maradona?', 'Diego Armando Maradona', 'San Paolo Novo', 'Azzurri', 'Partenope'],
-    ['Em qual Copa Maradona foi expulso do torneio por doping?', '1994', '1990', '1982', '1998'],
-    ['Em que ano Maradona morreu?', '2020', '2018', '2022', '2015'],
-    ['Qual camisa Maradona eternizou?', '10', '9', '7', '11'],
-    ['Qual clube espanhol Maradona defendeu antes do Napoli?', 'Barcelona', 'Real Madrid', 'Sevilla', 'Valencia'],
-    ['Qual seleção Maradona treinou na Copa de 2010?', 'Argentina', 'Itália', 'Uruguai', 'Emirados']
-  ] },
-  { id: 'fenomeno', name: 'Ronaldo e Ronaldinho', full: 'Ronaldo Fenômeno e Ronaldinho', cat: 'esportes', color: '#E0C21E', icon: 'soccer-ball', titles: ['Torcedor', 'Fã do Dentuço', 'Pedalador', 'Craque', 'Bola de Ouro', 'Fenômeno'], q: [
-    ['Quantos gols Ronaldo Fenômeno fez na Copa de 2002?', '8', '5', '10', '6'],
-    ['Contra qual seleção Ronaldo fez os dois gols da final de 2002?', 'Alemanha', 'Turquia', 'Inglaterra', 'França'],
-    ['Qual corte de cabelo Ronaldo usou na Copa de 2002?', 'Cascão', 'Moicano', 'Black power', 'Raspado'],
-    ['Em qual clube holandês Ronaldo brilhou bem jovem?', 'PSV', 'Ajax', 'Feyenoord', 'AZ'],
-    ['Qual drible de Ronaldo passava a perna sobre a bola várias vezes?', 'Pedalada', 'Elástico', 'Chapéu', 'Caneta'],
-    ['Qual clube brasileiro Ronaldo defendeu no fim da carreira?', 'Corinthians', 'Flamengo', 'Cruzeiro', 'São Paulo'],
-    ['Ronaldo começou a carreira em qual clube mineiro?', 'Cruzeiro', 'Atlético-MG', 'América-MG', 'Villa Nova'],
-    ['Qual drible de Ronaldinho Gaúcho puxa a bola para um lado e para o outro rapidinho?', 'Elástico', 'Pedalada', 'Lambreta', 'Chaleira'],
-    ['Por qual clube Ronaldinho foi aplaudido pela torcida do Real Madrid no Bernabéu?', 'Barcelona', 'Milan', 'PSG', 'Atlético-MG'],
-    ['Qual título Ronaldinho ganhou com o Atlético-MG em 2013?', 'Libertadores', 'Copa do Brasil', 'Mundial', 'Brasileirão'],
-    ['Em que ano Ronaldinho ganhou a Bola de Ouro?', '2005', '2002', '2007', '2010'],
-    ['Qual gol de falta de Ronaldinho encobriu o goleiro inglês Seaman em 2002?', 'Nas quartas de final da Copa', 'Na final', 'Num amistoso', 'Na Copa América']
-  ] },
   { id: 'neymar', name: 'Neymar', cat: 'esportes', color: '#E0C21E', icon: 'soccer-ball', titles: ['Torcedor', 'Menino da Vila', 'Driblador', 'Craque', 'Camisa 10', 'Ney'], q: [
     ['Em qual clube Neymar foi revelado?', 'Santos', 'São Paulo', 'Flamengo', 'Corinthians'],
     ['Por qual valor recorde o PSG contratou Neymar em 2017?', '222 milhões de euros', '100 milhões', '50 milhões', '500 milhões'],
@@ -42,48 +14,6 @@ QTOPICOS([
     ['Qual prêmio de gol mais bonito da FIFA Neymar ganhou em 2011?', 'Prêmio Puskás', 'Bola de Ouro', 'Chuteira de Ouro', 'The Best'],
     ['Contra qual seleção Neymar fez gol na prorrogação nas quartas da Copa de 2022?', 'Croácia', 'Argentina', 'Sérvia', 'Coreia do Sul']
   ] },
-  { id: 'zidane', name: 'Futebol Francês', full: 'Zidane, Mbappé e a Seleção Francesa', cat: 'esportes', color: '#2E4A9A', icon: 'soccer-ball', titles: ['Torcedor', 'Supporter', 'Les Bleus', 'Galo', 'Campeão', 'Zizou'], q: [
-    ['Quantos gols Zidane fez na final da Copa de 1998 contra o Brasil?', '2', '1', '3', '0'],
-    ['O que Zidane fez na final da Copa de 2006 que gerou expulsão?', 'Cabeçada em Materazzi', 'Pênalti com cavadinha', 'Mão na bola', 'Briga com o juiz'],
-    ['Qual clube espanhol Zidane treinou ganhando três Champions seguidas?', 'Real Madrid', 'Barcelona', 'Atlético', 'Valencia'],
-    ['Qual era o apelido de Zidane?', 'Zizou', 'Zizo', 'Zeze', 'Zaza'],
-    ['A família de Zidane tem origem em qual país?', 'Argélia', 'Marrocos', 'Tunísia', 'Senegal'],
-    ['Qual atacante francês fez hat-trick na final da Copa de 2022?', 'Kylian Mbappé', 'Griezmann', 'Benzema', 'Giroud'],
-    ['Com quantos anos Mbappé foi campeão do mundo em 2018?', '19', '23', '17', '21'],
-    ['Para qual clube Mbappé se transferiu em 2024?', 'Real Madrid', 'Liverpool', 'Barcelona', 'Manchester City'],
-    ['Qual é o apelido da seleção francesa?', 'Les Bleus', 'La Roja', 'Azzurra', 'Oranje'],
-    ['Quantas Copas a França ganhou?', '2', '1', '3', '0'],
-    ['Qual atacante francês ganhou a Bola de Ouro em 2022?', 'Karim Benzema', 'Mbappé', 'Griezmann', 'Platini'],
-    ['Qual francês ganhou três Bolas de Ouro seguidas nos anos 1980?', 'Michel Platini', 'Zidane', 'Thierry Henry', 'Papin']
-  ] },
-  { id: 'handebol', name: 'Esportes Coletivos', full: 'Handebol, Polo Aquático e Esportes Coletivos', cat: 'esportes', color: '#3A8CE0', icon: 'volleyball', titles: ['Reserva', 'Titular', 'Capitão', 'Artilheiro', 'Seleção', 'Campeão Mundial'], q: [
-    ['Quantos jogadores por time ficam em quadra no handebol?', '7', '5', '6', '11'],
-    ['Qual país europeu é potência do handebol, com vários títulos mundiais?', 'França', 'Brasil', 'EUA', 'Japão'],
-    ['Em que ano a seleção feminina brasileira foi campeã mundial de handebol?', '2013', '2007', '2019', '2001'],
-    ['Qual jogadora brasileira foi eleita melhor do mundo no handebol em 2014?', 'Duda Amorim', 'Alexandra', 'Babi', 'Ana Paula'],
-    ['Quantos jogadores por time ficam na água no polo aquático?', '7', '6', '11', '5'],
-    ['Qual país tem o maior número de ouros olímpicos no polo aquático masculino?', 'Hungria', 'EUA', 'Itália', 'Brasil'],
-    ['Qual esporte de gelo usa pedras de granito deslizando e vassouras?', 'Curling', 'Hóquei', 'Bobsled', 'Biatlo'],
-    ['Qual esporte indiano tem cerco e toque, popular no sul da Ásia?', 'Kabaddi', 'Críquete', 'Polo', 'Sepak takraw'],
-    ['Qual esporte do Sudeste Asiático é um "vôlei com os pés"?', 'Sepak takraw', 'Futevôlei', 'Peteca', 'Kabaddi'],
-    ['Qual esporte brasileiro mistura futebol e vôlei na areia?', 'Futevôlei', 'Altinha', 'Beach tennis', 'Sepak takraw'],
-    ['Qual esporte irlandês mistura futebol e rúgbi?', 'Futebol gaélico', 'Hurling', 'Lacrosse', 'Netball'],
-    ['Qual esporte com tacos e bola vem dos povos indígenas da América do Norte?', 'Lacrosse', 'Hóquei', 'Polo', 'Críquete']
-  ] },
-  { id: 'tenisdemesa', name: 'Pingue-pongue', full: 'Pingue-pongue e Badminton', cat: 'esportes', color: '#C9302C', icon: 'ping-pong', titles: ['Amador', 'Jogador de Clube', 'Competidor', 'Profissional', 'Campeão', 'Mestre da Raquete'], q: [
-    ['Qual país domina o tênis de mesa mundial?', 'China', 'Japão', 'Alemanha', 'Brasil'],
-    ['Até quantos pontos vai um set de tênis de mesa?', '11', '21', '15', '10'],
-    ['Qual brasileiro é o maior mesatenista da história do país?', 'Hugo Calderano', 'Gustavo Tsuboi', 'Thiago Monteiro', 'Cazuo Matsumoto'],
-    ['Qual mesatenista brasileira jogou com uma perna só e foi às Olimpíadas e Paralimpíadas?', 'Bruna Alexandre', 'Jessica Yamada', 'Caroline Kumahara', 'Giulia Takahashi'],
-    ['Qual "diplomacia" aproximou EUA e China nos anos 1970?', 'Diplomacia do pingue-pongue', 'Diplomacia do xadrez', 'Diplomacia do basquete', 'Diplomacia do chá'],
-    ['Com o que se joga o badminton em vez de bola?', 'Peteca', 'Bolinha de borracha', 'Bola de tênis', 'Disco'],
-    ['Até quantos pontos vai um game de badminton?', '21', '11', '15', '25'],
-    ['Quais países asiáticos são potências do badminton?', 'China, Indonésia e Dinamarca', 'Brasil e Argentina', 'EUA e Canadá', 'Egito e Marrocos'],
-    ['Qual país europeu surpreende como potência do badminton?', 'Dinamarca', 'Itália', 'Portugal', 'Grécia'],
-    ['Qual esporte de raquete tem paredes de vidro e é febre na Espanha e Argentina?', 'Padel', 'Squash', 'Pickleball', 'Beach tennis'],
-    ['Qual esporte de raquete jogado na areia é muito popular no Brasil?', 'Beach tennis', 'Padel', 'Squash', 'Badminton'],
-    ['Qual esporte de raquete com bola de plástico furada cresce muito nos EUA?', 'Pickleball', 'Padel', 'Squash', 'Racquetball']
-  ] },
   { id: 'ufc', name: 'UFC e MMA', cat: 'esportes', color: '#2B2B2B', icon: 'hand-fist', titles: ['Espectador', 'Lutador Amador', 'Faixa Preta', 'Contender', 'Campeão', 'GOAT do Octógono'], q: [
     ['Qual é o formato do ringue do UFC?', 'Octógono', 'Quadrado', 'Círculo', 'Hexágono'],
     ['Qual família brasileira criou o jiu-jítsu brasileiro?', 'Gracie', 'Machida', 'Nogueira', 'Silva'],
@@ -97,47 +27,5 @@ QTOPICOS([
     ['O que significa MMA?', 'Artes marciais mistas', 'Muay Mais Agressivo', 'Mestres de Muitas Artes', 'Movimento Marcial Avançado'],
     ['Qual evento de MMA japonês dos anos 2000 lançou estrelas como Wanderlei Silva?', 'Pride', 'Bellator', 'One', 'Strikeforce'],
     ['O que significa vencer por "finalização"?', 'O adversário desiste por chave ou estrangulamento', 'Nocaute', 'Decisão dos juízes', 'Desclassificação']
-  ] },
-  { id: 'estadios', name: 'Estádios Famosos', cat: 'esportes', color: '#3A8C2E', icon: 'flag-checkered', titles: ['Torcedor', 'Sócio', 'Arquibancada', 'Camarote', 'Gramado', 'Templo do Futebol'], q: [
-    ['Qual estádio do Rio foi palco de finais de Copa em 1950 e 2014?', 'Maracanã', 'Engenhão', 'São Januário', 'Mineirão'],
-    ['Qual estádio do Real Madrid é um dos mais famosos do mundo?', 'Santiago Bernabéu', 'Camp Nou', 'Wanda Metropolitano', 'Mestalla'],
-    ['Qual estádio do Liverpool tem a torcida cantando "You\'ll Never Walk Alone"?', 'Anfield', 'Goodison Park', 'Old Trafford', 'Villa Park'],
-    ['Qual estádio inglês tem um arco gigante e recebe finais?', 'Wembley', 'Old Trafford', 'Anfield', 'Emirates'],
-    ['Qual estádio do Manchester United é chamado de "Teatro dos Sonhos"?', 'Old Trafford', 'Anfield', 'Etihad', 'Stamford Bridge'],
-    ['Qual estádio do Boca Juniors "treme" com a torcida?', 'La Bombonera', 'Monumental', 'Cilindro', 'Libertadores de América'],
-    ['Qual estádio de Milão é dividido por Milan e Inter?', 'San Siro', 'Olímpico', 'Juventus Stadium', 'San Paolo'],
-    ['Qual estádio alemão tem uma arquibancada chamada "Muro Amarelo"?', 'Signal Iduna Park', 'Allianz Arena', 'Olympiastadion', 'Veltins-Arena'],
-    ['Qual estádio de Munique muda de cor por fora?', 'Allianz Arena', 'Signal Iduna Park', 'Olympiastadion', 'Red Bull Arena'],
-    ['Qual estádio paulista foi casa da Copa de 2014 na abertura?', 'Neo Química Arena', 'Morumbi', 'Allianz Parque', 'Pacaembu'],
-    ['Qual estádio de Belo Horizonte viu o 7 a 1 em 2014?', 'Mineirão', 'Independência', 'Arena MRV', 'Maracanã'],
-    ['Qual estádio uruguaio sediou a primeira final de Copa, em 1930?', 'Centenário', 'Monumental', 'Gran Parque Central', 'Pocitos']
-  ] },
-  { id: 'turfe', name: 'Cavalos e Hipismo', cat: 'esportes', color: '#8C5A3A', icon: 'horse', titles: ['Espectador', 'Cavaleiro', 'Jóquei', 'Treinador', 'Campeão', 'Tríplice Coroa'], q: [
-    ['Qual corrida de cavalos americana é chamada de "os dois minutos mais emocionantes do esporte"?', 'Kentucky Derby', 'Grand National', 'Melbourne Cup', 'Prix de l\'Arc'],
-    ['Como se chama quem monta o cavalo nas corridas?', 'Jóquei', 'Cavaleiro', 'Tropeiro', 'Peão'],
-    ['Qual cavalo americano venceu a Tríplice Coroa de 1973 com recordes?', 'Secretariat', 'Seabiscuit', 'Phar Lap', 'Frankel'],
-    ['Qual corrida da Austrália "para a nação" todo novembro?', 'Melbourne Cup', 'Kentucky Derby', 'Ascot', 'Dubai World Cup'],
-    ['Qual evento britânico de corridas tem chapéus extravagantes e a família real?', 'Royal Ascot', 'Wimbledon', 'Henley', 'Epsom'],
-    ['Quais são as três provas olímpicas do hipismo?', 'Salto, adestramento e CCE', 'Corrida, salto e polo', 'Rodeio, salto e trote', 'Adestramento, polo e corrida'],
-    ['Qual cavaleiro brasileiro ganhou dois ouros olímpicos no salto?', 'Rodrigo Pessoa', 'Doda Miranda', 'Nelson Pessoa', 'Marlon Zanotelli'],
-    ['Qual esporte é jogado a cavalo com tacos longos?', 'Polo', 'Críquete', 'Hóquei', 'Lacrosse'],
-    ['Qual esporte argentino a cavalo usa uma bola com alças?', 'Pato', 'Polo', 'Buzkashi', 'Rodeio'],
-    ['Qual esporte da Ásia Central tem cavaleiros disputando uma carcaça de cabra?', 'Buzkashi', 'Polo', 'Pato', 'Kabaddi'],
-    ['Qual festa do interior paulista tem rodeio famoso?', 'Festa do Peão de Barretos', 'Festa do Divino', 'Oktoberfest', 'Festa da Uva'],
-    ['Como se chama a cor de cavalo totalmente branco-acinzentado?', 'Tordilho', 'Alazão', 'Baio', 'Pampa']
-  ] },
-  { id: 'esportesradicais', name: 'Esportes Radicais', cat: 'esportes', color: '#E07A1F', icon: 'mountains', titles: ['Curioso', 'Aventureiro', 'Adrenalina', 'Radical', 'Destemido', 'Sem Limites'], q: [
-    ['Qual esporte desce de penhascos com um traje de asas?', 'Wingsuit', 'Asa-delta', 'Parapente', 'Bungee jump'],
-    ['Qual salto usa uma corda elástica presa aos pés?', 'Bungee jump', 'Rapel', 'Paraquedismo', 'Base jump'],
-    ['Qual austríaco saltou da estratosfera em 2012 a 39 km de altura?', 'Felix Baumgartner', 'Alex Honnold', 'Travis Pastrana', 'Tony Hawk'],
-    ['Qual escalador subiu o El Capitan sem cordas, no filme "Free Solo"?', 'Alex Honnold', 'Tommy Caldwell', 'Chris Sharma', 'Adam Ondra'],
-    ['Qual cidade carioca é famosa pelos voos de asa-delta da Pedra Bonita?', 'Rio de Janeiro', 'Florianópolis', 'Salvador', 'Recife'],
-    ['Qual onda gigante portuguesa é famosa no surfe de ondas grandes?', 'Nazaré', 'Peniche', 'Ericeira', 'Sagres'],
-    ['Qual surfista brasileiro surfou uma das maiores ondas da história em Nazaré?', 'Rodrigo Koxa', 'Gabriel Medina', 'Italo Ferreira', 'Filipe Toledo'],
-    ['Qual esporte desce rios de corredeira em bote?', 'Rafting', 'Canoagem slalom', 'Kitesurfe', 'Stand up paddle'],
-    ['Qual esporte usa uma pipa grande para deslizar na água?', 'Kitesurfe', 'Windsurfe', 'Wakeboard', 'Bodyboard'],
-    ['Qual skatista americano fez a primeira manobra "900" em 1999?', 'Tony Hawk', 'Bob Burnquist', 'Rodney Mullen', 'Shaun White'],
-    ['Qual skatista brasileiro é lenda da mega rampa?', 'Bob Burnquist', 'Pedro Barros', 'Kelvin Hoefler', 'Sandro Dias'],
-    ['Qual evento de esportes radicais da ESPN tem medalhas de ouro?', 'X Games', 'Red Bull Air Race', 'Dakar', 'Olimpíadas']
   ] }
 ]);

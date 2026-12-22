@@ -93,3 +93,35 @@ QMAIS('peconhentos', [
   ['Qual dentição tem a coral-verdadeira, com presas pequenas e fixas na frente?', 'Proteróglifa', 'Solenóglifa', 'Áglifa', 'Opistóglifa'],
   ['Como se chamam as cobras sem presas inoculadoras, como a jiboia?', 'Áglifas', 'Solenóglifas', 'Proteróglifas', 'Opistóglifas']
 ]);
+
+// Veio da quest "Cobras e Serpentes", juntada em 22/12/2026.
+QMAIS('peconhentos', [
+  ['Qual é a maior cobra do mundo em peso?', 'Sucuri', 'Píton-reticulada', 'Jiboia', 'Naja-real'],
+  ['Qual é a cobra mais longa do mundo?', 'Píton-reticulada', 'Sucuri', 'Mamba-negra', 'Jiboia'],
+  ['Qual é a cobra venenosa mais longa, que come outras cobras?', 'Naja-real', 'Mamba-negra', 'Cascavel', 'Taipan'],
+  ['Qual cobra de colorido vermelho, preto e branco tem uma versão falsa parecida?', 'Coral', 'Jararaca', 'Cascavel', 'Caninana'],
+  ['Qual cobra africana é uma das mais rápidas e temidas?', 'Mamba-negra', 'Píton', 'Jiboia', 'Cobra-cega'],
+  ['Qual cobra brasileira tem um chocalho na cauda?', 'Cascavel', 'Jararaca', 'Coral', 'Surucucu'],
+  ['Qual cobra causa a maioria dos acidentes ofídicos no Brasil?', 'Jararaca', 'Cascavel', 'Coral', 'Sucuri'],
+  ['Qual é a maior cobra venenosa das Américas, a "pico-de-jaca"?', 'Surucucu', 'Cascavel', 'Jararaca', 'Coral'],
+  ['Como as cobras sentem cheiros?', 'Com a língua bífida', 'Pelo nariz', 'Pelos olhos', 'Pela pele'],
+  ['Como as jiboias e sucuris matam suas presas?', 'Apertando até sufocar', 'Com veneno', 'Com mordida elétrica', 'Afogando'],
+  ['O que as cobras fazem com a pele de tempos em tempos?', 'Trocam de pele', 'Pintam', 'Engrossam', 'Comem'],
+  ['Qual ilha brasileira é cheia de jararacas-ilhoas?', 'Ilha da Queimada Grande', 'Ilha Grande', 'Fernando de Noronha', 'Ilhabela']
+]);
+
+// Veio da quest "Aranhas e Escorpiões", juntada em 22/12/2026.
+QMAIS('peconhentos', [
+  ['Quantas partes principais tem o corpo da aranha?', '2 (cefalotórax e abdômen)', '3', '4', '1'],
+  ['Aranhas são insetos?', 'Não, são aracnídeos', 'Sim', 'Só as pequenas', 'Só as venenosas'],
+  ['De onde sai o fio da teia da aranha?', 'De glândulas fiandeiras no abdômen', 'Da boca', 'Das patas', 'Dos olhos'],
+  ['Qual é a maior aranha do mundo em massa?', 'Tarântula-golias', 'Armadeira', 'Viúva-negra', 'Aranha-lobo'],
+  ['Qual aranha marrom pequena causa ferimentos que necrosam?', 'Aranha-marrom (Loxosceles)', 'Caranguejeira', 'Aranha-de-jardim', 'Aranha-saltadora'],
+  ['Os escorpiões brilham sob qual tipo de luz?', 'Ultravioleta', 'Vermelha', 'Infravermelha', 'Amarela'],
+  ['Qual animal predador ajuda a controlar escorpiões nas casas?', 'Galinha', 'Gato persa', 'Peixe', 'Coelho'],
+  ['Como os aracnídeos crescem?', 'Trocando o exoesqueleto (muda)', 'Esticando a pele', 'Por metamorfose completa', 'Não crescem'],
+  ['Qual aracnídeo transmite a febre maculosa?', 'Carrapato-estrela', 'Ácaro-da-poeira', 'Aranha-de-jardim', 'Opilião'],
+  ['A seda de aranha, proporcionalmente, é mais forte que o quê?', 'Aço', 'Diamante', 'Titânio de avião', 'Grafeno'],
+  ['Qual aranha pula para caçar e tem olhos grandes na frente?', 'Aranha-saltadora', 'Viúva-negra', 'Caranguejeira', 'Armadeira'],
+  ['Qual é o grupo que inclui aranhas, escorpiões, carrapatos e ácaros?', 'Aracnídeos', 'Crustáceos', 'Insetos', 'Miriápodes']
+]);

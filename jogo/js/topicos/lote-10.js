@@ -84,20 +84,6 @@ QTOPICOS([
     ['Em que ano "Ainda Estou Aqui" ganhou o Oscar de melhor filme internacional?', '2025', '2023', '2024', '2022'],
     ['Qual filme de 2015 de Anna Muylaert retrata uma empregada doméstica?', 'Que Horas Ela Volta?', 'Aquarius', 'Casa Grande', 'Doméstica']
   ] },
-  { id: 'jamesbond', name: '007 James Bond', cat: 'tv', color: '#2B2B2B', icon: 'target', titles: ['Recruta', 'Agente de Campo', 'Agente Duplo Zero', 'Espião', 'Licença para Matar', '007'], q: [
-    ['Quem criou James Bond?', 'Ian Fleming', 'John le Carré', 'Agatha Christie', 'Tom Clancy'],
-    ['Como Bond prefere seu martíni?', 'Batido, não mexido', 'Mexido, não batido', 'Com gelo', 'Sem álcool'],
-    ['Qual ator foi o primeiro James Bond do cinema?', 'Sean Connery', 'Roger Moore', 'Pierce Brosnan', 'Daniel Craig'],
-    ['Para qual serviço secreto Bond trabalha?', 'MI6', 'CIA', 'KGB', 'Mossad'],
-    ['Como se chama o inventor dos aparelhos de Bond?', 'Q', 'M', 'Moneypenny', 'Felix'],
-    ['Qual filme de Bond foi parcialmente filmado no Rio de Janeiro, no Pão de Açúcar?', '007 Contra o Foguete da Morte (Moonraker)', 'Goldfinger', 'Skyfall', 'Cassino Royale'],
-    ['Qual cantora gravou o tema de "Skyfall"?', 'Adele', 'Shirley Bassey', 'Billie Eilish', 'Madonna'],
-    ['Qual ator interpretou Bond de "Cassino Royale" (2006) a "Sem Tempo para Morrer"?', 'Daniel Craig', 'Pierce Brosnan', 'Timothy Dalton', 'Idris Elba'],
-    ['Qual vilão tem um chapéu cortante em "Goldfinger"?', 'Oddjob', 'Jaws', 'Blofeld', 'Scaramanga'],
-    ['Qual é a organização criminosa de Blofeld?', 'SPECTRE', 'SMERSH', 'HYDRA', 'Quantum Zero'],
-    ['Qual vilão gigante tem dentes de aço?', 'Jaws (Dentes de Aço)', 'Oddjob', 'Le Chiffre', 'Silva'],
-    ['Qual carro clássico ficou associado a Bond?', 'Aston Martin', 'Ferrari', 'Porsche', 'Rolls-Royce']
-  ] },
   { id: 'dragonball', name: 'Dragon Ball', cat: 'tv', color: '#F28C1E', icon: 'sparkle', titles: ['Terráqueo', 'Discípulo do Mestre Kame', 'Guerreiro Z', 'Super Saiyajin', 'Instinto Superior', 'Deus da Destruição'], q: [
     ['Qual mangaká desenhou Goku?', 'Akira Toriyama', 'Eiichiro Oda', 'Masashi Kishimoto', 'Rumiko Takahashi'],
     ['Quantas Esferas do Dragão é preciso reunir?', '7', '5', '9', '12'],
@@ -182,20 +168,6 @@ QTOPICOS([
     ['De que cor é o produto de Walter que o torna famoso?', 'Azul', 'Branco', 'Rosa', 'Verde'],
     ['Por que Walter começa a cozinhar?', 'Descobre um câncer e quer deixar dinheiro à família', 'Foi demitido', 'Perdeu uma aposta', 'Foi chantageado']
   ] },
-  { id: 'ghibli', name: 'Studio Ghibli', cat: 'tv', color: '#4A8FB5', icon: 'cloud-sun', titles: ['Fuligem', 'Kodama', 'Entregadora', 'Espírito da Floresta', 'Castelo Animado', 'Totoro'], q: [
-    ['Qual diretor é o grande nome do Studio Ghibli?', 'Hayao Miyazaki', 'Makoto Shinkai', 'Mamoru Hosoda', 'Satoshi Kon'],
-    ['Qual filme do Ghibli ganhou o Oscar de animação em 2003?', 'A Viagem de Chihiro', 'Meu Amigo Totoro', 'Princesa Mononoke', 'O Castelo Animado'],
-    ['Qual criatura gigante e peluda é o mascote do Ghibli?', 'Totoro', 'Sem-Rosto', 'Calcifer', 'Jiji'],
-    ['Em "O Serviço de Entregas da Kiki", o que Kiki é?', 'Uma bruxa aprendiz', 'Uma princesa', 'Uma piloto', 'Uma sereia'],
-    ['Como se chama o gato preto falante de Kiki?', 'Jiji', 'Gatobus', 'Luna', 'Salem'],
-    ['Em "A Viagem de Chihiro", em que os pais de Chihiro são transformados?', 'Porcos', 'Sapos', 'Pássaros', 'Pedras'],
-    ['Qual filme fala de um peixinho que quer ser humana?', 'Ponyo', 'Arrietty', 'Porco Rosso', 'Nausicaä'],
-    ['Qual demônio de fogo vive no castelo de Howl?', 'Calcifer', 'Kamaji', 'Haku', 'Yubaba'],
-    ['Qual filme de 2023 ganhou o Oscar de animação para Miyazaki novamente?', 'O Menino e a Garça', 'Vidas ao Vento', 'Arrietty', 'Contos de Terramar'],
-    ['Qual filme do Ghibli é sobre dois irmãos na Segunda Guerra?', 'Túmulo dos Vagalumes', 'Vidas ao Vento', 'Porco Rosso', 'Memórias de Ontem'],
-    ['Qual veículo com forma de gato aparece em "Meu Amigo Totoro"?', 'Gatobus', 'Gatotrem', 'Gatomóvel', 'Gatonave'],
-    ['Em qual país fica o Studio Ghibli?', 'Japão', 'Coreia do Sul', 'China', 'Taiwan']
-  ] },
   { id: 'shrek', name: 'Shrek e DreamWorks', cat: 'tv', color: '#7FA82E', icon: 'film-slate', titles: ['Morador do Pântano', 'Biscoito', 'Burro Falante', 'Gato de Botas', 'Fiona', 'Ogro'], q: [
     ['Onde Shrek mora?', 'Num pântano', 'Num castelo', 'Numa caverna', 'Numa floresta encantada'],
     ['Qual animal acompanha Shrek em suas aventuras?', 'Burro', 'Cavalo', 'Dragão', 'Gato'],
@@ -224,20 +196,6 @@ QTOPICOS([
     ['Qual reality de drag queens é apresentado por RuPaul?', 'RuPaul\'s Drag Race', 'Queer Eye', 'Project Runway', 'Next Top Model'],
     ['Qual programa de talentos britânico revelou Susan Boyle?', 'Britain\'s Got Talent', 'The X Factor', 'Pop Idol', 'The Voice UK']
   ] },
-  { id: 'desenhos90', name: 'Desenhos dos Anos 90', cat: 'tv', color: '#E07A1F', icon: 'television-simple', titles: ['Sofá de Sábado', 'Fã da TV Colosso', 'Cartoon Maníaco', 'Colecionador de VHS', 'Nostálgico', 'Lenda da Infância'], q: [
-    ['Quais são as três Meninas Superpoderosas?', 'Florzinha, Lindinha e Docinho', 'Bela, Branca e Rosa', 'Lili, Lulu e Lalá', 'Ana, Bia e Cris'],
-    ['Qual é o nome do laboratório secreto de um garoto gênio?', 'O Laboratório de Dexter', 'A Oficina de Jimmy', 'O Porão de Timmy', 'A Base de Ben'],
-    ['Qual cachorro covarde vive no meio do nada?', 'Coragem', 'Scooby-Doo', 'Bidu', 'Snoopy'],
-    ['Quais ratos de laboratório querem dominar o mundo?', 'Pinky e Cérebro', 'Tom e Jerry', 'Chip e Dale', 'Timão e Pumba'],
-    ['Quais irmãos e uma irmã moram numa caixa d\'água da Warner?', 'Animaniacs (Yakko, Wakko e Dot)', 'Tiny Toons', 'Os Thornberrys', 'Rugrats'],
-    ['Qual desenho mostra bebês que conversam entre si?', 'Rugrats: Os Anjinhos', 'Doug', 'Hey Arnold!', 'As Aventuras de Babar'],
-    ['Qual garoto tem cabeça em forma de bola de futebol americano?', 'Arnold', 'Doug', 'Johnny Bravo', 'Charlie Brown'],
-    ['Qual programa da Globo exibia desenhos com bonecos de cachorros?', 'TV Colosso', 'Xou da Xuxa', 'Bom Dia & Cia', 'TV Globinho'],
-    ['Qual desenho tem dois amigos burros, um em cada lado de um sofá, assistindo clipes?', 'Beavis and Butt-Head', 'Ren & Stimpy', 'Dois Cachorros Pancadas', 'Eu Sou o Máximo'],
-    ['Qual desenho japonês mostra guerreiras de uniforme de marinheira?', 'Sailor Moon', 'Pokémon', 'Digimon', 'Sakura Card Captors'],
-    ['Qual desenho mostra crianças digitais e seus monstrinhos parceiros?', 'Digimon', 'Pokémon', 'Yu-Gi-Oh!', 'Beyblade'],
-    ['Qual vaca e frango estrelaram um desenho do Cartoon Network?', 'A Vaca e o Frango', 'Eu Sou o Máximo', 'Ed, Edd n Eddy', 'Mansão Foster']
-  ] },
   { id: 'bobesponja', name: 'Bob Esponja', cat: 'tv', color: '#F5D33B', icon: 'waves', titles: ['Plâncton', 'Gary', 'Patrick', 'Lula Molusco', 'Siri Cascudo', 'Fenda do Biquíni'], q: [
     ['Onde Bob Esponja mora?', 'Num abacaxi', 'Numa pedra', 'Numa concha', 'Num coco'],
     ['Onde Bob Esponja trabalha?', 'Siri Cascudo', 'Balde de Lixo', 'Cascudo Burguer', 'Mar Grill'],
@@ -265,19 +223,5 @@ QTOPICOS([
     ['Qual dorama acompanha um jovem que abre um bar em Itaewon?', 'Itaewon Class', 'Reply 1988', 'Fight for My Way', 'Record of Youth'],
     ['Qual é a palavra coreana para "obrigado" muito ouvida nos doramas?', 'Gamsahamnida', 'Annyeong', 'Saranghae', 'Aigoo'],
     ['Qual dorama retrata amigos de bairro em Seul, em 1988?', 'Reply 1988', 'Twenty-Five Twenty-One', 'Hometown Cha-Cha-Cha', 'Our Beloved Summer']
-  ] },
-  { id: 'spielberg', name: 'Diretores de Cinema', cat: 'tv', color: '#5B4B8A', icon: 'film-slate', titles: ['Figurante', 'Claquete', 'Assistente de Direção', 'Diretor', 'Autor', 'Mestre do Cinema'], q: [
-    ['Quem dirigiu "Tubarão", "E.T." e "Jurassic Park"?', 'Steven Spielberg', 'George Lucas', 'James Cameron', 'Ridley Scott'],
-    ['Quem dirigiu "Pulp Fiction" e "Kill Bill"?', 'Quentin Tarantino', 'Martin Scorsese', 'David Fincher', 'Guy Ritchie'],
-    ['Quem é o "mestre do suspense", diretor de "Psicose"?', 'Alfred Hitchcock', 'Stanley Kubrick', 'Orson Welles', 'Billy Wilder'],
-    ['Quem dirigiu "Titanic" e "Avatar"?', 'James Cameron', 'Peter Jackson', 'Christopher Nolan', 'Michael Bay'],
-    ['Quem dirigiu "A Origem", "Interestelar" e "Oppenheimer"?', 'Christopher Nolan', 'Denis Villeneuve', 'Ridley Scott', 'Sam Mendes'],
-    ['Quem dirigiu "O Iluminado" e "2001: Uma Odisseia no Espaço"?', 'Stanley Kubrick', 'Francis Ford Coppola', 'Brian De Palma', 'John Carpenter'],
-    ['Quem dirigiu a trilogia "O Poderoso Chefão"?', 'Francis Ford Coppola', 'Martin Scorsese', 'Sergio Leone', 'Michael Mann'],
-    ['Quem dirigiu "Taxi Driver" e "Os Bons Companheiros"?', 'Martin Scorsese', 'Francis Ford Coppola', 'Woody Allen', 'Spike Lee'],
-    ['Qual diretor mexicano fez "A Forma da Água" e "O Labirinto do Fauno"?', 'Guillermo del Toro', 'Alfonso Cuarón', 'Alejandro González Iñárritu', 'Robert Rodriguez'],
-    ['Qual diretor japonês fez "Os Sete Samurais"?', 'Akira Kurosawa', 'Hayao Miyazaki', 'Yasujirō Ozu', 'Takeshi Kitano'],
-    ['Quem dirigiu "Cidadão Kane" (1941)?', 'Orson Welles', 'John Ford', 'Charles Chaplin', 'Frank Capra'],
-    ['Qual diretora ganhou o Oscar por "Guerra ao Terror", a primeira mulher a vencer?', 'Kathryn Bigelow', 'Greta Gerwig', 'Sofia Coppola', 'Jane Campion']
   ] }
 ]);

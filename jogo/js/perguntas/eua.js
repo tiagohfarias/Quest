@@ -95,3 +95,43 @@ QMAIS('eua', [
   ['Qual é o nome do hino nacional dos EUA?', 'The Star-Spangled Banner', 'America the Beautiful', 'God Bless America', 'Yankee Doodle'],
   ['Qual sistema de medidas os EUA usam no dia a dia, em vez do métrico?', 'Sistema imperial (pés, milhas, libras)', 'Sistema métrico', 'Sistema japonês', 'Sistema romano']
 ]);
+
+// Veio da quest "Estados Americanos", juntada em 22/12/2026.
+QMAIS('eua', [
+  ['Qual estado tem Hollywood e o Vale do Silício?', 'Califórnia', 'Nevada', 'Oregon', 'Washington'],
+  ['Qual estado tem Miami e a Disney World?', 'Flórida', 'Geórgia', 'Califórnia', 'Texas'],
+  ['Qual estado é chamado de "Estado da Estrela Solitária"?', 'Texas', 'Ohio', 'Alabama', 'Kansas'],
+  ['Qual estado tem a cidade de Chicago?', 'Illinois', 'Michigan', 'Ohio', 'Indiana'],
+  ['Qual estado do sul é berço do jazz, com Nova Orleans?', 'Luisiana', 'Mississippi', 'Alabama', 'Tennessee'],
+  ['Quantos estados têm os EUA?', '50', '48', '52', '51'],
+  ['Qual estado tem a cidade de Seattle?', 'Washington', 'Oregon', 'Idaho', 'Montana']
+]);
+
+// Veio da quest "Nova York", juntada em 22/12/2026.
+QMAIS('eua', [
+  ['Qual é o apelido de Nova York?', 'Big Apple', 'Windy City', 'City of Angels', 'Sin City'],
+  ['Qual estátua foi presente da França aos EUA em 1886?', 'Estátua da Liberdade', 'Cristo Redentor', 'O Pensador', 'Davi'],
+  ['Qual grande parque fica no meio de Manhattan?', 'Central Park', 'Hyde Park', 'Golden Gate Park', 'Ibirapuera'],
+  ['Qual praça de Nova York tem telões e a festa de Ano Novo?', 'Times Square', 'Union Square', 'Washington Square', 'Madison Square'],
+  ['Qual ponte histórica liga Manhattan ao Brooklyn?', 'Ponte do Brooklyn', 'Golden Gate', 'Ponte de Londres', 'Ponte Rio-Niterói'],
+  ['Qual prédio art déco foi o mais alto do mundo de 1931 a 1970?', 'Empire State Building', 'Chrysler Building', 'One World Trade Center', 'Rockefeller Center'],
+  ['Qual sede internacional fica em Nova York, à beira do East River?', 'ONU', 'OTAN', 'Unesco', 'FMI'],
+  ['Qual museu de Nova York é o "Met"?', 'Metropolitan Museum of Art', 'MoMA', 'Guggenheim', 'Smithsonian'],
+  ['Nova York: qual ilha foi porta de entrada de milhões de imigrantes?', 'Ellis Island', 'Coney Island', 'Staten Island', 'Long Island'],
+  ['Qual era o nome de Nova York quando era colônia holandesa?', 'Nova Amsterdã', 'Nova Holanda', 'Nova Orleans', 'Nova Haia']
+]);
+
+// Veio da quest "Los Angeles e Hollywood", juntada em 22/12/2026.
+QMAIS('eua', [
+  ['Los Angeles: qual calçada tem estrelas com nomes de artistas?', 'Calçada da Fama', 'Rodeo Drive', 'Sunset Boulevard', 'Venice Beach'],
+  ['Qual bairro rico de Los Angeles tem a rua de lojas Rodeo Drive?', 'Beverly Hills', 'Santa Mônica', 'Malibu', 'Pasadena'],
+  ['Qual praia de Los Angeles tem um píer com roda-gigante?', 'Santa Mônica', 'Malibu', 'Venice', 'Long Beach'],
+  ['Qual praia de LA tem calçadão com skatistas e a "Muscle Beach"?', 'Venice Beach', 'Malibu', 'Santa Mônica', 'Huntington'],
+  ['Qual parque da Disney original fica perto de Los Angeles?', 'Disneylândia', 'Magic Kingdom', 'Epcot', 'Disney Paris'],
+  ['Qual time de basquete de Los Angeles teve Kobe Bryant?', 'Lakers', 'Clippers', 'Warriors', 'Bulls'],
+  ['Qual teatro de LA tem pegadas e mãos de estrelas no cimento?', 'TCL Chinese Theatre', 'Dolby Theatre', 'Hollywood Bowl', 'Pantages'],
+  ['Em qual teatro de Hollywood acontece a cerimônia do Oscar?', 'Dolby Theatre', 'Chinese Theatre', 'Kodak Hall', 'Staples Center'],
+  ['Qual observatório tem vista para o letreiro e aparece em "La La Land"?', 'Griffith', 'Palomar', 'Mount Wilson', 'Lick'],
+  ['Qual falha geológica faz Los Angeles temer terremotos?', 'Falha de San Andreas', 'Falha de Nazca', 'Falha de Cascadia', 'Falha do Pacífico'],
+  ['Qual cidade da Califórnia fica ao norte de LA e tem a ponte Golden Gate?', 'São Francisco', 'San Diego', 'Sacramento', 'Las Vegas']
+]);

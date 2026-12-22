@@ -96,3 +96,16 @@ QMAIS('rap', [
   ['Qual canção de Tupac fala com carinho de sua mãe?', 'Dear Mama', 'Changes', 'California Love', 'Hit \'Em Up'],
   ['Qual canção de Tupac e Dr. Dre exalta a Califórnia?', 'California Love', 'Still D.R.E.', 'Gin and Juice', 'Regulate']
 ]);
+
+// Veio da quest "Hip-Hop Americano", juntada em 22/12/2026.
+QMAIS('rap', [
+  ['Qual rapper branco gravou "Lose Yourself" e o filme "8 Mile"?', 'Eminem', 'Mac Miller', 'Post Malone', 'Vanilla Ice'],
+  ['Qual rapper da Costa Oeste rivalizava com Notorious B.I.G.?', 'Tupac Shakur', 'Snoop Dogg', 'Ice Cube', 'Nas'],
+  ['Qual rapper de Compton ganhou o Pulitzer de Música em 2018?', 'Kendrick Lamar', 'J. Cole', 'Drake', 'Kanye West'],
+  ['Qual produtor e rapper fundou a Death Row e o fone Beats?', 'Dr. Dre', 'Jay-Z', 'Diddy', 'Pharrell'],
+  ['Qual rapper de Nova York é casado com Beyoncé?', 'Jay-Z', 'Nas', 'Kanye West', 'Lil Wayne'],
+  ['Qual rapper fez o show do intervalo do Super Bowl em 2025?', 'Kendrick Lamar', 'Drake', 'Eminem', 'Snoop Dogg'],
+  ['Qual grupo de Nova York tinha nove membros e um nome de arte marcial?', 'Wu-Tang Clan', 'Run-DMC', 'Public Enemy', 'N.W.A'],
+  ['Qual rapper fala devagar e é famoso pela "Gin and Juice"?', 'Snoop Dogg', 'Ice-T', 'Dr. Dre', 'Nate Dogg'],
+  ['Qual rapper feminina gravou "Super Bass" e "Starships"?', 'Nicki Minaj', 'Cardi B', 'Megan Thee Stallion', 'Missy Elliott']
+]);

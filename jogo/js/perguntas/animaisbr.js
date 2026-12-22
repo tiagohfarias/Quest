@@ -96,3 +96,19 @@ QMAIS('animaisbr', [
   ['Qual pinguim aparece às vezes no litoral sul do Brasil no inverno?', 'Pinguim-de-magalhães', 'Pinguim-imperador', 'Pinguim-rei', 'Pinguim-de-galápagos'],
   ['Qual lobo-marinho visita as praias do Rio Grande do Sul?', 'Lobo-marinho-sul-americano', 'Morsa', 'Foca-leopardo', 'Elefante-marinho']
 ]);
+
+// Veio da quest "Pantanal e Cerrado", juntada em 22/12/2026.
+QMAIS('animaisbr', [
+  ['Qual é a maior planície alagável do mundo?', 'Pantanal', 'Ilha do Bananal', 'Llanos', 'Everglades'],
+  ['Quais estados brasileiros têm o Pantanal?', 'Mato Grosso e Mato Grosso do Sul', 'Goiás e Tocantins', 'Pará e Amapá', 'Bahia e Minas'],
+  ['Qual ave grande de pescoço preto e vermelho é símbolo do Pantanal?', 'Tuiuiú', 'Ema', 'Seriema', 'Garça'],
+  ['Qual é o maior felino das Américas, muito visto no Pantanal?', 'Onça-pintada', 'Puma', 'Jaguatirica', 'Gato-do-mato'],
+  ['Qual lobo de pernas longas vive no Cerrado e está na nota de 200 reais?', 'Lobo-guará', 'Cachorro-do-mato', 'Raposa-do-campo', 'Cachorro-vinagre'],
+  ['Qual ave do Cerrado tem um canto alto e come cobras?', 'Seriema', 'Ema', 'Tucano', 'Arara'],
+  ['Qual é o segundo maior bioma do Brasil?', 'Cerrado', 'Mata Atlântica', 'Caatinga', 'Pampa'],
+  ['O Cerrado é chamado de "caixa-d\'água do Brasil" por quê?', 'Nascem nele muitos rios de grandes bacias', 'Chove o ano todo', 'Tem muitos lagos', 'Fica perto do mar'],
+  ['Qual fruto do Cerrado tem caroço com espinhos e é usado no arroz goiano?', 'Pequi', 'Baru', 'Cagaita', 'Buriti'],
+  ['Qual parque do Cerrado em Goiás tem cachoeiras e cristais de quartzo?', 'Chapada dos Veadeiros', 'Serra da Canastra', 'Jalapão', 'Emas'],
+  ['Qual região do Tocantins tem dunas douradas e fervedouros?', 'Jalapão', 'Lençóis Maranhenses', 'Chapada Diamantina', 'Bonito'],
+  ['Qual cidade do Mato Grosso do Sul é famosa por rios cristalinos para flutuação?', 'Bonito', 'Corumbá', 'Dourados', 'Campo Grande']
+]);

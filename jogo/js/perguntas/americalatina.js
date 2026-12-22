@@ -89,3 +89,55 @@ QMAIS('americalatina', [
   ['Qual bebida de erva-mate é tradição no Uruguai, na Argentina e no Paraguai?', 'Chimarrão (mate)', 'Pisco', 'Tequila', 'Café'],
   ['Qual ex-presidente uruguaio ficou famoso pela vida simples e pelo fusca?', 'José Mujica', 'Tabaré Vázquez', 'Luis Lacalle Pou', 'Julio Sanguinetti']
 ]);
+
+// Veio da quest "Argentina", juntada em 22/12/2026.
+QMAIS('americalatina', [
+  ['Qual é a capital da Argentina?', 'Buenos Aires', 'Córdoba', 'Rosário', 'Mendoza'],
+  ['Qual geleira argentina é famosa por desabar em pedaços?', 'Perito Moreno', 'Upsala', 'Viedma', 'Grey'],
+  ['Qual montanha argentina é a mais alta das Américas?', 'Aconcágua', 'Fitz Roy', 'Ojos del Salado', 'Tupungato'],
+  ['Qual doce argentino, parecido com o brigadeiro de colher, vai em alfajores?', 'Doce de leite', 'Brigadeiro', 'Goiabada', 'Cocada'],
+  ['Qual bairro de Buenos Aires tem casas coloridas e o Caminito?', 'La Boca', 'Palermo', 'Recoleta', 'San Telmo'],
+  ['Qual primeira-dama argentina é tema do musical "Evita"?', 'Eva Perón', 'Cristina Kirchner', 'Isabel Perón', 'Juliana Awada'],
+  ['Qual região de esqui argentina tem chocolates e lagos?', 'Bariloche', 'Mendoza', 'Salta', 'Jujuy'],
+  ['Qual uva é símbolo dos vinhos argentinos de Mendoza?', 'Malbec', 'Tannat', 'Carménère', 'Merlot'],
+  ['Quantas Copas do Mundo a Argentina venceu?', '3', '2', '4', '1']
+]);
+
+// Veio da quest "Chile", juntada em 22/12/2026.
+QMAIS('americalatina', [
+  ['Qual é a capital do Chile?', 'Santiago', 'Valparaíso', 'Viña del Mar', 'Concepción'],
+  ['Qual ilha chilena tem as estátuas moais?', 'Ilha de Páscoa', 'Chiloé', 'Juan Fernández', 'Robinson Crusoé'],
+  ['Qual parque chileno da Patagônia tem torres de granito?', 'Torres del Paine', 'Fitz Roy', 'Los Glaciares', 'Lauca'],
+  ['Qual é o formato característico do território chileno?', 'Longo e estreito', 'Quadrado', 'Redondo', 'Em bota'],
+  ['Qual é o principal minério de exportação do Chile?', 'Cobre', 'Ouro', 'Ferro', 'Prata'],
+  ['Qual general governou o Chile em ditadura de 1973 a 1990?', 'Augusto Pinochet', 'Salvador Allende', 'Jorge Videla', 'Alfredo Stroessner'],
+  ['Qual dança é a dança nacional do Chile?', 'Cueca', 'Tango', 'Cumbia', 'Salsa'],
+  ['Qual vinho chileno de uva quase extinta na França virou símbolo do país?', 'Carménère', 'Malbec', 'Tannat', 'Merlot']
+]);
+
+// Veio da quest "Colômbia", juntada em 22/12/2026.
+QMAIS('americalatina', [
+  ['Qual é a capital da Colômbia?', 'Bogotá', 'Medellín', 'Cali', 'Cartagena'],
+  ['Qual cidade colombiana murada fica no Caribe?', 'Cartagena', 'Barranquilla', 'Santa Marta', 'Bogotá'],
+  ['Qual cantora colombiana gravou "Waka Waka"?', 'Shakira', 'Karol G', 'Sofia Vergara', 'Fanny Lu'],
+  ['Qual produto agrícola colombiano é famoso no mundo?', 'Café', 'Chá', 'Trigo', 'Soja'],
+  ['Qual cidade é capital mundial da salsa?', 'Cali', 'Bogotá', 'Medellín', 'Pasto'],
+  ['Qual pintor colombiano é famoso pelas figuras volumosas?', 'Fernando Botero', 'Frida Kahlo', 'Diego Rivera', 'Oswaldo Guayasamín'],
+  ['Qual ritmo colombiano tradicional usa sanfona e é da costa caribenha?', 'Vallenato', 'Tango', 'Samba', 'Cueca'],
+  ['Qual cidade colombiana se transformou com teleféricos e escadas rolantes nos morros?', 'Medellín', 'Cali', 'Bogotá', 'Cúcuta'],
+  ['Qual cantor colombiano de reggaeton gravou "Mi Gente"?', 'J Balvin', 'Maluma', 'Bad Bunny', 'Daddy Yankee'],
+  ['Qual animação da Disney se passa numa casa mágica na Colômbia?', 'Encanto', 'Viva', 'Moana', 'Luca'],
+  ['Qual pedra preciosa verde a Colômbia produz muito?', 'Esmeralda', 'Rubi', 'Safira', 'Diamante'],
+  ['Qual rio "de cinco cores" fica na Colômbia?', 'Caño Cristales', 'Rio Magdalena', 'Rio Cauca', 'Rio Orinoco']
+]);
+
+// Veio da quest "Peru", juntada em 22/12/2026.
+QMAIS('americalatina', [
+  ['Qual é a capital do Peru?', 'Lima', 'Cusco', 'Arequipa', 'Trujillo'],
+  ['Qual cidadela inca fica no alto dos Andes peruanos?', 'Machu Picchu', 'Chan Chan', 'Tiwanaku', 'Kuelap'],
+  ['Qual era a capital do Império Inca?', 'Cusco', 'Lima', 'Quito', 'La Paz'],
+  ['Qual é a moeda do Peru?', 'Sol', 'Peso', 'Boliviano', 'Inti'],
+  ['Qual língua indígena é cooficial no Peru?', 'Quíchua', 'Guarani', 'Náuatle', 'Mapudungun'],
+  ['Qual conquistador espanhol derrotou os incas?', 'Francisco Pizarro', 'Hernán Cortés', 'Cristóvão Colombo', 'Pedro de Valdivia'],
+  ['Qual tubérculo é nativo dos Andes peruanos, com milhares de variedades?', 'Batata', 'Mandioca', 'Inhame', 'Cará']
+]);

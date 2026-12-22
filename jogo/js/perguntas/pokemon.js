@@ -107,3 +107,14 @@ QMAIS('pokemon', [
   ['Qual é o inicial de água de Sinnoh, um pinguim?', 'Piplup', 'Turtwig', 'Chimchar', 'Quaxly'],
   ['Qual Pokémon lutador do tipo Aço controla a aura?', 'Lucario', 'Machamp', 'Hitmonlee', 'Gallade']
 ]);
+
+// Veio da quest "Pokémon: Regiões e Jogos", juntada em 22/12/2026.
+QMAIS('pokemon', [
+  ['Qual professor dá o primeiro Pokémon em Kanto?', 'Professor Carvalho', 'Professor Elm', 'Professor Birch', 'Professor Rowan'],
+  ['Qual Pokémon lendário é o número 150 da Pokédex original?', 'Mewtwo', 'Mew', 'Articuno', 'Dragonite'],
+  ['Qual equipe de vilões tem Jessie, James e Meowth?', 'Equipe Rocket', 'Equipe Aqua', 'Equipe Galáctica', 'Equipe Plasma'],
+  ['Qual tipo é forte contra o tipo Água?', 'Planta e Elétrico', 'Fogo', 'Pedra', 'Terra'],
+  ['Qual item é usado para capturar Pokémon?', 'Pokébola', 'Pokédex', 'Poção', 'Insígnia'],
+  ['Qual Pokémon evolui em muitas formas diferentes, como Vaporeon e Jolteon?', 'Eevee', 'Pichu', 'Ditto', 'Porygon'],
+  ['Qual região de "Pokémon Scarlet e Violet" é inspirada na Espanha?', 'Paldea', 'Galar', 'Alola', 'Kalos']
+]);

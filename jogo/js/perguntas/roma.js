@@ -99,3 +99,18 @@ QMAIS('roma', [
   ['Qual cidade espanhola tem um famoso aqueduto romano bem preservado?', 'Segóvia', 'Madri', 'Barcelona', 'Sevilha'],
   ['Qual ponte-aqueduto romana famosa fica no sul da França?', 'Pont du Gard', 'Ponte Vecchio', 'Ponte Sant\'Angelo', 'Pont Neuf']
 ]);
+
+// Veio da quest "Deuses Romanos", juntada em 22/12/2026.
+QMAIS('roma', [
+  ['Qual era o rei dos deuses romanos?', 'Júpiter', 'Marte', 'Netuno', 'Apolo'],
+  ['Qual era o deus romano da guerra?', 'Marte', 'Vulcano', 'Mercúrio', 'Saturno'],
+  ['Qual era a deusa romana do amor?', 'Vênus', 'Juno', 'Minerva', 'Diana'],
+  ['Qual era o deus romano dos mares?', 'Netuno', 'Plutão', 'Baco', 'Jano'],
+  ['Qual deus mensageiro dá nome ao planeta mais próximo do Sol?', 'Mercúrio', 'Apolo', 'Vulcano', 'Saturno'],
+  ['Qual deus romano do fogo e da forja dá nome aos vulcões?', 'Vulcano', 'Marte', 'Plutão', 'Febo'],
+  ['Qual era a deusa romana da sabedoria, equivalente a Atena?', 'Minerva', 'Vênus', 'Ceres', 'Vesta'],
+  ['Qual era a deusa da caça, equivalente a Ártemis?', 'Diana', 'Juno', 'Aurora', 'Flora'],
+  ['Qual deus romano do vinho é o Dionísio grego?', 'Baco', 'Apolo', 'Pã', 'Cupido'],
+  ['Qual deusa da agricultura dá nome aos "cereais"?', 'Ceres', 'Vesta', 'Flora', 'Pomona'],
+  ['Qual pequeno deus do amor atira flechas?', 'Cupido', 'Mercúrio', 'Apolo', 'Jano']
+]);

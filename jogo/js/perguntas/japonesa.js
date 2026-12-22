@@ -95,3 +95,18 @@ QMAIS('japonesa', [
   ['Qual festa japonesa de julho tem papéis com desejos pendurados em bambus?', 'Tanabata', 'Hanami', 'Obon', 'Setsubun'],
   ['Qual tradição japonesa é fazer piquenique sob cerejeiras floridas?', 'Hanami', 'Tanabata', 'Obon', 'Kaiseki']
 ]);
+
+// Veio da quest "Sushi e Comida Japonesa", juntada em 22/12/2026.
+QMAIS('japonesa', [
+  ['Qual é o ingrediente base de todo sushi?', 'Arroz temperado com vinagre', 'Peixe cru', 'Alga', 'Shoyu'],
+  ['Como se chama a fatia de peixe cru sem arroz?', 'Sashimi', 'Niguiri', 'Temaki', 'Uramaki'],
+  ['Como se chama o sushi em cone de alga?', 'Temaki', 'Hossomaki', 'Gunkan', 'Sashimi'],
+  ['Como se chama a alga que envolve o sushi?', 'Nori', 'Wakame', 'Kombu', 'Hijiki'],
+  ['Qual pasta verde picante acompanha o sushi?', 'Wasabi', 'Gengibre', 'Missô', 'Raiz-forte doce'],
+  ['Para que serve o gengibre em conserva (gari)?', 'Limpar o paladar entre peças', 'Temperar o arroz', 'Decorar o prato', 'Adoçar o shoyu'],
+  ['Qual sushi americano tem kani, pepino e abacate?', 'Califórnia', 'Filadélfia', 'Hot roll', 'Dragon roll'],
+  ['Qual sushi frito e empanado é invenção brasileira?', 'Hot roll', 'Sashimi', 'Niguiri', 'Gunkan'],
+  ['Qual sopa japonesa leva pasta de soja fermentada?', 'Missoshiru', 'Lámen', 'Udon', 'Sukiyaki'],
+  ['Qual empanado japonês leva camarão e legumes fritos?', 'Tempurá', 'Tonkatsu', 'Gyoza', 'Yakitori'],
+  ['Qual bolinho japonês de polvo é vendido em festas de rua?', 'Takoyaki', 'Onigiri', 'Mochi', 'Dorayaki']
+]);

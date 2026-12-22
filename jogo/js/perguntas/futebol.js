@@ -87,3 +87,75 @@ QMAIS('futebol', [
   ['Qual país inventou o futebol moderno, com regras de 1863?', 'Inglaterra', 'Brasil', 'Itália', 'Escócia'],
   ['Quem é considerado o pai do futebol no Brasil?', 'Charles Miller', 'Oscar Cox', 'Arthur Friedenreich', 'Pelé']
 ]);
+
+// Veio da quest "Regras do Futebol e Arbitragem", juntada em 22/12/2026.
+QMAIS('futebol', [
+  ['Quanto tempo dura uma partida oficial de futebol, sem acréscimos?', '90 minutos', '60 minutos', '80 minutos', '120 minutos'],
+  ['O que acontece quando um jogador recebe dois amarelos?', 'É expulso', 'Sai por 10 minutos', 'Nada', 'Perde um gol'],
+  ['A que distância da bola deve ficar a barreira numa falta?', '9,15 metros', '5 metros', '11 metros', '20 metros'],
+  ['De quantos metros é cobrado o pênalti?', '11', '9', '15', '7'],
+  ['Quando um jogador está impedido?', 'Mais perto do gol que o penúltimo defensor ao receber o passe', 'Quando está sozinho', 'Quando passa do meio-campo', 'Quando chuta de longe'],
+  ['Quem não pode tocar a bola com as mãos fora da área?', 'O goleiro', 'O lateral', 'O zagueiro', 'Ninguém pode tocar com a mão'],
+  ['O que é um "gol olímpico"?', 'Gol direto de escanteio', 'Gol de bicicleta', 'Gol nas Olimpíadas', 'Gol do meio de campo'],
+  ['Qual árbitro italiano careca é considerado um dos melhores da história?', 'Pierluigi Collina', 'Howard Webb', 'Mark Clattenburg', 'Néstor Pitana'],
+  ['Qual árbitro brasileiro tinha o apelido de "Margarida"?', 'Jorge José Emiliano dos Santos', 'Arnaldo Cezar Coelho', 'Wilton Pereira Sampaio', 'Márcio Rezende de Freitas']
+]);
+
+// Veio da quest "Estádios Famosos", juntada em 22/12/2026.
+QMAIS('futebol', [
+  ['Qual estádio do Rio foi palco de finais de Copa em 1950 e 2014?', 'Maracanã', 'Engenhão', 'São Januário', 'Mineirão'],
+  ['Qual estádio do Liverpool tem a torcida cantando "You\'ll Never Walk Alone"?', 'Anfield', 'Goodison Park', 'Old Trafford', 'Villa Park'],
+  ['Qual estádio inglês tem um arco gigante e recebe finais?', 'Wembley', 'Old Trafford', 'Anfield', 'Emirates'],
+  ['Qual estádio do Manchester United é chamado de "Teatro dos Sonhos"?', 'Old Trafford', 'Anfield', 'Etihad', 'Stamford Bridge'],
+  ['Qual estádio do Boca Juniors "treme" com a torcida?', 'La Bombonera', 'Monumental', 'Cilindro', 'Libertadores de América'],
+  ['Qual estádio de Milão é dividido por Milan e Inter?', 'San Siro', 'Olímpico', 'Juventus Stadium', 'San Paolo'],
+  ['Qual estádio alemão tem uma arquibancada chamada "Muro Amarelo"?', 'Signal Iduna Park', 'Allianz Arena', 'Olympiastadion', 'Veltins-Arena'],
+  ['Qual estádio de Munique muda de cor por fora?', 'Allianz Arena', 'Signal Iduna Park', 'Olympiastadion', 'Red Bull Arena'],
+  ['Qual estádio paulista foi casa da Copa de 2014 na abertura?', 'Neo Química Arena', 'Morumbi', 'Allianz Parque', 'Pacaembu'],
+  ['Qual estádio de Belo Horizonte viu o 7 a 1 em 2014?', 'Mineirão', 'Independência', 'Arena MRV', 'Maracanã'],
+  ['Qual estádio uruguaio sediou a primeira final de Copa, em 1930?', 'Centenário', 'Monumental', 'Gran Parque Central', 'Pocitos']
+]);
+
+// Veio da quest "Futebol Italiano", juntada em 22/12/2026.
+QMAIS('futebol', [
+  ['Como se chama a primeira divisão do futebol italiano?', 'Serie A', 'La Liga', 'Bundesliga', 'Ligue 1'],
+  ['Qual clube de Turim é o maior campeão italiano?', 'Juventus', 'Torino', 'Milan', 'Inter'],
+  ['Como se chama o clássico de Milão?', 'Derby della Madonnina', 'Derby d\'Italia', 'Derby della Capitale', 'Superclássico'],
+  ['Qual clube de Nápoles teve Maradona como ídolo?', 'Napoli', 'Roma', 'Lazio', 'Fiorentina'],
+  ['Qual estilo defensivo italiano significa "ferrolho"?', 'Catenaccio', 'Tiki-taka', 'Gegenpressing', 'Jogo bonito'],
+  ['Quantas Copas do Mundo a Itália ganhou?', '4', '2', '5', '1'],
+  ['Qual goleiro italiano jogou até os 45 anos e ganhou a Copa de 2006?', 'Gianluigi Buffon', 'Dino Zoff', 'Donnarumma', 'Zenga'],
+  ['Qual zagueiro italiano lendário do Milan usava a camisa 3?', 'Paolo Maldini', 'Cannavaro', 'Nesta', 'Baresi'],
+  ['Qual atacante italiano perdeu o pênalti decisivo na final da Copa de 1994 contra o Brasil?', 'Roberto Baggio', 'Del Piero', 'Totti', 'Vieri'],
+  ['Qual craque da Roma jogou toda a carreira no clube?', 'Francesco Totti', 'De Rossi', 'Del Piero', 'Pirlo'],
+  ['Qual brasileiro foi eleito melhor do mundo em 2007 jogando pelo Milan?', 'Kaká', 'Ronaldinho', 'Ronaldo', 'Cafu']
+]);
+
+// Veio da quest "Futebol Alemão", juntada em 22/12/2026.
+QMAIS('futebol', [
+  ['Como se chama a primeira divisão alemã?', 'Bundesliga', 'Serie A', 'Eredivisie', 'Premier League'],
+  ['Qual clube é o maior campeão alemão?', 'Bayern de Munique', 'Borussia Dortmund', 'Schalke', 'Hamburgo'],
+  ['Qual torcida do Dortmund forma uma enorme arquibancada amarela?', 'Muralha Amarela', 'Kop', 'Curva Sud', 'La Doce'],
+  ['Qual zagueiro alemão era chamado de "Kaiser"?', 'Franz Beckenbauer', 'Lothar Matthäus', 'Gerd Müller', 'Philipp Lahm'],
+  ['Qual atacante alemão era chamado de "Der Bomber"?', 'Gerd Müller', 'Klose', 'Rummenigge', 'Klinsmann'],
+  ['Quantas Copas do Mundo a Alemanha ganhou?', '4', '3', '5', '2'],
+  ['Qual técnico alemão ganhou fama no Dortmund e no Liverpool com pressão intensa?', 'Jürgen Klopp', 'Joachim Löw', 'Hansi Flick', 'Julian Nagelsmann'],
+  ['Qual regra alemã exige que os sócios tenham maioria do clube?', 'Regra 50+1', 'Fair play financeiro', 'Lei Bosman', 'Regra do gol fora'],
+  ['Qual estádio do Bayern muda de cor por fora?', 'Allianz Arena', 'Signal Iduna Park', 'Olympiastadion', 'Veltins-Arena'],
+  ['Qual clube alemão é patrocinado por uma marca de energético e é de Leipzig?', 'RB Leipzig', 'Wolfsburg', 'Leverkusen', 'Hoffenheim'],
+  ['Qual clube ficou invicto e campeão alemão pela primeira vez em 2024, com Xabi Alonso?', 'Bayer Leverkusen', 'Dortmund', 'Stuttgart', 'Bayern']
+]);
+
+// Veio da quest "Boca, River e o Futebol Argentino", juntada em 22/12/2026.
+QMAIS('futebol', [
+  ['Como se chama o clássico entre Boca Juniors e River Plate?', 'Superclássico', 'Clássico dos Milhões', 'El Clásico', 'Derby della Madonnina'],
+  ['Qual é o estádio do River Plate?', 'Monumental de Núñez', 'La Bombonera', 'Libertadores de América', 'Kempes'],
+  ['Em qual bairro portuário de Buenos Aires fica o Boca Juniors?', 'La Boca', 'Palermo', 'Recoleta', 'San Telmo'],
+  ['Quais são as cores do Boca Juniors?', 'Azul e amarelo', 'Branco e vermelho', 'Azul e branco', 'Verde e branco'],
+  ['Qual é o apelido do River Plate?', 'Millonarios', 'Xeneizes', 'Diablos Rojos', 'Gallinas'],
+  ['Qual é o apelido do Boca Juniors, referência aos genoveses?', 'Xeneizes', 'Millonarios', 'Académicos', 'Canallas'],
+  ['Em qual cidade foi a final da Libertadores de 2018 entre Boca e River?', 'Madri', 'Buenos Aires', 'Lima', 'Montevidéu'],
+  ['Qual clube de Avellaneda é o "Racing", rival do Independiente?', 'Racing Club', 'Lanús', 'Banfield', 'Huracán'],
+  ['Qual meia argentino é ídolo do Boca e é chamado de "Romi"?', 'Juan Román Riquelme', 'Tevez', 'Batistuta', 'Palermo'],
+  ['Qual clube de Rosário formou Lionel Messi nas categorias de base?', 'Newell\'s Old Boys', 'Rosario Central', 'Boca Juniors', 'River Plate']
+]);

@@ -92,3 +92,16 @@ QMAIS('tenis', [
   ['Qual esporte de raquete jogado na areia é muito popular no Rio de Janeiro?', 'Beach tennis', 'Frescobol', 'Padel', 'Squash'],
   ['Qual jogo de praia brasileiro com raquetes de madeira não tem rede nem pontuação?', 'Frescobol', 'Beach tennis', 'Peteca', 'Padel']
 ]);
+
+// Veio da quest "Lendas do Tênis", juntada em 22/12/2026.
+QMAIS('tenis', [
+  ['Qual tenista suíço tem 20 Grand Slams e um estilo elegante?', 'Roger Federer', 'Stan Wawrinka', 'Martina Hingis', 'Marc Rosset'],
+  ['Qual tenista espanhol é o "Rei do Saibro", com 14 Roland Garros?', 'Rafael Nadal', 'Carlos Alcaraz', 'David Ferrer', 'Carlos Moyá'],
+  ['Qual tenista sérvio tem o recorde masculino de Grand Slams?', 'Novak Djokovic', 'Federer', 'Nadal', 'Murray'],
+  ['Qual tenista americana tem 23 Grand Slams na era aberta?', 'Serena Williams', 'Venus Williams', 'Steffi Graf', 'Martina Navratilova'],
+  ['Em qual cidade é disputado o US Open?', 'Nova York', 'Miami', 'Los Angeles', 'Chicago'],
+  ['Qual Grand Slam é jogado no saibro?', 'Roland Garros', 'Wimbledon', 'US Open', 'Australian Open'],
+  ['Qual fruta com creme é tradição em Wimbledon?', 'Morangos', 'Bananas', 'Cerejas', 'Pêssegos'],
+  ['Qual brasileiro ganhou três vezes Roland Garros?', 'Gustavo Kuerten', 'Thomaz Bellucci', 'Fernando Meligeni', 'João Fonseca'],
+  ['Como se chama vencer os quatro Grand Slams no mesmo ano?', 'Grand Slam', 'Big Four', 'Golden Set', 'Masters']
+]);

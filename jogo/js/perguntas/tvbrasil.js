@@ -94,3 +94,44 @@ QMAIS('tvbrasil', [
   ['Qual dublador brasileiro deu voz ao Chaves por décadas?', 'Marcelo Gastaldi', 'Nelson Machado', 'Carlos Seidl', 'Mário Vilela'],
   ['Qual série brasileira da Netflix tinha um processo seletivo para o "Maralto"?', '3%', 'Sintonia', 'Cidade Invisível', 'Coisa Mais Linda']
 ]);
+
+// Veio da quest "TV Infantil Brasileira", juntada em 22/12/2026.
+QMAIS('tvbrasil', [
+  ['Quem é a "Rainha dos Baixinhos"?', 'Xuxa', 'Angélica', 'Eliana', 'Mara Maravilha'],
+  ['Qual programa da TV Cultura tinha um castelo, Nino e o Dr. Victor?', 'Castelo Rá-Tim-Bum', 'Cocoricó', 'X-Tudo', 'Bambalalão'],
+  ['Qual apresentadora cantava "Vou de táxi"?', 'Angélica', 'Xuxa', 'Eliana', 'Mara Maravilha'],
+  ['Qual apresentadora tinha os dedinhos como marca e programa no SBT?', 'Eliana', 'Xuxa', 'Angélica', 'Jackeline Petkovic'],
+  ['Qual programa da Globo exibia desenhos nas manhãs dos anos 2000?', 'TV Globinho', 'Bom Dia & Cia', 'Sítio do Picapau', 'Mundo da Lua'],
+  ['Qual programa matinal de desenhos do SBT foi apresentado por Eliana e depois por Jackeline Petkovic?', 'Bom Dia & Cia', 'TV Globinho', 'Xuxa Park', 'Disney Club'],
+  ['Qual música do Castelo Rá-Tim-Bum pede para lavar as mãos?', 'Lavar as Mãos', 'Ratimbum', 'Bom Dia', 'Hora do Banho'],
+  ['Qual grupo infantil dos anos 1980 cantava "Uni-Duni-Tê"?', 'Trem da Alegria', 'Turma do Balão Mágico', 'Paquitas', 'Dominó'],
+  ['Qual grupo infantil dos anos 1980 cantava "Superfantástico"?', 'Turma do Balão Mágico', 'Trem da Alegria', 'Paquitas', 'Dominó']
+]);
+
+// Veio da quest "Silvio Santos e Programas de Auditório", juntada em 22/12/2026.
+QMAIS('tvbrasil', [
+  ['Qual emissora de TV Silvio Santos inaugurou em 1981?', 'SBT', 'Record', 'Band', 'RedeTV!'],
+  ['O que Silvio Santos jogava para a plateia?', 'Aviõezinhos de dinheiro', 'Balas', 'Flores', 'Camisetas'],
+  ['Qual era o nome verdadeiro de Silvio Santos?', 'Senor Abravanel', 'Silvio Abravanel', 'José Silvio dos Santos', 'Samuel Klein'],
+  ['Qual título de capitalização do Grupo Silvio Santos tem sorteios aos domingos?', 'Tele Sena', 'Baú da Felicidade', 'Show do Milhão', 'Roda a Roda'],
+  ['Qual apresentador comandava o "Cassino do Chacrinha"?', 'Chacrinha (Abelardo Barbosa)', 'Silvio Santos', 'Faustão', 'Gugu'],
+  ['Qual era o bordão de Chacrinha?', 'Quem não se comunica se trumbica', 'Ma oê!', 'Ô loco, meu!', 'É fogo, bicho!'],
+  ['Qual apresentador do SBT fez "Domingo Legal" e a "Banheira do Gugu"?', 'Gugu Liberato', 'Faustão', 'Raul Gil', 'Ratinho'],
+  ['Qual era o bordão de Faustão?', 'Ô loco, meu!', 'Ma oê!', 'Vem pra cá!', 'Quem quer dinheiro?'],
+  ['Qual apresentador lança calouros com o "banquinho"?', 'Raul Gil', 'Silvio Santos', 'Luciano Huck', 'Ratinho'],
+  ['Qual era a pergunta famosa de Silvio para a plateia?', 'Quem quer dinheiro?', 'Tá certo ou não tá?', 'Pode isso, Arnaldo?', 'É fogo, bicho!']
+]);
+
+// Veio da quest "Humor Brasileiro", juntada em 22/12/2026.
+QMAIS('tvbrasil', [
+  ['Qual grupo tinha Didi, Dedé, Mussum e Zacarias?', 'Os Trapalhões', 'Casseta & Planeta', 'Porta dos Fundos', 'Hermes e Renato'],
+  ['Qual canal do YouTube de humor tem Fábio Porchat e Gregório Duvivier?', 'Porta dos Fundos', 'Parafernalha', 'Galo Frito', 'Embrulha pra Viagem'],
+  ['Qual humorista fez a Dona Hermínia, de "Minha Mãe é uma Peça"?', 'Paulo Gustavo', 'Marcus Majella', 'Tom Cavalcante', 'Leandro Hassum'],
+  ['Qual programa da Globo tinha Caco Antibes e o "Sai de Baixo"?', 'Sai de Baixo', 'A Grande Família', 'Toma Lá Dá Cá', 'Zorra Total'],
+  ['Qual seriado da Globo tinha Lineu, Nenê e Agostinho?', 'A Grande Família', 'Os Normais', 'Tapas & Beijos', 'Sai de Baixo'],
+  ['Qual dupla de "Os Normais" fazia Rui e Vani?', 'Luiz Fernando Guimarães e Fernanda Torres', 'Lázaro Ramos e Taís Araújo', 'Marcelo Adnet e Dani Calabresa', 'Selton Mello e Andréa Beltrão'],
+  ['Qual era o bordão de Mussum?', 'Cacildis', 'Ô loco, meu', 'Cala a boca, Magda', 'Tá certo'],
+  ['Qual humorista apresentou o "Programa do Jô" por anos?', 'Jô Soares', 'Danilo Gentili', 'Fábio Porchat', 'Marcelo Tas'],
+  ['Qual político corrupto de Chico Anysio dizia "quero que pobre se exploda"?', 'Justo Veríssimo', 'Professor Raimundo', 'Painho', 'Bento Carneiro'],
+  ['Qual programa humorístico do SBT tinha a "Praça"?', 'A Praça é Nossa', 'Zorra Total', 'Escolinha', 'Show do Tom']
+]);

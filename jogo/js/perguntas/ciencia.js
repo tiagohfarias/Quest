@@ -92,3 +92,34 @@ QMAIS('ciencia', [
   ['Qual cientista escocês criou as equações que unificaram eletricidade e magnetismo?', 'James Clerk Maxwell', 'Faraday', 'Kelvin', 'Watt'],
   ['Qual astrônomo alemão descobriu que as órbitas dos planetas são elipses?', 'Johannes Kepler', 'Copérnico', 'Galileu', 'Brahe']
 ]);
+
+// Veio da quest "Experimentos Famosos da Ciência", juntada em 22/12/2026.
+QMAIS('ciencia', [
+  ['Qual cientista russo fez cachorros salivarem ao ouvir um sino?', 'Ivan Pavlov', 'Skinner', 'Freud', 'Mendeleev'],
+  ['Qual gato imaginário está "vivo e morto ao mesmo tempo" numa caixa?', 'Gato de Schrödinger', 'Gato de Cheshire', 'Gato de Pavlov', 'Gato de Einstein'],
+  ['O que Arquimedes gritou ao descobrir o empuxo na banheira?', 'Eureka!', 'Bingo!', 'Aleluia!', 'Ufa!'],
+  ['Segundo a lenda, o que caiu na cabeça de Newton e o fez pensar na gravidade?', 'Uma maçã', 'Uma pera', 'Uma pedra', 'Um coco'],
+  ['Qual cientista italiano teria soltado objetos da Torre de Pisa?', 'Galileu', 'Newton', 'Da Vinci', 'Volta'],
+  ['Qual cientista americano monitorou pombos e ratos em "caixas" para estudar comportamento?', 'B. F. Skinner', 'Pavlov', 'Jung', 'Piaget'],
+  ['Qual monge cruzou ervilhas e descobriu as leis da hereditariedade?', 'Gregor Mendel', 'Darwin', 'Pasteur', 'Lamarck'],
+  ['Qual cientista provou com frascos de "pescoço de cisne" que micróbios não surgem do nada?', 'Louis Pasteur', 'Koch', 'Fleming', 'Lister'],
+  ['Qual físico neozelandês descobriu o núcleo atômico atirando partículas numa folha de ouro?', 'Ernest Rutherford', 'Bohr', 'Thomson', 'Dalton'],
+  ['Qual famoso experimento de 1961 testou a obediência de pessoas a ordens de dar choques?', 'Experimento de Milgram', 'Prisão de Stanford', 'Pequeno Albert', 'Asch'],
+  ['Qual ovelha foi o primeiro mamífero clonado de uma célula adulta, em 1996?', 'Dolly', 'Molly', 'Polly', 'Bella']
+]);
+
+// Veio da quest "Ciência Maluca e Prêmio IgNobel", juntada em 22/12/2026.
+QMAIS('ciencia', [
+  ['Qual prêmio satírico premia pesquisas que "primeiro fazem rir e depois pensar"?', 'IgNobel', 'Nobel', 'Pulitzer', 'Framboesa de Ouro'],
+  ['Qual animal produz cocô em forma de cubo, tema de pesquisa premiada?', 'Vombate', 'Coala', 'Canguru', 'Panda'],
+  ['Qual animal flutuou em um campo magnético, num experimento premiado com o IgNobel?', 'Um sapo', 'Um gato', 'Um peixe', 'Um rato'],
+  ['Qual físico que levitou o sapo depois ganhou o Nobel de verdade pelo grafeno?', 'Andre Geim', 'Einstein', 'Hawking', 'Feynman'],
+  ['O que acontece com a língua se você lamber um poste congelado?', 'Pode grudar pelo congelamento da saliva', 'Nada', 'Fica azul', 'Dá choque'],
+  ['Por que bananas são levemente radioativas?', 'Por terem potássio', 'Por crescerem ao sol', 'Por agrotóxicos', 'Não são'],
+  ['Quantas bactérias vivem no corpo humano, comparadas às células humanas?', 'Mais ou menos o mesmo número', 'Nenhuma', 'Dez vezes menos', 'Um bilhão de vezes mais'],
+  ['Em qual planeta gelado pode chover diamante, segundo estudos?', 'Netuno', 'Marte', 'Mercúrio', 'Vênus'],
+  ['Em qual planeta um dia dura mais que um ano?', 'Vênus', 'Marte', 'Júpiter', 'Terra'],
+  ['Qual animal pode sobreviver no vácuo do espaço?', 'Tardígrado', 'Barata', 'Formiga', 'Rato'],
+  ['Quanto tempo uma barata pode viver sem cabeça?', 'Cerca de uma semana', 'Um segundo', 'Um ano', 'Nenhum'],
+  ['Qual é o único alimento que nunca estraga, achado comestível em tumbas egípcias?', 'Mel', 'Arroz', 'Sal', 'Açúcar']
+]);

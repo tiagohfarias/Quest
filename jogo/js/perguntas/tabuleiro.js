@@ -91,3 +91,31 @@ QMAIS('tabuleiro', [
   ['Qual quebra-cabeça chinês usa sete peças geométricas para formar figuras?', 'Tangram', 'Sudoku', 'Cubo mágico', 'Mahjong'],
   ['Qual cubo colorido de 3x3 foi inventado por Ernő Rubik em 1974?', 'Cubo mágico', 'Tangram', 'Torre de Hanói', 'Pyraminx']
 ]);
+
+// Veio da quest "Jogos de Tabuleiro Modernos", juntada em 22/12/2026.
+QMAIS('tabuleiro', [
+  ['Qual jogo alemão de construir colônias numa ilha usa trigo, madeira e ovelhas?', 'Catan', 'Carcassonne', 'Ticket to Ride', 'Agricola'],
+  ['Qual jogo de trens liga cidades com rotas coloridas?', 'Ticket to Ride', 'Catan', 'Pandemic', 'Azul'],
+  ['Qual jogo de peças de terreno forma estradas, cidades e mosteiros?', 'Carcassonne', 'Catan', 'Dixit', 'Splendor'],
+  ['Qual jogo cooperativo tenta conter doenças pelo mundo?', 'Pandemic', 'Catan', 'Risk', 'Clue'],
+  ['Qual jogo de cartas ilustradas usa histórias e imaginação?', 'Dixit', 'Uno', 'Codenames', 'Exploding Kittens'],
+  ['Qual jogo de espiões usa palavras e dicas de uma palavra só?', 'Codenames', 'Dixit', 'Imagem & Ação', 'Stop'],
+  ['Qual jogo de conquista mundial é chamado de "War" no Brasil?', 'Risk', 'Diplomacy', 'Axis & Allies', 'Catan'],
+  ['Qual jogo de detetive pergunta quem matou, onde e com qual arma?', 'Detetive', 'Scotland Yard', 'Mansions of Madness', 'Sherlock'],
+  ['Qual jogo de compra de imóveis é chamado de Banco Imobiliário no Brasil?', 'Monopoly', 'Jogo da Vida', 'Acquire', 'Business'],
+  ['Qual dado é símbolo do RPG de mesa?', 'D20', 'D6', 'D4', 'D100']
+]);
+
+// Veio da quest "Jogos de Cartas Colecionáveis", juntada em 22/12/2026.
+QMAIS('tabuleiro', [
+  ['Qual anime de cartas tem o protagonista Yugi e o Mago Negro?', 'Yu-Gi-Oh!', 'Cardfight!! Vanguard', 'Beyblade', 'Digimon'],
+  ['Qual carta lendária de Yu-Gi-Oh! é um dragão branco de olhos azuis?', 'Dragão Branco de Olhos Azuis', 'Exodia', 'Mago Negro', 'Slifer'],
+  ['Qual monstro de Yu-Gi-Oh! vence a partida se você juntar suas cinco partes?', 'Exodia', 'Obelisco', 'Ra', 'Kuriboh'],
+  ['Qual jogo digital de cartas da Blizzard usa heróis de Warcraft?', 'Hearthstone', 'Gwent', 'Legends of Runeterra', 'Marvel Snap'],
+  ['Qual jogo de cartas de Pokémon é o mais vendido do mundo?', 'Pokémon Estampas Ilustradas', 'Yu-Gi-Oh!', 'Magic', 'One Piece Card Game'],
+  ['Qual jogo de cartas tem as cores branca, azul, preta, vermelha e verde?', 'Magic: The Gathering', 'Yu-Gi-Oh!', 'Pokémon', 'Uno'],
+  ['Qual carta de Pokémon é das mais caras, do ilustrador japonês?', 'Pikachu Illustrator', 'Charizard básico', 'Mewtwo promocional', 'Dragonite holo'],
+  ['Qual jogo de cartas simples tem as cores e o grito quando sobra uma carta?', 'Uno', 'Truco', 'Buraco', 'Canastra'],
+  ['Qual jogo de cartas brasileiro tem "seis!" e "truco!" gritados?', 'Truco', 'Buraco', 'Pife', 'Tranca'],
+  ['Qual jogo de cartas de cassino tem o objetivo de chegar a 21?', 'Blackjack', 'Pôquer', 'Bacará', 'Truco']
+]);

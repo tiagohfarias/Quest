@@ -95,3 +95,60 @@ QMAIS('culinariabr', [
   ['Qual cidade mineira é considerada "Cidade Criativa da Gastronomia" pela Unesco?', 'Belo Horizonte', 'Ouro Preto', 'Juiz de Fora', 'Uberlândia'],
   ['Qual cidade paraense é "Cidade Criativa da Gastronomia" pela Unesco?', 'Belém', 'Santarém', 'Marabá', 'Altamira']
 ]);
+
+// Veio da quest "Comida Nordestina", juntada em 22/12/2026.
+QMAIS('culinariabr', [
+  ['Qual prato mistura arroz, feijão-verde e queijo coalho?', 'Baião de dois', 'Arroz carreteiro', 'Tutu', 'Feijão tropeiro'],
+  ['Qual carne salgada e seca ao sol é típica do sertão?', 'Carne de sol', 'Charque', 'Picanha', 'Cupim'],
+  ['Qual bolinho de feijão-fradinho frito no dendê vem da Bahia?', 'Acarajé', 'Abará', 'Pastel', 'Coxinha'],
+  ['Qual ensopado baiano leva peixe, leite de coco e dendê?', 'Moqueca baiana', 'Vatapá', 'Caruru', 'Bobó'],
+  ['Qual queijo é assado no espeto nas praias do Nordeste?', 'Queijo coalho', 'Queijo minas', 'Mussarela', 'Parmesão'],
+  ['Qual cuscuz de flocos de milho é café da manhã nordestino?', 'Cuscuz nordestino', 'Cuscuz paulista', 'Cuscuz marroquino', 'Polenta'],
+  ['Qual prato pernambucano leva miúdos de bode?', 'Buchada', 'Sarapatel', 'Dobradinha', 'Mocotó'],
+  ['Qual bolo pernambucano fino em camadas enroladas é patrimônio?', 'Bolo de rolo', 'Bolo Souza Leão', 'Pé de moleque', 'Bolo de fubá'],
+  ['Qual bebida gelada de fruta é feita com manga, cajá ou umbu?', 'Suco ou polpa de fruta regional', 'Caldo de cana', 'Tereré', 'Chimarrão'],
+  ['Qual fruta do caju é usada também para fazer suco e cajuína?', 'O pedúnculo, a parte carnuda', 'A castanha', 'A folha', 'A raiz']
+]);
+
+// Veio da quest "Comida Mineira e Caipira", juntada em 22/12/2026.
+QMAIS('culinariabr', [
+  ['Qual salgado de polvilho e queijo é símbolo de Minas Gerais?', 'Pão de queijo', 'Coxinha', 'Esfiha', 'Biscoito de polvilho'],
+  ['Qual purê de feijão com farinha de mandioca é típico mineiro?', 'Tutu de feijão', 'Feijão tropeiro', 'Virado', 'Acarajé'],
+  ['Qual frango é cozido com quiabo em Minas?', 'Frango com quiabo', 'Frango xadrez', 'Galinhada', 'Frango à passarinho'],
+  ['Qual couve é cortada bem fininha e refogada em Minas?', 'Couve à mineira', 'Couve-flor', 'Repolho', 'Acelga'],
+  ['Qual doce mineiro em calda leva figos ou laranjas?', 'Doce em compota', 'Brigadeiro', 'Pé de moleque', 'Cocada'],
+  ['Qual sobremesa mineira combina queijo com goiabada?', 'Romeu e Julieta', 'Mineirinho', 'Cartola', 'Bolo de rolo'],
+  ['Qual queijo mineiro tem denominação de origem na Serra da Canastra?', 'Queijo canastra', 'Queijo coalho', 'Queijo prato', 'Requeijão'],
+  ['Qual fogão tradicional dá sabor especial à comida caipira?', 'Fogão a lenha', 'Fogão elétrico', 'Micro-ondas', 'Cooktop'],
+  ['Qual cachaça artesanal mineira é famosa na cidade de Salinas?', 'Cachaça de alambique', 'Vodka', 'Rum', 'Gim'],
+  ['Como se chamam os biscoitos, broas e bolos caseiros mineiros?', 'Quitandas', 'Merendas', 'Petiscos', 'Lanchinhos']
+]);
+
+// Veio da quest "Doces Brasileiros", juntada em 22/12/2026.
+QMAIS('culinariabr', [
+  ['Qual doce de chocolate leva o nome de um brigadeiro da Aeronáutica?', 'Brigadeiro', 'Beijinho', 'Cajuzinho', 'Bicho de pé'],
+  ['Qual docinho branco leva coco e cravo?', 'Beijinho', 'Brigadeiro', 'Olho de sogra', 'Quindim'],
+  ['Qual doce amarelo e brilhante é feito com gema e coco?', 'Quindim', 'Pudim', 'Cocada', 'Ambrosia'],
+  ['Qual doce leva goiabada com queijo?', 'Romeu e Julieta', 'Pé de moleque', 'Paçoca', 'Cartola'],
+  ['Qual doce pernambucano leva banana, queijo e canela?', 'Cartola', 'Bolo de rolo', 'Cocada', 'Cuscuz doce'],
+  ['Qual doce de amendoim moído é típico das festas juninas?', 'Paçoca', 'Cocada', 'Quindim', 'Brigadeiro'],
+  ['Qual doce de amendoim com rapadura ou açúcar tem nome de criança travessa?', 'Pé de moleque', 'Paçoca', 'Bala de coco', 'Mariola'],
+  ['Qual doce de ameixa recheada com coco tem um nome engraçado?', 'Olho de sogra', 'Bem-casado', 'Camafeu', 'Cajuzinho'],
+  ['Qual doce de casamento tem duas metades de pão de ló com recheio?', 'Bem-casado', 'Bem-vindo', 'Camafeu', 'Bombom'],
+  ['Qual sobremesa em camadas leva biscoito champanhe e creme?', 'Pavê', 'Mousse', 'Pudim', 'Manjar'],
+  ['Qual doce branco é servido com calda de ameixa?', 'Manjar de coco', 'Pudim de leite', 'Flan', 'Arroz-doce'],
+  ['Qual doce de festa junina é feito de milho verde?', 'Pamonha doce e curau', 'Brigadeiro', 'Quindim', 'Cocada']
+]);
+
+// Veio da quest "Cozinha Baiana", juntada em 22/12/2026.
+QMAIS('culinariabr', [
+  ['Qual é a versão do acarajé cozida no vapor, embrulhada em folha de bananeira?', 'Abará', 'Pamonha', 'Tamale', 'Acaçá'],
+  ['Qual creme de pão, camarão, amendoim e dendê recheia o acarajé?', 'Vatapá', 'Caruru', 'Pirão', 'Bobó'],
+  ['Qual prato de quiabo com camarão seco é servido no dia de São Cosme e Damião?', 'Caruru', 'Vatapá', 'Moqueca', 'Bobó'],
+  ['Qual é a diferença da moqueca capixaba para a baiana?', 'A capixaba não leva dendê nem leite de coco', 'A capixaba é doce', 'A capixaba leva carne', 'Não há diferença'],
+  ['Qual óleo alaranjado de palmeira africana é essencial na cozinha baiana?', 'Azeite de dendê', 'Azeite de oliva', 'Óleo de coco', 'Óleo de soja'],
+  ['Qual doce de coco queimado é típico da Bahia?', 'Cocada', 'Brigadeiro', 'Quindim', 'Pé de moleque'],
+  ['Qual prato de sarapatel é feito com o quê?', 'Miúdos de porco ou carneiro', 'Peixe', 'Frango', 'Legumes'],
+  ['Qual patrimônio imaterial é o ofício reconhecido pelo Iphan em 2004?', 'Ofício das baianas de acarajé', 'Moqueca', 'Capoeira', 'Samba de roda'],
+  ['Qual molho apimentado acompanha o acarajé, feito de pimenta, cebola e camarão?', 'Molho de pimenta baiano', 'Chimichurri', 'Molho rosé', 'Barbecue']
+]);

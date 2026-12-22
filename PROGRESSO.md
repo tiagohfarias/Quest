@@ -4,17 +4,20 @@ Ao concluir uma pendência, tire-a daqui e registre o que foi feito no fim de `d
 
 ## Estado atual (22/12/2026)
 
-- 1.004 quests em 16 categorias e cerca de 28.400 perguntas.
+- 215 quests em 16 categorias e cerca de 17.900 perguntas. Eram 1.004: a redução está explicada em `docs/ANALISE-QUESTS.md`, e as 519 retiradas estão em `quests-guardadas/`.
 - Funcionam: partida 1x1 contra robôs, histórico de partidas, modo visitante, conta local, 249 idiomas (tradução automática), modo escuro e acessibilidade.
 - Sem servidor e sem deploy: a conta existe só no navegador em que foi criada.
 
 ## Pendências
 
-### Mais perguntas por quest (pausado em 17/12/2026)
+### Mais perguntas por quest
 
-- Meta: 100 ou mais por quest. 170 quests já têm arquivo extra ligado no `index.html`.
+- Meta: 100 ou mais por quest, com imagens. 113 das 215 já chegaram lá; 78 ainda têm só 12.
 - Formato: `jogo/js/perguntas/<id>.js` com `QMAIS('<id>', [...])`, e a tag dele no `index.html`.
-- Próximas, nesta ordem: gospel, michaeljackson, queen, divaspop, opera, anos80, anos2000, tropicalia, blues e as demais.
+- Próximas: a primeira leva está em `docs/ANALISE-QUESTS.md`, na seção "Por onde começar a encher".
+- Antes das perguntas com foto: aceitar imagem no formato das perguntas escritas à mão. Hoje só Bandeiras mostra imagem.
+- Bandeiras e Capitais sorteiam menos de 60 países; as bandeiras dos 200 já estão no projeto.
+- "Free Fire e Battle Royale" ainda tem poucas perguntas de Free Fire.
 
 ### Respostas certas compridas demais
 

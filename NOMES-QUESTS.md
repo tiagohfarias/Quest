@@ -272,3 +272,4 @@ As marcadas com ★ foram renomeadas porque o nome antigo não refletia as pergu
 | festasreligiosasbr | Festas Religiosas do Brasil | Festas Religiosas | Festas Religiosas do Brasil |
 | rodeios | Rodeios, Vaquejadas e Peões | Rodeios e Vaquejadas | Rodeios, Vaquejadas e Peões |
 | comunicacaoantiga | Sinais de Fumaça, Pombos e Comunicação Antiga | Comunicação Antiga | Sinais de Fumaça, Pombos e Comunicação Antiga |
+| ★ fortnite | Fortnite e Battle Royale | Free Fire e Battle Royale | Free Fire e Battle Royale |

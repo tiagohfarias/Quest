@@ -95,3 +95,19 @@ QMAIS('religioes', [
   ['Qual santuário brasileiro, em Aparecida, é o maior templo católico do país?', 'Basílica de Nossa Senhora Aparecida', 'Catedral da Sé', 'Catedral de Brasília', 'Bonfim'],
   ['Qual igreja de Salvador é famosa pelas fitinhas e pela lavagem das escadarias?', 'Igreja do Senhor do Bonfim', 'Catedral Basílica', 'Igreja de São Francisco', 'Igreja do Rosário']
 ]);
+
+// Veio da quest "Orixás e Mitos Africanos", juntada em 22/12/2026.
+QMAIS('religioes', [
+  ['De qual povo africano vem a tradição dos orixás?', 'Iorubá', 'Zulu', 'Massai', 'Bantu'],
+  ['Qual orixá é a rainha do mar, festejada em 2 de fevereiro na Bahia?', 'Iemanjá', 'Oxum', 'Iansã', 'Nanã'],
+  ['Qual orixá das águas doces é ligada ao amor e ao ouro?', 'Oxum', 'Iemanjá', 'Obá', 'Ewá'],
+  ['Qual orixá dos raios e da justiça usa um machado de duas lâminas?', 'Xangô', 'Ogum', 'Oxóssi', 'Exu'],
+  ['Qual orixá guerreiro do ferro é sincretizado com São Jorge em muitos lugares?', 'Ogum', 'Xangô', 'Oxalá', 'Omolu'],
+  ['Qual orixá caçador usa arco e flecha?', 'Oxóssi', 'Ogum', 'Logun Edé', 'Ossaim'],
+  ['Qual orixá dos ventos e tempestades é guerreira?', 'Iansã (Oiá)', 'Oxum', 'Iemanjá', 'Nanã'],
+  ['Qual orixá é o mensageiro e guardião dos caminhos?', 'Exu', 'Oxalá', 'Ogum', 'Xangô'],
+  ['Qual aranha esperta é herói de muitas histórias do povo akan, de Gana?', 'Anansi', 'Ijapa', 'Kwaku', 'Mantis'],
+  ['Como se chamam os contadores de histórias da África Ocidental?', 'Griôs', 'Xamãs', 'Bardos', 'Pajés'],
+  ['Qual religião brasileira tem raízes iorubás e cultua os orixás?', 'Candomblé', 'Espiritismo', 'Santo Daime', 'Catolicismo'],
+  ['Qual festa de Salvador lava as escadarias de uma igreja com água de cheiro?', 'Lavagem do Bonfim', 'Festa de Iemanjá', 'Dois de Julho', 'São João']
+]);

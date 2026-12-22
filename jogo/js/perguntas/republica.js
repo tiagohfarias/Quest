@@ -93,3 +93,45 @@ QMAIS('republica', [
   ['Qual marchinha embalou a Copa de 1970 e foi usada pela propaganda da ditadura?', 'Pra Frente, Brasil', 'Aquarela do Brasil', 'Cidade Maravilhosa', 'Meu Brasil Brasileiro'],
   ['Qual presidente iniciou a "abertura lenta, gradual e segura"?', 'Ernesto Geisel', 'Médici', 'Castelo Branco', 'Figueiredo']
 ]);
+
+// Veio da quest "Era Vargas e JK", juntada em 22/12/2026.
+QMAIS('republica', [
+  ['Como se chamou a ditadura de Vargas de 1937 a 1945?', 'Estado Novo', 'República Velha', 'Regime Militar', 'Império'],
+  ['Qual conjunto de leis trabalhistas Vargas criou em 1943?', 'CLT', 'ECA', 'SUS', 'FGTS'],
+  ['Qual era o apelido popular de Getúlio Vargas?', 'Pai dos pobres', 'Rei do baião', 'Presidente bossa nova', 'Marechal de ferro'],
+  ['Qual era o lema do governo JK?', '50 anos em 5', 'Ordem e Progresso', 'Brasil, ame-o ou deixe-o', 'Pra frente, Brasil'],
+  ['Qual era o apelido de JK, ligado à música da época?', 'Presidente bossa nova', 'Pai dos pobres', 'Homem da vassoura', 'Caçador de marajás'],
+  ['Em que ano Getúlio Vargas morreu no Palácio do Catete?', '1954', '1945', '1964', '1930'],
+  ['Qual presidente usava uma vassoura como símbolo de campanha, para "varrer a corrupção"?', 'Jânio Quadros', 'JK', 'Vargas', 'Collor'],
+  ['Qual indústria se instalou no Brasil no governo JK, principalmente no ABC paulista?', 'Indústria automobilística', 'Indústria do café', 'Mineração de ouro', 'Indústria de seda'],
+  ['Qual era a cidade natal de JK, em Minas Gerais?', 'Diamantina', 'Ouro Preto', 'Belo Horizonte', 'Juiz de Fora']
+]);
+
+// Veio da quest "Revoltas do Brasil", juntada em 22/12/2026.
+QMAIS('republica', [
+  ['Qual líder religioso fundou o arraial de Canudos, na Bahia?', 'Antônio Conselheiro', 'Padre Cícero', 'Lampião', 'Frei Caneca'],
+  ['Qual escritor narrou a Guerra de Canudos no livro "Os Sertões"?', 'Euclides da Cunha', 'Machado de Assis', 'Graciliano Ramos', 'Jorge Amado'],
+  ['Qual revolta gaúcha durou 10 anos e criou a República Rio-Grandense?', 'Farroupilha', 'Cabanagem', 'Balaiada', 'Sabinada'],
+  ['Qual italiana lutou na Revolução Farroupilha ao lado do marido Giuseppe?', 'Anita Garibaldi', 'Maria Quitéria', 'Joana Angélica', 'Bárbara de Alencar'],
+  ['Qual revolta popular no Pará ganhou nome por causa das cabanas dos revoltosos?', 'Cabanagem', 'Balaiada', 'Sabinada', 'Praieira'],
+  ['Qual revolta maranhense tem nome ligado a cestos de palha?', 'Balaiada', 'Cabanagem', 'Farroupilha', 'Sabinada'],
+  ['Qual revolta de escravizados muçulmanos aconteceu em Salvador em 1835?', 'Revolta dos Malês', 'Balaiada', 'Sabinada', 'Canudos'],
+  ['Qual revolta paulista de 1932 pediu uma nova Constituição?', 'Revolução Constitucionalista', 'Revolta de 1924', 'Intentona', 'Tenentismo'],
+  ['Qual dia é feriado em São Paulo lembrando a revolução de 1932?', '9 de julho', '25 de janeiro', '20 de novembro', '7 de setembro']
+]);
+
+// Veio da quest "Cangaço, Lampião e Maria Bonita", juntada em 22/12/2026.
+QMAIS('republica', [
+  ['Qual era o nome verdadeiro de Lampião?', 'Virgulino Ferreira da Silva', 'Corisco', 'Antônio Conselheiro', 'Padre Cícero'],
+  ['Qual companheira de Lampião foi a primeira mulher no cangaço?', 'Maria Bonita', 'Dadá', 'Anita Garibaldi', 'Maria Quitéria'],
+  ['Qual cangaceiro loiro era chamado de "Diabo Loiro"?', 'Corisco', 'Lampião', 'Antônio Silvino', 'Jesuíno Brilhante'],
+  ['Como se chamavam as tropas policiais que caçavam os cangaceiros?', 'Volantes', 'Bandeirantes', 'Jagunços', 'Capitães do mato'],
+  ['Qual chapéu de couro em meia-lua era marca dos cangaceiros?', 'Chapéu de couro com abas dobradas', 'Sombrero', 'Boina', 'Cartola'],
+  ['Em qual estado Lampião foi morto, na Grota de Angico, em 1938?', 'Sergipe', 'Pernambuco', 'Bahia', 'Ceará'],
+  ['Em qual estado nasceu Lampião?', 'Pernambuco', 'Bahia', 'Alagoas', 'Paraíba'],
+  ['Qual padre do Juazeiro do Norte deu a Lampião uma patente de "capitão"?', 'Padre Cícero', 'Frei Damião', 'Padre Anchieta', 'Padre Vieira'],
+  ['Qual dança Lampião teria espalhado pelo sertão, segundo a tradição?', 'Xaxado', 'Frevo', 'Samba', 'Maracatu'],
+  ['Qual filme brasileiro de 1953 sobre cangaço ganhou prêmio em Cannes?', 'O Cangaceiro', 'Deus e o Diabo na Terra do Sol', 'Central do Brasil', 'O Pagador de Promessas'],
+  ['Qual cineasta do Cinema Novo fez "Deus e o Diabo na Terra do Sol"?', 'Glauber Rocha', 'Nelson Pereira dos Santos', 'Cacá Diegues', 'Walter Salles'],
+  ['Qual região do Brasil foi o palco do cangaço?', 'Sertão nordestino', 'Pampa gaúcho', 'Amazônia', 'Pantanal']
+]);

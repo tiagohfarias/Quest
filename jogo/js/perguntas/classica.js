@@ -96,3 +96,27 @@ QMAIS('classica', [
   ['Qual compositor de trilhas criou temas de "Star Wars" e "Tubarão"?', 'John Williams', 'Hans Zimmer', 'Ennio Morricone', 'Howard Shore'],
   ['Qual compositor italiano criou trilhas de faroestes como "Três Homens em Conflito"?', 'Ennio Morricone', 'John Williams', 'Nino Rota', 'Vangelis']
 ]);
+
+// Veio da quest "Grandes Compositores", juntada em 22/12/2026.
+QMAIS('classica', [
+  ['Qual compositor continuou compondo depois de ficar surdo?', 'Beethoven', 'Mozart', 'Bach', 'Haydn'],
+  ['Qual compositor escreveu "As Quatro Estações"?', 'Vivaldi', 'Bach', 'Handel', 'Corelli'],
+  ['Qual pianista polonês compôs muitos noturnos e valsas?', 'Chopin', 'Liszt', 'Schumann', 'Debussy'],
+  ['Qual ópera do brasileiro Carlos Gomes tem abertura famosa no rádio?', 'O Guarani', 'Iracema', 'Aida', 'Carmen'],
+  ['Qual sinfonia de Beethoven tem o "Hino à Alegria"?', '9ª Sinfonia', '5ª Sinfonia', '3ª Sinfonia', '7ª Sinfonia'],
+  ['Qual sinfonia começa com o famoso "tã-tã-tã-tããã"?', '5ª de Beethoven', '40ª de Mozart', '9ª de Dvořák', 'Inacabada de Schubert'],
+  ['Qual compositor alemão do barroco escreveu "Tocata e Fuga em Ré Menor"?', 'Bach', 'Handel', 'Telemann', 'Vivaldi'],
+  ['Qual compositor francês escreveu "Clair de Lune"?', 'Debussy', 'Ravel', 'Satie', 'Bizet'],
+  ['Qual peça de Ravel repete o mesmo tema crescendo por 15 minutos?', 'Bolero', 'Pavana', 'La Valse', 'Gymnopédie']
+]);
+
+// Veio da quest "Ópera", juntada em 22/12/2026.
+QMAIS('classica', [
+  ['Quem compôs "Rigoletto" e "Nabucco"?', 'Giuseppe Verdi', 'Giacomo Puccini', 'Gioachino Rossini', 'Richard Wagner'],
+  ['Quem compôs "Madama Butterfly" e "La Bohème"?', 'Giacomo Puccini', 'Giuseppe Verdi', 'Mozart', 'Bizet'],
+  ['Qual tenor italiano ficou famoso cantando "Nessun Dorma"?', 'Luciano Pavarotti', 'Andrea Bocelli', 'Enrico Caruso', 'José Carreras'],
+  ['Qual ópera de Mozart tem a famosa ária da "Rainha da Noite"?', 'A Flauta Mágica', 'Don Giovanni', 'As Bodas de Fígaro', 'Così fan tutte'],
+  ['Qual compositor brasileiro escreveu a ópera "O Guarani"?', 'Carlos Gomes', 'Villa-Lobos', 'Chiquinha Gonzaga', 'Ernesto Nazareth'],
+  ['Qual teatro de Manaus, inaugurado em 1896, recebe ópera?', 'Teatro Amazonas', 'Theatro da Paz', 'Theatro Municipal', 'Teatro José de Alencar'],
+  ['Qual ópera de Rossini tem a abertura muito conhecida do "Fígaro, Fígaro"?', 'O Barbeiro de Sevilha', 'Guilherme Tell', 'Cinderela', 'Otelo']
+]);

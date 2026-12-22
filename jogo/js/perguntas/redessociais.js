@@ -92,3 +92,19 @@ QMAIS('redessociais', [
   ['Qual cantora brasileira é uma das pessoas mais seguidas do Instagram no país?', 'Anitta', 'Ivete Sangalo', 'Marília Mendonça', 'Ludmilla'],
   ['Qual jogador de futebol é a pessoa mais seguida do Instagram no mundo?', 'Cristiano Ronaldo', 'Lionel Messi', 'Neymar', 'Mbappé']
 ]);
+
+// Veio da quest "WhatsApp, E-mail e Mensageiros", juntada em 22/12/2026.
+QMAIS('redessociais', [
+  ['Qual empresa comprou o WhatsApp em 2014?', 'Facebook', 'Google', 'Microsoft', 'Apple'],
+  ['O que significam os dois tracinhos azuis no WhatsApp?', 'Mensagem lida', 'Mensagem enviada', 'Mensagem apagada', 'Erro de envio'],
+  ['Qual mensageiro russo tem canais e um avião de papel como logo?', 'Telegram', 'Signal', 'Viber', 'WeChat'],
+  ['Qual app de mensagens chinês também serve para pagar contas?', 'WeChat', 'Line', 'KakaoTalk', 'Telegram'],
+  ['Qual app de mensagens é o mais popular no Japão?', 'Line', 'WeChat', 'KakaoTalk', 'Viber'],
+  ['Qual mensageiro da Microsoft com bonequinho verde era febre nos anos 2000?', 'MSN Messenger', 'ICQ', 'Skype', 'Yahoo Messenger'],
+  ['Qual mensageiro dos anos 90 fazia "uh-oh" ao receber mensagem?', 'ICQ', 'MSN', 'mIRC', 'AIM'],
+  ['Qual símbolo o engenheiro Ray Tomlinson escolheu para os endereços de e-mail em 1971?', '@', '#', '&', '$'],
+  ['Como se chama o e-mail indesejado de propaganda?', 'Spam', 'Phishing', 'Cookie', 'Bug'],
+  ['O que significa "CC" ao enviar um e-mail?', 'Cópia para outra pessoa', 'Conta corrente', 'Código de confirmação', 'Correio central'],
+  ['Qual serviço de e-mail gratuito do Google foi lançado em 2004?', 'Gmail', 'Hotmail', 'Yahoo Mail', 'Outlook'],
+  ['Qual era o nome do pioneiro e-mail gratuito comprado pela Microsoft em 1997?', 'Hotmail', 'Gmail', 'BOL', 'Zipmail']
+]);

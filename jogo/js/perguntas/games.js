@@ -90,3 +90,33 @@ QMAIS('games', [
   ['Qual console de realidade virtual da Nintendo de 1995 foi um fracasso, todo em vermelho?', 'Virtual Boy', 'Game Boy Color', 'Nintendo 64DD', 'Power Glove'],
   ['Qual console portátil colorido da Sega concorria com o Game Boy?', 'Game Gear', 'Nomad', 'Dreamcast', 'Master System']
 ]);
+
+// Veio da quest "Games e Cultura Gamer BR", juntada em 22/12/2026.
+QMAIS('games', [
+  ['Qual empresa brasileira lançou o Master System e o Mega Drive no país?', 'Tectoy', 'Gradiente', 'Dynacom', 'Polyvox'],
+  ['Qual jogo do Master System estrelava a Turma da Mônica?', 'Mônica no Castelo do Dragão', 'Cebolinha no Mundo Mágico', 'Turma da Mônica Kart', 'Magali e a Melancia'],
+  ['Qual console da Gradiente era um "clone" do Nintendinho?', 'Phantom System', 'Dynavision', 'Top Game', 'Polystation'],
+  ['Qual jogo brasileiro independente tem uma garota com uma vassoura em busca da mãe?', 'Dandara', 'Celeste', 'Horizon Chase', 'Chroma Squad'],
+  ['Qual jogo de corrida brasileiro homenageia os clássicos dos anos 1990?', 'Horizon Chase', 'Top Gear', 'Need for Speed', 'Rush'],
+  ['Qual famosa "lan house" virou hábito nos anos 2000 para jogar em rede?', 'Lan house', 'Fliperama', 'Arcade', 'Cyber café 24h'],
+  ['Qual jogo de futebol japonês foi o mais modificado por fãs brasileiros nos anos 2000?', 'PES (Winning Eleven)', 'FIFA', 'Elifoot', 'Football Manager'],
+  ['Como era chamado o PES modificado com times e jogadores brasileiros?', 'Bomba Patch', 'Brasil Patch', 'Pirata Futebol', 'Mega Futebol'],
+  ['Qual time brasileiro de esports é conhecido pela pantera?', 'FURIA', 'LOUD', 'paiN', 'MIBR'],
+  ['Qual estúdio de Belo Horizonte criou o jogo Dandara?', 'Long Hat House', 'Aquiris', 'Behold Studios', 'Swordtales'],
+  ['Qual jogo brasileiro de gerenciamento de futebol é popular no PC e no celular?', 'Brasfoot', 'Football Manager', 'Elifoot', 'Championship Manager']
+]);
+
+// Veio da quest "Jogos Indie", juntada em 22/12/2026.
+QMAIS('games', [
+  ['Qual jogo indie tem um cavaleiro-inseto em Hallownest?', 'Hollow Knight', 'Ori', 'Celeste', 'Cuphead'],
+  ['Qual jogo com visual de desenho dos anos 1930 é famoso pela dificuldade?', 'Cuphead', 'Hollow Knight', 'Shovel Knight', 'Dead Cells'],
+  ['Qual jogo indie sobre escalar uma montanha trata de ansiedade?', 'Celeste', 'Journey', 'Gris', 'Inside'],
+  ['Qual RPG indie permite não matar ninguém e tem o esqueleto Sans?', 'Undertale', 'Deltarune', 'Omori', 'Earthbound'],
+  ['Qual jogo roguelike tem Zagreus tentando fugir do submundo grego?', 'Hades', 'Dead Cells', 'Spelunky', 'Enter the Gungeon'],
+  ['Qual jogo tem um garotinho chorando e porões cheios de monstros?', 'The Binding of Isaac', 'Little Nightmares', 'Limbo', 'Inside'],
+  ['Qual jogo em preto e branco tem um menino numa floresta perigosa?', 'Limbo', 'Inside', 'Gris', 'Little Nightmares'],
+  ['Qual jogo de cartas roguelike sobe uma torre com decks?', 'Slay the Spire', 'Balatro', 'Inscryption', 'Hearthstone'],
+  ['Qual jogo de pôquer roguelike virou sucesso em 2024?', 'Balatro', 'Slay the Spire', 'Luck be a Landlord', 'Inscryption'],
+  ['Qual jogo brasileiro tem uma heroína que salta entre paredes e tetos?', 'Dandara', 'Celeste', 'Gris', 'Hollow Knight'],
+  ['Qual jogo indie de 2D tem um cavaleiro com pá?', 'Shovel Knight', 'Hollow Knight', 'Blasphemous', 'Owlboy']
+]);

@@ -97,3 +97,26 @@ QMAIS('f1', [
   ['Qual piloto austríaco morreu na classificação do GP de Ímola de 1994, um dia antes de Senna?', 'Roland Ratzenberger', 'Gerhard Berger', 'Karl Wendlinger', 'Niki Lauda'],
   ['Qual instituto foi criado pela família de Senna para ajudar na educação?', 'Instituto Ayrton Senna', 'Fundação Senninha', 'Instituto Velocidade', 'Projeto Capacete']
 ]);
+
+// Veio da quest "Fórmula 1 Hoje", juntada em 22/12/2026.
+QMAIS('f1', [
+  ['Qual piloto britânico igualou o recorde de 7 títulos de Schumacher?', 'Lewis Hamilton', 'Max Verstappen', 'Sebastian Vettel', 'Fernando Alonso'],
+  ['Qual piloto holandês ganhou títulos seguidos pela Red Bull a partir de 2021?', 'Max Verstappen', 'Lando Norris', 'Charles Leclerc', 'Sergio Pérez'],
+  ['Qual equipe italiana é a mais antiga e vitoriosa da F1?', 'Ferrari', 'McLaren', 'Williams', 'Mercedes'],
+  ['Qual corrida de rua é a mais glamourosa da F1?', 'GP de Mônaco', 'GP de Monza', 'GP de Silverstone', 'GP de Las Vegas'],
+  ['Qual dispositivo abre a asa traseira para ultrapassar?', 'DRS', 'KERS', 'ABS', 'Halo'],
+  ['Qual proteção sobre o cockpit foi adotada em 2018 e salvou vidas?', 'Halo', 'DRS', 'Capacete duplo', 'Santo Antônio'],
+  ['Qual piloto espanhol bicampeão voltou a pilotar pela Aston Martin?', 'Fernando Alonso', 'Carlos Sainz', 'Pedro de la Rosa', 'Jaime Alguersuari'],
+  ['Qual bandeira indica o fim da corrida?', 'Quadriculada', 'Vermelha', 'Amarela', 'Azul']
+]);
+
+// Veio da quest "Ayrton Senna e Lendas da F1", juntada em 22/12/2026.
+QMAIS('f1', [
+  ['Quantos títulos mundiais de F1 Ayrton Senna ganhou?', '3', '2', '4', '5'],
+  ['Em qual circuito Senna morreu em 1994?', 'Ímola', 'Monza', 'Mônaco', 'Interlagos'],
+  ['Qual era o apelido de Senna por pilotar bem no molhado?', 'Rei da Chuva', 'Barão Vermelho', 'Professor', 'Leão'],
+  ['Quantas vezes Senna venceu em Mônaco, recorde?', '6', '3', '4', '8'],
+  ['Qual música tocava na TV Globo nas vitórias de Senna?', 'Tema da Vitória', 'Aquarela do Brasil', 'Eu Sei que Vou te Amar', 'Hino Nacional'],
+  ['Qual piloto alemão ganhou 7 títulos, cinco seguidos pela Ferrari?', 'Michael Schumacher', 'Sebastian Vettel', 'Nico Rosberg', 'Niki Lauda'],
+  ['Qual piloto holandês dominou a F1 a partir de 2021?', 'Max Verstappen', 'Charles Leclerc', 'Lando Norris', 'Carlos Sainz']
+]);

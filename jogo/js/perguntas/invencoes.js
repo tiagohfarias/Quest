@@ -94,3 +94,32 @@ QMAIS('invencoes', [
   ['Qual matemático francês inventou uma calculadora mecânica aos 19 anos?', 'Blaise Pascal', 'Descartes', 'Fermat', 'Leibniz'],
   ['Qual inventor criou a máquina analítica, precursora do computador, no século XIX?', 'Charles Babbage', 'Alan Turing', 'Pascal', 'Hollerith']
 ]);
+
+// Veio da quest "Invenções do Dia a Dia", juntada em 22/12/2026.
+QMAIS('invencoes', [
+  ['Qual invenção de 1903 tem uma haste de borracha que limpa o vidro do carro?', 'Limpador de para-brisa', 'Retrovisor', 'Cinto de segurança', 'Airbag'],
+  ['Quem inventou o limpador de para-brisa?', 'Mary Anderson', 'Henry Ford', 'Karl Benz', 'Edison'],
+  ['Qual empresa sueca criou o cinto de segurança de três pontos e liberou a patente?', 'Volvo', 'Saab', 'Ikea', 'Ericsson'],
+  ['Qual invenção dos anos 1870 permite falar à distância por fios?', 'Telefone', 'Telégrafo', 'Rádio', 'Fax'],
+  ['Qual invenção do engenheiro suíço George de Mestral foi inspirada em carrapichos?', 'Velcro', 'Zíper', 'Botão de pressão', 'Fita adesiva'],
+  ['Qual invenção registra o tempo de estacionamento numa máquina na rua?', 'Parquímetro', 'Semáforo', 'Radar', 'Catraca'],
+  ['Em qual cidade foi instalado o primeiro semáforo elétrico, em 1914?', 'Cleveland', 'Londres', 'Paris', 'São Paulo'],
+  ['Qual invenção dos anos 1960 permite sacar dinheiro sem ir ao caixa do banco?', 'Caixa eletrônico', 'Cartão de crédito', 'Pix', 'Cheque'],
+  ['Qual máquina com teclas foi usada por escritores antes do computador?', 'Máquina de escrever', 'Telégrafo', 'Fax', 'Impressora'],
+  ['Qual material adesivo de recados amarelos nasceu de uma cola "fraca" da 3M?', 'Post-it', 'Durex', 'Velcro', 'Clips']
+]);
+
+// Veio da quest "Invenções por Acidente", juntada em 22/12/2026.
+QMAIS('invencoes', [
+  ['Qual antibiótico foi descoberto por causa de um mofo esquecido?', 'Penicilina', 'Aspirina', 'Insulina', 'Vacina'],
+  ['Qual aparelho surgiu quando um chocolate derreteu perto de um radar?', 'Micro-ondas', 'Torradeira', 'Geladeira', 'Forno elétrico'],
+  ['Qual recadinho amarelo surgiu de uma cola que não colava bem?', 'Post-it', 'Durex', 'Etiqueta', 'Cartão'],
+  ['Qual bebida nasceu como xarope de farmácia em Atlanta?', 'Coca-Cola', 'Pepsi', 'Guaraná', 'Fanta'],
+  ['Qual salgadinho surgiu quando um cozinheiro irritado fatiou batatas muito finas?', 'Batata chips', 'Batata palha', 'Pipoca', 'Nachos'],
+  ['Qual material antiaderente de panelas foi descoberto sem querer?', 'Teflon', 'Silicone', 'Alumínio', 'Inox'],
+  ['Qual picolé nasceu quando um menino esqueceu um copo de refresco com palito no frio?', 'Picolé', 'Sorvete', 'Raspadinha', 'Milkshake'],
+  ['Qual corante roxo foi descoberto por um estudante tentando fazer remédio contra malária?', 'Malva', 'Índigo', 'Carmim', 'Anil'],
+  ['Qual biscoito com gotas de chocolate nasceu porque o chocolate não derreteu na massa?', 'Cookie', 'Brownie', 'Waffle', 'Muffin'],
+  ['Qual brinquedo de massinha foi criado primeiro para limpar papel de parede?', 'Play-Doh', 'Slime', 'Lego', 'Amoeba'],
+  ['Qual vidro de segurança surgiu de um frasco que caiu e não estilhaçou?', 'Vidro laminado', 'Vidro temperado', 'Acrílico', 'Cristal']
+]);

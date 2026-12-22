@@ -94,3 +94,110 @@ QMAIS('literatura', [
   ['Qual poeta simbolista catarinense era chamado de "Cisne Negro"?', 'Cruz e Sousa', 'Alphonsus de Guimaraens', 'Olavo Bilac', 'Augusto dos Anjos'],
   ['Qual poeta paraibano escreveu o livro "Eu", com versos sombrios?', 'Augusto dos Anjos', 'Cruz e Sousa', 'Castro Alves', 'Raul de Leoni']
 ]);
+
+// Veio da quest "Clássicos da Literatura", juntada em 22/12/2026.
+QMAIS('literatura', [
+  ['Qual escritor espanhol criou o cavaleiro que luta contra moinhos de vento?', 'Miguel de Cervantes', 'Lope de Vega', 'Gabriel García Márquez', 'Calderón de la Barca'],
+  ['Qual é o fiel escudeiro de Dom Quixote?', 'Sancho Pança', 'Rocinante', 'Dulcineia', 'Lazarilho'],
+  ['Qual escritor colombiano criou a cidade fictícia de Macondo?', 'Gabriel García Márquez', 'Jorge Luis Borges', 'Mario Vargas Llosa', 'Julio Cortázar'],
+  ['Qual autor russo escreveu "Crime e Castigo"?', 'Fiódor Dostoiévski', 'Liev Tolstói', 'Anton Tchekhov', 'Nikolai Gógol'],
+  ['Qual autor russo escreveu "Guerra e Paz"?', 'Liev Tolstói', 'Dostoiévski', 'Pushkin', 'Turguêniev'],
+  ['Quem escreveu "Os Miseráveis"?', 'Victor Hugo', 'Alexandre Dumas', 'Balzac', 'Flaubert'],
+  ['Qual autora escreveu "Orgulho e Preconceito"?', 'Jane Austen', 'Charlotte Brontë', 'Emily Brontë', 'Virginia Woolf'],
+  ['Qual romance de Mary Shelley criou um monstro feito de partes humanas?', 'Frankenstein', 'Drácula', 'O Médico e o Monstro', 'O Retrato de Dorian Gray'],
+  ['Quem escreveu "Drácula"?', 'Bram Stoker', 'Mary Shelley', 'Edgar Allan Poe', 'H. P. Lovecraft'],
+  ['Qual baleia branca Ahab persegue?', 'Moby Dick', 'Willy', 'Free', 'Leviatã'],
+  ['Quem escreveu "O Pequeno Príncipe"?', 'Antoine de Saint-Exupéry', 'Júlio Verne', 'Albert Camus', 'Victor Hugo'],
+  ['Qual poema épico de Homero narra a volta de Ulisses para casa?', 'Odisseia', 'Ilíada', 'Eneida', 'Divina Comédia']
+]);
+
+// Veio da quest "Poesia Brasileira", juntada em 22/12/2026.
+QMAIS('literatura', [
+  ['Qual poeta gaúcho escreveu "Eles passarão... Eu passarinho!"?', 'Mário Quintana', 'Drummond', 'Ferreira Gullar', 'Paulo Leminski'],
+  ['Qual poeta escreveu "O Navio Negreiro"?', 'Castro Alves', 'Gonçalves Dias', 'Cruz e Sousa', 'Sousândrade'],
+  ['Qual poeta escreveu "Ora (direis) ouvir estrelas!"?', 'Olavo Bilac', 'Raimundo Correia', 'Alberto de Oliveira', 'Castro Alves'],
+  ['Qual poetisa escreveu "Ou isto ou aquilo", para crianças?', 'Cecília Meireles', 'Cora Coralina', 'Adélia Prado', 'Hilda Hilst'],
+  ['Qual poetisa goiana começou a publicar perto dos 76 anos?', 'Cora Coralina', 'Cecília Meireles', 'Adélia Prado', 'Gilka Machado'],
+  ['Qual poeta curitibano era mestre dos haicais e da poesia curta?', 'Paulo Leminski', 'Mário Quintana', 'Ferreira Gullar', 'Arnaldo Antunes'],
+  ['Qual poeta é o maior nome do Simbolismo brasileiro, o "Cisne Negro"?', 'Cruz e Sousa', 'Alphonsus de Guimaraens', 'Augusto dos Anjos', 'Olavo Bilac']
+]);
+
+// Veio da quest "Sherlock Holmes", juntada em 22/12/2026.
+QMAIS('literatura', [
+  ['Qual endereço é a casa de Sherlock Holmes em Londres?', '221B Baker Street', '10 Downing Street', '4 Privet Drive', '742 Evergreen Terrace'],
+  ['Qual era a profissão de Arthur Conan Doyle, criador de Sherlock?', 'Médico', 'Policial', 'Advogado', 'Professor'],
+  ['Qual médico é o amigo e narrador das histórias de Sherlock?', 'Dr. Watson', 'Dr. Jekyll', 'Dr. House', 'Dr. Moriarty'],
+  ['Qual é o arqui-inimigo de Sherlock?', 'Professor Moriarty', 'Irene Adler', 'Mycroft', 'Lestrade'],
+  ['Qual mulher é "A Mulher" que enganou Sherlock?', 'Irene Adler', 'Mrs. Hudson', 'Mary Morstan', 'Molly Hooper'],
+  ['Qual é o nome do irmão mais velho e genial de Sherlock?', 'Mycroft', 'Sherrinford', 'Moriarty', 'Lestrade'],
+  ['Qual instrumento Sherlock toca?', 'Violino', 'Piano', 'Flauta', 'Violoncelo'],
+  ['Qual cachoeira suíça é cenário da "morte" de Sherlock com Moriarty?', 'Reichenbach', 'Rhine Falls', 'Staubbach', 'Giessbach'],
+  ['Qual livro de Sherlock tem um cão monstruoso num pântano?', 'O Cão dos Baskervilles', 'Um Estudo em Vermelho', 'O Signo dos Quatro', 'O Vale do Medo'],
+  ['Qual ator interpretou Sherlock nos filmes de Guy Ritchie?', 'Robert Downey Jr.', 'Benedict Cumberbatch', 'Jude Law', 'Henry Cavill'],
+  ['Qual frase famosa é atribuída a Sherlock, apesar de não estar nos livros assim?', '"Elementar, meu caro Watson"', '"Vamos ao trabalho"', '"Eu sei tudo"', '"O jogo começou"'],
+  ['Qual policial da Scotland Yard sempre pede ajuda a Sherlock?', 'Inspetor Lestrade', 'Inspetor Clouseau', 'Comissário Gordon', 'Inspetor Japp']
+]);
+
+// Veio da quest "Agatha Christie e Mistério", juntada em 22/12/2026.
+QMAIS('literatura', [
+  ['Qual detetive tem as famosas "pequenas células cinzentas"?', 'Hercule Poirot', 'Sherlock Holmes', 'Maigret', 'Columbo'],
+  ['Qual senhora detetive de aldeia foi criada por Agatha Christie?', 'Miss Marple', 'Jessica Fletcher', 'Nancy Drew', 'Mrs. Hudson'],
+  ['Qual livro de Christie se passa num trem preso na neve?', 'Assassinato no Expresso do Oriente', 'Morte no Nilo', 'E Não Sobrou Nenhum', 'O Assassinato de Roger Ackroyd'],
+  ['Qual livro de Christie tem dez pessoas presas numa ilha?', 'E Não Sobrou Nenhum', 'Morte no Nilo', 'A Ratoeira', 'Cai o Pano'],
+  ['Qual peça de Christie está em cartaz em Londres desde 1952?', 'A Ratoeira', 'Testemunha de Acusação', 'A Teia de Aranha', 'Cartas na Mesa'],
+  ['Qual é o apelido de Agatha Christie?', 'Rainha do Crime', 'Dama de Ferro', 'Rainha do Mistério Gótico', 'Mãe do Suspense'],
+  ['Qual detetive francês de cachimbo foi criado por Georges Simenon?', 'Maigret', 'Poirot', 'Lupin', 'Clouseau'],
+  ['Qual ladrão de casaca francês foi criado por Maurice Leblanc?', 'Arsène Lupin', 'Fantomas', 'Rafles', 'Maigret'],
+  ['Qual autor sueco escreveu a trilogia "Millennium"?', 'Stieg Larsson', 'Henning Mankell', 'Jo Nesbø', 'Camilla Läckberg'],
+  ['Qual autor escreveu "O Código Da Vinci"?', 'Dan Brown', 'John Grisham', 'Sidney Sheldon', 'Ken Follett'],
+  ['Qual professor de simbologia é herói de Dan Brown?', 'Robert Langdon', 'Indiana Jones', 'Jack Ryan', 'Harry Bosch'],
+  ['Qual livro de mistério de Gillian Flynn virou filme com Ben Affleck?', 'Garota Exemplar', 'A Garota no Trem', 'Objetos Cortantes', 'Lugares Escuros']
+]);
+
+// Veio da quest "Stephen King e Terror nos Livros", juntada em 22/12/2026.
+QMAIS('literatura', [
+  ['Qual palhaço assustador aparece em "It: A Coisa"?', 'Pennywise', 'Coringa', 'Chucky', 'Twisty'],
+  ['Em qual cidade fictícia se passa "It"?', 'Derry', 'Castle Rock', 'Hawkins', 'Salem\'s Lot'],
+  ['Qual livro de King se passa no Hotel Overlook?', 'O Iluminado', 'Carrie', 'Misery', 'Cemitério Maldito'],
+  ['Stephen King: qual adolescente com poderes telecinéticos se vinga no baile?', 'Carrie', 'Eleven', 'Matilda', 'Firestarter'],
+  ['Qual escritora criou "Frankenstein"?', 'Mary Shelley', 'Anne Rice', 'Shirley Jackson', 'Ann Radcliffe'],
+  ['Qual escritor irlandês criou "Drácula"?', 'Bram Stoker', 'Oscar Wilde', 'Sheridan Le Fanu', 'Edgar Allan Poe'],
+  ['Qual escritor americano escreveu "O Corvo" e "O Gato Preto"?', 'Edgar Allan Poe', 'H.P. Lovecraft', 'Nathaniel Hawthorne', 'Washington Irving'],
+  ['Qual criatura cósmica de tentáculos foi criada por Lovecraft?', 'Cthulhu', 'Kraken', 'Leviatã', 'Godzilla'],
+  ['Qual escritora escreveu "Entrevista com o Vampiro"?', 'Anne Rice', 'Stephenie Meyer', 'Mary Shelley', 'Charlaine Harris'],
+  ['Qual livro de King tem uma fã que prende seu escritor favorito?', 'Misery', 'O Iluminado', 'Christine', 'Cujo'],
+  ['Qual carro assassino é personagem de King?', 'Christine', 'Herbie', 'KITT', 'Eleanor'],
+  ['Qual série de King gira em torno de Roland e a Torre Negra?', 'A Torre Negra', 'O Talismã', 'A Dança da Morte', 'Sob a Redoma']
+]);
+
+// Veio da quest "Best-sellers Mundiais", juntada em 22/12/2026.
+QMAIS('literatura', [
+  ['Qual livro de Paulo Coelho é um dos mais traduzidos do mundo?', 'O Alquimista', 'Brida', 'Veronika Decide Morrer', 'O Diário de um Mago'],
+  ['Qual pastor andaluz procura um tesouro em "O Alquimista"?', 'Santiago', 'Diego', 'Pedro', 'Manuel'],
+  ['Qual saga de vampiros com Bella e Edward foi fenômeno nos anos 2000?', 'Crepúsculo', 'Diários do Vampiro', 'True Blood', 'Anne Rice'],
+  ['Qual saga de Suzanne Collins tem Katniss Everdeen?', 'Jogos Vorazes', 'Divergente', 'Maze Runner', 'A Seleção'],
+  ['Qual livro de John Green tem um romance entre jovens com câncer?', 'A Culpa É das Estrelas', 'Quem É Você, Alasca?', 'Cidades de Papel', 'Extraordinário'],
+  ['Qual livro de Anne Frank é o diário de uma menina escondida dos nazistas?', 'O Diário de Anne Frank', 'A Menina que Roubava Livros', 'O Menino do Pijama Listrado', 'Maus'],
+  ['Qual livro de Yuval Harari conta a história da humanidade?', 'Sapiens', 'Homo Deus', 'Armas, Germes e Aço', 'Cosmos'],
+  ['Qual livro de autoajuda de Dale Carnegie fala de fazer amigos?', 'Como Fazer Amigos e Influenciar Pessoas', 'O Poder do Hábito', 'Pai Rico, Pai Pobre', 'O Segredo'],
+  ['Qual livro de finanças compara dois pais com visões diferentes de dinheiro?', 'Pai Rico, Pai Pobre', 'O Homem Mais Rico da Babilônia', 'Os Segredos da Mente Milionária', 'Do Mil ao Milhão'],
+  ['Qual autora de "Os Sete Maridos de Evelyn Hugo" é sucesso no BookTok?', 'Taylor Jenkins Reid', 'Colleen Hoover', 'Sally Rooney', 'Emily Henry'],
+  ['Qual autora de "É Assim que Acaba" dominou as listas nos anos 2020?', 'Colleen Hoover', 'Taylor Jenkins Reid', 'Sarah J. Maas', 'Jojo Moyes'],
+  ['Qual livro de Khaled Hosseini se passa no Afeganistão, sobre pipas?', 'O Caçador de Pipas', 'A Cidade do Sol', 'O Silêncio das Montanhas', 'Persépolis']
+]);
+
+// Veio da quest "Fantasia nos Livros", juntada em 22/12/2026.
+QMAIS('literatura', [
+  ['Qual autor escreveu "As Crônicas de Gelo e Fogo", base de Game of Thrones?', 'George R. R. Martin', 'Tolkien', 'Brandon Sanderson', 'Patrick Rothfuss'],
+  ['Qual autor criou a Terra-média?', 'J. R. R. Tolkien', 'C. S. Lewis', 'Terry Pratchett', 'Ursula K. Le Guin'],
+  ['Qual era a profissão de Tolkien?', 'Professor de línguas antigas em Oxford', 'Médico', 'Soldado de carreira', 'Jornalista'],
+  ['Qual autor britânico escreveu a série cômica "Discworld", um mundo sobre quatro elefantes?', 'Terry Pratchett', 'Neil Gaiman', 'Douglas Adams', 'Tolkien'],
+  ['Qual livro de Douglas Adams diz que a resposta para tudo é 42?', 'O Guia do Mochileiro das Galáxias', 'Duna', 'Fundação', 'Neuromancer'],
+  ['Qual autor escreveu "Duna", com o planeta desértico Arrakis?', 'Frank Herbert', 'Isaac Asimov', 'Arthur C. Clarke', 'Philip K. Dick'],
+  ['Qual autor criou as Três Leis da Robótica?', 'Isaac Asimov', 'Arthur C. Clarke', 'Ray Bradbury', 'H. G. Wells'],
+  ['Qual autor escreveu "Coraline" e "Deuses Americanos"?', 'Neil Gaiman', 'Stephen King', 'Terry Pratchett', 'Rick Riordan'],
+  ['Qual autor americano escreveu "Percy Jackson", com deuses gregos atuais?', 'Rick Riordan', 'J. K. Rowling', 'Christopher Paolini', 'Neil Gaiman'],
+  ['Qual autora americana criou "Jogos Vorazes"?', 'Suzanne Collins', 'Veronica Roth', 'Stephenie Meyer', 'Cassandra Clare'],
+  ['Qual autor polonês criou o bruxo Geralt de Rívia?', 'Andrzej Sapkowski', 'Stanisław Lem', 'Tolkien', 'Brandon Sanderson'],
+  ['Qual autor brasileiro escreveu a fantasia "A Batalha do Apocalipse"?', 'Eduardo Spohr', 'Raphael Draccon', 'André Vianco', 'Paulo Coelho']
+]);

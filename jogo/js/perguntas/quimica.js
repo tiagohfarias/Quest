@@ -94,3 +94,17 @@ QMAIS('quimica', [
   ['Qual é a unidade de quantidade de matéria na química?', 'Mol', 'Grama', 'Litro', 'Joule'],
   ['Qual é o valor aproximado do número de Avogadro?', '6,02 × 10²³', '3 × 10⁸', '9,8', '1,6 × 10⁻¹⁹']
 ]);
+
+// Veio da quest "Química do Dia a Dia", juntada em 22/12/2026.
+QMAIS('quimica', [
+  ['Qual é a fórmula química do sal de cozinha?', 'NaCl', 'H₂O', 'CO₂', 'NaOH'],
+  ['Qual gás faz o bolo crescer com o fermento?', 'Gás carbônico', 'Oxigênio', 'Hidrogênio', 'Nitrogênio'],
+  ['Por que a maçã cortada escurece?', 'Por oxidação', 'Por falta de água', 'Por causa da luz', 'Por bactérias'],
+  ['O que o limão faz com a maçã cortada?', 'Retarda o escurecimento', 'Acelera o escurecimento', 'Deixa azul', 'Derrete'],
+  ['O vinagre é ácido ou básico?', 'Ácido', 'Básico', 'Neutro', 'Depende da cor'],
+  ['O que acontece ao misturar vinagre e bicarbonato?', 'Libera gás e faz espuma', 'Congela', 'Pega fogo', 'Vira sal sólido'],
+  ['Qual elemento dá a cor vermelha aos fogos de artifício?', 'Estrôncio', 'Sódio', 'Cobre', 'Bário'],
+  ['Qual elemento dá a cor verde aos fogos de artifício?', 'Bário', 'Estrôncio', 'Sódio', 'Lítio'],
+  ['Por que o gelo boia na água?', 'Porque é menos denso que a água líquida', 'Porque tem ar dentro sempre', 'Porque é mais pesado', 'Por causa do sal'],
+  ['O que é a ferrugem?', 'Óxido de ferro', 'Fungo', 'Sujeira', 'Tinta velha']
+]);

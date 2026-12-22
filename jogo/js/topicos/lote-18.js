@@ -210,20 +210,6 @@ QTOPICOS([
     ['Qual é a copa mais antiga do mundo, disputada na Inglaterra?', 'FA Cup', 'Copa da Liga', 'Community Shield', 'Premier League'],
     ['Qual dupla de clubes faz o clássico de Merseyside?', 'Liverpool e Everton', 'Arsenal e Tottenham', 'United e City', 'Chelsea e Fulham']
   ] },
-  { id: 'realbarca', name: 'Real Madrid e Barcelona', cat: 'esportes', color: '#5B4B8A', icon: 'soccer-ball', titles: ['Torcedor', 'Sócio', 'Culé ou Merengue', 'Galáctico', 'Ídolo do Clássico', 'El Clásico'], q: [
-    ['Como se chama o clássico entre Real Madrid e Barcelona?', 'El Clásico', 'Derby Madrileño', 'Clássico Catalão', 'Superclássico'],
-    ['Qual é o estádio do Real Madrid?', 'Santiago Bernabéu', 'Camp Nou', 'Metropolitano', 'Mestalla'],
-    ['Qual é o estádio do Barcelona?', 'Camp Nou (Spotify Camp Nou)', 'Bernabéu', 'San Mamés', 'Anoeta'],
-    ['Como eram chamados os astros contratados pelo Real nos anos 2000?', 'Galácticos', 'Invencíveis', 'Dream Team', 'Imortais'],
-    ['Qual é o lema do Barcelona?', 'Més que un club', 'Hala Madrid', 'You\'ll never walk alone', 'Mia san mia'],
-    ['Qual técnico criou o "tiki-taka" no Barça de 2008 a 2012?', 'Pep Guardiola', 'Luis Enrique', 'Frank Rijkaard', 'Johan Cruyff'],
-    ['Qual brasileiro foi ovacionado pela torcida do Real no Bernabéu em 2005, jogando pelo Barça?', 'Ronaldinho Gaúcho', 'Neymar', 'Rivaldo', 'Romário'],
-    ['Qual trio de ataque Barça tinha Messi, Suárez e Neymar?', 'MSN', 'BBC', 'MNM', 'Tridente de Ouro'],
-    ['Qual era o trio do Real com Benzema, Bale e Cristiano?', 'BBC', 'MSN', 'BCR', 'Trio Galáctico'],
-    ['Qual brasileiro do Real Madrid ganhou o prêmio The Best da FIFA em 2024?', 'Vinícius Júnior', 'Rodrygo', 'Casemiro', 'Marcelo'],
-    ['Qual lateral brasileiro foi capitão do Real Madrid e ganhou 5 Champions?', 'Marcelo', 'Roberto Carlos', 'Cafu', 'Daniel Alves'],
-    ['Qual é a academia de base famosa do Barcelona?', 'La Masia', 'La Fábrica', 'Valdebebas', 'Lezama']
-  ] },
   { id: 'selecaobr', name: 'Seleção Brasileira', cat: 'esportes', color: '#E0C21E', icon: 'flag-banner', titles: ['Torcedor', 'Vestindo a Amarelinha', 'Convocado', 'Titular', 'Capitão', 'Pentacampeão'], q: [
     ['Quantas Copas do Mundo o Brasil ganhou?', '5', '4', '6', '3'],
     ['Em quais anos o Brasil foi campeão mundial?', '1958, 1962, 1970, 1994 e 2002', '1950, 1958, 1970, 1994 e 2002', '1958, 1966, 1970, 1994 e 2006', '1962, 1970, 1982, 1994 e 2002'],

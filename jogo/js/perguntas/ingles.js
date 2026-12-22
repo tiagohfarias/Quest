@@ -103,3 +103,29 @@ QMAIS('ingles', [
   ['Qual é a cor "purple"?', 'Roxo', 'Rosa', 'Marrom', 'Cinza'],
   ['Qual é a cor "brown"?', 'Marrom', 'Bronze', 'Preto', 'Laranja']
 ]);
+
+// Veio da quest "Falsos Amigos", juntada em 22/12/2026.
+QMAIS('ingles', [
+  ['O que significa "push" escrito numa porta em inglês?', 'Empurre', 'Puxe', 'Pare', 'Saia'],
+  ['O que significa "embarrassed" em inglês?', 'Envergonhado', 'Embaraçado de cabelo', 'Grávida', 'Embarcado'],
+  ['O que significa "embarazada" em espanhol?', 'Grávida', 'Envergonhada', 'Embaraçada', 'Embarcada'],
+  ['O que significa "rato" em espanhol?', 'Um momento, um tempinho', 'Rato, o animal', 'Ratoeira', 'Raiva'],
+  ['O que significa "borracha" em espanhol?', 'Bêbada', 'Borracha de apagar', 'Pneu', 'Chiclete'],
+  ['O que significa "salir" em espanhol?', 'Sair', 'Salgar', 'Sujar', 'Saltar']
+]);
+
+// Veio da quest "Inglês Britânico x Americano", juntada em 22/12/2026.
+QMAIS('ingles', [
+  ['Como os britânicos chamam o elevador, que nos EUA é "elevator"?', 'Lift', 'Hoist', 'Raiser', 'Climber'],
+  ['Como os britânicos chamam as batatas fritas finas, que nos EUA são "fries"?', 'Chips', 'Crisps', 'Wedges', 'Spuds'],
+  ['Como os britânicos chamam as batatinhas de pacote, que nos EUA são "chips"?', 'Crisps', 'Chips', 'Fries', 'Snacks'],
+  ['Como os britânicos chamam o apartamento, que nos EUA é "apartment"?', 'Flat', 'Home', 'Suite', 'Loft'],
+  ['Como os britânicos chamam o caminhão, que nos EUA é "truck"?', 'Lorry', 'Van', 'Wagon', 'Carrier'],
+  ['Como os americanos chamam o metrô, que em Londres é "underground" ou "tube"?', 'Subway', 'Metro', 'Railway', 'Train'],
+  ['Como os britânicos chamam a fila, que nos EUA é "line"?', 'Queue', 'Row', 'Wait', 'Stand'],
+  ['Como os britânicos chamam o celular, que nos EUA é "cell phone"?', 'Mobile', 'Handy', 'Portable', 'Cellular'],
+  ['Como os americanos escrevem a palavra britânica "colour"?', 'Color', 'Colur', 'Coloure', 'Kolor'],
+  ['Como os britânicos chamam o futebol que os americanos chamam de "soccer"?', 'Football', 'Rugby', 'Kickball', 'Gridiron'],
+  ['Como os britânicos chamam as férias, que nos EUA são "vacation"?', 'Holiday', 'Break', 'Leave', 'Trip'],
+  ['Como os britânicos chamam o banheiro, de forma informal?', 'Loo', 'Restroom', 'Bathroom', 'John']
+]);

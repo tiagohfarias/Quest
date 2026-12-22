@@ -94,3 +94,50 @@ QMAIS('portugues', [
   ['Qual frase usa corretamente a conjunção "mas"?', 'Eu queria ir, mas choveu', 'Eu queria ir, mais choveu', 'Eu queria ir, más choveu', 'Eu queria ir, mais porém choveu'],
   ['Qual frase usa corretamente o verbo "ver" no futuro do subjuntivo?', 'Se eu vir você amanhã, te aviso', 'Se eu ver você amanhã, te aviso', 'Se eu vê você amanhã, te aviso', 'Se eu vi você amanhã, te aviso']
 ]);
+
+// Veio da quest "Ortografia e Gramática Divertida", juntada em 22/12/2026.
+QMAIS('portugues', [
+  ['Qual é a grafia correta da palavra que indica algo fora da regra?', 'Exceção', 'Excessão', 'Esceção', 'Exseção'],
+  ['Qual é a grafia correta de uma festa que ajuda instituições de caridade?', 'Beneficente', 'Beneficiente', 'Beneficinte', 'Benificente'],
+  ['Quando se usa "mas" (sem i)?', 'Para indicar oposição, como "porém"', 'Para indicar quantidade', 'Nunca', 'Só em perguntas'],
+  ['Qual "porquê" se usa no fim de uma pergunta, como em "Você foi, por quê?"', 'Por quê', 'Porque', 'Porquê', 'Por que'],
+  ['Qual é o plural de "mão"?', 'Mãos', 'Mães', 'Mões', 'Mãoses'],
+  ['Qual é o plural de "pão"?', 'Pães', 'Pãos', 'Pões', 'Pãoses'],
+  ['Qual sinal indica crase?', 'Acento grave', 'Acento agudo', 'Til', 'Trema'],
+  ['Qual sinal foi abolido no português pelo Acordo Ortográfico de 2009?', 'Trema', 'Til', 'Cedilha', 'Crase'],
+  ['Qual palavra é proparoxítona?', 'Lâmpada', 'Café', 'Mesa', 'Jacaré'],
+  ['O que é um substantivo?', 'Palavra que dá nome a seres e coisas', 'Palavra de ação', 'Palavra que liga frases', 'Exclamação'],
+  ['O que é um verbo?', 'Palavra que indica ação ou estado', 'Nome de coisa', 'Qualidade', 'Número']
+]);
+
+// Veio da quest "Sinônimos, Antônimos e Parônimos", juntada em 22/12/2026.
+QMAIS('portugues', [
+  ['Qual é um sinônimo de "feliz"?', 'Contente', 'Triste', 'Cansado', 'Bravo'],
+  ['Qual é o antônimo de "corajoso"?', 'Covarde', 'Valente', 'Ousado', 'Destemido'],
+  ['Qual é um sinônimo de "exausto"?', 'Esgotado', 'Animado', 'Descansado', 'Faminto'],
+  ['Qual é o antônimo de "efêmero"?', 'Duradouro', 'Breve', 'Rápido', 'Frágil'],
+  ['Qual é a diferença entre "cumprimento" e "comprimento"?', 'Saudação e medida', 'São iguais', 'Medida e saudação', 'Ambos são medidas'],
+  ['Qual palavra significa "chamar a atenção, sobressair"?', 'Destacar', 'Descartar', 'Despertar', 'Desatar'],
+  ['Qual é a diferença entre "mal" e "mau"?', '"Mau" é o contrário de bom; "mal", de bem', 'São iguais', '"Mal" é adjetivo sempre', '"Mau" é advérbio'],
+  ['O que são palavras homônimas?', 'Iguais na escrita ou som, mas com sentidos diferentes', 'Sinônimas', 'Antônimas', 'Estrangeiras'],
+  ['Qual é a diferença entre "sessão" e "seção"?', 'Sessão é reunião; seção é divisão', 'São iguais', 'Seção é reunião', 'Sessão é divisão'],
+  ['Qual é um sinônimo de "célere"?', 'Rápido', 'Lento', 'Famoso', 'Celeste'],
+  ['Qual é o antônimo de "ascender"?', 'Descer', 'Subir', 'Acender', 'Apagar'],
+  ['Qual é a diferença entre "acender" e "ascender"?', 'Acender é pôr fogo; ascender é subir', 'São iguais', 'Ascender é pôr fogo', 'Ambos significam subir']
+]);
+
+// Veio da quest "Coletivos e Curiosidades da Língua", juntada em 22/12/2026.
+QMAIS('portugues', [
+  ['Qual é o coletivo de camelos?', 'Cáfila', 'Matilha', 'Manada', 'Récua'],
+  ['Qual é o coletivo de peixes?', 'Cardume', 'Bando', 'Enxame', 'Rebanho'],
+  ['Qual é o coletivo de abelhas?', 'Enxame', 'Colmeia de voo', 'Revoada', 'Nuvem'],
+  ['Qual é o coletivo de cães?', 'Matilha', 'Alcateia', 'Plantel', 'Récua'],
+  ['Qual é o coletivo de estrelas?', 'Constelação', 'Galáxia', 'Arquipélago', 'Penca'],
+  ['Qual é o coletivo de ilhas?', 'Arquipélago', 'Constelação', 'Cordilheira', 'Penca'],
+  ['Qual é o coletivo de montanhas em linha?', 'Cordilheira', 'Serrania', 'Arquipélago', 'Cume'],
+  ['Qual é o coletivo de bananas?', 'Penca (ou cacho)', 'Molho', 'Feixe', 'Ramalhete'],
+  ['Qual é o coletivo de músicos?', 'Banda ou orquestra', 'Elenco', 'Tripulação', 'Plateia'],
+  ['Qual é o coletivo de navios?', 'Frota (ou esquadra)', 'Cardume', 'Comboio de trem', 'Flotilha de aviões'],
+  ['Qual é o coletivo de bois?', 'Boiada', 'Récua', 'Vara', 'Fato'],
+  ['Qual é o coletivo de flores?', 'Ramalhete ou buquê', 'Feixe', 'Cacho', 'Penca']
+]);
