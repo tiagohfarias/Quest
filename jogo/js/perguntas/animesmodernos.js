@@ -68,3 +68,33 @@ QMAIS('animesmodernos', [
   ['Qual filme de Makoto Shinkai tem dois jovens que trocam de corpo?', 'Your Name', 'Suzume', 'O Tempo com Você', '5 Centímetros por Segundo'],
   ['Qual filme de Hayao Miyazaki tem a menina Chihiro em uma casa de banhos?', 'A Viagem de Chihiro', 'Meu Amigo Totoro', 'Ponyo', 'Princesa Mononoke']
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('animesmodernos', [
+  ['Qual gigante Eren consegue virar?', 'Titã de Ataque', 'Titã Bestial', 'Titã Colossal', 'Titã Fêmea'],
+  ['Quem é o Titã Blindado?', 'Reiner', 'Bertholdt', 'Zeke', 'Porco'],
+  ['Quem é a Titã Fêmea?', 'Annie', 'Ymir', 'Historia', 'Pieck'],
+  ['O que Eren guardava pendurado no pescoço?', 'A chave do porão', 'Um anel', 'Uma foto', 'Um apito'],
+  ['Qual equipamento os soldados usam para voar entre prédios?', 'DMT (manobra tridimensional)', 'Jetpack', 'Asas de pano', 'Vassouras'],
+  ['Qual era o nome do reino ou povo de Eren fora das muralhas?', 'Eldianos', 'Marleyanos', 'Azumabitos', 'Asgardianos'],
+  ['Qual objeto Ryuk deixou cair na Terra?', 'Um caderno', 'Uma caneta', 'Uma maçã', 'Um espelho'],
+  ['Quem ama Light e tem os olhos de shinigami?', 'Misa', 'Naomi', 'Sayu', 'Rem'],
+  ['Qual é o nome verdadeiro de Kira?', 'Light Yagami', 'Soichiro', 'Teru Mikami', 'Touta Matsuda'],
+  ['Qual respiração Tanjiro aprende primeiro?', 'Da Água', 'Do Fogo', 'Do Trovão', 'Do Vento'],
+  ['Qual dança Tanjiro herdou do pai?', 'Hinokami Kagura', 'Dança da Chuva', 'Dança do Leão', 'Kabuki'],
+  ['Quem é a Hashira do Amor?', 'Mitsuri', 'Shinobu', 'Kanao', 'Tamayo'],
+  ['Quem é a Hashira dos Insetos?', 'Shinobu', 'Mitsuri', 'Kanae', 'Daki'],
+  ['Qual oni luta contra Rengoku depois do trem?', 'Akaza', 'Enmu', 'Rui', 'Gyutaro'],
+  ['Em qual lugar iluminado se passa o arco de Tengen Uzui?', 'Distrito do Entretenimento', 'Vila dos Ferreiros', 'Monte Natagumo', 'Castelo Infinito'],
+  ['Qual técnica de Gojo impede que o toquem?', 'Infinito', 'Chamas Negras', 'Domínio Zero', 'Trovão'],
+  ['O que Gojo mostra ao tirar a venda?', 'Os Seis Olhos', 'Uma cicatriz', 'Três pupilas', 'Olhos vermelhos'],
+  ['Qual maldição de rosto costurado é inimiga de Yuji?', 'Mahito', 'Jogo', 'Hanami', 'Choso'],
+  ['Qual panda luta em "Jujutsu Kaisen"?', 'Panda', 'Bond', 'Bepo', 'Kuma'],
+  ['Quem fala só com nomes de recheio de bolinho?', 'Toge Inumaki', 'Maki', 'Yuta', 'Todo'],
+  ['Qual vilão de mãos no rosto odeia All Might?', 'Shigaraki', 'Dabi', 'Toga', 'Stain'],
+  ['Qual aluna de "My Hero Academia" flutua objetos?', 'Uraraka', 'Asui', 'Yaoyorozu', 'Jiro'],
+  ['Qual herói cansado é o professor de Midoriya?', 'Aizawa', 'Present Mic', 'Endeavor', 'Hawks'],
+  ['Qual personagem baixinho e azedo grita com Midoriya, seu amigo de infância?', 'Bakugo', 'Todoroki', 'Mineta', 'Iida'],
+  ['Qual cientista louco fundiu a filha Nina com um cachorro?', 'Shou Tucker', 'Hohenheim', 'Kimblee', 'Father'],
+  ['Qual coronel usa luvas que criam fogo em "Fullmetal"?', 'Roy Mustang', 'Maes Hughes', 'Alex Armstrong', 'King Bradley']
+]);

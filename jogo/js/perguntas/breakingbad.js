@@ -92,3 +92,8 @@ QMAIS('breakingbad', [
   ['Qual atriz faz Skyler?', 'Anna Gunn', 'Betsy Brandt', 'Krysten Ritter', 'Rhea Seehorn'],
   ['Quantos Emmys Bryan Cranston ganhou como Walter?', '4', '1', '2', '6']
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('breakingbad', [
+  ['Qual cor de camisa Jesse e Walter usam no superlaboratório?', 'Macacão amarelo', 'Avental branco', 'Jaleco azul', 'Terno preto']
+]);

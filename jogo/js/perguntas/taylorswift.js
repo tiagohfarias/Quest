@@ -38,3 +38,62 @@ QMAIS('taylorswift', [
   ['Em qual musical de gatos Taylor atuou em 2019?', 'Cats', 'Rent', 'Chicago', 'Hamilton'],
   ['Qual personagem animada Taylor dublou em um filme do Dr. Seuss?', 'Audrey, em "O Lorax"', 'Cindy Lou, em "O Grinch"', 'Horton, em "Horton"', 'Thing, em "O Gato"']
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('taylorswift', [
+  ['Em qual instrumento Taylor aprendeu suas primeiras músicas?', 'Violão', 'Bateria', 'Trompete', 'Harpa']
+]);
+
+// Escritas em 22/12/2026.
+QMAIS('taylorswift', [
+  ['Qual foi o primeiro álbum de Taylor?', 'Taylor Swift', 'Fearless', 'Speak Now', 'Red'],
+  ['Em que ano saiu o primeiro álbum de Taylor?', '2006', '2010', '2003', '2012'],
+  ['Qual álbum ganhou o Grammy de Álbum do Ano em 2010?', 'Fearless', '1989', 'Speak Now', 'Red'],
+  ['Qual álbum ganhou o Grammy de Álbum do Ano em 2021?', 'Folklore', 'Evermore', 'Lover', 'Midnights'],
+  ['Qual álbum ganhou o Grammy de Álbum do Ano em 2024?', 'Midnights', 'Folklore', '1989', 'Lover'],
+  ['Qual álbum Taylor escreveu sozinha, em 2010?', 'Speak Now', 'Fearless', 'Red', 'Lover'],
+  ['Qual álbum de 2017 marcou a volta depois de polêmicas?', 'Reputation', 'Lover', '1989', 'Red'],
+  ['Qual álbum de 2019 tem capa de nuvens coloridas?', 'Lover', 'Reputation', 'Midnights', 'Fearless'],
+  ['Qual foi o primeiro álbum regravado, em 2021?', 'Fearless', 'Red', '1989', 'Speak Now'],
+  ['Qual foi o segundo álbum regravado, em 2021?', 'Red', '1989', 'Speak Now', 'Reputation'],
+  ['Qual cor é ligada à era "Speak Now"?', 'Roxo', 'Verde', 'Vermelho', 'Preto'],
+  ['Qual cor é ligada à era "Fearless"?', 'Dourado', 'Azul', 'Rosa', 'Preto'],
+  ['Qual cor é ligada à era "1989"?', 'Azul-claro', 'Roxo', 'Verde', 'Marrom'],
+  ['Qual cor é ligada ao primeiro álbum?', 'Verde', 'Preto', 'Rosa', 'Cinza'],
+  ['Quantas eras aparecem no palco da Eras Tour, em média?', '10', '3', '5', '20'],
+  ['Em que cidade começou a Eras Tour, em março de 2023?', 'Glendale', 'Nashville', 'Nova York', 'Los Angeles'],
+  ['Em que cidade terminou a Eras Tour, em dezembro de 2024?', 'Vancouver', 'Toronto', 'Londres', 'Miami'],
+  ['Quanto a Eras Tour arrecadou, aproximadamente?', '2 bilhões de dólares', '200 milhões de dólares', '500 milhões de dólares', '10 bilhões de dólares'],
+  ['Qual filme de show Taylor levou aos cinemas em 2023?', 'The Eras Tour', 'Miss Americana', 'Folklore Sessions', '1989 World Tour'],
+  ['Qual documentário da Netflix de 2020 mostra a vida de Taylor?', 'Miss Americana', 'The Eras Tour', 'Blondie', 'Swift'],
+  ['Quem dirigiu o curta de "All Too Well"?', 'A própria Taylor', 'Sofia Coppola', 'Greta Gerwig', 'Spike Jonze'],
+  ['Quais atores estão no curta de "All Too Well"?', 'Sadie Sink e Dylan O\'Brien', 'Millie Bobby Brown e Finn Wolfhard', 'Zendaya e Tom Holland', 'Emma Stone e Ryan Gosling'],
+  ['Qual peça de roupa é símbolo de "All Too Well"?', 'Um cachecol vermelho', 'Um chapéu preto', 'Uma luva', 'Uma bota'],
+  ['Qual ator é ligado pelos fãs à música "All Too Well"?', 'Jake Gyllenhaal', 'Joe Alwyn', 'Tom Hiddleston', 'John Mayer'],
+  ['Qual cantor é ligado pelos fãs a "Dear John"?', 'John Mayer', 'Harry Styles', 'Joe Jonas', 'Calvin Harris'],
+  ['Qual Jonas namorou Taylor em 2008?', 'Joe', 'Nick', 'Kevin', 'Frankie'],
+  ['Qual ator de Loki namorou Taylor em 2016?', 'Tom Hiddleston', 'Chris Hemsworth', 'Joe Alwyn', 'Taylor Lautner'],
+  ['Qual DJ escocês namorou Taylor?', 'Calvin Harris', 'David Guetta', 'Zedd', 'Diplo'],
+  ['Qual vocalista do The 1975 namorou Taylor em 2023?', 'Matty Healy', 'Alex Turner', 'Chris Martin', 'Brendon Urie'],
+  ['Quem participa de "Fortnight" com Taylor?', 'Post Malone', 'Ed Sheeran', 'Drake', 'The Weeknd'],
+  ['Quem participa de "Exile" com Taylor?', 'Bon Iver', 'Hozier', 'Ed Sheeran', 'The National'],
+  ['Quem participa de "Snow on the Beach" com Taylor?', 'Lana Del Rey', 'Phoebe Bridgers', 'Ice Spice', 'Lorde'],
+  ['Quem participa de "Everything Has Changed" com Taylor?', 'Ed Sheeran', 'Harry Styles', 'Shawn Mendes', 'John Legend'],
+  ['Quem participa de "ME!" com Taylor?', 'Brendon Urie', 'Ed Sheeran', 'Zayn', 'Future'],
+  ['Quem gravou "I Don\'t Wanna Live Forever" com Taylor?', 'Zayn', 'Harry Styles', 'Ed Sheeran', 'B.o.B'],
+  ['Qual produtor é parceiro constante de Taylor desde "1989"?', 'Jack Antonoff', 'Rick Rubin', 'Dr. Dre', 'Mark Ronson'],
+  ['Qual produtor sueco fez "Shake It Off" e o álbum de 2025?', 'Max Martin', 'Avicii', 'RedOne', 'Cashmere Cat'],
+  ['Qual guitarrista do The National produziu "Folklore"?', 'Aaron Dessner', 'Jack White', 'John Frusciante', 'Ed O\'Brien'],
+  ['Qual pseudônimo Taylor usou como compositora?', 'Nils Sjöberg', 'Sasha Fierce', 'Regina Phalange', 'Slim Shady'],
+  ['Qual música Taylor escreveu com esse pseudônimo para Calvin Harris e Rihanna?', 'This Is What You Came For', 'We Found Love', 'Umbrella', 'Diamonds'],
+  ['Qual música fala da avó de Taylor, cantora de ópera?', 'Marjorie', 'Betty', 'Dorothea', 'Ronan'],
+  ['Qual música fala da mãe de Taylor?', 'The Best Day', 'Mean', 'Innocent', 'Fifteen'],
+  ['Como se chama a mãe de Taylor?', 'Andrea', 'Marjorie', 'Abigail', 'Karyn'],
+  ['Como se chama o irmão de Taylor?', 'Austin', 'Scott', 'Dylan', 'Trevor'],
+  ['Qual amiga atriz e cantora é próxima de Taylor desde 2008?', 'Selena Gomez', 'Miley Cyrus', 'Demi Lovato', 'Ariana Grande'],
+  ['Com qual cantora Taylor teve uma briga ligada a "Bad Blood"?', 'Katy Perry', 'Lady Gaga', 'Rihanna', 'Kesha'],
+  ['Do que Katy Perry se vestiu no clipe em que faz as pazes com Taylor?', 'Hambúrguer', 'Unicórnio', 'Abacaxi', 'Gato'],
+  ['Qual time de Travis Kelce Taylor vai ver jogar?', 'Kansas City Chiefs', 'San Francisco 49ers', 'Philadelphia Eagles', 'Dallas Cowboys'],
+  ['Qual foi o primeiro single de "The Life of a Showgirl"?', 'The Fate of Ophelia', 'Opalite', 'Elizabeth Taylor', 'Father Figure'],
+  ['Qual personagem de "Hamlet" dá nome a esse single?', 'Ofélia', 'Gertrudes', 'Julieta', 'Cordélia']
+]);
