@@ -29,3 +29,58 @@ QMAIS('fps', [
   ['Qual cofundador da Valve é chamado de "Gabe" pelos fãs?', 'Gabe Newell', 'Gabe Logan', 'Gabriel Knight', 'Gabe Kaplan'],
   ['Qual jogo de VR da Valve de 2020 continuou a história de Half-Life?', 'Half-Life: Alyx', 'Half-Life 3', 'Portal 3', 'Black Mesa']
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('fps', [
+  // Counter-Strike e Valorant
+  ['O que os terroristas plantam em Counter-Strike?', 'A C4', 'Uma mina', 'Um rastreador', 'Uma bandeira'],
+  ['O que os contraterroristas usam para desarmar a bomba mais rápido?', 'Um kit de desarme', 'Uma chave', 'Um rádio', 'Um martelo'],
+  ['Qual fuzil é o símbolo dos terroristas em Counter-Strike?', 'AK-47', 'M4A4', 'AWP', 'FAMAS'],
+  ['Qual rifle de precisão verde elimina com um tiro em Counter-Strike?', 'AWP', 'Scout', 'AK-47', 'Galil'],
+  ['Qual foi o jogo de onde nasceu o mod Counter-Strike?', 'Half-Life', 'Quake', 'Doom', 'Unreal'],
+  ['Qual versão de Counter-Strike substituiu o CS:GO em 2023?', 'Counter-Strike 2', 'Counter-Strike Source 2', 'Counter-Strike Online', 'CS Zero'],
+  ['Qual mapa clássico de reféns do CS se passa em uma região com neve?', 'Office', 'Mirage', 'Dust II', 'Inferno'],
+  ['Qual mapa de CS lembra uma cidade italiana?', 'Inferno', 'Nuke', 'Vertigo', 'Train'],
+  ['Como são chamados os grandes torneios de CS?', 'Majors', 'Worlds', 'Masters', 'Grand Slams'],
+  ['Em qual cidade brasileira foi o primeiro Major de CS no país, em 2022?', 'Rio de Janeiro', 'São Paulo', 'Curitiba', 'Belo Horizonte'],
+  ['Qual jogador brasileiro foi eleito o melhor do mundo no CS em 2016 e 2017?', 'coldzera', 'FalleN', 'fer', 'TACO'],
+  ['Qual organização brasileira de CS tem uma pantera negra no escudo?', 'FURIA', 'MIBR', 'Imperial', 'paiN'],
+  ['O que significa a sigla MIBR?', 'Made in Brazil', 'Master in Brazil', 'Mission Brazil', 'Mundial Brasil'],
+  ['O que os atacantes plantam em Valorant?', 'A Spike', 'A C4', 'O Core', 'O Nexus'],
+  ['Qual agente brasileira de Valorant usa explosivos?', 'Raze', 'Jett', 'Sage', 'Viper'],
+  ['De qual cidade é a Raze, de Valorant?', 'Salvador', 'Rio de Janeiro', 'São Paulo', 'Recife'],
+  ['Qual agente de Valorant cura e revive aliados?', 'Sage', 'Reyna', 'Jett', 'Omen'],
+  ['Qual agente coreana de Valorant usa facas e o vento?', 'Jett', 'Sage', 'Killjoy', 'Skye'],
+  ['Qual agente de Valorant usa veneno?', 'Viper', 'Phoenix', 'Sova', 'Breach'],
+  ['Qual agente de Valorant é um arqueiro russo com drone?', 'Sova', 'Cypher', 'Omen', 'Chamber'],
+  ['Qual é o nome do principal torneio mundial de Valorant?', 'Champions', 'Majors', 'Worlds', 'EVO'],
+  // Séries clássicas
+  ['Qual jogo de 1992 colocou o jogador contra nazistas em um castelo?', 'Wolfenstein 3D', 'Doom', 'Quake', 'Duke Nukem 3D'],
+  ['Qual empresa criou Doom, Quake e Wolfenstein 3D?', 'id Software', 'Valve', 'Bungie', 'Epic Games'],
+  ['Qual arma enorme de Doom é a mais forte do jogo?', 'BFG 9000', 'Railgun', 'Gravity Gun', 'Golden Gun'],
+  ['Qual herói loiro de óculos escuros vive soltando frases em jogo de 1996?', 'Duke Nukem', 'Master Chief', 'Serious Sam', 'Gordon Freeman'],
+  ['Qual jogo de Nintendo 64 de 1997 é baseado em um filme de James Bond?', 'GoldenEye 007', 'Perfect Dark', 'Turok', 'Tomorrow Never Dies'],
+  ['Qual inteligência artificial azul acompanha Master Chief?', 'Cortana', 'GLaDOS', 'Siri', 'EDI'],
+  ['De qual console Halo ajudou a vender a primeira versão?', 'Xbox', 'PlayStation 2', 'GameCube', 'Dreamcast'],
+  ['Qual estúdio criou Halo e depois Destiny?', 'Bungie', 'Infinity Ward', 'DICE', 'Rare'],
+  ['Em qual guerra se passavam os primeiros Call of Duty?', 'Segunda Guerra Mundial', 'Guerra do Vietnã', 'Guerra Fria', 'Primeira Guerra Mundial'],
+  ['Qual personagem de Modern Warfare usa máscara de caveira?', 'Ghost', 'Price', 'Soap', 'Gaz'],
+  ['Qual mapa pequeno em um navio é clássico de Call of Duty?', 'Shipment', 'Nuketown', 'Rust', 'Terminal'],
+  ['Qual mapa de Black Ops é uma cidadezinha de teste nuclear?', 'Nuketown', 'Rust', 'Shipment', 'Crash'],
+  ['Em qual guerra se passa Battlefield 1?', 'Primeira Guerra Mundial', 'Segunda Guerra Mundial', 'Guerra do Golfo', 'Guerra Civil'],
+  ['Qual cidade submersa aparece em BioShock?', 'Rapture', 'Atlantis', 'Columbia', 'Zion'],
+  ['Quem acompanha as Little Sisters em BioShock?', 'Os Big Daddies', 'Os Splicers', 'Os Songbirds', 'Os Combine'],
+  ['Qual cidade voadora aparece em BioShock Infinite?', 'Columbia', 'Rapture', 'Cloudbank', 'Laputa'],
+  ['Qual cientista gorila inteligente é de Overwatch?', 'Winston', 'Reinhardt', 'Roadhog', 'Doomfist'],
+  ['Qual herói brasileiro de Overwatch é um DJ de patins?', 'Lúcio', 'Genji', 'Junkrat', 'Hanzo'],
+  ['Qual jogo da Valve tem classes como Scout, Heavy e Spy?', 'Team Fortress 2', 'Left 4 Dead', 'Portal 2', 'Ricochet'],
+  ['Qual jogo de tiro da Nintendo usa tinta no lugar de balas?', 'Splatoon', 'Metroid Prime', 'ARMS', 'Pikmin'],
+  // Termos
+  ['O que é "spawn" em um jogo de tiro?', 'O lugar onde se nasce', 'A troca de arma', 'O fim da rodada', 'O tiro perdido'],
+  ['O que é "ace" em uma rodada?', 'Eliminar todo o time rival', 'Perder sem atirar', 'Defender sozinho a base', 'Acertar o primeiro tiro'],
+  ['O que é "clutch"?', 'Vencer sozinho contra vários', 'Trocar de time', 'Fugir da rodada', 'Comprar armadura'],
+  ['O que é "bunny hop"?', 'Pular seguido para ganhar velocidade', 'Agachar e atirar', 'Jogar granada alta', 'Correr de costas'],
+  ['O que é "wallhack"?', 'Trapaça para ver pelas paredes', 'Parede destrutível', 'Modo de treino', 'Mapa fechado'],
+  ['O que é "recoil"?', 'O recuo da arma', 'O tempo de recarga', 'O alcance do tiro', 'O som do disparo'],
+  ['O que é "respawn"?', 'Voltar depois de morrer', 'Recarregar a arma', 'Trocar de mapa', 'Pedir ajuda']
+]);
