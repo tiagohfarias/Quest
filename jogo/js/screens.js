@@ -1,7 +1,7 @@
 /* Quest — telas (exceto a partida): vitrine, início, tópico, perfil, mensagens, notificações, ajustes. */
 (function () {
   'use strict';
-  const { D, $, $$, esc, icon, flag, avatar, trilha, tile, badge, ago, fmt, topicById, playerById, person, countryName } = Q;
+  const { D, $, $$, esc, icon, flag, avatar, tile, badge, ago, fmt, topicById, playerById, person, countryName } = Q;
   const S = () => Q.S;
 
   // ---------- Helpers de dados ----------
@@ -31,15 +31,14 @@
   function biggest() { return D.TOPICS.slice().sort((a, b) => Q.questionCount(b.id) - Q.questionCount(a.id)).slice(0, 24); }
   // ---------- Partidas jogadas ----------
   const RES = { win: 'Vitória', lose: 'Derrota', draw: 'Empate' };
-  // Cada partida é uma faixa na cor da quest, com o placar e a régua das sete rodadas.
+  // Cada partida é uma faixa na cor da quest, com o resultado e o placar.
   function partidas(list, vazio) {
     if (!list.length) return `<p class="vazio">${vazio}</p>`;
     return `<ul class="partidas">${list.map((h) => { const t = topicById[h.topic], p = playerById[h.opp]; if (!t || !p) return '';
       const nome = p.name.split(' ')[0];
       return `<li><a class="partida on-color${Q.tom(t.color)}" href="#/t/${t.id}" style="--topic:${t.color}">
         <span class="partida-nome"><b>${esc(t.name)}</b><small>${RES[h.res]} contra ${esc(nome)}, ${ago(h.ts)}</small></span>
-        <span class="partida-placar"><span class="sr-only">Placar: </span>${h.my} <i aria-hidden="true">×</i><span class="sr-only"> a </span> ${h.their}</span>
-        ${h.rounds ? trilha(h.rounds, { rival: nome }) : ''}</a></li>`; }).join('')}</ul>`;
+        <span class="partida-placar"><span class="sr-only">Placar: </span>${h.my} <i aria-hidden="true">×</i><span class="sr-only"> a </span> ${h.their}</span></a></li>`; }).join('')}</ul>`;
   }
   function isFollowing(pid) { return S().followsPlayers.includes(pid); }
   function toggleFollow(pid) {
@@ -105,15 +104,13 @@
   // ----- Entrada: primeira tela, para criar a conta ou entrar -----
   // De um lado, o que é o jogo e o botão para jogar já; do outro, a conta.
   const MAIL_ICO = '<svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224 48H32a8 8 0 0 0-8 8v136a16 16 0 0 0 16 16h176a16 16 0 0 0 16-16V56a8 8 0 0 0-8-8Zm-20.57 16L128 133.15 52.57 64ZM216 192H40V74.19l82.59 75.71a8 8 0 0 0 10.82 0L216 74.19Z"/></svg>';
-  const EXEMPLO = [[18, 0], [0, 15], [14, 16], [17, 12], [0, 0], [15, 0]]; // 64 a 43, com a última por jogar
-  const exemplo = () => `<div class="exemplo" aria-hidden="true"><div><b>Você</b><b>64</b></div><div><b>Rival</b><b>43</b></div>${trilha(EXEMPLO, { vez: 6 })}</div>`;
   screens.welcome = function (root) {
     if (S().me) { screens.login(root); return; }
     document.body.classList.add('onb-mode'); window.scrollTo(0, 0);
     root.innerHTML = `<div class="entrada">
       <section class="entrada-jogo"><span class="logo"><span class="logo-mark" aria-hidden="true"></span>Quest</span>
         <h1><span>Sete perguntas. </span><span>Dez segundos cada. </span><span>A última vale o dobro.</span></h1>
-        ${exemplo()}
+        <p class="entrada-frase">Jogue, aprenda e evolua a cada pergunta.</p>
         <p>São ${fmt(D.TOPICS.length)} quests, de Cinema a Egito Antigo. Os rivais são robôs, cada um bom em seus assuntos.</p>
         <button type="button" class="btn zap xl" data-guest>${icon('lightning-fill')}Jogar sem conta</button>
       </section>
@@ -429,10 +426,10 @@
     root.innerHTML = `
       <h1 class="sr-only">Início</h1>
       ${stage(demo, { kicker: 'Partida de demonstração', sub: 'Contra o Robô de Treino, em cerca de 2 minutos' })}
-      <section class="section regras"><div><h2 class="h-section">Como funciona</h2>
+      <section class="section regras"><h2 class="h-section">Como funciona</h2>
         <p>Cada partida tem sete perguntas, com dez segundos para cada uma.</p>
         <p>Quanto antes você acertar, mais pontos leva: até 20. Errar não tira nada.</p>
-        <p>A sétima vale o dobro, então dá para virar no fim.</p></div>${exemplo()}</section>
+        <p>A sétima vale o dobro, então dá para virar no fim.</p></section>
       <section class="section"><div class="section-head"><h2 class="h-section">Escolha uma quest para testar</h2><a href="#/topicos">Ver todas</a></div>
         ${faixa(`<div class="rail">${D.TOPICS.filter((t) => GUEST_DEMO.includes(t.id) || S().followsTopics.includes(t.id)).map((t) => tile(t)).join('')}</div>`)}</section>
       <section class="section convite"><div><h2 class="h-section">Quer guardar seu nível?</h2>
@@ -574,7 +571,7 @@
         <section><div class="section-head"><h2 class="h-section">Ranking</h2></div><p class="muted nota">Você contra os ${D.PLAYERS.length} robôs do jogo.</p>
           <div class="tabs" role="tablist">${[['amigos', 'Seguidos'], ['pais', countryName(s.me.country)], ['mundo', 'Mundo']].map(([k, l]) => `<button role="tab" data-tab="${k}" aria-selected="${k === tab}">${esc(l)}</button>`).join('')}</div>
           <div id="rank">${rankingRows(tid, tab)}</div></section>
-        <section><div class="section-head"><h2 class="h-section">Suas partidas</h2></div>${partidas(s.history.filter((h) => h.topic === tid).slice(0, 8), 'Sua primeira partida nesta quest aparece aqui, rodada por rodada.')}</section>
+        <section><div class="section-head"><h2 class="h-section">Suas partidas</h2></div>${partidas(s.history.filter((h) => h.topic === tid).slice(0, 8), 'Sua primeira partida nesta quest aparece aqui.')}</section>
       </div>`;
     $('[data-play]', root).addEventListener('click', () => Q.match.start(tid));
     $('[data-follow]', root).addEventListener('click', () => { toggleTopic(tid); screens.topic(root, params, tid); });
@@ -627,7 +624,7 @@
       </section>
       <div class="two-col section">
         <section><div class="section-head"><h2 class="h-section">${mine ? 'Últimas partidas' : `Suas partidas contra ${nome}`}</h2></div>
-          ${partidas(jogos, mine ? 'Suas partidas aparecem aqui, rodada por rodada.' : `Desafie ${nome} e o placar aparece aqui.`)}</section>
+          ${partidas(jogos, mine ? 'Suas partidas aparecem aqui.' : `Desafie ${nome} e o placar aparece aqui.`)}</section>
         <section><div class="section-head"><h2 class="h-section">${mine ? 'Melhores quests' : 'Onde é mais forte'}</h2></div>
           <div class="best-topics">${tops.slice(0, 6).map(({ t, xp }) => { const L = Q.levelInfo(xp).level; return `<a class="best-topic" href="#/t/${t.id}" style="--c:${t.color}">${badge(t)}<span><b>${esc(t.name)}</b><br><span class="muted">${esc(Q.titleFor(t.id, L))}</span></span><span class="lv"><span class="sr-only">Nível </span>${L}</span></a>`; }).join('') || '<p class="vazio">As quests em que você tem mais nível ficam aqui.</p>'}</div>
         </section>

@@ -336,3 +336,8 @@ Atualizado em 17/12/2026. Resume o que já foi feito no jogo e o que ficou pende
 - **Alternativas:** `equilibra()` deixa no máximo uma pergunta por partida com a resposta certa mais longa. Numa simulação com todas as quests, chutar sempre a mais longa caiu de 41% para 23% de acerto.
 - **Música Eletrônica:** `eletronica.js` revisado (perguntas duplas separadas, erros corrigidos) e ligado no `index.html`.
 - **Correção:** abrir uma conversa sem escrever nada deixava a tela de Mensagens em branco.
+
+### Sem a régua de sete casas (22/12/2026)
+
+- Pedido do Tiago: a régua podia confundir, e os pontos no topo já mostram quem está ganhando. `trilha()` saiu da partida, do resultado, do histórico e da entrada. No lugar, a partida mostra "Pergunta 3 de 7".
+- **Entrada:** voltou a frase "Jogue, aprenda e evolua a cada pergunta.", onde ficava o exemplo da régua.
