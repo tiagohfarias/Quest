@@ -554,7 +554,9 @@ QMAIS('pokemon', [
   ['Quais são os iniciais de Kanto?', 'Bulbasaur, Charmander e Squirtle', 'Chikorita, Cyndaquil e Totodile', 'Treecko, Torchic e Mudkip', 'Turtwig, Chimchar e Piplup'],
   ['Qual jogo de celular de 2016 levou Pokémon às ruas com realidade aumentada?', 'Pokémon GO', 'Pokémon Snap', 'Pokémon Unite', 'Pokémon Sleep'],
   ['Qual Pokémon consegue se transformar em qualquer outro?', 'Ditto', 'Mew', 'Smeargle', 'Zoroark'],
-  ['Qual região é inspirada no Havaí?', 'Alola', 'Hoenn', 'Unova', 'Paldea']
+  ['Qual região é inspirada no Havaí?', 'Alola', 'Hoenn', 'Unova', 'Paldea'],
+  ['Qual professor dá o primeiro Pokémon em Kanto?', 'Professor Carvalho', 'Professor Elm', 'Professor Birch', 'Professor Rowan'],
+  ['Qual região de "Pokémon Scarlet e Violet" é inspirada na Espanha?', 'Paldea', 'Galar', 'Alola', 'Kalos']
 ]);
 QMAIS('retro', [
   ['Como se chamam os fantasmas de Pac-Man?', 'Blinky, Pinky, Inky e Clyde', 'Huguinho, Zezinho e Luisinho', 'Larry, Moe e Curly', 'Red, Blue e Green'],

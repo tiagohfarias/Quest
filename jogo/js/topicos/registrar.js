@@ -33,8 +33,9 @@
   window.QMAIS = function (id, list) {
     const arr = D.Q[id];
     if (!arr) { console.warn('Quest: perguntas extras para tópico inexistente:', id); return; }
-    // a mesma pergunta ("O que esta placa indica?") pode aparecer com imagens diferentes
-    const chave = (r) => r[0].trim().toLowerCase() + (r[5] ? r[5].img : '');
+    // A mesma pergunta pode voltar com outra imagem ("O que esta placa indica?") ou, quando ela depende das
+    // alternativas ("Qual destes Pokémon é lendário?"), com outra resposta certa.
+    const chave = (r) => r[0].trim().toLowerCase() + (r[5] ? r[5].img : '') + (/\bdest[ea]s\b/i.test(r[0]) ? '|' + r[1] : '');
     const seen = new Set(arr.map(chave));
     for (const r of list) {
       const k = chave(r);

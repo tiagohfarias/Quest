@@ -360,3 +360,11 @@ Atualizado em 17/12/2026. Resume o que já foi feito no jogo e o que ficou pende
 - **Imagem em qualquer quest:** sexto item da linha, `{ img, alt, credito }`. O formato está em `js/topicos/registrar.js`, e os arquivos ficam em `assets/perguntas/<id>/`.
 - **Partida:** as imagens carregam antes da primeira pergunta (espera no máximo 4 segundos), para o relógio não correr com a tela vazia.
 - **Trânsito e Placas:** 11 perguntas com placas desenhadas para o jogo. Corrigida a que dizia que a placa de advertência é triangular: no Brasil ela é um losango.
+
+### Pokémon com 1.508 perguntas (22/12/2026)
+
+- **Tamanho:** de 128 para 1.508, em `js/perguntas/pokemon.js`, separadas por assunto. 678 foram escritas à mão (aparência, anime, jogos, líderes, cartas, Pokémon GO, itens, golpes) e 704 montadas a partir dos dados da PokéAPI (evoluções, tipos, fraquezas, regiões, peso, altura e velocidade).
+- **Conferência:** nas montadas, a resposta certa e as erradas saem dos dados. Nas escritas à mão, só os nomes, tipos e gerações dos Pokémon foram comparados com os dados; os fatos do anime e dos jogos não foram conferidos um a um em fonte externa.
+- **Perguntas "Qual destes…":** `QMAIS` aceita o mesmo texto com outra resposta certa, porque nelas o que muda são as alternativas.
+- **Termos:** nesta quest, os tipos passaram a ser sempre "Planta" e "Terrestre" (antes misturavam com "Grama" e "Terra"), e o fenômeno de Paldea virou "Terastalização".
+- **Repetidas:** duas perguntas iguais a outras foram para `quests-guardadas/repetidas.js`.
