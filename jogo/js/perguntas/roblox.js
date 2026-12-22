@@ -55,3 +55,42 @@ QMAIS('roblox', [
   ['Qual rosto sorridente com sobrancelha erguida virou meme no Roblox?', 'Man Face', 'Epic Duck', 'Sad Cat', 'Troll Dog'],
   ['O que a dança "/e dance" faz no chat do Roblox?', 'O avatar dança', 'A partida acaba', 'A música para', 'O mapa muda']
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('roblox', [
+  ['Qual jogo do Roblox tem o objetivo de fugir de um guarda na prisão, inspirado em "Barry"?', 'Barry\'s Prison Run', 'Jailbreak', 'Prison Life', 'Mad City'],
+  ['Qual jogo do Roblox é de defesa de torres com soldados?', 'Tower Defense Simulator', 'Tower of Hell', 'Murder Mystery 2', 'Doors'],
+  ['Qual jogo do Roblox tem personagens de anime como torres?', 'Anime Defenders', 'Doors', 'Brookhaven', 'Jailbreak'],
+  ['Qual jogo do Roblox é de futebol ao estilo Blue Lock?', 'Blue Lock: Rivals', 'Blade Ball', 'TPS Street Soccer', 'Super Golf'],
+  ['Qual jogo do Roblox é de pescar peixes raros?', 'Fisch', 'Doors', 'Arsenal', 'Piggy'],
+  ['Qual jogo do Roblox leva os jogadores de trem pelo deserto?', 'Dead Rails', 'Blox Fruits', 'Royale High', 'MeepCity'],
+  ['Qual jogo do Roblox é um supermercado sueco infinito com monstros?', 'The infinite IKEA', 'Doors', 'Piggy', 'Bloxburg'],
+  ['Qual jogo antigo do Roblox permite pescar e decorar a casa com Meeps?', 'MeepCity', 'Adopt Me!', 'Jailbreak', 'Bloxburg'],
+  ['Qual jogo do Roblox tem os monstros de contenção chamados SCPs?', 'SCP: Roleplay', 'Bee Swarm', 'Adopt Me!', 'Doors'],
+  ['Qual entidade de Doors persegue o jogador em uma corrida com obstáculos?', 'Seek', 'Rush', 'Ambush', 'Eyes'],
+  ['Qual entidade de Doors volta várias vezes pelo corredor?', 'Ambush', 'Rush', 'Screech', 'Halt'],
+  ['Onde o jogador se esconde da Rush em Doors?', 'No armário', 'Na cama', 'Atrás da cortina', 'No teto'],
+  ['Qual entidade ataca no escuro em Doors e diz "psst"?', 'Screech', 'Figure', 'Timothy', 'Jack'],
+  ['O que são "scripts" no Roblox Studio?', 'Códigos que dão ações', 'Roupas', 'Músicas', 'Mapas prontos'],
+  ['O que é "publicar" um jogo no Roblox?', 'Deixar outros jogarem', 'Vender na loja física', 'Imprimir', 'Apagar'],
+  ['Quem é o personagem hacker lendário "1x1x1x1"?', 'Um mito do Roblox antigo', 'O dono da empresa', 'Um pet', 'Um youtuber real'],
+  ['Qual evento anual do Roblox escondia ovos pelos jogos?', 'Egg Hunt', 'Bloxy Awards', 'Winter Games', 'Pizza Party'],
+  ['Qual prêmio o Roblox dá aos criadores?', 'Innovation Awards', 'Oscar dos Games', 'Golden Block', 'Botão de Ouro'],
+  ['Qual banda de rock fez evento no Roblox em 2021?', 'Twenty One Pilots', 'Queen', 'Metallica', 'Coldplay'],
+  ['Qual mundo da Nike existe no Roblox?', 'Nikeland', 'Sneaker City', 'Air World', 'Swoosh Park'],
+  ['O que é o "chat por idade" adotado pelo Roblox?', 'Checagem de idade para conversar', 'Chat só com emojis', 'Conversa com robô', 'Mensagem paga'],
+  ['Por que alguns países bloquearam o Roblox?', 'Preocupação com a segurança das crianças', 'Falta de internet', 'Preço alto', 'Gráficos ruins'],
+  ['O que é "grau de maturidade" nas experiências?', 'Classificação por idade', 'Nível do jogador', 'Preço', 'Tamanho do mapa'],
+  ['Qual acessório clássico é uma coroa cara e rara no Roblox?', 'Dominus', 'Boné azul', 'Cachecol', 'Óculos simples'],
+  ['Quem pode ver sua conta se você ativar o controle dos pais?', 'Os responsáveis', 'Todos os jogadores', 'Os vizinhos', 'A escola'],
+  ['Qual é um dos pets mais raros de Adopt Me!?', 'Dragão das Sombras', 'Cachorro', 'Gato', 'Coelho'],
+  ['O que se choca em Adopt Me! para ganhar pets?', 'Ovos', 'Caixas', 'Balões', 'Bolas'],
+  ['Qual arma o xerife tem em Murder Mystery 2?', 'Uma pistola', 'Uma faca', 'Um arco', 'Uma espada'],
+  ['Qual arma o assassino tem em Murder Mystery 2?', 'Uma faca', 'Uma pistola', 'Um machado', 'Uma bomba'],
+  ['O que os inocentes juntam em Murder Mystery 2?', 'Moedas', 'Flores', 'Chaves', 'Cartas'],
+  ['Qual papel você pode ter em Work at a Pizza Place?', 'Caixa, cozinheiro ou entregador', 'Policial ou ladrão', 'Médico ou paciente', 'Rei ou rainha'],
+  ['O que é uma "private server" no Roblox?', 'Servidor só para convidados', 'Conta secreta', 'Loja oculta', 'Jogo apagado'],
+  ['O que quer dizer "lagado"?', 'Lento por causa da internet', 'Rico em Robux', 'Novo no jogo', 'Banido'],
+  ['O que é um "trade" no Roblox?', 'Troca de itens entre jogadores', 'Corrida', 'Batalha', 'Denúncia'],
+  ['O que fazer se alguém pedir para sair do Roblox e conversar em outro app?', 'Recusar e contar a um adulto', 'Aceitar na hora', 'Passar o telefone', 'Mandar foto']
+]);

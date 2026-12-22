@@ -69,3 +69,36 @@ QMAIS('terrorgames', [
   ['O que é um "jumpscare"?', 'Susto repentino', 'Pulo muito alto', 'Fase bônus', 'Inimigo invisível'],
   ['O que é um jogo de "survival horror"?', 'Terror com poucos recursos', 'Terror com corrida', 'Comédia de zumbis', 'Quebra-cabeça de fantasmas']
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('terrorgames', [
+  ['Qual família de vilões mora na vila de Resident Evil Village?', 'Os quatro lordes de Miranda', 'Os Baker', 'Os Ashford', 'Os Spencer'],
+  ['Quem Ethan procura em Resident Evil Village?', 'A filha Rose', 'A esposa Claire', 'O irmão Chris', 'O pai'],
+  ['Quantas filhas tem Lady Dimitrescu?', '3', '2', '1', '5'],
+  ['Qual vilão de Village controla o metal?', 'Heisenberg', 'Moreau', 'Beneviento', 'Miranda'],
+  ['Qual personagem usa boina e é da S.T.A.R.S.?', 'Jill Valentine', 'Ada Wong', 'Claire Redfield', 'Rebecca Chambers'],
+  ['Qual espiã de vestido vermelho ajuda e engana Leon?', 'Ada Wong', 'Jill', 'Claire', 'Ashley'],
+  ['Quem Claire procura em Resident Evil 2?', 'O irmão Chris', 'O pai', 'O namorado Leon', 'A mãe'],
+  ['Qual gigante de casaco persegue Leon em Resident Evil 2?', 'Mr. X (Tyrant)', 'Nemesis', 'Birkin', 'Hunk'],
+  ['Qual arma com motor virou marca do primeiro inimigo de Resident Evil 4?', 'Motosserra', 'Furadeira', 'Lança-chamas', 'Serra elétrica de mesa'],
+  ['Qual parasita controla os aldeões em Resident Evil 4?', 'Las Plagas', 'T-vírus', 'G-vírus', 'Uroboros'],
+  ['Qual anão de roupa nobre é vilão em Resident Evil 4?', 'Ramón Salazar', 'Osmund Saddler', 'Bitores Méndez', 'Luis Sera'],
+  ['Qual série de jogos tem o caçador Leatherface em multiplayer?', 'The Texas Chain Saw Massacre', 'Friday the 13th', 'Evil Dead', 'Outlast Trials'],
+  ['Qual jogo tem um padre exorcista em pixel?', 'Faith', 'Limbo', 'Undertale', 'Cuphead'],
+  ['Qual jogo de bichinhos fofos esconde canibalismo em um culto?', 'Cult of the Lamb', 'Stardew Valley', 'Pikmin', 'Animal Crossing'],
+  ['Qual jogo de terror se passa em um necrotério à noite?', 'The Mortuary Assistant', 'Phasmophobia', 'Visage', 'Devour'],
+  ['Qual jogo de visual novel fofa vira terror com Monika?', 'Doki Doki Literature Club', 'Clannad', 'Danganronpa', 'Ace Attorney'],
+  ['O que se investiga em "Fears to Fathom"?', 'Histórias curtas assustadoras', 'Naves', 'Zoológicos', 'Castelos medievais'],
+  ['Qual boneco amarelo derretido está em Five Nights at Freddy\'s 3?', 'Springtrap', 'Golden Freddy', 'Balloon Boy', 'Mangle'],
+  ['Qual é o nome do assassino em Five Nights at Freddy\'s?', 'William Afton', 'Henry Emily', 'Michael Schmidt', 'Phone Guy'],
+  ['Qual ator faz o vigia no filme "Five Nights at Freddy\'s"?', 'Josh Hutcherson', 'Matthew Lillard', 'Tom Holland', 'Finn Wolfhard'],
+  ['Qual menino de balões rouba a lanterna em FNAF 2?', 'Balloon Boy', 'Cupcake', 'JJ', 'Toy Bonnie'],
+  ['Qual personagem aranha rosa caça jogadores em Poppy Playtime 2?', 'Mommy Long Legs', 'Kissy Missy', 'Bunzo Bunny', 'CatNap'],
+  ['Qual cachorro laranja de Poppy Playtime é líder dos Smiling Critters?', 'DogDay', 'CatNap', 'KickinChicken', 'PickyPiggy'],
+  ['Quem é o menino de saco de papel na cabeça em "Little Nightmares 2"?', 'Mono', 'Six', 'Low', 'Alone'],
+  ['Qual monstro de dedos longos é da escola em "Little Nightmares 2"?', 'A Professora de pescoço comprido', 'O Caçador', 'O Médico', 'A Gueixa'],
+  ['Quem Joel precisa proteger em The Last of Us?', 'Ellie', 'Tess', 'Sarah', 'Abby'],
+  ['Qual instrumento Joel ensina Ellie a tocar?', 'Violão', 'Piano', 'Gaita', 'Bateria'],
+  ['Quem é a inimiga jogável de The Last of Us Part II?', 'Abby', 'Dina', 'Maria', 'Marlene'],
+  ['Qual jogo de terror espacial ganhou remake em 2023?', 'Dead Space', 'Alien Isolation', 'System Shock 3', 'Prey 2']
+]);

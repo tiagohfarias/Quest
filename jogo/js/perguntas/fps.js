@@ -84,3 +84,29 @@ QMAIS('fps', [
   ['O que é "recoil"?', 'O recuo da arma', 'O tempo de recarga', 'O alcance do tiro', 'O som do disparo'],
   ['O que é "respawn"?', 'Voltar depois de morrer', 'Recarregar a arma', 'Trocar de mapa', 'Pedir ajuda']
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('fps', [
+  ['Qual agente marroquino de Valorant é um espião com câmeras?', 'Cypher', 'Omen', 'Sova', 'Breach'],
+  ['Qual agente alemã de Valorant usa robôs e torretas?', 'Killjoy', 'Raze', 'Skye', 'Neon'],
+  ['Qual agente de fogo é britânico em Valorant?', 'Phoenix', 'Brimstone', 'Chamber', 'Yoru'],
+  ['Qual fuzil de Valorant mata com um tiro na cabeça em qualquer distância?', 'Vandal', 'Phantom', 'Bulldog', 'Spectre'],
+  ['Quantas rodadas vencem uma partida de Valorant?', '13', '16', '10', '7'],
+  ['Quantos personagens escolhidos por time há em Overwatch 2, no modo padrão?', '5', '6', '4', '3'],
+  ['Qual heroína de Overwatch controla o tempo com um acelerador?', 'Tracer', 'Widowmaker', 'Mei', 'Ana'],
+  ['Qual robô de Overwatch vira metralhadora fixa?', 'Bastion', 'Zenyatta', 'Orisa', 'Echo'],
+  ['Qual heroína de Overwatch congela os inimigos?', 'Mei', 'Mercy', 'Pharah', 'Ashe'],
+  ['Quais irmãos japoneses são heróis de Overwatch?', 'Genji e Hanzo', 'Lúcio e Reaper', 'Cassidy e Ashe', 'Zarya e Mei'],
+  ['Qual clássico de tiro da id Software nasceu em 1996?', 'Quake', 'Unreal', 'Duke Nukem', 'Blood'],
+  ['Qual jogo cooperativo de 2024 é sobre espalhar a "democracia" contra insetos?', 'Helldivers 2', 'Destiny 2', 'Warframe', 'Deep Rock Galactic'],
+  ['Qual jogo de tiro e saque tem o robô Claptrap?', 'Borderlands', 'Destiny', 'The Division', 'Warframe'],
+  ['Qual vilão é o "Jack Bonitão" de Borderlands 2?', 'Handsome Jack', 'Troy', 'Typhon', 'Vaas'],
+  ['Qual jogo da Bohemia simula a guerra com muito realismo?', 'Arma', 'Splatoon', 'Fortnite', 'Overwatch'],
+  ['Qual jogo de tiro russo se passa no metrô depois da guerra nuclear?', 'Metro 2033', 'Stalker', 'Atomic Heart', 'Escape from Tarkov'],
+  ['Qual jogo russo é sobre sair vivo com o equipamento?', 'Escape from Tarkov', 'Metro Exodus', 'War Thunder', 'Atomic Heart']
+]);
+
+// Escritas em 22/12/2026.
+QMAIS('fps', [
+  ['O que é "camperar" em um jogo de tiro?', 'Ficar parado esperando o rival', 'Correr sem parar', 'Trocar tiros de longe', 'Defender o aliado']
+]);

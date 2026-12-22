@@ -92,3 +92,9 @@ QMAIS('neymar', [
   ['Qual cruzeiro musical leva o nome de Neymar?', 'Ney em Alto Mar', 'Navio do Craque', 'Neymar Tour', 'Cruzeiro da Vila'],
   ['Qual marca esportiva Neymar trocou pela Puma em 2020?', 'Nike', 'Adidas', 'Umbro', 'Mizuno']
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('neymar', [
+  ['Qual número de camisa Neymar usou ao voltar ao Santos?', '10', '11', '7', '9'],
+  ['Qual posição Neymar costuma ocupar em campo?', 'Atacante pela esquerda', 'Goleiro', 'Lateral direito', 'Volante']
+]);
