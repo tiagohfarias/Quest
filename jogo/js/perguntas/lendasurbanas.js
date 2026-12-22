@@ -30,3 +30,34 @@ QMAIS('lendasurbanas', [
   ['Qual cidade brasileira é famosa pelo "ET de Varginha" de 1996?', 'Varginha', 'Campinas', 'Ouro Preto', 'Uberlândia'],
   ['Qual filósofo grego observou a sombra redonda da Terra na Lua durante um eclipse?', 'Aristóteles', 'Platão', 'Sócrates', 'Pitágoras']
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('lendasurbanas', [
+  ['Qual boneco da TV brasileira teria uma faca dentro, segundo a lenda?', 'Fofão', 'Bozo', 'Topo Gigio', 'Ursinho Pimpão'],
+  ['Qual brincadeira de papel e lápis chama um espírito mexicano?', 'Charlie Charlie', 'Compasso', 'Bloody Mary', 'Copo'],
+  ['Qual jogo com letras e números tentaria falar com espíritos?', 'Tabuleiro Ouija', 'Xadrez', 'Gamão', 'Batalha Naval'],
+  ['O que diriam os discos da Xuxa tocados ao contrário, segundo a lenda?', 'Mensagens do mal', 'Receitas', 'O placar do jogo', 'Uma oração'],
+  ['Qual lenda fala de alguém que acorda em uma banheira de gelo?', 'Roubo de rim', 'Homem do saco', 'Loira fantasma', 'Mulher de branco'],
+  ['Quem levaria crianças desobedientes em um saco?', 'Homem do saco', 'Papai Noel', 'Coelho da Páscoa', 'João Grilo'],
+  ['O que faria a mulher de branco nas estradas?', 'Pedir carona e sumir', 'Vender flores', 'Consertar carros', 'Cantar ópera'],
+  ['Qual lenda fala de um palhaço em uma van que roubava crianças?', 'Palhaço da Kombi', 'Palhaço do circo', 'Palhaço Bozo', 'Palhaço do parque'],
+  ['Qual animal viveria nos esgotos de Nova York, segundo a lenda?', 'Jacaré', 'Tigre', 'Cobra marinha', 'Tubarão'],
+  ['Qual mito diz que não se pode misturar com leite?', 'Manga', 'Banana', 'Maçã', 'Morango'],
+  ['Por que surgiu o mito da manga com leite no Brasil?', 'Para afastar escravizados do leite', 'Por causa de um remédio', 'Por uma lei', 'Por causa de um filme'],
+  ['Qual lenda japonesa pergunta "eu sou bonita?" com a boca cortada?', 'Kuchisake-onna', 'Hanako-san', 'Sadako', 'Teke Teke'],
+  ['Qual fantasma japonesa vive no banheiro da escola?', 'Hanako-san', 'Kuchisake-onna', 'Oiwa', 'Yuki-onna'],
+  ['Qual criatura sem rosto nasceu em um fórum da internet em 2009?', 'Slender Man', 'Siren Head', 'Jeff the Killer', 'Momo'],
+  ['Qual figura de olhos saltados assustou pais no WhatsApp em 2018?', 'Momo', 'Slender Man', 'Baleia Azul', 'Granny'],
+  ['O que era a Momo de verdade?', 'Uma escultura japonesa', 'Um robô', 'Uma atriz', 'Um desenho animado'],
+  ['Qual navio fantasma nunca consegue chegar ao porto?', 'Holandês Voador', 'Mary Celeste', 'Titanic', 'Pérola Negra'],
+  ['Qual lenda de Belém fala de uma moça que passeia de táxi no aniversário?', 'Moça do Táxi', 'Matinta Pereira', 'Cobra Grande', 'Iara'],
+  ['Qual lenda de Belo Horizonte fala de uma loira fantasma em um bairro?', 'Loira do Bonfim', 'Loira do Banheiro', 'Moça do Táxi', 'Mulher de Algodão'],
+  ['Qual prédio paulistano que pegou fogo em 1974 tem fama de assombrado?', 'Joelma', 'Martinelli', 'Copan', 'Andraus'],
+  ['O que se escuta sobre as "13 almas" do Edifício Joelma?', 'Que atendem pedidos', 'Que cobram dívidas', 'Que dançam', 'Que voltam no Natal'],
+  ['Qual lenda diz que um disco voador caiu nos EUA e foi escondido?', 'Caso Roswell', 'Projeto Apollo', 'Caso Watergate', 'Dia D'],
+  ['O que o governo americano disse que caiu em Roswell?', 'Um balão', 'Um avião russo', 'Um meteoro', 'Um satélite'],
+  ['Qual mancha na foto do lago Ness era uma fraude famosa?', 'A Foto do Cirurgião', 'A Foto do Turista', 'A Foto do Pescador', 'A Foto da Rainha'],
+  ['Quem estaria congelado para voltar no futuro, segundo um mito?', 'Walt Disney', 'Charlie Chaplin', 'Albert Einstein', 'James Dean'],
+  ['Quem os fãs dizem que "não morreu"?', 'Elvis Presley', 'Frank Sinatra', 'Ray Charles', 'Nat King Cole'],
+  ['Qual cantora teria sido trocada por uma sósia chamada Melissa?', 'Avril Lavigne', 'Britney Spears', 'Shakira', 'Pink']
+]);
