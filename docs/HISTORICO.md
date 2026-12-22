@@ -383,3 +383,12 @@ Atualizado em 17/12/2026. Resume o que já foi feito no jogo e o que ficou pende
 - **Conferência:** uma ferramenta barrou formato errado e perguntas iguais ou muito parecidas com as que já existiam. Os resultados de futebol de 2025 e 2026 foram pesquisados; o resto veio de conhecimento próprio, com uma releitura, e ainda não foi conferido um a um em fonte externa.
 - **Pode envelhecer:** campeões, contagem de títulos e recordes citam o ano sempre que possível.
 - **Correções em perguntas antigas:** a que dizia que Casimiro é streamer de Free Fire e Minecraft; as do Palmeiras com Abel Ferreira, que ficaram desatualizadas com a Libertadores de 2026.
+
+### Todas as quests com 100 perguntas ou mais (22/12/2026)
+
+- **Pedido do Tiago:** seguir com a segunda volta até 100 em cada quest.
+- **Tamanho:** 96 quests completadas, com 3.930 perguntas novas. O jogo passou de 23.918 para 27.848.
+- **Sem lista fixa:** Bandeiras, Capitais e Matemática Rápida criam as perguntas na hora, por isso não entram na conta de 100.
+- **Teste:** 12.900 partidas simuladas no navegador (60 por quest), todas com 7 perguntas e 4 alternativas diferentes, e uma partida completa em Memes e Internet.
+- **Conferência:** a ferramenta barrou formato errado e perguntas repetidas ou muito parecidas. Foram pesquisados só fatos recentes, como o Carnaval de 2026 e a Moto2 de 2025; o resto veio de conhecimento próprio.
+- **Pode envelhecer:** campeões, recordes, youtubers e memes.
