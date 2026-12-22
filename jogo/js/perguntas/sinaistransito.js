@@ -12,3 +12,40 @@ QMAIS('sinaistransito', [
   ['O que esta placa avisa?', 'Lombada à frente', 'Ponte estreita', 'Pista escorregadia', 'Subida forte', { img: 'assets/perguntas/sinaistransito/elevacao.svg', alt: 'Placa amarela em losango com uma elevação no meio da pista' }],
   ['O que esta placa avisa?', 'Mão dupla adiante', 'Mão única adiante', 'Pista dividida', 'Retorno à frente', { img: 'assets/perguntas/sinaistransito/duas-setas.svg', alt: 'Placa amarela em losango com duas setas em sentidos opostos' }]
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('sinaistransito', [
+  ['O que significa a luz amarela do semáforo?', 'Atenção, vai fechar', 'Pode acelerar', 'Pare sempre', 'Pode virar'],
+  ['Qual é a cor das placas de regulamentação no Brasil?', 'Branca com borda vermelha', 'Amarela com borda preta', 'Azul com letra branca', 'Verde com letra branca'],
+  ['Qual é a cor das placas de obras na pista?', 'Laranja', 'Azul', 'Verde', 'Marrom'],
+  ['Qual é a cor das placas de atrações turísticas?', 'Marrom', 'Laranja', 'Vermelha', 'Preta'],
+  ['Qual é a cor das placas de serviços, como posto e hospital?', 'Azul', 'Marrom', 'Laranja', 'Amarela'],
+  ['O que a faixa contínua amarela no meio da pista proíbe?', 'Ultrapassar', 'Acelerar', 'Buzinar', 'Frear'],
+  ['O que a faixa tracejada amarela no meio da pista permite?', 'Ultrapassar com cuidado', 'Estacionar', 'Andar na contramão', 'Parar no meio'],
+  ['O que as linhas amarelas separam?', 'Fluxos de sentidos opostos', 'Faixas do mesmo sentido', 'Calçada e rua', 'Vagas'],
+  ['O que as linhas brancas tracejadas separam?', 'Faixas do mesmo sentido', 'Sentidos opostos', 'Ciclovia e rio', 'Pedestres'],
+  ['De que cor costuma ser pintada a ciclofaixa no Brasil?', 'Vermelha', 'Azul', 'Verde-limão', 'Preta'],
+  ['Qual categoria da CNH permite dirigir carro?', 'B', 'A', 'D', 'E'],
+  ['Qual categoria permite dirigir ônibus?', 'D', 'A', 'B', 'C'],
+  ['O que quer dizer CNH?', 'Carteira Nacional de Habilitação', 'Cadastro Nacional de Horários', 'Código Nacional de Humanos', 'Central Nacional de Habitação'],
+  ['Em qual cadeira viaja uma criança pequena?', 'Cadeirinha', 'Banco da frente', 'No colo', 'No porta-malas'],
+  ['Até que idade, em geral, a criança deve ir no banco de trás?', '10 anos', '5 anos', '14 anos', '3 anos'],
+  ['O que é proibido usar na mão ao dirigir?', 'Celular', 'Relógio', 'Óculos', 'Anel'],
+  ['O que o motorista usa para avisar que vai virar?', 'A seta', 'A buzina', 'O farol alto', 'O limpador'],
+  ['Quando se liga o pisca-alerta?', 'Com o veículo parado em emergência', 'Na chuva forte andando', 'No túnel sempre', 'Ao estacionar em fila dupla'],
+  ['Quem tem prioridade na faixa de pedestres sem semáforo?', 'O pedestre', 'O carro', 'A moto', 'O ônibus'],
+  ['Quais veículos têm prioridade com sirene ligada?', 'Ambulância, bombeiro e polícia', 'Táxi e aplicativo', 'Caminhão e van', 'Ônibus escolar'],
+  ['O que é um "acostamento"?', 'A faixa ao lado da pista para emergências', 'Uma área de descanso com loja', 'O canteiro central', 'A faixa de ônibus'],
+  ['O que significa "aquaplanagem"?', 'O pneu perde contato por causa da água', 'O carro entra no rio', 'O motor ferve', 'O freio esquenta'],
+  ['O que se deve aumentar em dia de chuva?', 'A distância do carro da frente', 'A velocidade', 'O volume do som', 'A pressão no freio'],
+  ['O que o bafômetro mede?', 'O álcool no ar expirado', 'A velocidade', 'O cansaço', 'A pressão do pneu'],
+  ['O que é o "cavalo de pau"?', 'Giro brusco com freio de mão', 'Troca de pneu', 'Tipo de reboque', 'Subida íngreme'],
+  ['Qual fila especial existe em estacionamentos por lei?', 'Vagas para idosos e deficientes', 'Vagas para carros vermelhos', 'Vagas para motos grandes', 'Vagas para turistas'],
+  ['Qual figura aparece na placa azul de vaga reservada?', 'Cadeira de rodas', 'Bicicleta', 'Avião', 'Garfo e faca'],
+  ['Como pedestres devem andar em estrada sem calçada?', 'Em fila, contra o fluxo', 'No meio da pista', 'A favor do fluxo, juntos', 'Correndo'],
+  ['O que a placa com um pedestre na faixa avisa?', 'Passagem de pedestres', 'Escola fechada', 'Corrida de rua', 'Praia próxima'],
+  ['Qual mês é dedicado à segurança no trânsito, com a cor amarela?', 'Maio', 'Outubro', 'Novembro', 'Janeiro'],
+  ['O que é o "ponto cego" do carro?', 'Área que os espelhos não mostram', 'Farol queimado', 'Vaga escura', 'Vidro embaçado'],
+  ['Qual objeto avisa que o carro está parado na pista?', 'Triângulo de sinalização', 'Extintor', 'Macaco', 'Chave de roda'],
+  ['A quantos metros, no mínimo, se coloca o triângulo?', '30', '5', '10', '100']
+]);
