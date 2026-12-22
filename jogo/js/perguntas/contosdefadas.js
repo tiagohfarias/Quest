@@ -63,3 +63,40 @@ QMAIS('contosdefadas', [
   ['Quem lidera as crianças para fora de Hamelin com música?', 'O flautista', 'O violinista', 'O tamborileiro', 'O gaiteiro'],
   ['Que animais formam os Músicos de Bremen?', 'Burro, cão, gato e galo', 'Lobo, urso, raposa e corvo', 'Porco, vaca, cabra e pato', 'Rato, sapo, coelho e coruja']
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('contosdefadas', [
+  ['Quantas irmãs malvadas tem a Cinderela?', '2', '1', '3', '4'],
+  ['Qual é o apelido de "Gata Borralheira"?', 'Cinderela', 'Rapunzel', 'Aurora', 'Branca de Neve'],
+  ['Como se chama a Bela Adormecida no filme da Disney?', 'Aurora', 'Ariel', 'Aurélia', 'Diana'],
+  ['Quem amaldiçoa a Bela Adormecida no filme?', 'Malévola', 'Úrsula', 'Cruella', 'Gothel'],
+  ['Quem prende Rapunzel na torre?', 'Uma bruxa', 'O pai', 'Um dragão', 'A rainha'],
+  ['Qual planta deu nome a Rapunzel no conto?', 'Uma verdura do jardim', 'Uma rosa', 'Um carvalho', 'Um lírio'],
+  ['O que o Gato de Botas pede ao dono?', 'Botas e um saco', 'Um cavalo', 'Uma espada', 'Dinheiro'],
+  ['Como o Gato de Botas vence o ogro?', 'Faz ele virar rato e o come', 'Luta com espada', 'Prende em uma torre', 'Joga no rio'],
+  ['Que título o Gato inventa para o dono?', 'Marquês de Carabás', 'Conde de Monte Cristo', 'Barão de Munchausen', 'Duque de York'],
+  ['Qual menino é do tamanho de um dedo?', 'Pequeno Polegar', 'João', 'Peter Pan', 'Pinóquio'],
+  ['Qual menina nasceu de uma flor e é minúscula?', 'Polegarzinha', 'Sininho', 'Cachinhos Dourados', 'Alice'],
+  ['De quem Cachinhos Dourados invade a casa?', 'Dos três ursos', 'Dos sete anões', 'Dos três porcos', 'Da bruxa'],
+  ['O que Cachinhos Dourados come na casa?', 'Mingau', 'Bolo', 'Sopa', 'Pão'],
+  ['Em qual cama Cachinhos Dourados dorme?', 'Na do urso pequeno', 'Na do urso pai', 'Na da mamãe ursa', 'No sofá'],
+  ['Quem precisa do beijo da princesa para voltar a ser príncipe?', 'O sapo', 'O corvo', 'O lobo', 'O cisne'],
+  ['O que a princesa perdeu no poço em "O Príncipe Sapo"?', 'Uma bola de ouro', 'Um anel', 'Uma coroa', 'Um espelho'],
+  ['Quem a Bela aprende a amar no castelo?', 'A Fera', 'O caçador', 'O rei', 'O espelho'],
+  ['O que o pai de Bela colhe e irrita a Fera?', 'Uma rosa', 'Uma maçã', 'Um lírio', 'Uma uva'],
+  ['Qual soldado de brinquedo tem uma perna só?', 'Soldadinho de Chumbo', 'Quebra-Nozes', 'Pinóquio', 'Capitão Lata'],
+  ['Por quem o Soldadinho se apaixona?', 'Uma bailarina', 'Uma princesa', 'Uma boneca de pano', 'Uma sereia'],
+  ['O que a pequena vendedora oferece na noite de Ano-Novo?', 'Fósforos', 'Flores', 'Maçãs', 'Jornais'],
+  ['Qual história de Andersen tem Kay, Gerda e um castelo de gelo?', 'A Rainha da Neve', 'A Pequena Sereia', 'Os Cisnes Selvagens', 'O Rouxinol'],
+  ['Qual filme da Disney se inspirou em "A Rainha da Neve"?', 'Frozen', 'Valente', 'Moana', 'Encanto'],
+  ['Qual personagem tem barba azul e um quarto proibido?', 'Barba Azul', 'Rumpelstiltskin', 'O Ogro', 'O Gigante'],
+  ['Na fábula, o que a raposa não alcança e diz que está verde?', 'Uvas', 'Maçãs', 'Peras', 'Figos'],
+  ['Na fábula, o que o corvo deixa cair ao cantar?', 'Um queijo', 'Uma uva', 'Um peixe', 'Uma pena'],
+  ['Na fábula, qual ave põe ovos de ouro?', 'A galinha', 'O pavão', 'A coruja', 'O ganso-bravo'],
+  ['Quem criou o Sítio do Picapau Amarelo?', 'Monteiro Lobato', 'Ziraldo', 'Ruth Rocha', 'Ana Maria Machado'],
+  ['Qual boneca de pano falante mora no Sítio?', 'Emília', 'Narizinho', 'Cuca', 'Anastácia'],
+  ['Qual lobo se veste de ovelha para enganar o rebanho?', 'O da fábula', 'O dos porquinhos', 'O da Chapeuzinho', 'O de Pedro'],
+  ['Quantos ladrões acompanham o chefe em "Ali Babá"?', '40', '7', '12', '100'],
+  ['Qual marinheiro das Mil e Uma Noites faz sete viagens?', 'Simbad', 'Aladim', 'Ali Babá', 'Popeye'],
+  ['Quantos desejos o gênio da lâmpada costuma dar nos filmes?', '3', '1', '7', '10']
+]);
