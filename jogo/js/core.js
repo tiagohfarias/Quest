@@ -213,21 +213,6 @@
     return link ? `<a class="${k}" style="${style}" href="#/perfil/${id}" aria-label="Perfil de ${esc(p.name)}">${inner}</a>`
       : `<span class="${k}" style="${style}" aria-hidden="true">${inner}</span>`;
   }
-  // A régua da partida: sete casas, a última mais larga porque vale o dobro. Clara: rodada sua; escura: do rival.
-  // rodadas: [[seus pontos, pontos do rival], ...]; vez: índice da casa em jogo.
-  function trilha(rodadas, { vez = -1, rival = 'rival', cls = '' } = {}) {
-    let eu = 0, ele = 0;
-    const casas = Array.from({ length: 7 }, (_, i) => {
-      const r = rodadas[i]; let k = i === vez ? 'vez' : '', txt = i === 6 ? '2×' : '';
-      if (r) {
-        k = r[0] > r[1] ? 'eu' : r[1] > r[0] ? 'ele' : r[0] ? 'par' : 'nada';
-        txt = k === 'nada' ? '0' : k === 'par' ? '=' : '+' + Math.max(r[0], r[1]);
-        if (k === 'eu') eu++; if (k === 'ele') ele++;
-      }
-      return `<i class="casa ${k}">${txt}</i>`;
-    }).join('');
-    return `<div class="trilha ${cls}" role="img" aria-label="Rodadas vencidas: você ${eu}, ${esc(rival)} ${ele}">${casas}</div>`;
-  }
   // Quest de cor clara: o texto claro ficaria abaixo de 3:1, então o CSS (.tom-claro) usa texto escuro.
   const tons = {};
   function tom(color) {
@@ -282,6 +267,6 @@
     get S() { return S; }, load, save, reset, isGuest, startGuest, endGuest,
     levelInfo, xpStep, gStep, titleFor, globalTitle, myXp, myTotalXp, myGlobal, botXp,
     buildQuestions, play,
-    icon, flag, avatar, trilha, piece, tile, badge, ago, fmt, tom, questionCount, toast, notify, unreadNotifs, unreadChats
+    icon, flag, avatar, piece, tile, badge, ago, fmt, tom, questionCount, toast, notify, unreadNotifs, unreadChats
   };
 })();

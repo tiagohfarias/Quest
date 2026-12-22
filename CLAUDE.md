@@ -18,8 +18,9 @@ Tudo roda no navegador: os adversários são simulados e o progresso fica no `lo
 ## Visual
 
 - Cor de quest só para quest, azul (`--marca`) na interface, amarelo (`--zap`) só para jogar e vencer.
-- Base sólida só no que se toca. A régua `.trilha` é a marca do jogo.
+- Base sólida só no que se toca. Na partida, os pontos no topo já mostram quem ganha: sem placar por rodada.
 - Nada de atividade social inventada: rivais são robôs e o texto diz isso.
+- A frase da entrada, "Jogue, aprenda e evolua a cada pergunta.", fica.
 
 ## Onde consultar (só quando necessário)
 

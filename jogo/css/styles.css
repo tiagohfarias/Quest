@@ -1,7 +1,7 @@
 /* ==========================================================================
    QUEST — quiz competitivo 1x1
-   Direção visual: o placar. A marca do jogo é a régua de sete casas (.trilha):
-   aparece na partida, no resultado, no histórico e na entrada. O resto fica liso.
+   Direção visual: o placar. Números grandes de pontos e segundos na partida;
+   o resto fica liso.
    Base sólida (efeito de tecla) só no que se toca. Cor de quest só para quest;
    azul do Orbi na interface; amarelo só para jogar e vencer.
    Letra: Archivo (estreita nos nomes, larga nos números); Unbounded só no logo.
@@ -347,17 +347,7 @@ main { padding: var(--s-4) var(--s-4) var(--s-16); max-width: 1000px; margin: 0 
 .rank-list li.me > * { background: var(--topic-soft); }
 .rank-list .avatar { --sz: 40px; }
 
-/* ---------- A régua da partida ---------------------------------------
-   Sete casas; a última é mais larga porque vale o dobro. Clara = rodada sua,
-   escura = rodada do rival. Fica sempre sobre a cor da quest ou o azul. */
-.trilha { display: grid; grid-template-columns: repeat(6, 1fr) 1.7fr; gap: 4px; }
-.casa { display: grid; place-items: center; min-width: 0; height: 32px; border-radius: var(--r-xs); background: rgb(0 0 0 / .2); color: var(--on); font: 750 normal var(--t-14)/1 var(--f-display); font-variant-numeric: tabular-nums; }
-.casa.eu { background: #FBFCFF; color: #17204A; }
-.casa.ele { background: #17204A; color: #FBFCFF; box-shadow: inset 0 0 0 1px rgb(255 255 255 / .3); }
-.casa.par { background: linear-gradient(105deg, #FBFCFF 50%, #17204A 50%); color: transparent; }
-.casa.nada { opacity: .7; }
-.casa.vez { background: none; box-shadow: inset 0 0 0 3px var(--on); }
-
+/* ---------- Partidas jogadas --------------------------------------- */
 /* Partida jogada: faixa na cor da quest */
 .partidas { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-2); }
 .partida { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--s-3) var(--s-4); align-items: center; padding: var(--s-3) var(--s-4); border-radius: var(--r-md); background: var(--topic); color: var(--on); text-decoration: none; }
@@ -367,8 +357,6 @@ main { padding: var(--s-4) var(--s-4) var(--s-16); max-width: 1000px; margin: 0 
 .partida-nome small { font-size: var(--t-14); font-weight: 550; }
 .partida-placar { font: 800 semi-expanded var(--t-20)/1 var(--f-display); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .partida-placar i { font-style: normal; font-weight: 500; }
-.partida .trilha { grid-column: 1 / -1; }
-.partida .casa { height: 24px; font-size: var(--t-12); }
 
 /* Quest do dia: uma linha, para o catálogo aparecer logo */
 .dia { display: flex; align-items: center; gap: var(--s-4); padding: var(--s-4) var(--s-5); border-radius: var(--r-lg); background: var(--topic); color: var(--on); }
@@ -544,12 +532,11 @@ main { padding: var(--s-4) var(--s-4) var(--s-16); max-width: 1000px; margin: 0 
 .relogio { min-width: 2.2ch; text-align: center; font: 800 expanded clamp(2.75rem, 2.2rem + 2.4vw, 4.25rem)/.9 var(--f-display); font-variant-numeric: tabular-nums; }
 .relogio.low { color: var(--zap); }
 .match.tom-claro .relogio.low { color: var(--bad-deep); }
-.match [data-trilha] { padding-top: var(--s-3); }
-.match [data-trilha] .casa:is(.eu, .ele, .par):not(:has(~ :is(.eu, .ele, .par, .nada, .vez))) { animation: pop .3s var(--ease); }
 .timebar { height: 10px; border-radius: var(--r-pill); background: rgb(0 0 0 / .2); overflow: hidden; }
 .timebar i { display: block; height: 100%; width: 100%; background: var(--on); border-radius: var(--r-pill); transform-origin: left; }
 .timebar.low i { background: var(--zap); }
 .question { flex: 1; display: grid; align-content: center; gap: var(--s-4); padding: var(--s-6) 0; min-height: 180px; text-align: center; }
+.q-num { font-weight: 700; }
 .question h2 { font: 700 var(--t-q)/1.2 var(--f-body); }
 .question .q-img { margin: 0 auto; width: min(240px, 60vw); aspect-ratio: 4 / 3; border-radius: var(--r-sm); overflow: hidden; border: 4px solid var(--paper); background: var(--paper); }
 .question .q-img img { width: 100%; height: 100%; object-fit: cover; }
@@ -605,7 +592,6 @@ html:not([data-theme="dark"]) .topic-hero.tom-claro ~ .progress-card .lvl-num { 
 .final-scores .side { display: grid; justify-items: center; gap: 6px; }
 .final-scores .avatar { --sz: 64px; border: 3px solid var(--paper); }
 .final-scores .n { font-weight: 750; font-size: var(--t-14); }
-.final-scores .trilha { grid-column: 1 / -1; margin-top: var(--s-2); }
 .final-scores .s { font: 800 expanded 2.75rem/1 var(--f-display); font-variant-numeric: tabular-nums; }
 .final-scores .side.win .s { color: var(--zap); }
 .final-scores .dash { font: 800 var(--t-20)/1 var(--f-display); opacity: .6; }
@@ -710,9 +696,7 @@ main:has(#pf), main:has(#sg-q) { max-width: 720px; }
 @media (max-width: 520px) { .guest-banner { flex-wrap: wrap; } .guest-banner p { flex-basis: calc(100% - 40px); } .guest-banner .btn { width: 100%; } }
 div.me-card:hover { background: var(--surface-2); }
 .side-guest { display: grid; gap: var(--s-3); margin-top: var(--s-5); padding: var(--s-4); border-radius: var(--r-md); background: var(--surface-2); font-size: var(--t-14); color: var(--ink-2); }
-.regras { display: grid; gap: var(--s-5); align-items: center; }
-.regras > div:first-child { display: grid; gap: var(--s-3); }
-@media (min-width: 760px) { .regras { grid-template-columns: 1fr 1fr; gap: var(--s-10); } }
+.regras { display: grid; gap: var(--s-2); }
 .convite { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-4) var(--s-8); padding-top: var(--s-6); border-top: 2px solid var(--line); }
 .convite > div { flex: 1 1 320px; display: grid; gap: var(--s-2); }
 .guest-note { font-size: var(--t-14); opacity: .85; margin-top: var(--s-3); text-align: center; }
@@ -738,16 +722,11 @@ body.guest .topic-hero [data-follow] { display: none; }
 .entrada-jogo h1 span { display: block; }
 @media (max-width: 1023px) { body:has(.entrada) :is(.lang-fab, .a11y-fab) { position: absolute; } }
 .entrada-jogo p { max-width: 46ch; font-size: var(--t-18); }
+.entrada-jogo .entrada-frase { font: 700 clamp(1.375rem, 1.2rem + .7vw, 1.75rem)/1.2 var(--f-display); }
 .entrada-jogo .logo { margin-bottom: var(--s-3); }
 .entrada-conta { display: grid; place-items: center; padding: var(--s-8) var(--s-5); }
 .entrada-conta > div { width: min(100%, 380px); display: grid; gap: var(--s-4); }
 .entrada-conta h2 { font: 800 semi-condensed var(--t-32)/1.05 var(--f-display); }
-.exemplo { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s-2) var(--s-4); width: min(100%, 460px); padding: var(--s-4); border-radius: var(--r-md); background: var(--marca); color: #FBFCFF; --on: #FBFCFF; }
-.exemplo > div:not(.trilha) { display: flex; align-items: baseline; gap: var(--s-3); }
-.exemplo > div:nth-child(2) { flex-direction: row-reverse; }
-.exemplo b { font-weight: 650; }
-.exemplo b + b { font: 800 expanded var(--t-32)/1 var(--f-display); }
-.exemplo .trilha { grid-column: 1 / -1; }
 @media (min-width: 900px) {
   .entrada { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); }
   .entrada-jogo { padding: var(--s-10) clamp(40px, 6vw, 96px); }

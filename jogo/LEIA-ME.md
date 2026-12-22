@@ -6,8 +6,8 @@ Abra o arquivo `index.html` em qualquer navegador moderno (Chrome, Edge, Firefox
 
 - **Primeira abertura:** nome, país, escolha de pelo menos 3 tópicos (agrupados por categoria) e sugestões de rivais para seguir.
 - **1004 tópicos** em 16 categorias (Filmes e TV, Música, Esportes, Ciência, Natureza e Animais, Tecnologia, Geografia, Brasil, Games, Arte e Cultura, Livros e Literatura, Idiomas, Estilo de vida, Comida e Bebida, História e Conhecimentos gerais), cada um com cor e ícone próprios e seis títulos temáticos por faixa de nível.
-- **Partida 1x1:** sorteio do rival (um robô), confronto, 7 perguntas de 10 segundos, pontos por velocidade (até 20) e última pergunta em dobro. A régua de sete casas mostra quem venceu cada rodada: clara é sua, escura é do rival.
-- **Resultado:** placar com a régua, revanche, outro rival ou outra quest, XP e a revisão das perguntas que você errou.
+- **Partida 1x1:** sorteio do rival (um robô), confronto, 7 perguntas de 10 segundos, pontos por velocidade (até 20) e última pergunta em dobro.
+- **Resultado:** placar, revanche, outro rival ou outra quest, XP e a revisão das perguntas que você errou.
 - **Progressão:** nível e título por tópico, nível geral, conquistas e estatísticas.
 - **Rivais:** ranking (Seguidos, País, Mundo), perfil com o seu retrospecto contra cada um, desafios e chat com respostas prontas. O histórico de partidas aparece no Início, no perfil e em cada quest.
 - **Extras:** busca de quests e rivais, sugestão de perguntas (guardada no navegador), ajustes de perfil, som e avisos.

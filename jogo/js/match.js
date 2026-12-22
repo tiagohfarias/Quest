@@ -1,7 +1,7 @@
 /* Quest — a partida 1x1: sorteio do rival, confronto, 7 perguntas, resultado e revisão dos erros. */
 (function () {
   'use strict';
-  const { D, $, $$, esc, icon, flag, avatar, badge, trilha, topicById, playerById, person, clamp } = Q;
+  const { D, $, $$, esc, icon, flag, avatar, badge, topicById, playerById, person, clamp } = Q;
 
   const DURATION = 10000;        // ms por pergunta
   const ROUNDS = 7;
@@ -96,12 +96,10 @@
         <div class="sb-player r">${avatar(me.opp.id)}<div><div class="name">${esc(me.opp.name.split(' ')[0])}</div><div class="score" data-their>0</div></div></div>
       </div>
       <div class="timebar" aria-hidden="true"><i></i></div>
-      <div data-trilha></div>
       <div class="question" aria-live="polite"></div>
       <div class="answers"></div>`;
     bindQuit();
   }
-  function drawTrilha(vez) { $('[data-trilha]', M.inner).innerHTML = trilha(M.log.map((x) => [x.got, x.opp]), { vez, rival: M.opp.name.split(' ')[0] }); }
   function setScore(which, val) {
     const el = $(which === 'my' ? '[data-my]' : '[data-their]', M.inner); if (!el) return;
     el.textContent = val; el.classList.remove('bump'); void el.offsetWidth; el.classList.add('bump');
@@ -118,8 +116,7 @@
       me.root.append(b); await wait(1500); b.remove(); if (!me.alive) return;
     }
     me.phase = 'q';
-    drawTrilha(me.i);
-    $('.question', me.inner).innerHTML = `<span class="sr-only">Pergunta ${me.i + 1} de ${ROUNDS}${last ? ', vale o dobro' : ''}</span>${q.img ? `<div class="q-img"><img src="${q.img}" alt="${esc(q.imgAlt || '')}"></div>` : ''}<h2>${esc(q.q)}</h2>`;
+    $('.question', me.inner).innerHTML = `<p class="q-num">Pergunta ${me.i + 1} de ${ROUNDS}${last ? ', vale o dobro' : ''}</p>${q.img ? `<div class="q-img"><img src="${q.img}" alt="${esc(q.imgAlt || '')}"></div>` : ''}<h2>${esc(q.q)}</h2>`;
     $('.answers', me.inner).innerHTML = q.opts.map((o, k) => `<button class="ans" data-k="${k}"><span class="sr-only">Opção ${k + 1}: </span><kbd class="tecla" aria-hidden="true">${k + 1}</kbd>${esc(o.text)}</button>`).join('');
     const bar = $('.timebar', me.inner), fill = $('.timebar i', me.inner), clock = $('[data-secs]', me.inner);
     bar.classList.remove('low'); clock.classList.remove('low'); clock.textContent = D / 1000; $('.sb-player.r', me.inner).classList.remove('pronto'); fill.style.transform = 'scaleX(1)';
@@ -190,7 +187,6 @@
       if (!oppSkip) { const ob = btns[oppChoice]; ob.classList.remove('dim'); ob.insertAdjacentHTML('beforeend', avatar(me.opp.id, { size: 34, cls: 'opp' })); }
       Q.play(st.mine === q.correct ? 'right' : 'wrong');
       me.log.push({ right: st.mine === q.correct, got: st.got || 0, opp: oppPts, q, mine: st.mine });
-      drawTrilha();
       await wait(2000); if (!me.alive) return;
       me.i++;
       if (me.i < ROUNDS) round(); else finish();
@@ -212,7 +208,7 @@
     if (res === 'win') { st.wins++; st.streak++; st.bestStreak = Math.max(st.bestStreak, st.streak); } else { st.streak = 0; res === 'lose' ? st.losses++ : st.draws++; }
     if (perfect) st.perfect++;
     const ts = s.topicStats[tid] = s.topicStats[tid] || { played: 0, wins: 0, best: 0 }; ts.played++; if (res === 'win') ts.wins++; ts.best = Math.max(ts.best, me.my);
-    s.history.unshift({ topic: tid, opp: me.opp.id, my: me.my, their: me.their, res, rounds: me.log.map((x) => [x.got, x.opp]), ts: Date.now() }); s.history = s.history.slice(0, 50);
+    s.history.unshift({ topic: tid, opp: me.opp.id, my: me.my, their: me.their, res, ts: Date.now() }); s.history = s.history.slice(0, 50);
     if (!me.opp.bot) Q.contaRival(me.opp.id, res);
     s.lastTopic = tid;
     if (!s.followsTopics.includes(tid)) s.followsTopics.push(tid);
@@ -236,7 +232,6 @@
           <div class="side ${me.my >= me.their ? 'win' : ''}">${avatar('me', { size: 64 })}<span class="n">Você</span><span class="s">${me.my}</span></div>
           <span class="dash" aria-hidden="true">×</span>
           <div class="side ${me.their >= me.my ? 'win' : ''}">${avatar(me.opp.id, { size: 64 })}<span class="n">${esc(me.opp.name.split(' ')[0])} ${flag(me.opp.country)}</span><span class="s">${me.their}</span></div>
-          ${trilha(me.log.map((x) => [x.got, x.opp]), { rival: me.opp.name.split(' ')[0] })}
         </div>
         <div class="result-actions">
           <button class="btn zap xl" ${guest ? 'data-again' : 'data-rematch'}>${icon('arrows-clockwise')}${guest ? 'Jogar de novo' : 'Revanche'}</button>
