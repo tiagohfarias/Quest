@@ -102,3 +102,13 @@ QMAIS('pinturasfamosas', [
   ['Quem pintou "Saturno Devorando um Filho"?', 'Francisco Goya', 'El Greco', 'Velázquez', 'Caravaggio'],
   ['Qual mestre italiano do claro-escuro teve vida violenta?', 'Caravaggio', 'Ticiano', 'Tintoretto', 'Botticelli']
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('pinturasfamosas', [
+  ['Quem pintou "Mulher com Sombrinha"?', 'Claude Monet', 'Van Gogh', 'Renoir', 'Picasso'],
+  ['Quais flores aquáticas Monet pintou muitas vezes?', 'Ninfeias', 'Girassóis', 'Tulipas', 'Rosas'],
+  ['Quem pintou "O Baile no Moulin de la Galette"?', 'Renoir', 'Monet', 'Degas', 'Manet'],
+  ['Qual artista brasileira pintou "A Boba"?', 'Anita Malfatti', 'Tarsila do Amaral', 'Djanira', 'Beatriz Milhazes'],
+  ['Em qual museu fica "A Noite Estrelada"?', 'MoMA, em Nova York', 'Louvre, em Paris', 'Prado, em Madri', 'Masp, em São Paulo'],
+  ['Em qual museu fica "As Meninas"?', 'Prado', 'Louvre', 'Uffizi', 'MoMA']
+]);

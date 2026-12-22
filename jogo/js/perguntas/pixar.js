@@ -72,3 +72,32 @@ QMAIS('pixar', [
   ['Em "Elementos", quais elementos Faísca e Gota representam?', 'Fogo e água', 'Terra e ar', 'Gelo e luz', 'Raio e pedra'],
   ['Em "Dois Irmãos", o que falta quando o pai volta por magia?', 'A parte de cima do corpo', 'A voz', 'A memória', 'As mãos']
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('pixar', [
+  ['Qual tubarão-baleia é amiga de infância de Dory?', 'Destiny', 'Pearl', 'Coral', 'Becky'],
+  ['Qual pelicano ajuda Marlin a achar Nemo?', 'Nigel', 'Kevin', 'Gerald', 'Hank'],
+  ['Qual tartaruga surfista ajuda Marlin?', 'Crush', 'Squirt', 'Gill', 'Bruce'],
+  ['Como se chama a filha do dentista que assusta os peixes?', 'Darla', 'Molly', 'Boo', 'Bonnie'],
+  ['Quem fica com os brinquedos de Andy no fim de "Toy Story 3"?', 'Bonnie', 'Molly', 'Sid', 'Darla'],
+  ['Qual boneca de porcelana tem ovelhas em "Toy Story"?', 'Betty (Bo Peep)', 'Jessie', 'Gabby', 'Barbie'],
+  ['Qual cofrinho faz piadas em "Toy Story"?', 'Porquinho', 'Rex', 'Slinky', 'Sargento'],
+  ['Qual cachorro de brinquedo tem o corpo de mola?', 'Slinky', 'Buster', 'Dug', 'Bala'],
+  ['Qual boneco é o par da Barbie em "Toy Story 3"?', 'Ken', 'Woody', 'Buzz', 'Duke'],
+  ['Qual vilão imperador é inimigo de Buzz?', 'Zurg', 'Randall', 'Hopper', 'Lotso'],
+  ['Quem é o monstro que comanda a papelada em "Monstros S.A."?', 'Roz', 'Celia', 'Fungus', 'Yeti'],
+  ['Quem é a namorada de Mike Wazowski?', 'Celia', 'Roz', 'Boo', 'Dean'],
+  ['Qual universidade Mike e Sulley frequentam?', 'Universidade Monstros', 'Medo Tec', 'Academia do Grito', 'Escola do Susto'],
+  ['Qual vilão de "Os Incríveis" era fã do Sr. Incrível?', 'Síndrome', 'Escavador', 'Bomba', 'Hipnotizador'],
+  ['Quem é o bebê com vários poderes em "Os Incríveis"?', 'Zezé', 'Flecha', 'Violeta', 'Tony'],
+  ['Qual é o poder da Mulher-Elástica?', 'Esticar o corpo', 'Ficar invisível', 'Correr muito', 'Voar'],
+  ['Em qual filme um dinossauro cria um menino como bicho de estimação?', 'O Bom Dinossauro', 'Dois Irmãos', 'Lightyear', 'Valente'],
+  ['Em qual filme de 2025 um menino vai parar entre alienígenas?', 'Elio', 'Luca', 'Soul', 'Elementos'],
+  ['Qual é o nome do vilão gafanhoto de "Vida de Inseto"?', 'Hopper', 'Flik', 'Heimlich', 'Manny'],
+  ['Qual formiga inventora é o herói de "Vida de Inseto"?', 'Flik', 'Hopper', 'Dot', 'Atta'],
+  ['Qual carro famoso de corrida italiano rivaliza com McQueen em "Carros 2"?', 'Francesco Bernoulli', 'Jackson Storm', 'Chick Hicks', 'Finn McMíssil'],
+  ['Qual rival moderno derrota McQueen em "Carros 3"?', 'Jackson Storm', 'Francesco', 'O Rei', 'Cal'],
+  ['Qual curta da Pixar mostra um bolinho chinês que vira filho?', 'Bao', 'Piper', 'Lava', 'Gêri'],
+  ['Qual curta da Pixar mostra um passarinho na praia?', 'Piper', 'Bao', 'Lou', 'Pequenas Aves'],
+  ['Qual emoção de "Divertida Mente" é azul?', 'Tristeza', 'Medo', 'Raiva', 'Alegria']
+]);

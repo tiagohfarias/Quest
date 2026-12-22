@@ -66,3 +66,39 @@ QMAIS('nba', [
   ['Qual brasileiro, o "Mão Santa", recusou jogar na NBA?', 'Oscar Schmidt', 'Marcel', 'Hortência', 'Wlamir Marques'],
   ['Qual mascote famoso é do Phoenix Suns?', 'Um gorila', 'Um touro', 'Um lobo', 'Um tigre']
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('nba', [
+  ['Qual time venceu o título da NBA de 2024?', 'Boston Celtics', 'Dallas Mavericks', 'Denver Nuggets', 'Miami Heat'],
+  ['Qual time venceu o título da NBA de 2025?', 'Oklahoma City Thunder', 'Indiana Pacers', 'Boston Celtics', 'New York Knicks'],
+  ['Quem foi o MVP da temporada e das finais de 2025?', 'Shai Gilgeous-Alexander', 'Nikola Jokic', 'Jayson Tatum', 'Luka Doncic'],
+  ['De qual país é Shai Gilgeous-Alexander?', 'Canadá', 'Estados Unidos', 'Austrália', 'França'],
+  ['Qual time venceu o título da NBA de 2023?', 'Denver Nuggets', 'Miami Heat', 'Phoenix Suns', 'Milwaukee Bucks'],
+  ['Qual time venceu o título da NBA de 2021?', 'Milwaukee Bucks', 'Phoenix Suns', 'Los Angeles Lakers', 'Brooklyn Nets'],
+  ['Quantos pontos Giannis fez no jogo do título de 2021?', '50', '30', '40', '60'],
+  ['Onde foram as finais de 2020, por causa da pandemia?', 'Em uma bolha na Disney', 'Em Las Vegas', 'Em Londres', 'Em Nova York'],
+  ['De qual país é Giannis?', 'Grécia', 'Nigéria', 'Turquia', 'Sérvia'],
+  ['De qual país é Joel Embiid de nascimento?', 'Camarões', 'Senegal', 'Nigéria', 'Congo'],
+  ['De qual país é Nikola Jokic?', 'Sérvia', 'Croácia', 'Eslovênia', 'Montenegro'],
+  ['Qual animal Jokic adora e cria?', 'Cavalos', 'Cães', 'Falcões', 'Ovelhas'],
+  ['Qual pivô africano do Houston era o "The Dream"?', 'Hakeem Olajuwon', 'Dikembe Mutombo', 'Manute Bol', 'Serge Ibaka'],
+  ['Qual pivô congolês balançava o dedo depois dos tocos?', 'Dikembe Mutombo', 'Hakeem Olajuwon', 'Bismack Biyombo', 'Patrick Ewing'],
+  ['Qual dupla dos Jazz perdeu duas finais para Jordan?', 'Stockton e Malone', 'Payton e Kemp', 'Barkley e Johnson', 'Ewing e Starks'],
+  ['Quem tem o recorde de assistências da NBA?', 'John Stockton', 'Magic Johnson', 'Steve Nash', 'Chris Paul'],
+  ['Quem fez o arremesso do título de 1998, com 5 segundos no relógio?', 'Michael Jordan', 'Steve Kerr', 'Scottie Pippen', 'Reggie Miller'],
+  ['Como ficou conhecido o jogo em que Jordan atuou passando mal em 1997?', 'Flu Game', 'Last Dance', 'The Shot', 'Dream Game'],
+  ['Qual campeão dos Bulls virou técnico dos Warriors?', 'Steve Kerr', 'Phil Jackson', 'Doc Rivers', 'Mark Jackson'],
+  ['Qual jogador usa o número 30 e arremessa de muito longe?', 'Stephen Curry', 'Klay Thompson', 'Damian Lillard', 'James Harden'],
+  ['Qual armador famoso usava barba enorme?', 'James Harden', 'Russell Westbrook', 'Kyrie Irving', 'Chris Paul'],
+  ['Quem fez a cesta decisiva do jogo 7 de 2016 para o Cleveland?', 'Kyrie Irving', 'LeBron James', 'Kevin Love', 'J.R. Smith'],
+  ['Qual jogada defensiva de LeBron marcou a final de 2016?', 'O toco em Iguodala', 'O roubo em Curry', 'A falta em Green', 'O rebote em Thompson'],
+  ['Qual trio o Miami formou em 2010?', 'LeBron, Wade e Bosh', 'LeBron, Love e Irving', 'Pierce, Garnett e Allen', 'Duncan, Parker e Ginóbili'],
+  ['Qual trio foi campeão pelo Boston em 2008?', 'Pierce, Garnett e Allen', 'Bird, McHale e Parish', 'Tatum, Brown e Horford', 'LeBron, Wade e Bosh'],
+  ['Quantas vezes o San Antonio Spurs foi campeão?', '5', '3', '7', '2'],
+  ['Qual cidade tem o time do Heat?', 'Miami', 'Orlando', 'Houston', 'Dallas'],
+  ['Qual cidade tem o time dos Mavericks?', 'Dallas', 'Houston', 'San Antonio', 'Memphis'],
+  ['Qual cidade tem o time dos Sixers?', 'Filadélfia', 'Boston', 'Baltimore', 'Washington'],
+  ['Quantos jogos cada time faz na temporada regular?', '82', '60', '72', '100'],
+  ['Qual time venceu o título da NBA de 2026?', 'New York Knicks', 'San Antonio Spurs', 'Oklahoma City Thunder', 'Boston Celtics'],
+  ['Quem foi o MVP das finais da NBA de 2026?', 'Jalen Brunson', 'Victor Wembanyama', 'Karl-Anthony Towns', 'Shai Gilgeous-Alexander']
+]);

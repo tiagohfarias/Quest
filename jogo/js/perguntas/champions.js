@@ -62,3 +62,40 @@ QMAIS('champions', [
   ['Qual clube francês foi campeão em 1993?', 'Olympique de Marselha', 'PSG', 'Monaco', 'Lyon'],
   ['Qual clube alemão venceu a Champions em 1997, surpreendendo a Juventus?', 'Borussia Dortmund', 'Bayern', 'Hamburgo', 'Schalke']
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('champions', [
+  ['Quem é o único jogador campeão por três clubes diferentes, com Ajax, Real e Milan?', 'Clarence Seedorf', 'Cristiano Ronaldo', 'Samuel Eto\'o', 'Paolo Maldini'],
+  ['Qual zagueiro do Milan ganhou 5 títulos da Champions?', 'Paolo Maldini', 'Franco Baresi', 'Cafu', 'Alessandro Nesta'],
+  ['Qual clube venceu a Champions de 2024?', 'Real Madrid', 'Borussia Dortmund', 'Manchester City', 'PSG'],
+  ['Contra qual time o Real Madrid venceu a final de 2024?', 'Borussia Dortmund', 'Bayern', 'PSG', 'Inter'],
+  ['Qual clube venceu a Champions de 2022?', 'Real Madrid', 'Liverpool', 'Chelsea', 'Manchester City'],
+  ['Quem fez o gol do título de 2022?', 'Vinícius Júnior', 'Benzema', 'Modric', 'Rodrygo'],
+  ['Qual goleiro foi o herói da final de 2022?', 'Courtois', 'Alisson', 'Navas', 'Ederson'],
+  ['Em qual cidade foi a final de 2022, com confusão na entrada?', 'Paris', 'Londres', 'Madri', 'Istambul'],
+  ['Qual clube venceu a Champions de 2021?', 'Chelsea', 'Manchester City', 'PSG', 'Bayern'],
+  ['Qual clube venceu a Champions de 2020?', 'Bayern de Munique', 'PSG', 'Lyon', 'Barcelona'],
+  ['Quem fez o gol do título de 2020 contra o PSG?', 'Kingsley Coman', 'Lewandowski', 'Müller', 'Gnabry'],
+  ['Qual clube venceu a Champions de 2019?', 'Liverpool', 'Tottenham', 'Ajax', 'Barcelona'],
+  ['Quem o Liverpool venceu na final de 2019?', 'Tottenham', 'Chelsea', 'Real Madrid', 'Ajax'],
+  ['Qual clube venceu a Champions de 2015?', 'Barcelona', 'Juventus', 'Real Madrid', 'Bayern'],
+  ['Qual clube venceu a Champions de 2013, em final alemã?', 'Bayern de Munique', 'Borussia Dortmund', 'Schalke', 'Leverkusen'],
+  ['Quem fez o gol do título de 2013?', 'Arjen Robben', 'Ribéry', 'Mandzukic', 'Müller'],
+  ['Qual clube venceu a Champions de 2011?', 'Barcelona', 'Manchester United', 'Real Madrid', 'Schalke'],
+  ['Qual clube venceu a Champions de 2009?', 'Barcelona', 'Manchester United', 'Chelsea', 'Arsenal'],
+  ['Qual clube venceu a Champions de 2008?', 'Manchester United', 'Chelsea', 'Barcelona', 'Liverpool'],
+  ['Quem escorregou e perdeu o pênalti do título em 2008?', 'John Terry', 'Lampard', 'Anelka', 'Drogba'],
+  ['Em qual cidade foi a final de 2008, debaixo de chuva?', 'Moscou', 'Roma', 'Atenas', 'Paris'],
+  ['Qual clube venceu a Champions de 2003, nos pênaltis?', 'Milan', 'Juventus', 'Real Madrid', 'Inter'],
+  ['Qual clube venceu a Champions de 2001, nos pênaltis?', 'Bayern de Munique', 'Valencia', 'Leeds', 'Real Madrid'],
+  ['Qual clube perdeu as finais de 2000 e 2001?', 'Valencia', 'Leeds', 'Juventus', 'Monaco'],
+  ['Qual clube venceu a Champions de 1996?', 'Juventus', 'Ajax', 'Milan', 'Bayern'],
+  ['Qual clube venceu a Champions de 1994, por 4 a 0 no Barcelona?', 'Milan', 'Ajax', 'Porto', 'Juventus'],
+  ['Qual foi o primeiro título do Barcelona na competição?', '1992', '1974', '1986', '2006'],
+  ['Quem fez de falta o gol do título do Barcelona em 1992?', 'Ronald Koeman', 'Stoichkov', 'Guardiola', 'Laudrup'],
+  ['Qual clube romeno venceu em 1986, com o goleiro pegando quatro pênaltis?', 'Steaua Bucareste', 'Dínamo Bucareste', 'Rapid', 'Cluj'],
+  ['Qual clube sérvio (iugoslavo) venceu em 1991?', 'Estrela Vermelha', 'Partizan', 'Hajduk Split', 'Vojvodina'],
+  ['Qual técnico venceu por Barcelona e Manchester City?', 'Pep Guardiola', 'Luis Enrique', 'Tuchel', 'Klopp'],
+  ['Qual técnico venceu por Barcelona e PSG?', 'Luis Enrique', 'Pep Guardiola', 'Ancelotti', 'Tuchel'],
+  ['Qual tragédia aconteceu antes da final de 1985, em Bruxelas?', 'Heysel', 'Hillsborough', 'Munique', 'Superga']
+]);

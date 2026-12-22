@@ -54,3 +54,43 @@ QMAIS('chaves', [
   ['Quem dublou o Seu Madruga no Brasil?', 'Carlos Seidl', 'Marcelo Gastaldi', 'Nelson Machado', 'Osmiro Campos'],
   ['Quem dublou o Quico no Brasil?', 'Nelson Machado', 'Carlos Seidl', 'Marcelo Gastaldi', 'Wendel Bezerra']
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('chaves', [
+  ['Qual é o brinquedo mais usado por Chaves, feito de lata e barbante?', 'Bilboquê', 'Ioiô', 'Pipa', 'Carrinho'],
+  ['Qual brinquedo grande e colorido o Quico costuma exibir?', 'Uma bola', 'Uma bicicleta', 'Um trem', 'Um cavalo'],
+  ['Qual refresco o Chaves vende e confunde os sabores?', 'Tamarindo, limão e groselha', 'Uva, coco e maçã', 'Laranja e manga', 'Café e leite'],
+  ['Segundo o Chaves, o refresco que parece de limão é de quê?', 'Groselha', 'Limão', 'Uva', 'Abacaxi'],
+  ['Qual destes trabalhos o Seu Madruga já teve na série?', 'Sapateiro', 'Médico', 'Piloto', 'Juiz'],
+  ['Qual esporte o Seu Madruga dizia ter praticado?', 'Boxe', 'Natação', 'Tênis', 'Golfe'],
+  ['Quantos meses de aluguel o Seu Madruga deve?', '14', '3', '24', '7'],
+  ['Qual desculpa o Seu Madruga dá quando vê o Seu Barriga?', 'Foge ou se esconde', 'Paga na hora', 'Canta', 'Chama a polícia'],
+  ['Por quem o Seu Madruga é chamado de "Seu Madruguinha"?', 'Dona Clotilde', 'Dona Florinda', 'Chiquinha', 'Glória'],
+  ['Qual vizinha nova encantou o Seu Madruga?', 'Glória', 'Paty', 'Marujinha', 'Dona Neves'],
+  ['Quem é a sobrinha de Glória, que encanta os meninos?', 'Paty', 'Popis', 'Chiquinha', 'Malicha'],
+  ['Quem é a bisavó da Chiquinha?', 'Dona Neves', 'Dona Florinda', 'Dona Edwiges', 'Dona Clotilde'],
+  ['Quem interpreta a Dona Neves?', 'A mesma atriz da Chiquinha', 'A mesma da Florinda', 'A mesma da Clotilde', 'Uma convidada'],
+  ['Qual restaurante a Dona Florinda abre?', 'Restaurante da Dona Florinda', 'Cantina da Vila', 'Churros do Madruga', 'Café Girafales'],
+  ['O que o Seu Madruga e a Dona Florinda venderam em sociedade?', 'Churros', 'Pizzas', 'Pastéis', 'Balões'],
+  ['Qual festa a turma faz com "boa noite, vizinhança"?', 'O Festival da Boa Vizinhança', 'A Festa Junina', 'O Natal', 'O Carnaval'],
+  ['Qual poema o Chaves recita no festival?', 'O Cão Arrependido', 'A Rosa', 'O Mar', 'O Barril'],
+  ['Qual frase completa "Volta o cão arrependido"?', 'Com suas orelhas tão fartas', 'Com sua barriga vazia', 'Com seu dono perdido', 'Com a noite tão fria'],
+  ['Em qual hotel a turma fica em Acapulco?', 'Um hotel com piscina de verdade', 'Uma pousada na serra', 'Uma casa alugada', 'Um acampamento'],
+  ['Qual música encerra o episódio de Acapulco?', 'Boa Noite, Vizinhança', 'Que Bonita Sua Roupa', 'Taca La Petaca', 'Se Você é Jovem Ainda'],
+  ['Qual música fala de ser jovem ainda?', 'Se Você é Jovem Ainda', 'Ouça Bem', 'Que Bonita Vizinhança', 'O Chapolin'],
+  ['O que o Quico faz com as bochechas quando chora?', 'Encosta na parede e treme', 'Enche de ar', 'Esfrega gelo', 'Esconde na camisa'],
+  ['Como o Chaves chama o Quico, por causa do rosto?', 'Bochechas de buldogue', 'Cara de lua', 'Queixo de pedra', 'Nariz de batata'],
+  ['Quantos anos o Chaves diz ter?', '8', '12', '5', '15'],
+  ['Qual ator fazia o Jaiminho?', 'Raúl Padilla', 'Rubén Aguirre', 'Horacio Gómez', 'Edgar Vivar'],
+  ['Qual ator fazia o Godinez?', 'Horacio Gómez Bolaños', 'Raúl Padilla', 'Ramón Valdés', 'Carlos Villagrán'],
+  ['Qual relação Godinez tinha com o criador da série?', 'Irmão', 'Filho', 'Primo', 'Vizinho'],
+  ['Qual relação o Seu Madruga tinha com Tin Tan?', 'Irmão', 'Pai', 'Tio', 'Sobrinho'],
+  ['Qual vilão do Chapolin é pirata?', 'Alma Negra', 'Tripa Seca', 'Quase Nada', 'Racha Cuca'],
+  ['Qual bandido do Chapolin é magrelo?', 'Tripa Seca', 'Quase Nada', 'Botina', 'Poucas Trancas'],
+  ['Quais personagens são Chaparrón e Lucas?', 'Os malucos de Chespirito', 'Os ladrões do Chapolin', 'Dois policiais', 'Dois médicos'],
+  ['Qual desenho animado da turma estreou em 2006?', 'Chaves Animado', 'Chapolin em Quadrinhos', 'Turma da Vila', 'Chavinho'],
+  ['Quem ficou de fora do desenho por direitos autorais?', 'Chiquinha', 'Quico', 'Nhonho', 'Popis'],
+  ['O que a Dona Florinda usa sempre na cabeça?', 'Bobes', 'Um chapéu', 'Um lenço', 'Uma flor'],
+  ['O que o Seu Barriga carrega ao cobrar o aluguel?', 'Uma maleta', 'Um guarda-chuva', 'Uma bengala', 'Um cofre'],
+  ['De que cor é o boné do Chaves?', 'Verde', 'Vermelho', 'Preto', 'Azul']
+]);

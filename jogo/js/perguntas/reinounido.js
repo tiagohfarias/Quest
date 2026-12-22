@@ -60,3 +60,42 @@ QMAIS('reinounido', [
   ['Qual loja de trem de Londres tem a plataforma 9¾?', 'King\'s Cross', 'Paddington', 'Victoria', 'Waterloo'],
   ['Qual ursinho peruano leva o nome de uma estação de Londres?', 'Paddington', 'Pooh', 'Baloo', 'Ted']
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('reinounido', [
+  ['Quais são as cores da bandeira britânica?', 'Azul, vermelho e branco', 'Verde e branco', 'Azul e amarelo', 'Vermelho e preto'],
+  ['Como se chama a bandeira do Reino Unido?', 'Union Jack', 'Star-Spangled', 'Tricolore', 'Old Glory'],
+  ['Quais cruzes se misturam na bandeira britânica?', 'São Jorge, Santo André e São Patrício', 'São Pedro, São Paulo e São João', 'Só a de São Jorge', 'Nenhuma'],
+  ['Qual é a montanha mais alta do Reino Unido?', 'Ben Nevis', 'Snowdon', 'Scafell Pike', 'Slieve Donard'],
+  ['Qual cidade inglesa tem termas romanas?', 'Bath', 'York', 'Leeds', 'Brighton'],
+  ['Quais universidades disputam a famosa corrida de barcos?', 'Oxford e Cambridge', 'Londres e Bristol', 'Edimburgo e Glasgow', 'Eton e Harrow'],
+  ['Qual condado tem os penhascos brancos de Dover?', 'Kent', 'Cornualha', 'Devon', 'Essex'],
+  ['Qual muralha romana cruza o norte da Inglaterra?', 'Adriano', 'Trajano', 'Augusto', 'Nero'],
+  ['Quem venceu a Batalha de Hastings em 1066?', 'Guilherme, o Conquistador', 'Haroldo', 'Ricardo Coração de Leão', 'Alfredo'],
+  ['Qual documento de 1215 limitou o poder do rei?', 'Magna Carta', 'Bill of Rights', 'Domesday Book', 'Habeas Corpus'],
+  ['Quais casas lutaram na Guerra das Rosas?', 'York e Lancaster', 'Tudor e Stuart', 'Windsor e Hanover', 'Essex e Kent'],
+  ['Qual doença matou milhares em Londres em 1665?', 'Peste', 'Cólera', 'Gripe', 'Varíola'],
+  ['O que destruiu boa parte de Londres em 1666?', 'Um incêndio', 'Uma enchente', 'Um terremoto', 'Uma guerra'],
+  ['Quem foi decapitado em 1649 pelo Parlamento?', 'Carlos I', 'Henrique VIII', 'Jaime I', 'Jorge III'],
+  ['Qual filha de Henrique VIII ficou conhecida como "Rainha Virgem"?', 'Elizabeth I', 'Maria I', 'Ana Bolena', 'Vitória'],
+  ['Qual esposa de Henrique VIII foi mãe de Elizabeth I?', 'Ana Bolena', 'Catarina de Aragão', 'Jane Seymour', 'Catarina Parr'],
+  ['Qual almirante venceu em Trafalgar?', 'Nelson', 'Wellington', 'Drake', 'Cook'],
+  ['Qual capitão inglês explorou o Pacífico e a Austrália?', 'James Cook', 'Francis Drake', 'Walter Raleigh', 'Nelson'],
+  ['Qual bombardeio alemão atingiu Londres em 1940?', 'Blitz', 'Dia D', 'Barbarossa', 'Dunquerque'],
+  ['Qual banda fez a "invasão britânica" nos EUA em 1964?', 'The Beatles', 'Oasis', 'Queen', 'The Clash'],
+  ['Qual banda gravou "Wonderwall"?', 'Oasis', 'Blur', 'Pulp', 'Coldplay'],
+  ['Quem criou o detetive Hercule Poirot?', 'Agatha Christie', 'Arthur Conan Doyle', 'Ian Fleming', 'P.D. James'],
+  ['Quem criou o espião James Bond?', 'Ian Fleming', 'John le Carré', 'Conan Doyle', 'Graham Greene'],
+  ['Quem escreveu "Oliver Twist"?', 'Charles Dickens', 'Thomas Hardy', 'Oscar Wilde', 'H.G. Wells'],
+  ['Quem escreveu "O Retrato de Dorian Gray"?', 'Oscar Wilde', 'Bram Stoker', 'Lewis Carroll', 'Dickens'],
+  ['Qual série de viagem no tempo britânica tem uma cabine azul?', 'Doctor Who', 'Sherlock', 'Merlin', 'Downton Abbey'],
+  ['Qual humorista vive o Mr. Bean?', 'Rowan Atkinson', 'John Cleese', 'Ricky Gervais', 'Hugh Laurie'],
+  ['Qual grupo de humor fez "Em Busca do Cálice Sagrado"?', 'Monty Python', 'Little Britain', 'The Goodies', 'Trapalhões'],
+  ['Qual festa inglesa acontece em 26 de dezembro?', 'Boxing Day', 'Halloween', 'Pancake Day', 'May Day'],
+  ['Qual refeição de domingo leva carne assada e batatas?', 'Sunday roast', 'Fish and chips', 'Full English', 'Afternoon tea'],
+  ['Qual esporte com tacos e wickets é muito inglês?', 'Críquete', 'Beisebol', 'Polo', 'Golfe'],
+  ['Em qual país nasceu o golfe moderno?', 'Escócia', 'Inglaterra', 'Irlanda', 'Holanda'],
+  ['Qual cidade inglesa inventou o esporte com bola oval, segundo a lenda?', 'Rugby', 'Eton', 'Oxford', 'Derby'],
+  ['Quantas vezes Londres já sediou as Olimpíadas?', '3', '1', '2', '4'],
+  ['Qual príncipe perdeu o título real em 2025?', 'Andrew', 'Harry', 'Edward', 'William']
+]);

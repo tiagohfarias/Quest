@@ -53,3 +53,43 @@ QMAIS('mcu', [
   ['Quem faz o Wolverine nos cinemas desde 2000?', 'Hugh Jackman', 'Ryan Reynolds', 'Liev Schreiber', 'Patrick Stewart'],
   ['Qual filme de 2025 apresentou a família de super-heróis dos anos 60?', 'Quarteto Fantástico: Primeiros Passos', 'Thunderbolts*', 'Capitão América 4', 'Eternos']
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('mcu', [
+  ['Qual é o nome completo do Gavião Arqueiro?', 'Clint Barton', 'Sam Wilson', 'James Rhodes', 'Scott Lang'],
+  ['Qual é o nome do Máquina de Combate?', 'James Rhodes', 'Sam Wilson', 'Clint Barton', 'Happy Hogan'],
+  ['Qual motorista e amigo de Tony cuida de Peter?', 'Happy Hogan', 'Rhodes', 'Coulson', 'Jarvis'],
+  ['Quem é o vilão do primeiro "Homem de Ferro"?', 'Obadiah Stane', 'Ivan Vanko', 'Justin Hammer', 'Killian'],
+  ['Qual vilão falso aparece em "Homem de Ferro 3"?', 'O Mandarim', 'Loki', 'Zemo', 'Ossos Cruzados'],
+  ['Quem é o vilão de "Capitão América: O Primeiro Vingador"?', 'Caveira Vermelha', 'Barão Zemo', 'Arnim Zola', 'Hela'],
+  ['Quem é o grande amor do Capitão América?', 'Peggy Carter', 'Sharon Carter', 'Natasha', 'Maria Hill'],
+  ['Quantos anos o Capitão América ficou congelado?', 'Quase 70', '10', '30', '100'],
+  ['Quem causa a briga dos heróis em "Guerra Civil"?', 'Barão Zemo', 'Loki', 'Ultron', 'Thanos'],
+  ['Qual acordo divide os heróis em "Guerra Civil"?', 'Acordos de Sokovia', 'Tratado de Wakanda', 'Pacto de Nova York', 'Lei Stark'],
+  ['Qual herói gigante surge na briga do aeroporto?', 'Homem-Formiga', 'Hulk', 'Visão', 'Groot'],
+  ['Quem é o vilão de "Os Vingadores", de 2012?', 'Loki', 'Thanos', 'Ultron', 'Hela'],
+  ['Qual exército alienígena invade Nova York em 2012?', 'Chitauri', 'Kree', 'Skrulls', 'Sakaaranos'],
+  ['O que Hulk faz com Loki em 2012?', 'Bate com ele no chão', 'Joga no mar', 'Engole', 'Congela'],
+  ['Em qual planeta Thor luta como gladiador?', 'Sakaar', 'Xandar', 'Ego', 'Titã'],
+  ['Quem governa Sakaar?', 'Grão-Mestre', 'Colecionador', 'Ego', 'Ronan'],
+  ['O que Thor perde na luta contra Hela?', 'Um olho', 'Um braço', 'A voz', 'A capa'],
+  ['Como Thor aparece no começo de "Ultimato"?', 'Deprimido e barrigudo', 'Mais forte', 'Careca', 'Sem memória'],
+  ['Quem levanta o Mjolnir em "Ultimato"?', 'Capitão América', 'Homem de Ferro', 'Capitã Marvel', 'Homem-Aranha'],
+  ['Quem é o pai de Peter Quill?', 'Ego', 'Yondu', 'Thanos', 'Ronan'],
+  ['Quem criou Peter Quill desde menino?', 'Yondu', 'Ego', 'Drax', 'Nova'],
+  ['Quem é a Guardiã que sente emoções pelo toque?', 'Mantis', 'Nebulosa', 'Gamora', 'Cosmo'],
+  ['Quem Drax quer vingar?', 'A família dele', 'O pai', 'O planeta', 'O irmão'],
+  ['Quem é o vilão de "Guardiões da Galáxia 3"?', 'Alto Evolucionário', 'Ronan', 'Ayesha', 'Kang'],
+  ['Quem era a amiga lontra de Rocket?', 'Lylla', 'Floor', 'Teefs', 'Cosmo'],
+  ['Quem é o vilão de "Homem-Aranha: De Volta ao Lar"?', 'Abutre', 'Mysterio', 'Duende Verde', 'Electro'],
+  ['Quem engana Peter com ilusões na Europa?', 'Mysterio', 'Abutre', 'Escorpião', 'Camaleão'],
+  ['Qual feitiço dá errado em "Sem Volta para Casa"?', 'O de esquecer quem é o Aranha', 'O de voar', 'O de voltar no tempo', 'O de congelar'],
+  ['Quem é MJ no MCU?', 'Michelle Jones', 'Mary Jane Watson', 'Gwen Stacy', 'Liz Allan'],
+  ['Qual cidade mística treina o Doutor Estranho?', 'Kamar-Taj', 'K\'un-Lun', 'Wakanda', 'Attilan'],
+  ['Quem foi a mestra do Doutor Estranho?', 'A Anciã', 'Wong', 'Agatha', 'Hela'],
+  ['Qual frase o Doutor Estranho repete no fim do primeiro filme?', 'Dormammu, vim negociar', 'Avante, magos', 'O tempo é meu', 'Eu sou o mestre'],
+  ['Qual irmã de Natasha vira a nova Viúva?', 'Yelena Belova', 'Melina', 'Okoye', 'Sharon'],
+  ['Qual herói é advogado cego em Nova York?', 'Demolidor', 'Justiceiro', 'Punho de Ferro', 'Luke Cage'],
+  ['Qual heroína é advogada e verde?', 'Mulher-Hulk', 'Gamora', 'Mantis', 'Vespa'],
+  ['Qual adolescente é fã da Capitã Marvel e vira heroína?', 'Kamala Khan', 'Kate Bishop', 'Riri Williams', 'America Chavez']
+]);

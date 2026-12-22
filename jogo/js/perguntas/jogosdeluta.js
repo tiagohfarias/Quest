@@ -56,3 +56,47 @@ QMAIS('jogosdeluta', [
   ['O que é um "perfect" em um jogo de luta?', 'Vencer sem levar dano', 'Vencer em segundos', 'Empatar a luta', 'Usar só chutes'],
   ['Qual é o maior campeonato mundial de jogos de luta?', 'EVO', 'The International', 'LCS', 'Major CS']
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('jogosdeluta', [
+  ['Qual filho de Heihachi tem o gene do demônio?', 'Kazuya', 'Jin', 'Lee', 'Lars'],
+  ['Quem é o filho de Kazuya e Jun?', 'Jin Kazama', 'Lars', 'Hwoarang', 'Steve Fox'],
+  ['Como se chama o torneio de Tekken?', 'Rei do Punho de Ferro', 'Torneio das Sombras', 'Mortal Kombat', 'Copa Mishima'],
+  ['Qual lutador de Tekken imita Bruce Lee?', 'Marshall Law', 'Hwoarang', 'Paul Phoenix', 'Lei Wulong'],
+  ['Qual lutador de Tekken tem cabelo espetado para cima?', 'Paul Phoenix', 'Bryan Fury', 'King', 'Craig Marduk'],
+  ['Qual coreano de Tekken luta taekwondo?', 'Hwoarang', 'Baek', 'Lei', 'Bob'],
+  ['Qual jogo tem o panda como lutador?', 'Tekken', 'Street Fighter', 'Mortal Kombat', 'Soulcalibur'],
+  ['Quem é o melhor amigo morto que Guile quer vingar?', 'Charlie Nash', 'Ken', 'Cody', 'Rolento'],
+  ['De qual país é Chun-Li?', 'China', 'Japão', 'Coreia do Sul', 'Tailândia'],
+  ['Qual é a profissão de Chun-Li?', 'Policial da Interpol', 'Médica', 'Cantora', 'Cozinheira'],
+  ['Qual parte do corpo de Chun-Li chama a atenção pela força?', 'As pernas', 'Os braços', 'O pescoço', 'As mãos'],
+  ['De qual país é Cammy?', 'Reino Unido', 'Austrália', 'Estados Unidos', 'França'],
+  ['De qual país é Sagat?', 'Tailândia', 'Índia', 'Vietnã', 'China'],
+  ['De qual país é Zangief?', 'Rússia', 'Polônia', 'Ucrânia', 'Alemanha'],
+  ['Qual lutador usa rosa e é uma piada com Ryu?', 'Dan', 'Sakura', 'Sean', 'Oro'],
+  ['Qual colegial é fã de Ryu?', 'Sakura', 'Karin', 'Ibuki', 'Laura'],
+  ['Qual brasileiro aluno de Ken aparece em Street Fighter III?', 'Sean', 'Blanka', 'Laura', 'Rashid'],
+  ['Quem é o mestre de Ryu e Ken?', 'Gouken', 'Akuma', 'Oro', 'Gen'],
+  ['Qual relação Akuma tem com Gouken?', 'Irmãos', 'Pai e filho', 'Mestre e aluno', 'Primos'],
+  ['Qual jogo da série foi lançado em 2023?', 'Street Fighter 6', 'Street Fighter V', 'Street Fighter IV', 'Ultra SF4'],
+  ['Qual ator viveu Guile no filme de 1994?', 'Jean-Claude Van Damme', 'Steven Seagal', 'Dolph Lundgren', 'Chuck Norris'],
+  ['Qual ator viveu Bison no filme de 1994?', 'Raul Julia', 'Christopher Lambert', 'Gary Oldman', 'Jeremy Irons'],
+  ['Qual comando clássico solta o Hadouken?', 'Baixo, diagonal, frente e soco', 'Trás, trás e chute', 'Cima e soco', 'Frente, frente e chute'],
+  ['Quem é a filha de Johnny Cage e Sonya?', 'Cassie Cage', 'Jacqui Briggs', 'Kitana', 'Skarlet'],
+  ['Quem é a militar loira de Mortal Kombat?', 'Sonya Blade', 'Cassie', 'Tanya', 'Li Mei'],
+  ['Qual mercenário tem um olho de laser?', 'Kano', 'Kabal', 'Jarek', 'Erron Black'],
+  ['Qual guerreiro tem lâminas nos braços e dentes de fora?', 'Baraka', 'Reptile', 'Goro', 'Ermac'],
+  ['Qual ninja de cor vermelha usa almas para lutar?', 'Ermac', 'Scorpion', 'Rain', 'Smoke'],
+  ['Qual ninja azul é o "clã Lin Kuei" e virou ciborgue em um dos jogos?', 'Sub-Zero', 'Rain', 'Smoke', 'Noob Saibot'],
+  ['De qual clã era Scorpion?', 'Shirai Ryu', 'Lin Kuei', 'Lótus Branca', 'Dragão Negro'],
+  ['Qual é o nome verdadeiro de Scorpion?', 'Hanzo Hasashi', 'Kuai Liang', 'Bi-Han', 'Liu Kang'],
+  ['Qual golpe humilhante transforma o rival em bebê?', 'Babality', 'Friendship', 'Animality', 'Brutality'],
+  ['Qual personagem escondido gritava "Toasty!"?', 'Um desenvolvedor no canto da tela', 'Raiden', 'Shao Kahn', 'Goro'],
+  ['Qual convidado do cinema apareceu em Mortal Kombat 11?', 'Exterminador do Futuro', 'Rocky', 'Indiana Jones', 'John Wick'],
+  ['Qual personagem da Nintendo entrou em Soulcalibur II?', 'Link', 'Mario', 'Samus', 'Kirby']
+]);
+
+// Escritas em 22/12/2026.
+QMAIS('jogosdeluta', [
+  ['Qual lutador de Mortal Kombat atira gelo e desliza no chão?', 'Sub-Zero', 'Cyrax', 'Sektor', 'Kung Lao']
+]);

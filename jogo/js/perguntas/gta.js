@@ -54,3 +54,48 @@ QMAIS('gta', [
   ['Quem é a caçadora de máquinas de Horizon Zero Dawn?', 'Aloy', 'Ellie', 'Ciri', 'Senua'],
   ['Qual herói se balança por Nova York no jogo da Insomniac de 2018?', 'Homem-Aranha', 'Batman', 'Demolidor', 'Superman']
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('gta', [
+  ['Qual personagem de GTA V mora em um trailer no deserto?', 'Trevor', 'Michael', 'Franklin', 'Lester'],
+  ['Qual esporte dá para jogar em GTA V, entre outros?', 'Tênis e golfe', 'Hóquei', 'Vôlei', 'Críquete'],
+  ['Qual é o nome da família de Michael em GTA V?', 'De Santa', 'Clinton', 'Philips', 'Madrazo'],
+  ['Como se chamam os filhos de Michael?', 'Tracey e Jimmy', 'Lamar e Tonya', 'Amanda e Fabien', 'Kate e Packie'],
+  ['Qual é a grande missão final de roubo em GTA V?', 'Union Depository', 'Paleto Bank', 'Fleeca', 'Joalheria'],
+  ['Qual loja de armas aparece na série GTA?', 'Ammu-Nation', 'Gun City', 'Bang Bang', 'Arms & Co.'],
+  ['Qual oficina pinta o carro e tira a polícia da cola nos GTAs antigos?', 'Pay \'n\' Spray', 'Los Santos Customs', 'Benny\'s', 'TransFender'],
+  ['Qual lanchonete de frango é famosa em GTA?', 'Cluckin\' Bell', 'Burger Shot', 'Bean Machine', 'Up-n-Atom'],
+  ['Qual lanchonete de hambúrguer é famosa em GTA?', 'Burger Shot', 'Cluckin\' Bell', 'Pizza Stack', 'Taco Bomb'],
+  ['Qual rede social imita o Facebook em GTA?', 'LifeInvader', 'Bleeter', 'Snapmatic', 'Eyefind'],
+  ['O que acontece quando o personagem morre em GTA V?', 'Aparece "Se ferrou" (Wasted)', 'O jogo apaga', 'Ele vira fantasma', 'Ele volta ao início'],
+  ['Qual animal ataca o jogador que nada longe em GTA V?', 'Tubarão', 'Baleia', 'Jacaré', 'Polvo gigante'],
+  ['Qual avião ou veículo militar os jogadores roubam em Fort Zancudo?', 'Jato Lazer', 'Balão', 'Ônibus espacial', 'Submarino'],
+  ['Quais protagonistas de GTA IV têm expansões próprias?', 'Johnny e Luis', 'CJ e Sweet', 'Tommy e Vic', 'Michael e Trevor'],
+  ['Em qual cidade se passa a expansão de motoqueiros "The Lost and Damned"?', 'Liberty City', 'Vice City', 'Los Santos', 'San Fierro'],
+  ['Quem é o traidor amigo de Tommy em Vice City?', 'Lance Vance', 'Ken Rosenberg', 'Ricardo Diaz', 'Phil Cassidy'],
+  ['Qual ator dublou Tommy Vercetti?', 'Ray Liotta', 'Al Pacino', 'Robert De Niro', 'Joe Pesci'],
+  ['Qual filme de gângster inspirou Vice City?', 'Scarface', 'O Poderoso Chefão', 'Cassino', 'Os Bons Companheiros'],
+  ['Qual irmão de CJ lidera a Grove Street?', 'Sweet', 'Ryder', 'Big Smoke', 'Kendl'],
+  ['Quem é a irmã de CJ?', 'Kendl', 'Denise', 'Catalina', 'Michelle'],
+  ['Quem mata a mãe de CJ é ligado a qual gangue rival?', 'Ballas', 'Vagos', 'Triads', 'Da Nang Boys'],
+  ['O que CJ pode fazer na academia?', 'Ganhar músculos', 'Aprender a cozinhar', 'Comprar carros', 'Tocar piano'],
+  ['O que acontece se CJ come demais?', 'Engorda', 'Fica invisível', 'Dorme', 'Ganha força'],
+  ['Quem é o líder cego das Tríades em San Andreas?', 'Wu Zi Mu (Woozie)', 'Ran Fa Li', 'Zero', 'Jizzy'],
+  ['Qual estação de rádio de San Andreas tocava rap clássico?', 'Radio Los Santos', 'K-DST', 'Bounce FM', 'K Rose'],
+  ['Em que ano saiu GTA III, que levou a série ao 3D?', '2001', '1997', '2005', '1999'],
+  ['Em que ano saiu GTA IV?', '2008', '2010', '2004', '2013'],
+  ['Em que ano saiu GTA Vice City?', '2002', '2000', '2004', '2006'],
+  ['Qual GTA para Nintendo DS se passa em Liberty City com Huang Lee?', 'Chinatown Wars', 'Vice City Stories', 'Advance', 'London 1969'],
+  ['Em qual cidade real se passa uma expansão antiga do primeiro GTA?', 'Londres', 'Paris', 'Tóquio', 'Roma'],
+  ['Qual é o cavalo mais famoso para domar em Red Dead 2, branco e raro?', 'Árabe branco', 'Appaloosa', 'Mustang', 'Puro-sangue'],
+  ['De que doença Arthur Morgan sofre?', 'Tuberculose', 'Malária', 'Febre amarela', 'Câncer'],
+  ['Quem é o traidor da gangue em Red Dead 2?', 'Micah Bell', 'Bill Williamson', 'Javier Escuella', 'Lenny'],
+  ['O que o sistema "Dead Eye" faz em Red Dead?', 'Deixa o tempo lento para mirar', 'Recupera a vida', 'Chama o cavalo', 'Mostra o mapa'],
+  ['Qual jogo da série "The Elder Scrolls" veio antes de Skyrim?', 'Oblivion', 'Morrowind', 'Daggerfall', 'Arena']
+]);
+
+// Escritas em 22/12/2026.
+QMAIS('gta', [
+  ['Qual personagem hacker de San Andreas é dono de uma loja de miniaturas?', 'Zero', 'Woozie', 'The Truth', 'Jizzy'],
+  ['Qual jogo da Rockstar mostra corridas de rua noturnas?', 'Midnight Club', 'Bully', 'Manhunt', 'Red Dead']
+]);

@@ -45,3 +45,55 @@ QMAIS('breakingbad', [
   ['Em qual série cômica Bryan Cranston foi o pai Hal?', 'Malcolm', 'Friends', 'Seinfeld', 'Dois Homens e Meio'],
   ['Quem salva Jesse no último episódio?', 'Walter', 'Saul', 'Mike', 'Skinny Pete']
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('breakingbad', [
+  ['Quem é o dono da empresa que Walter ajudou a fundar?', 'Elliott Schwartz', 'Gale', 'Ted Beneke', 'Declan'],
+  ['Qual é o nome da empresa que Walter deixou?', 'Gray Matter', 'Vamonos Pest', 'Madrigal', 'A1A'],
+  ['Onde Walter trabalha à tarde, além da escola?', 'Em um lava-rápido', 'Em uma farmácia', 'Em um banco', 'Em um bar'],
+  ['Quantos anos Walter faz no primeiro episódio?', '50', '40', '60', '45'],
+  ['Qual condição o filho de Walter tem?', 'Paralisia cerebral', 'Surdez', 'Asma', 'Autismo'],
+  ['Que comida Walter Jr. está sempre comendo?', 'Café da manhã', 'Pizza', 'Sorvete', 'Hambúrguer'],
+  ['Quem é o parceiro policial de Hank?', 'Steve Gomez', 'Mike', 'George Merkert', 'Tim Roberts'],
+  ['Quais gêmeos silenciosos caçam Walter?', 'Os primos Salamanca', 'Os irmãos White', 'Os Schwartz', 'Os Beneke'],
+  ['Quem é o chefe de Skyler com quem ela tem um caso?', 'Ted Beneke', 'Saul', 'Hank', 'Gale'],
+  ['Como Hector Salamanca se move?', 'Em cadeira de rodas', 'De bengala', 'De muletas', 'Em uma maca'],
+  ['Que veneno de planta Walter usa contra o menino Brock?', 'Lírio-do-vale', 'Cicuta', 'Mamona', 'Beladona'],
+  ['Qual veneno Walter guarda para Gus e Lydia?', 'Ricina', 'Cianeto', 'Arsênico', 'Mercúrio'],
+  ['Onde estava escondida a ricina de Lydia?', 'No adoçante do chá', 'No café', 'No vinho', 'No remédio'],
+  ['Quem é a executiva nervosa que bebe chá?', 'Lydia', 'Marie', 'Gretchen', 'Andrea'],
+  ['Quem matou Gale?', 'Jesse', 'Walter', 'Mike', 'Victor'],
+  ['Quem matou Mike?', 'Walter', 'Gus', 'Todd', 'Lydia'],
+  ['Quem matou Hank?', 'Jack', 'Walter', 'Todd', 'Tuco'],
+  ['Quem mata Jack no final?', 'Walter', 'Jesse', 'Todd', 'Saul'],
+  ['Quem Jesse mata no final com uma corrente?', 'Todd', 'Jack', 'Lydia', 'Declan'],
+  ['Quem é o tio de Todd?', 'Jack', 'Mike', 'Hector', 'Huell'],
+  ['Quem Todd mata no roubo do trem?', 'Um menino de bicicleta', 'Um guarda', 'O maquinista', 'Um cachorro'],
+  ['Para que Walter usa um ímã gigante?', 'Destruir um computador da polícia', 'Abrir um cofre', 'Parar um carro', 'Roubar o trem'],
+  ['Qual empresa de dedetização serve de disfarce?', 'Vamonos Pest', 'Bug Out', 'Los Pollos', 'Gray Matter'],
+  ['Onde ficava o superlaboratório de Gus?', 'Embaixo de uma lavanderia', 'Em uma fazenda', 'No restaurante', 'Em um navio'],
+  ['Quem é o segurança gordo de Saul?', 'Huell', 'Kuby', 'Victor', 'Tyrus'],
+  ['Sobre o que Huell e Kuby deitam?', 'Uma pilha de dinheiro', 'Uma pilha de areia', 'Um caminhão', 'Um sofá caro'],
+  ['O que Walter compra para o filho e a esposa manda devolver?', 'Um carro esportivo', 'Uma moto', 'Um barco', 'Um avião'],
+  ['Que pizza Walter jogou no telhado?', 'Inteira, sem cortar', 'Doce', 'Vegetariana', 'De frango'],
+  ['Para qual estado Walter foge no fim?', 'New Hampshire', 'Alasca', 'Texas', 'Flórida'],
+  ['Para onde Jesse foge em "El Camino"?', 'Alasca', 'México', 'Canadá', 'Havaí'],
+  ['Qual livro de poesia denuncia Walter?', 'Folhas de Relva', 'O Corvo', 'Odisseia', 'Flores do Mal'],
+  ['Quem é o autor de "Folhas de Relva"?', 'Walt Whitman', 'Edgar Allan Poe', 'Robert Frost', 'Emily Dickinson'],
+  ['Quais iniciais Hank investigava no caderno de Gale?', 'W.W.', 'G.B.', 'H.S.', 'J.P.'],
+  ['Que última frase Walter admite a Skyler?', '"Eu fiz por mim"', '"Foi pela família"', '"Me perdoe"', '"Foi culpa do Jesse"'],
+  ['Qual episódio famoso tem o nome de um rei egípcio citado em um poema?', 'Ozymandias', 'Ramsés', 'Felina', 'Box Cutter'],
+  ['Qual nota do IMDb o episódio "Ozymandias" ganhou?', '10', '8', '7', '9'],
+  ['Qual série derivada mostra Kim Wexler?', 'Better Call Saul', 'El Camino', 'Ozark', 'Fargo'],
+  ['Quem é o irmão advogado de Saul?', 'Chuck', 'Howard', 'Ernesto', 'Marco'],
+  ['Em que rede de lojas de doces Saul trabalha escondido?', 'Cinnabon', 'Dunkin\'', 'Krispy Kreme', 'Starbucks'],
+  ['Qual ator faz Mike?', 'Jonathan Banks', 'Dean Norris', 'Bob Odenkirk', 'Mark Margolis'],
+  ['Qual ator faz Hank?', 'Dean Norris', 'Jonathan Banks', 'RJ Mitte', 'Steven Michael Quezada'],
+  ['Qual atriz faz Skyler?', 'Anna Gunn', 'Betsy Brandt', 'Krysten Ritter', 'Rhea Seehorn'],
+  ['Quantos Emmys Bryan Cranston ganhou como Walter?', '4', '1', '2', '6']
+]);
+
+// Escritas em 22/12/2026.
+QMAIS('breakingbad', [
+  ['Qual cor de camisa Jesse e Walter usam no superlaboratório?', 'Macacão amarelo', 'Avental branco', 'Jaleco azul', 'Terno preto']
+]);

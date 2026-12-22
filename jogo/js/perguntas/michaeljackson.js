@@ -43,3 +43,57 @@ QMAIS('michaeljackson', [
   ['Quem é o ator e sobrinho que vive Michael no filme "Michael"?', 'Jaafar Jackson', 'Jermaine Dupri', 'Prince Jackson', 'Taj Jackson'],
   ['Quantos irmãos formavam os Jackson 5?', '5', '4', '6', '7']
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('michaeljackson', [
+  ['Qual foi o primeiro álbum solo adulto de Michael com Quincy Jones?', 'Off the Wall', 'Thriller', 'Bad', 'Ben'],
+  ['Em que ano saiu "Off the Wall"?', '1979', '1982', '1975', '1987'],
+  ['Em que ano saiu "Bad"?', '1987', '1982', '1991', '1995'],
+  ['Em que ano saiu "Dangerous"?', '1991', '1987', '1995', '2001'],
+  ['Qual álbum duplo de 1995 tem o nome com letras maiúsculas?', 'HIStory', 'Invincible', 'Dangerous', 'Bad'],
+  ['Qual foi o último álbum de estúdio lançado em vida?', 'Invincible', 'HIStory', 'Dangerous', 'Blood on the Dance Floor'],
+  ['Qual música do álbum "Dangerous" fala em curar o mundo?', 'Heal the World', 'Jam', 'In the Closet', 'Who Is It'],
+  ['Qual música fala da natureza destruída, com índios da Amazônia no clipe?', 'Earth Song', 'Heal the World', 'Gone Too Soon', 'Cry'],
+  ['Qual música Michael grava com a irmã Janet?', 'Scream', 'Jam', 'Beat It', 'Ben'],
+  ['Qual foi um dos clipes mais caros da história, com Janet?', 'Scream', 'Bad', 'Ghosts', 'Remember the Time'],
+  ['Qual música fala em mudar começando pelo homem do espelho?', 'Man in the Mirror', 'Human Nature', 'Bad', 'You Are Not Alone'],
+  ['Qual música do disco "Thriller" fala da natureza humana?', 'Human Nature', 'Baby Be Mine', 'The Lady in My Life', 'P.Y.T.'],
+  ['Qual dueto com Paul McCartney está em "Thriller"?', 'The Girl Is Mine', 'Say Say Say', 'The Man', 'Ebony and Ivory'],
+  ['Sobre o que é "Billie Jean"?', 'Uma moça que diz que ele é pai do filho dela', 'Uma dançarina do Brasil', 'Uma professora', 'Uma cantora rival'],
+  ['O que "Beat It" pede para evitar?', 'Brigas', 'Drogas', 'Dinheiro', 'Pressa'],
+  ['Em qual clipe dois grupos rivais dançam em um galpão?', 'Beat It', 'Bad', 'Smooth Criminal', 'Jam'],
+  ['Onde se passa o clipe de "Bad"?', 'No metrô', 'No deserto', 'Em um navio', 'Em um castelo'],
+  ['Qual atriz aparece como a rainha em "Remember the Time"?', 'Iman', 'Naomi Campbell', 'Tyra Banks', 'Halle Berry'],
+  ['Qual ator faz o faraó em "Remember the Time"?', 'Eddie Murphy', 'Will Smith', 'Denzel Washington', 'Chris Rock'],
+  ['Qual supermodelo aparece em "In the Closet"?', 'Naomi Campbell', 'Cindy Crawford', 'Iman', 'Claudia Schiffer'],
+  ['Qual filme de 1988 traz "Smooth Criminal"?', 'Moonwalker', 'O Mágico Inesquecível', 'Ghosts', 'Captain EO'],
+  ['Em qual musical Michael foi o Espantalho em 1978?', 'O Mágico Inesquecível (The Wiz)', 'Grease', 'Hair', 'Cabaret'],
+  ['Quem era a Dorothy em "The Wiz"?', 'Diana Ross', 'Whitney Houston', 'Janet Jackson', 'Aretha Franklin'],
+  ['Qual atração da Disney Michael estrelou em 3D?', 'Captain EO', 'Space Mountain', 'Star Tours', 'Muppets 3D'],
+  ['Qual videogame da Sega teve Michael como herói?', 'Moonwalker', 'Space Channel 5 Solo', 'Golden Axe', 'Streets of Rage'],
+  ['Em qual programa Michael fez o moonwalk em 1983?', 'Motown 25', 'Soul Train', 'American Bandstand', 'Saturday Night Live'],
+  ['Qual cor era a jaqueta de "Thriller"?', 'Vermelha', 'Preta', 'Dourada', 'Branca'],
+  ['De que material parecia a jaqueta de "Beat It"?', 'Couro vermelho com zíperes', 'Jeans azul', 'Veludo verde', 'Seda branca'],
+  ['Que cor de meias Michael usava com sapatos pretos?', 'Brancas brilhantes', 'Pretas', 'Vermelhas', 'Azuis'],
+  ['Por que Michael usava um esparadrapo nos dedos?', 'Para destacar os movimentos', 'Por ferimento', 'Por contrato', 'Para segurar o microfone'],
+  ['Qual apresentadora fez a grande entrevista de 1993 em Neverland?', 'Oprah Winfrey', 'Barbara Walters', 'Ellen', 'Diane Sawyer'],
+  ['Quais atrações havia em Neverland?', 'Parque de diversões e zoológico', 'Só uma biblioteca', 'Uma pista de esqui', 'Um estádio'],
+  ['Qual atriz de "Cleópatra" era grande amiga de Michael?', 'Elizabeth Taylor', 'Sophia Loren', 'Audrey Hepburn', 'Marilyn Monroe'],
+  ['Quem foi a mãe dos dois primeiros filhos de Michael?', 'Debbie Rowe', 'Lisa Marie Presley', 'Brooke Shields', 'Tatum O\'Neal'],
+  ['Como se chamava o pai e empresário rígido dos Jackson?', 'Joe', 'Jackie', 'Jermaine', 'Berry'],
+  ['Como se chama a mãe de Michael?', 'Katherine', 'La Toya', 'Rebbie', 'Diana'],
+  ['Quantos filhos teve o casal Joe e Katherine, contando os que cresceram?', '9', '5', '7', '3'],
+  ['Qual irmão de Michael também cantava solo na Motown?', 'Jermaine', 'Randy', 'Marlon', 'Tito'],
+  ['Qual irmã de Michael também gravou discos nos anos 80, além de Janet?', 'La Toya', 'Katherine', 'Paris', 'Diana'],
+  ['Em que cidade foi o velório público de Michael em 2009?', 'Los Angeles', 'Nova York', 'Gary', 'Las Vegas'],
+  ['Quem emocionou o velório ao falar do pai?', 'Paris', 'Prince', 'Janet', 'Blanket'],
+  ['Qual médico foi condenado pela morte de Michael?', 'Conrad Murray', 'Arnold Klein', 'Deepak Chopra', 'Steven Hoefflin'],
+  ['Qual espetáculo do Cirque du Soleil homenageia Michael em Las Vegas?', 'Michael Jackson ONE', 'Love', 'Alegría', 'O'],
+  ['Quantos anos Michael tinha ao morrer?', '50', '45', '60', '39'],
+  ['Qual prêmio de "artista do século" Michael recebeu?', 'American Music Award', 'Oscar', 'Emmy', 'Pulitzer']
+]);
+
+// Escritas em 22/12/2026.
+QMAIS('michaeljackson', [
+  ['Qual passo famoso Michael fazia girando e parando na ponta dos pés?', 'O giro com pose na ponta', 'O salto mortal', 'O espacate', 'A pirueta no ar']
+]);

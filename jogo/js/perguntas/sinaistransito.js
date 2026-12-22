@@ -49,3 +49,56 @@ QMAIS('sinaistransito', [
   ['Qual objeto avisa que o carro está parado na pista?', 'Triângulo de sinalização', 'Extintor', 'Macaco', 'Chave de roda'],
   ['A quantos metros, no mínimo, se coloca o triângulo?', '30', '5', '10', '100']
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('sinaistransito', [
+  ['Qual é a forma da placa de "Dê a preferência"?', 'Triângulo com a ponta para baixo', 'Círculo', 'Losango', 'Quadrado'],
+  ['Qual é a forma da maioria das placas de regulamentação?', 'Redonda', 'Quadrada', 'Triangular', 'Oval'],
+  ['O que o verde do semáforo permite?', 'Seguir com atenção', 'Parar', 'Estacionar', 'Dar ré'],
+  ['O que significa um traço vermelho cortando o desenho da placa?', 'Proibição', 'Permissão', 'Perigo', 'Sugestão'],
+  ['O que avisa a placa amarela com uma vaca?', 'Animais na pista', 'Fazenda à venda', 'Feira', 'Zoológico'],
+  ['O que avisa a placa amarela com curva em S?', 'Pista sinuosa', 'Ponte', 'Túnel', 'Rotatória'],
+  ['O que avisa a placa amarela com crianças?', 'Área escolar', 'Parque aquático', 'Hospital', 'Shopping'],
+  ['O que avisa a placa amarela com um trem ou uma cruz?', 'Passagem de nível', 'Aeroporto', 'Porto', 'Metrô'],
+  ['O que avisa a placa amarela com carro derrapando?', 'Pista escorregadia', 'Pista de corrida', 'Pista nova', 'Pista fechada'],
+  ['O que avisa a placa amarela com pedras caindo?', 'Risco de desmoronamento', 'Chuva de granizo', 'Obra', 'Mina'],
+  ['O que avisa a placa amarela com ladeira para baixo?', 'Declive acentuado', 'Aclive leve', 'Praia', 'Ponte'],
+  ['O que quer dizer a placa azul com uma bomba de combustível?', 'Posto', 'Incêndio', 'Oficina', 'Garagem'],
+  ['O que quer dizer a placa azul com garfo e faca?', 'Restaurante', 'Mercado', 'Hotel', 'Cozinha industrial'],
+  ['O que quer dizer a placa azul com uma cama?', 'Hospedagem', 'Hospital', 'Loja de móveis', 'Camping proibido'],
+  ['Qual cor têm as placas que indicam cidades nas rodovias?', 'Verde', 'Rosa', 'Preta', 'Roxa'],
+  ['O que a letra E cortada em uma placa proíbe?', 'Estacionar', 'Entrar', 'Escutar som', 'Ultrapassar'],
+  ['O que vale mais que o semáforo no trânsito?', 'A ordem do agente', 'A buzina', 'A pressa', 'A placa de propaganda'],
+  ['O que indica o braço do agente levantado, com a palma para a frente?', 'Parar', 'Seguir', 'Virar', 'Acelerar'],
+  ['O que indica um apito breve do agente?', 'Siga', 'Pare', 'Vire', 'Estacione'],
+  ['O que indicam dois apitos breves do agente?', 'Pare', 'Siga', 'Acelere', 'Ligue a seta'],
+  ['Qual categoria da CNH permite pilotar motos?', 'A', 'B', 'C', 'E'],
+  ['Qual categoria da CNH permite dirigir caminhão?', 'C', 'A', 'B', 'Nenhuma'],
+  ['Qual categoria da CNH permite puxar carreta com reboque grande?', 'E', 'A', 'B', 'C'],
+  ['O que quer dizer Detran?', 'Departamento Estadual de Trânsito', 'Delegacia de Transporte', 'Defesa do Trânsito', 'Divisão de Trens'],
+  ['O que quer dizer PRF?', 'Polícia Rodoviária Federal', 'Posto de Registro Federal', 'Patrulha Rural Fixa', 'Polícia do Rio Franco'],
+  ['O que é o CTB?', 'Código de Trânsito Brasileiro', 'Carteira de Transporte', 'Centro de Trens', 'Curso de Trânsito Básico'],
+  ['Em que ano a Lei Seca começou no Brasil?', '2008', '1998', '2015', '1988'],
+  ['Quantos pontos rende uma infração gravíssima?', '7', '3', '5', '10'],
+  ['Quantos pontos rende uma infração leve?', '3', '1', '7', '5'],
+  ['Qual equipamento o motociclista e o garupa devem usar?', 'Capacete', 'Gravata', 'Luva de couro obrigatória', 'Joelheira'],
+  ['Qual equipamento infla em uma batida?', 'Airbag', 'ABS', 'Extintor', 'Estepe'],
+  ['Para que serve o freio ABS?', 'Evitar que as rodas travem', 'Aumentar a velocidade', 'Economizar gasolina', 'Tocar a buzina'],
+  ['O que é o estepe?', 'Pneu reserva', 'Freio extra', 'Farol alto', 'Macaco'],
+  ['Que ferramenta levanta o carro para trocar o pneu?', 'Macaco', 'Chave de fenda', 'Alicate', 'Martelo'],
+  ['Quando se deve usar o farol alto?', 'Em via escura, sem carro à frente', 'Sempre na cidade', 'Em neblina', 'Nunca'],
+  ['Qual farol é o certo na neblina?', 'Baixo', 'Alto', 'Nenhum', 'Só o pisca'],
+  ['Qual via tem a maior velocidade máxima, em geral?', 'Rodovia', 'Rua local', 'Avenida com escola', 'Estacionamento'],
+  ['Onde se paga para usar uma estrada privatizada?', 'No pedágio', 'Na balança', 'No radar', 'No semáforo'],
+  ['O que o radar costuma flagrar?', 'Excesso de velocidade', 'Falta de gasolina', 'Pneu velho', 'Som baixo'],
+  ['Qual telefone chama a Polícia Rodoviária Federal?', '191', '190', '193', '192'],
+  ['Qual telefone chama o Samu?', '192', '190', '193', '199'],
+  ['Qual telefone chama os bombeiros?', '193', '190', '192', '181'],
+  ['Que documento de carro comprova o licenciamento?', 'CRLV', 'CPF', 'CTPS', 'RG']
+]);
+
+// Escritas em 22/12/2026.
+QMAIS('sinaistransito', [
+  ['O que é uma rotatória?', 'Cruzamento em forma de círculo', 'Rua sem saída', 'Ponte', 'Túnel'],
+  ['O que é uma rua "sem saída"?', 'Rua que termina e não continua', 'Rua só de pedestres', 'Rua de mão dupla', 'Rua de terra']
+]);

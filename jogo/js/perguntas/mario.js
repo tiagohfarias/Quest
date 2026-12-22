@@ -60,3 +60,39 @@ QMAIS('mario', [
   ['De quem veio o nome Mario, segundo a história mais contada?', 'Do dono de um galpão', 'De um jogador de futebol', 'De um cantor italiano', 'Do pai do criador'],
   ['Quando se comemora o Dia do Mario, "MAR10"?', '10 de março', '1º de abril', '25 de dezembro', '13 de setembro']
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('mario', [
+  ['Qual é o nome do cogumelo que deixa Mario gigante de verdade?', 'Mega Cogumelo', 'Mini Cogumelo', 'Cogumelo Vida', 'Cogumelo Dourado'],
+  ['O que o Mini Cogumelo faz?', 'Deixa Mario bem pequeno', 'Deixa Mario gigante', 'Dá velocidade', 'Faz Mario voar'],
+  ['Que traje deixa Mario nadar melhor em Super Mario Bros. 3?', 'De sapo', 'De tanuki', 'De urso', 'De pinguim'],
+  ['Que traje faz Mario virar estátua?', 'Tanuki', 'Sapo', 'Pinguim', 'Abelha'],
+  ['Que traje faz Mario deslizar no gelo?', 'Pinguim', 'Sapo', 'Abelha', 'Gato'],
+  ['O que Mario vira com o cogumelo-abelha em Galaxy?', 'Uma abelha', 'Uma mola', 'Um fantasma', 'Uma pedra'],
+  ['Em que animal Mario se transforma em Super Mario Bros. Wonder?', 'Elefante', 'Hipopótamo', 'Tamanduá', 'Mamute'],
+  ['Quantas estrelas há em Super Mario 64?', '120', '100', '150', '70'],
+  ['O que o coelho Mips guarda em Super Mario 64?', 'Uma estrela', 'Uma moeda azul', 'Um boné', 'Uma chave'],
+  ['Qual boné faz Mario voar em Super Mario 64?', 'Boné com asas', 'Boné de metal', 'Boné invisível', 'Boné verde'],
+  ['Qual enguia assustadora vive na água em Super Mario 64?', 'Unagi', 'Blooper', 'Cheep Cheep', 'Eerie'],
+  ['Onde ficam os mundos de Super Mario 64?', 'Dentro de quadros', 'Dentro de livros', 'Atrás de espelhos', 'Em caixas'],
+  ['Quem diz "Thank you so much for playing my game!"?', 'Mario', 'Luigi', 'Toad', 'Peach'],
+  ['Qual frase Mario diz ao começar o jogo?', 'It\'s-a me, Mario!', 'Let\'s fight!', 'Here comes Mario!', 'Hello, player!'],
+  ['O que o Bowser cospe?', 'Fogo', 'Gelo', 'Veneno', 'Areia'],
+  ['Onde Mario joga o Bowser no primeiro jogo?', 'Na lava', 'No mar', 'No espaço', 'Em um buraco negro'],
+  ['O que Mario toca para derrubar a ponte de Bowser?', 'Um machado', 'Um sino', 'Uma alavanca', 'Um martelo'],
+  ['Quantos Koopalings existem?', '7', '5', '8', '3'],
+  ['Qual Koopaling tem o nome inspirado em Beethoven?', 'Ludwig', 'Iggy', 'Lemmy', 'Wendy'],
+  ['Qual Koopaling é a única menina?', 'Wendy', 'Larry', 'Roy', 'Morton'],
+  ['Qual mago voa de vassoura e usa óculos?', 'Kamek', 'Lakitu', 'Wizpig', 'Boom Boom'],
+  ['Em qual jogo o Yoshi carrega o bebê Mario?', 'Yoshi\'s Island', 'Yoshi\'s Story', 'Yoshi\'s Cookie', 'Yoshi\'s Woolly World'],
+  ['O que Yoshi faz com os inimigos?', 'Engole e transforma em ovo', 'Pisca para eles', 'Congela', 'Dá beijos'],
+  ['Quem são Mallow e Geno?', 'Heróis de Super Mario RPG', 'Vilões de Galaxy', 'Pistas de Mario Kart', 'Irmãos de Wario'],
+  ['Qual personagem de Mario Kart aparece na nuvem com o semáforo?', 'Lakitu', 'Toad', 'Boo', 'Kamek'],
+  ['O que a estrela faz em Mario Kart?', 'Deixa invencível e mais rápido', 'Deixa pequeno', 'Troca de pista', 'Tira pontos'],
+  ['O que o raio faz em Mario Kart?', 'Encolhe os rivais', 'Dá um turbo', 'Congela a pista', 'Dá moedas'],
+  ['Qual item em Mario Kart leva o último lugar para a frente voando?', 'Bullet Bill', 'Banana', 'Casco verde', 'Cogumelo dourado'],
+  ['O que é o "drift" em Mario Kart?', 'Derrapar na curva para ganhar turbo', 'Bater no rival', 'Pegar moeda', 'Cair da pista'],
+  ['Qual lendário parceiro cachorro-fantasma acompanha Luigi em Luigi\'s Mansion?', 'Polterpup', 'Poochy', 'Chain Chomp', 'Toto'],
+  ['Quem criou os aparelhos de caçar fantasmas de Luigi?', 'Professor E. Gadd', 'Toadsworth', 'Dr. Mario', 'Lakitu'],
+  ['Qual parque temático tem uma área da Nintendo com o Reino Cogumelo?', 'Universal Studios', 'Disney', 'Beto Carrero', 'Legoland']
+]);

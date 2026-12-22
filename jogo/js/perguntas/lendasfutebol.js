@@ -79,3 +79,35 @@ QMAIS('lendasfutebol', [
   ['Qual goleiro argentino fez a defesa decisiva na final da Copa de 2022?', 'Emiliano Martínez', 'Romero', 'Armani', 'Goycochea'],
   ['Qual prêmio da FIFA o goleiro com mais defesas ganha na Copa?', 'Luva de Ouro', 'Bola de Ouro', 'Chuteira de Ouro', 'Mão de Ouro']
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('lendasfutebol', [
+  ['Qual atacante alemão, o "Bombardeiro", fez gols em quase todos os jogos?', 'Gerd Müller', 'Klinsmann', 'Klose', 'Rummenigge'],
+  ['Qual húngaro canhoto brilhou no Real Madrid e na seleção de 1954?', 'Puskás', 'Kocsis', 'Czibor', 'Hidegkuti'],
+  ['Qual argentino naturalizado foi o craque do Real nos anos 1950?', 'Di Stéfano', 'Kempes', 'Sívori', 'Labruna'],
+  ['Qual português nascido em Moçambique brilhou no Benfica?', 'Eusébio', 'Coluna', 'Simões', 'José Torres'],
+  ['Quem foi o artilheiro da Copa de 1966?', 'Eusébio', 'Geoff Hurst', 'Beckenbauer', 'Bobby Charlton'],
+  ['Qual inglês fez três gols na final de 1966?', 'Geoff Hurst', 'Bobby Charlton', 'Jimmy Greaves', 'Bobby Moore'],
+  ['Quem ergueu a taça de 1966 pela Inglaterra?', 'Bobby Moore', 'Bobby Charlton', 'Gordon Banks', 'Geoff Hurst'],
+  ['Qual goleiro inglês fez a defesa do século em cabeçada de Pelé?', 'Gordon Banks', 'Peter Shilton', 'Ray Clemence', 'David Seaman'],
+  ['Qual norte-irlandês era o "quinto Beatle" do futebol?', 'George Best', 'Denis Law', 'Bobby Charlton', 'Kenny Dalglish'],
+  ['Qual francês fez 13 gols em uma só Copa, em 1958?', 'Just Fontaine', 'Raymond Kopa', 'Platini', 'Papin'],
+  ['Quem foi o artilheiro das Copas antes de Mbappé, com 16 gols?', 'Miroslav Klose', 'Ronaldo', 'Gerd Müller', 'Messi'],
+  ['Qual italiano foi o herói da Copa de 1982?', 'Paolo Rossi', 'Dino Zoff', 'Marco Tardelli', 'Baresi'],
+  ['Qual goleiro italiano foi campeão do mundo aos 40 anos?', 'Dino Zoff', 'Buffon', 'Zenga', 'Pagliuca'],
+  ['Qual argentino foi o artilheiro e campeão da Copa de 1978?', 'Mario Kempes', 'Passarella', 'Ardiles', 'Luque'],
+  ['Qual capitão argentino ergueu a taça em 1978?', 'Daniel Passarella', 'Maradona', 'Kempes', 'Fillol'],
+  ['Qual italiano perdeu o pênalti de 1994 e era o "Divino Rabo de Cavalo"?', 'Roberto Baggio', 'Baresi', 'Zola', 'Signori'],
+  ['Qual holandês fez um golaço de voleio na final da Euro de 1988?', 'Marco van Basten', 'Gullit', 'Rijkaard', 'Koeman'],
+  ['Qual holandês usava dreadlocks e jogava no Milan?', 'Ruud Gullit', 'Van Basten', 'Seedorf', 'Davids'],
+  ['Qual liberiano foi melhor do mundo e virou presidente do país?', 'George Weah', 'Samuel Eto\'o', 'Didier Drogba', 'Abedi Pelé'],
+  ['Qual camaronês dançava na bandeirinha na Copa de 1990?', 'Roger Milla', 'Eto\'o', 'N\'Kono', 'Omam-Biyik'],
+  ['Qual colombiano tinha uma cabeleira loira enorme?', 'Valderrama', 'Higuita', 'Asprilla', 'Rincón'],
+  ['Qual uruguaio era o "Príncipe", ídolo de Zidane?', 'Enzo Francescoli', 'Forlán', 'Pedro Rocha', 'Recoba'],
+  ['Qual zagueiro holandês de chute fortíssimo fez história no Barça?', 'Ronald Koeman', 'Frank de Boer', 'Jaap Stam', 'Danny Blind'],
+  ['Qual meia brasileiro foi eleito Bola de Ouro em 1999?', 'Rivaldo', 'Ronaldo', 'Roberto Carlos', 'Romário'],
+  ['Qual lateral ficou em segundo na Bola de Ouro de 2002?', 'Roberto Carlos', 'Cafu', 'Maldini', 'Lizarazu'],
+  ['Qual ex-jogador inglês é famoso pelas faltas com curva?', 'David Beckham', 'Frank Lampard', 'Wayne Rooney', 'Paul Gascoigne'],
+  ['Qual sueco alto se gabava dizendo ser "um deus"?', 'Zlatan Ibrahimovic', 'Henrik Larsson', 'Ljungberg', 'Kallstrom'],
+  ['Quais espanhóis comandavam o meio do Barça e da Espanha campeã?', 'Xavi e Iniesta', 'Raúl e Guti', 'Villa e Torres', 'Ramos e Piqué']
+]);

@@ -55,3 +55,41 @@ QMAIS('ufc', [
   ['Qual Gracie era franzino e aperfeiçoou a técnica?', 'Hélio Gracie', 'Royce Gracie', 'Rickson Gracie', 'Renzo Gracie'],
   ['De qual luta de rua brasileira o MMA é herdeiro?', 'Vale-tudo', 'Capoeira', 'Huka-huka', 'Queda de braço']
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('ufc', [
+  ['Quem criou o UFC com Rorion Gracie?', 'Art Davie', 'Dana White', 'Bruce Buffer', 'Joe Rogan'],
+  ['Quem comprou o UFC em 2001?', 'Irmãos Fertitta', 'Vince McMahon', 'Donald Trump', 'Mark Cuban'],
+  ['Quanto os Fertitta pagaram pelo UFC em 2001?', '2 milhões de dólares', '100 milhões de dólares', '50 mil dólares', '1 bilhão de dólares'],
+  ['Por quanto, aproximadamente, o UFC foi vendido em 2016?', '4 bilhões de dólares', '100 milhões de dólares', '500 milhões de dólares', '40 bilhões de dólares'],
+  ['Com qual empresa o UFC se uniu na TKO em 2023?', 'WWE', 'Bellator', 'NBA', 'ESPN'],
+  ['Qual é o peso máximo dos pesados no UFC?', '120 kg', '100 kg', '150 kg', '93 kg'],
+  ['Qual é o limite do peso leve no UFC?', '70 kg', '66 kg', '77 kg', '84 kg'],
+  ['Qual é o limite do peso médio no UFC?', '84 kg', '77 kg', '93 kg', '70 kg'],
+  ['Qual é o limite do peso-mosca no UFC?', '57 kg', '61 kg', '52 kg', '66 kg'],
+  ['Qual brasileiro foi campeão peso-mosca de 2023 a 2025?', 'Alexandre Pantoja', 'Deiveson Figueiredo', 'Jussier Formiga', 'José Aldo'],
+  ['Qual brasileiro, o "Deus da Guerra", foi campeão peso-mosca?', 'Deiveson Figueiredo', 'Alexandre Pantoja', 'Renan Barão', 'Raphael Assunção'],
+  ['De qual estado é Deiveson Figueiredo?', 'Pará', 'Bahia', 'Ceará', 'Goiás'],
+  ['De qual estado é José Aldo?', 'Amazonas', 'Pará', 'Maranhão', 'Acre'],
+  ['Contra qual mexicano Deiveson lutou quatro vezes?', 'Brandon Moreno', 'Yair Rodríguez', 'Cain Velasquez', 'Alexa Grasso'],
+  ['Qual brasileiro foi campeão galo de 2012 a 2014?', 'Renan Barão', 'José Aldo', 'Marlon Moraes', 'Raphael Assunção'],
+  ['Qual brasileiro foi campeão dos leves em 2015?', 'Rafael dos Anjos', 'Charles do Bronx', 'Gilbert Durinho', 'Edson Barboza'],
+  ['Qual brasileiro do MMA foi campeão dos pesados finalizando Cain em 2015?', 'Fabrício Werdum', 'Junior Cigano', 'Minotauro', 'Pezão'],
+  ['Qual brasileiro nocauteou Rashad e foi campeão meio-pesado em 2009?', 'Lyoto Machida', 'Maurício Shogun', 'Wanderlei Silva', 'Vitor Belfort'],
+  ['Quem venceu Lyoto e foi campeão em 2010?', 'Maurício Shogun', 'Jon Jones', 'Anderson Silva', 'Quinton Jackson'],
+  ['Qual franco-camaronês foi campeão dos pesados com socos muito fortes?', 'Francis Ngannou', 'Ciryl Gane', 'Cheick Kongo', 'Derrick Lewis'],
+  ['Qual nigeriano era o "Pesadelo Nigeriano"?', 'Kamaru Usman', 'Israel Adesanya', 'Sodiq Yusuff', 'Francis Ngannou'],
+  ['Quem nocauteou Usman com um chute na cabeça em 2022?', 'Leon Edwards', 'Colby Covington', 'Belal Muhammad', 'Jorge Masvidal'],
+  ['Qual lutador bateu um nocaute de 5 segundos com joelhada voadora?', 'Jorge Masvidal', 'Nate Diaz', 'Conor McGregor', 'Tony Ferguson'],
+  ['Quem finalizou Conor McGregor em 2016 pela primeira vez no UFC?', 'Nate Diaz', 'Khabib', 'Poirier', 'Eddie Alvarez'],
+  ['De qual país é Conor McGregor?', 'Irlanda', 'Escócia', 'Inglaterra', 'Estados Unidos'],
+  ['De qual região russa é Khabib?', 'Daguestão', 'Sibéria', 'Tartaristão', 'Ossétia'],
+  ['Com qual animal Khabib lutava quando criança em um vídeo famoso?', 'Um urso', 'Um lobo', 'Um cavalo', 'Um cachorro'],
+  ['Qual amigo e parceiro de Khabib virou campeão dos leves em 2022?', 'Islam Makhachev', 'Khamzat Chimaev', 'Magomed Ankalaev', 'Umar Nurmagomedov'],
+  ['Quem Makhachev venceu para ser campeão em 2022?', 'Charles do Bronx', 'Dustin Poirier', 'Justin Gaethje', 'Max Holloway'],
+  ['Qual lutador nasceu na Chechênia e é o "Borz"?', 'Khamzat Chimaev', 'Khabib', 'Islam', 'Petr Yan'],
+  ['Qual quirguiz é a "Bala", campeã peso-mosca?', 'Valentina Shevchenko', 'Rose Namajunas', 'Zhang Weili', 'Joanna Jedrzejczyk'],
+  ['Qual chinesa foi campeã do peso-palha?', 'Zhang Weili', 'Yan Xiaonan', 'Li Jingliang', 'Song Yadong'],
+  ['Qual polonesa dominou o peso-palha no começo da divisão?', 'Joanna Jedrzejczyk', 'Karolina Kowalkiewicz', 'Rose Namajunas', 'Carla Esparza'],
+  ['Qual lutadora tirou o cinturão de Ronda Rousey com um chute em 2015?', 'Holly Holm', 'Amanda Nunes', 'Miesha Tate', 'Bethe Correia']
+]);

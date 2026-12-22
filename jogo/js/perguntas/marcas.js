@@ -71,3 +71,36 @@ QMAIS('marcas', [
   ['De qual país é a Zara?', 'Espanha', 'Itália', 'Portugal', 'França'],
   ['De qual país é a Rolex?', 'Suíça', 'França', 'Alemanha', 'Itália']
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('marcas', [
+  ['De qual país é a marca Sony?', 'Japão', 'Coreia do Sul', 'Estados Unidos', 'Alemanha'],
+  ['De qual país é a marca Ikea?', 'Suécia', 'Dinamarca', 'Alemanha', 'Holanda'],
+  ['De qual país é a marca Lego?', 'Dinamarca', 'Suécia', 'Noruega', 'Alemanha'],
+  ['De qual país é a marca Heineken?', 'Holanda', 'Alemanha', 'Bélgica', 'Dinamarca'],
+  ['De qual país é a marca Red Bull?', 'Áustria', 'Alemanha', 'Estados Unidos', 'Suíça'],
+  ['De qual país é a marca Havaianas?', 'Brasil', 'Estados Unidos', 'Austrália', 'Portugal'],
+  ['De qual país é a marca Xiaomi?', 'China', 'Japão', 'Coreia do Sul', 'Taiwan'],
+  ['De qual país é a marca Bic?', 'França', 'Itália', 'Espanha', 'Alemanha'],
+  ['Quais irmãos alemães criaram Adidas e Puma?', 'Os Dassler', 'Os Grimm', 'Os Albrecht', 'Os Benz'],
+  ['O que o símbolo da Mercedes tem?', 'Estrela de três pontas', 'Leão', 'Cavalo', 'Águia'],
+  ['Qual animal aparece no símbolo da Ferrari?', 'Cavalo', 'Touro', 'Leão', 'Jaguar'],
+  ['Qual animal aparece no símbolo da Lamborghini?', 'Touro', 'Cavalo', 'Cobra', 'Águia'],
+  ['Qual animal aparece no símbolo da Peugeot?', 'Leão', 'Touro', 'Tigre', 'Lobo'],
+  ['Quantas argolas tem o símbolo da Audi?', '4', '3', '5', '2'],
+  ['Qual animal é símbolo da Lacoste?', 'Crocodilo', 'Cavalo-marinho', 'Pinguim', 'Urso'],
+  ['Qual rede tem uma sereia no símbolo?', 'Starbucks', 'Subway', 'Dunkin\'', 'Burger King'],
+  ['Qual esponja de aço dizia ter "1001 utilidades"?', 'Bombril', 'Assolan', 'Scotch-Brite', 'Veja'],
+  ['Qual cartão dizia "não tem preço"?', 'Mastercard', 'Visa', 'Elo', 'Amex'],
+  ['Qual é a montadora do Fusca?', 'Volkswagen', 'Fiat', 'Ford', 'Chevrolet'],
+  ['Qual é a montadora do Mustang?', 'Ford', 'Chevrolet', 'Dodge', 'Jeep'],
+  ['Qual montadora fabricou o Uno e o Palio?', 'Fiat', 'Volkswagen', 'Renault', 'Ford'],
+  ['Qual montadora chinesa abriu fábrica em Camaçari, na Bahia?', 'BYD', 'GWM', 'Chery', 'JAC'],
+  ['Qual montadora japonesa fabrica o Corolla?', 'Toyota', 'Honda', 'Nissan', 'Mazda'],
+  ['Qual empresa é dona do Instagram e do WhatsApp?', 'Meta', 'Google', 'Amazon', 'Microsoft'],
+  ['Qual empresa é dona do YouTube?', 'Google', 'Meta', 'Apple', 'Netflix'],
+  ['Qual empresa chinesa criou o TikTok?', 'ByteDance', 'Tencent', 'Alibaba', 'Huawei'],
+  ['Que produto a Amazon vendia no começo?', 'Livros', 'Roupas', 'Celulares', 'Comida'],
+  ['Quem fundou a Microsoft com Paul Allen?', 'Bill Gates', 'Steve Jobs', 'Larry Page', 'Mark Zuckerberg'],
+  ['Qual loja brasileira tem a mascote digital Lu?', 'Magazine Luiza', 'Casas Bahia', 'Americanas', 'Renner']
+]);

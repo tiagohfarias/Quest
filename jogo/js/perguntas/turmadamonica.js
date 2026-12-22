@@ -56,3 +56,41 @@ QMAIS('turmadamonica', [
   ['Na Turma da Mônica Jovem, com quem a Mônica namora?', 'Cebola', 'Cascão', 'Do Contra', 'Quim'],
   ['Em qual parque temático a turma recebe visitantes em São Paulo?', 'Parque da Mônica', 'Beto Carrero', 'Hopi Hari', 'Playcenter']
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('turmadamonica', [
+  ['Em qual cidade paulista Mauricio de Sousa nasceu?', 'Santa Isabel', 'Mogi das Cruzes', 'Campinas', 'Santos'],
+  ['Em qual cidade Mauricio cresceu e criou personagens?', 'Mogi das Cruzes', 'Bauru', 'Sorocaba', 'Jundiaí'],
+  ['Em que ano saiu a primeira revista da Mônica?', '1970', '1959', '1985', '1963'],
+  ['Qual era a profissão de Mauricio antes de desenhar tirinhas?', 'Repórter policial', 'Médico', 'Professor', 'Bancário'],
+  ['Em qual jornal saiu a primeira tira do Bidu?', 'Folha da Manhã', 'O Globo', 'Jornal do Brasil', 'Estadão'],
+  ['Quem é a mãe da Mônica?', 'Dona Luísa', 'Dona Cebola', 'Dona Lurdinha', 'Dona Lina'],
+  ['Quem é a mãe do Cebolinha?', 'Dona Cebola', 'Dona Luísa', 'Dona Lurdinha', 'Dona Lina'],
+  ['Quem é a mãe do Cascão?', 'Dona Lurdinha', 'Dona Cebola', 'Dona Luísa', 'Dona Lina'],
+  ['Quem é a mãe da Magali?', 'Dona Lina', 'Dona Luísa', 'Dona Cebola', 'Dona Lurdinha'],
+  ['Quem é a irmãzinha do Cebolinha?', 'Maria Cebolinha', 'Mariazinha', 'Aninha', 'Cascuda'],
+  ['O que Cascão usa para se proteger da chuva?', 'Guarda-chuva', 'Capa dourada', 'Botas', 'Um balde'],
+  ['O que Cascão usa como brinquedo?', 'Coisas recicladas', 'Bonecas novas', 'Videogame', 'Livros'],
+  ['Qual fruta a Magali come inteira?', 'Melancia', 'Uva', 'Coco', 'Abacaxi com casca'],
+  ['Por que Magali não divide sorvete?', 'Ela é muito gulosa', 'Ela é alérgica', 'Ela é tímida', 'Ela está de dieta'],
+  ['Qual é o maior ponto fraco do Cebolinha na fala?', 'Trocar letras', 'Gaguejar', 'Falar baixo', 'Falar inglês'],
+  ['Qual cachorro amarelo vive invadindo as histórias do Bidu?', 'Bugu', 'Floquinho', 'Radar', 'Manfredo'],
+  ['Qual frase o Bugu diz sempre?', 'Alô, mamãe!', 'Não vale!', 'Que fome!', 'Socorro!'],
+  ['Com quem Bidu conversa, sendo um objeto?', 'Dona Pedra', 'Seu Poste', 'Dona Bola', 'Seu Muro'],
+  ['Quais são os amigos de Penadinho?', 'Zé Vampir, Frank e Muminho', 'Bugu e Manfredo', 'Rolo e Pipa', 'Hiro e Zé da Roça'],
+  ['Quem é o lobisomem da turma do Penadinho?', 'Lobi', 'Frank', 'Zé Vampir', 'Cranicola'],
+  ['Quem é o amigo oriental do Chico Bento?', 'Hiro', 'Zé Lelé', 'Tikara', 'Nimbus'],
+  ['Quem é a avó contadora de histórias do Chico?', 'Vó Dita', 'Vó Benta', 'Dona Cotinha', 'Dona Marocas'],
+  ['Como se chama o porco de estimação do Chico Bento?', 'Torresmo', 'Chovinista', 'Bacon', 'Rabicó'],
+  ['Qual é a vaca do Chico Bento?', 'Malhada', 'Mimosa', 'Estrela', 'Pintada'],
+  ['Quem são os amigos de Tina?', 'Rolo, Pipa e Zecão', 'Bidu e Bugu', 'Piteco e Thuga', 'Zum e Bum'],
+  ['Quem é o amigo da floresta de Papa-Capim?', 'Cafuné', 'Pajé', 'Zé Lelé', 'Horácio'],
+  ['Qual personagem é inspirado em um jogador, o Rei?', 'Pelezinho', 'Ronaldinho Gaúcho', 'Neymar Jr.', 'Dieguito'],
+  ['Qual personagem dentuço foi inspirado em um craque gaúcho?', 'Ronaldinho Gaúcho', 'Pelezinho', 'Taffarelzinho', 'Falcãozinho'],
+  ['Qual selo reúne versões da turma feitas por outros autores?', 'Graphic MSP', 'Turma Jovem', 'Clássicos do Cinema', 'Gibi Ouro'],
+  ['Qual série da Globoplay de 2022 continua os filmes?', 'Turma da Mônica: A Série', 'Mônica Toy', 'Vamos Brincar', 'Chico Bento Moço'],
+  ['Qual filme de 2025 tem a goiabeira como estrela?', 'Chico Bento e a Goiabeira Maraviósa', 'Laços', 'Lições', 'Piteco'],
+  ['Quem interpreta o Chico Bento no filme de 2025?', 'Isaac Amendoim', 'Kevin Vechiatto', 'Gabriel Moreira', 'Vinicius Higo'],
+  ['Qual ator mirim fez o Cebolinha em "Laços"?', 'Kevin Vechiatto', 'Gabriel Moreira', 'Isaac Amendoim', 'Theo Medon'],
+  ['Qual desenho sem falas mostra a turma em estilo toy art?', 'Mônica Toy', 'Cine Gibi', 'Neymar Jr.', 'Biduzidos']
+]);

@@ -109,3 +109,10 @@ QMAIS('divaspop', [
   ['Qual animal Britney carregou nos ombros no VMA de 2001?', 'Uma cobra', 'Um macaco', 'Um tigre', 'Uma arara'],
   ['Como se chamou o movimento dos fãs pela liberdade de Britney?', '#FreeBritney', '#SaveBritney', '#GoBritney', '#BritneyBack']
 ]);
+
+// Escritas em 22/12/2026.
+QMAIS('divaspop', [
+  ['Qual cantora islandesa usou um vestido de cisne no Oscar de 2001?', 'Björk', 'Enya', 'Dido', 'Robyn'],
+  ['Qual cantora canadense gravou "Complicated" e "Sk8er Boi"?', 'Avril Lavigne', 'Alanis Morissette', 'Nelly Furtado', 'Shania Twain'],
+  ['Qual cantora canadense gravou "I\'m Like a Bird"?', 'Nelly Furtado', 'Avril Lavigne', 'Alanis Morissette', 'Carly Rae Jepsen']
+]);
