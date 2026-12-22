@@ -453,7 +453,27 @@
     render();
   };
 
-  // ----- Início: jogar agora + desafios + feed -----
+  // ----- Início: palco da quest + duelos + novidades -----
+  // O palco: a quest como peça grande, com o nível e um só botão amarelo.
+  function stage(t, { kicker, sub, lvl }) {
+    return `<section class="stage on-color${Q.tom(t.color)}" style="--topic:${t.color}" aria-label="${esc(kicker)}">
+        <div class="stage-body"><p>${esc(kicker)}</p><h2${/\S{10,}/.test(t.name) ? ' class="longo"' : ''}><a href="#/t/${t.id}">${esc(t.name)}</a></h2><p class="stage-sub">${esc(sub)}</p></div>
+        <span class="stage-art" aria-hidden="true">${icon(t.icon + '-fill')}</span>
+        ${lvl ? `<div class="stage-xp"><b><span class="sr-only">Nível </span>${lvl.level}</b><div class="bar" role="progressbar" aria-label="XP até o próximo nível" aria-valuemin="0" aria-valuemax="${lvl.need}" aria-valuenow="${lvl.into}"><i style="width:${(lvl.pct * 100).toFixed(1)}%"></i></div><b aria-hidden="true">${lvl.level + 1}</b><small>Faltam ${fmt(lvl.need - lvl.into)} XP para o nível ${lvl.level + 1}</small></div>` : ''}
+        <button type="button" class="btn zap xl" data-quick>${icon('lightning-fill')}Jogar</button>
+      </section>`;
+  }
+  function duel(n) {
+    const p = person(n.from), me = S().me, t = topicById[n.topic];
+    return `<article class="duel" data-ch="${n.id}">
+        <div class="duel-top" style="--c1:${me.color};--c2:${p.color}">
+          <span class="duel-side${Q.tom(me.color)}">${avatar('me')}<b>Você</b></span><span class="vs" aria-label="contra">VS</span>
+          <span class="duel-side r${Q.tom(p.color)}">${avatar(p.id, { link: true })}<b>${esc(p.name.split(' ')[0])}</b></span></div>
+        <div class="duel-foot">${badge(t, 40)}<p><b>${esc(t.name)}</b><time>${ago(n.ts)}</time></p>
+          <span class="acts"><button class="btn zap" data-accept>Aceitar</button><button class="btn ghost" data-decline aria-label="Recusar desafio">${icon('x')}</button></span></div>
+      </article>`;
+  }
+
   // ----- Modo visitante: início de demonstração -----
   const GUEST_DEMO = ['capitais', 'cinema', 'futebol', 'animais', 'espaco', 'series'];
   function guestHome(root) {
@@ -468,10 +488,7 @@
     const paid = ['Jogar contra outras pessoas', 'Guardar nível, títulos e conquistas', 'Seguir jogadores, conversar e postar', 'Receber e mandar desafios'];
     root.innerHTML = `
       <div class="page-head"><h1 class="h-display">Conheça o Quest</h1></div>
-      <a class="hero-play${Q.tom(demo.color)}" href="#/t/${demo.id}" style="--c:${demo.color}" data-quick="${demo.id}">
-        ${badge(demo)}<div><p>Partida de demonstração</p><h2 class="h-section">${esc(demo.name)} contra o Robô de Treino</h2><p>Leva cerca de 2 minutos</p></div>
-        <span class="btn light">${icon('lightning-fill')}Jogar agora</span>
-      </a>
+      ${stage(demo, { kicker: 'Partida de demonstração', sub: 'Contra o Robô de Treino, em cerca de 2 minutos' })}
       <section class="section"><div class="section-head"><h2 class="h-section">Como funciona uma partida</h2></div>
         <ol class="guest-steps">${steps.map(([ic, h, p], i) => `<li class="card"><span class="n">${i + 1}</span>${icon(ic)}<b>${h}</b><p class="muted">${p}</p></li>`).join('')}</ol></section>
       <section class="section"><div class="section-head"><h2 class="h-section">Escolha uma quest para testar</h2><a href="#/topicos">Ver todos</a></div>
@@ -481,7 +498,7 @@
           <div class="card"><h3>No modo visitante</h3><ul>${free.map((x) => `<li>${icon('check')}${esc(x)}</li>`).join('')}</ul><p class="muted">Nada fica salvo: ao fechar a aba, tudo recomeça.</p></div>
           <div class="card plus"><h3>Com uma conta</h3><ul>${free.concat(paid).map((x) => `<li>${icon('check')}${esc(x)}</li>`).join('')}</ul><button class="btn zap block" data-guest-exit>Criar conta</button></div>
         </div></section>`;
-    root.querySelector('[data-quick]').addEventListener('click', (e) => { e.preventDefault(); Q.match.start(demo.id); });
+    root.querySelector('[data-quick]').addEventListener('click', () => Q.match.start(demo.id));
   }
   const LOCKED = { perfil: 'Perfis', mensagens: 'Mensagens', notificacoes: 'Notificações', sugerir: 'Sugerir perguntas', ajustes: 'Ajustes' };
   screens.guestLocked = function (root, what) {
@@ -497,18 +514,15 @@
     const lvl = Q.levelInfo(Q.myXp(last.id));
     const challenges = s.notifs.filter((n) => n.type === 'challenge' && !n.done).slice(0, 3);
     root.innerHTML = `
-      <div class="page-head"><h1 class="h-display">Início</h1></div>
-      <a class="hero-play${Q.tom(last.color)}" href="#/t/${last.id}" style="--c:${last.color}" data-quick="${last.id}">
-        ${badge(last)}<div><p>${s.lastTopic ? 'Continue de onde parou' : 'Comece por aqui'}</p><h2 class="h-section">${esc(last.name)}</h2><p>Nível ${lvl.level} · ${esc(Q.titleFor(last.id, lvl.level))}</p></div>
-        <span class="btn light">${icon('lightning-fill')}Jogar agora</span>
-      </a>
-      ${challenges.length ? `<section class="section"><div class="section-head"><h2 class="h-section">Desafios para você</h2></div><div class="card list" style="padding:8px">${challenges.map((n) => challengeRow(n)).join('')}</div></section>` : ''}
-      <section class="section"><div class="section-head"><h2 class="h-section">Suas quests</h2><a href="#/topicos">Ver todos</a></div>
+      <h1 class="sr-only">Início</h1>
+      ${stage(last, { kicker: s.lastTopic ? 'Continue de onde parou' : 'Comece por aqui', sub: Q.titleFor(last.id, lvl.level), lvl })}
+      ${challenges.length ? `<section class="section" data-duels><div class="section-head"><h2 class="h-section">${challenges.length === 1 ? 'Você foi desafiado' : 'Desafios para você'}</h2></div><div class="duels">${challenges.map((n) => duel(n)).join('')}</div></section>` : ''}
+      <section class="section"><div class="section-head"><h2 class="h-section">Suas quests</h2><a href="#/topicos">Ver todas</a></div>
         <div class="rail">${myTopics().map((t) => tile(t, `Nível ${Q.levelInfo(Q.myXp(t.id)).level}`)).join('') || '<p class="muted">Siga quests na vitrine.</p>'}</div></section>
-      <section class="section"><div class="section-head"><h2 class="h-section">Feed</h2></div>
-        ${composer()}${feedHTML(postsFor({ home: true }), 'Siga jogadores e quests para encher o feed.')}</section>`;
-    root.querySelector('[data-quick]').addEventListener('click', (e) => { if (e.target.closest('.btn')) { e.preventDefault(); Q.match.start(last.id); } });
-    bindChallengeRows(root); bindPosts(root); bindComposer(root, () => screens.home(root));
+      <section class="section"><div class="section-head"><h2 class="h-section">Novidades</h2></div>
+        ${feedHTML(postsFor({ home: true }), 'Siga jogadores e quests para encher o feed.')}</section>`;
+    root.querySelector('[data-quick]').addEventListener('click', () => Q.match.start(last.id));
+    bindChallengeRows(root); bindPosts(root);
   };
   function challengeRow(n) {
     const p = person(n.from), t = topicById[n.topic];
@@ -520,7 +534,7 @@
       const row = e.target.closest('[data-ch]'); if (!row) return;
       const n = S().notifs.find((x) => x.id === row.dataset.ch); if (!n) return;
       if (e.target.closest('[data-accept]')) { n.done = n.read = true; Q.save(); Q.match.start(n.topic, { opponent: n.from, direct: true, accepted: true }); }
-      else if (e.target.closest('[data-decline]')) { n.done = n.read = true; Q.save(); row.remove(); Q.app.refreshBadges(); }
+      else if (e.target.closest('[data-decline]')) { n.done = n.read = true; Q.save(); const duels = row.closest('[data-duels]'); row.remove(); if (duels && !$('[data-ch]', duels)) duels.remove(); Q.app.refreshBadges(); }
     });
   }
 
@@ -603,7 +617,7 @@
       <header class="topic-hero on-color${Q.tom(t.color)}">
         <div class="row">${badge(t)}<div><span class="eyebrow" style="color:inherit;opacity:.8">${esc(D.CATEGORIES.find((c) => c.id === t.cat).name)}</span><h1>${esc(t.full || t.name)}</h1>
           <div class="stats"><span>${nq ? `${fmt(nq)} perguntas` : 'Perguntas geradas na hora'}</span><span>${ts.best ? `Seu recorde: ${ts.best} pontos` : 'Sem recorde ainda'}</span></div></div></div>
-        <div class="actions"><button class="btn light xl" data-play>${icon('lightning-fill')}Jogar</button>
+        <div class="actions"><button class="btn zap xl" data-play>${icon('lightning-fill')}Jogar</button>
           <button class="btn follow ${following ? 'on' : ''}" data-follow aria-pressed="${following}">${following ? icon('check') + 'Seguindo' : icon('plus') + 'Seguir'}</button></div>
       </header>
       <section class="card progress-card" aria-label="Seu progresso">
@@ -759,7 +773,7 @@
           <div class="field"><label for="st-country">País</label><select id="st-country">${Object.entries(D.COUNTRIES).sort((a, b) => a[1][0].localeCompare(b[1][0])).map(([c, v]) => `<option value="${c}" ${c === s.me.country ? 'selected' : ''}>${esc(v[0])}</option>`).join('')}</select></div>
           <div class="field"><label for="st-bio">Bio</label><textarea id="st-bio" rows="2" maxlength="120">${esc(s.me.bio)}</textarea></div>
           <fieldset class="field" style="border:0;padding:0;margin:0"><legend style="font-weight:750;font-size:var(--t-14);margin-bottom:6px">Cor do avatar</legend><div class="colors">${colors.map((c) => `<label><input type="radio" name="clr" value="${c}" ${c === s.me.color ? 'checked' : ''}><span style="--c:${c}"></span><span class="sr-only">${c}</span></label>`).join('')}</div></fieldset>
-          <button class="btn" type="submit">Salvar perfil</button>
+          <button class="btn zap" type="submit">Salvar perfil</button>
         </form></section>
       <section class="card section" style="padding:8px 24px"><h2 class="h-section" style="margin:16px 0 0">Som e notificações</h2>
         ${[['sound', 'Efeitos sonoros', 'Acerto, erro, tempo e vitória'], ['nChallenges', 'Desafios', 'Quando alguém te desafiar'], ['nFollowers', 'Novos seguidores', ''], ['nMessages', 'Mensagens', '']].map(([k, l, d]) => `<div class="switch-row"><label for="sw-${k}"><b>${l}</b>${d ? `<br><span class="muted">${d}</span>` : ''}</label><input class="switch" type="checkbox" id="sw-${k}" data-k="${k}" ${s.settings[k] ? 'checked' : ''}></div>`).join('')}

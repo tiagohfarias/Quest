@@ -310,7 +310,7 @@
     if ($('.quit-ask', M.inner)) return;
     const d = document.createElement('div'); d.className = 'quit-ask';
     d.style.cssText = 'position:fixed;inset:0;z-index:80;display:grid;place-items:center;background:rgb(28 27 34 / .55);padding:16px';
-    d.innerHTML = `<div class="card" role="alertdialog" aria-labelledby="qa-t" style="padding:24px;max-width:360px;color:var(--ink);display:grid;gap:16px;text-align:center"><h2 id="qa-t" class="h-section">Sair da partida?</h2><p class="muted">O tempo continua correndo. Sair agora conta como derrota.</p><div style="display:grid;gap:8px"><button class="btn" data-stay>Continuar jogando</button><button class="btn ghost" data-leave>Sair</button></div></div>`;
+    d.innerHTML = `<div class="card" role="alertdialog" aria-labelledby="qa-t" style="padding:24px;max-width:360px;color:var(--ink);display:grid;gap:16px;text-align:center"><h2 id="qa-t" class="h-section">Sair da partida?</h2><p class="muted">O tempo continua correndo. Sair agora conta como derrota.</p><div style="display:grid;gap:8px"><button class="btn zap" data-stay>Continuar jogando</button><button class="btn ghost" data-leave>Sair</button></div></div>`;
     M.inner.append(d); $('[data-stay]', d).focus();
     $('[data-stay]', d).onclick = () => d.remove();
     $('[data-leave]', d).onclick = () => { const s = Q.S; s.stats.played++; s.stats.losses++; s.stats.streak = 0; Q.save(); close(); };
