@@ -392,3 +392,13 @@ Atualizado em 17/12/2026. Resume o que já foi feito no jogo e o que ficou pende
 - **Teste:** 12.900 partidas simuladas no navegador (60 por quest), todas com 7 perguntas e 4 alternativas diferentes, e uma partida completa em Memes e Internet.
 - **Conferência:** a ferramenta barrou formato errado e perguntas repetidas ou muito parecidas. Foram pesquisados só fatos recentes, como o Carnaval de 2026 e a Moto2 de 2025; o resto veio de conhecimento próprio.
 - **Pode envelhecer:** campeões, recordes, youtubers e memes.
+
+### Perguntas conferidas, com 295 correções (22/12/2026)
+
+- **Pedido do Tiago:** conferir as perguntas em fontes externas.
+- **O que foi lido:** cerca de 14.500 das 27.848. Entraram todas as que têm data, número, recorde ou nome de pessoa e lugar, todas as de Pokémon, o resto das quests de música, TV, esporte e cultura do Brasil e uma amostra de 400 das demais.
+- **Fatos corrigidos (63):** só os casos duvidosos foram buscados, na Wikipédia, em jornais, na ONU e na World Athletics. Alguns estavam errados (Nelson Freire morreu em 2021, "Ladrão" é do Djonga, Maria Rita é filha de César Camargo Mariano); outros mudaram em 2025 e 2026 (Mbappé é o maior artilheiro das Copas, Sawe correu a maratona abaixo de 2 horas, a Apple trocou de CEO, 12 por 8 virou pré-hipertensão).
+- **Pokémon:** 712 perguntas de tipo, evolução, região, pedra, peso, altura e velocidade foram comparadas com as tabelas do PokeAPI, sem nenhum erro.
+- **Resposta entregue (232):** perguntas que traziam a resposta no próprio enunciado foram reescritas. Ficaram algumas de propósito, como as de charadas e de idiomas.
+- **Contagem:** nenhuma quest perdeu perguntas.
+- **Pode envelhecer:** recordes, cargos, contagem de títulos e maior cidade do mundo.
