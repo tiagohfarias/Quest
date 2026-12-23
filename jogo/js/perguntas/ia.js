@@ -16,7 +16,7 @@ QMAIS('ia', [
   ['O que significa o "GPT" de ChatGPT?', 'Generative Pre-trained Transformer', 'General Purpose Technology', 'Global Processing Tool', 'Graphic Program Text'],
   ['Em que mês e ano o ChatGPT foi lançado ao público?', 'Novembro de 2022', 'Março de 2020', 'Janeiro de 2024', 'Junho de 2021'],
   ['Quem é o CEO da OpenAI desde 2019?', 'Sam Altman', 'Elon Musk', 'Satya Nadella', 'Demis Hassabis'],
-  ['Qual empresa é a maior investidora da OpenAI?', 'Microsoft', 'Google', 'Apple', 'Amazon'],
+  ['Qual empresa investiu 1 bilhão de dólares na OpenAI em 2019?', 'Microsoft', 'Google', 'Apple', 'Amazon'],
   ['Qual gerador de imagens da OpenAI tem nome que mistura Dalí e WALL-E?', 'DALL-E', 'Midjourney', 'Stable Diffusion', 'Imagen'],
   ['Qual gerador de imagens por IA funciona principalmente pelo Discord?', 'Midjourney', 'DALL-E', 'Firefly', 'Canva'],
   ['Qual modelo gerador de imagens de código aberto foi lançado pela Stability AI?', 'Stable Diffusion', 'Midjourney', 'DALL-E', 'Gemini'],

@@ -61,7 +61,7 @@ QMAIS('oscar', [
   ['Qual diretora ganhou o Oscar por "Nomadland"?', 'Chloé Zhao', 'Jane Campion', 'Kathryn Bigelow', 'Greta Gerwig'],
   ['Qual diretora ganhou o Oscar por "Ataque dos Cães"?', 'Jane Campion', 'Chloé Zhao', 'Sofia Coppola', 'Greta Gerwig'],
   ['Qual filme deu a Kathryn Bigelow o Oscar de direção?', 'Guerra ao Terror', 'A Hora Mais Escura', 'Caçadores de Emoção', 'Detroit'],
-  ['Qual compositor tem mais indicações ao Oscar entre pessoas vivas?', 'John Williams', 'Hans Zimmer', 'Ennio Morricone', 'Alan Menken'],
+  ['Qual compositor de "Star Wars" já teve mais de 50 indicações ao Oscar?', 'John Williams', 'Hans Zimmer', 'Ennio Morricone', 'Alan Menken'],
   ['Qual compositor italiano ganhou o Oscar por "Os Oito Odiados" aos 87 anos?', 'Ennio Morricone', 'Nino Rota', 'Nicola Piovani', 'Dario Marianelli'],
   ['Qual canção de "Titanic" ganhou o Oscar de Melhor Canção?', 'My Heart Will Go On', 'Because You Loved Me', 'I Will Always Love You', 'Hero'],
   ['Qual canção de "Frozen" ganhou o Oscar de Melhor Canção?', 'Let It Go', 'Do You Want to Build a Snowman?', 'Into the Unknown', 'For the First Time in Forever'],

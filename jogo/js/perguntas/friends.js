@@ -90,7 +90,7 @@ QMAIS('friends', [
   ['Qual nome falso Phoebe usa sempre?', 'Regina Phalange', 'Ursula Pan', 'Consuela Bing', 'Emma Buffay'],
   ['O que aparece na abertura, junto do sofá?', 'Uma fonte', 'Uma praia', 'Um túnel', 'Uma quadra'],
   ['Qual reunião especial foi lançada em 2021?', 'Friends: The Reunion', 'Friends 2', 'Friends Forever', 'Joey Returns'],
-  ['Qual foi a série derivada só com o Joey?', 'Joey', 'Tribbiani', 'How You Doin\'', 'Days of Joey'],
+  ['Como se chamou a série derivada de "Friends"?', 'Joey', 'Tribbiani', 'How You Doin\'', 'Days of Joey'],
   ['Qual é a profissão de Mike, marido de Phoebe?', 'Pianista', 'Médico', 'Policial', 'Professor'],
   ['Em que tipo de cartaz Joey aparece por engano, assustando as pessoas?', 'Sobre doenças', 'Sobre viagens', 'Sobre comida', 'Sobre carros']
 ]);

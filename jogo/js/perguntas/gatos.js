@@ -58,7 +58,7 @@ QMAIS('gatos', [
   ['Qual raça de gato turca adora nadar?', 'Turkish van', 'Angorá turco', 'Persa', 'Sphynx'],
   ['Qual raça de gato branca e elegante vem de Ancara?', 'Angorá turco', 'Turkish van', 'Persa', 'Siamês'],
   ['Qual raça de gato é a maior entre as domésticas comuns?', 'Maine coon', 'Siamês', 'Sphynx', 'Singapura'],
-  ['Qual raça de gato é uma das menores, originária de Singapura?', 'Singapura', 'Munchkin', 'Siamês', 'Abissínio'],
+  ['Qual raça de gato, uma das menores, tem o nome de um país da Ásia?', 'Singapura', 'Munchkin', 'Siamês', 'Abissínio'],
   ['Qual raça de gato tem pernas muito curtas?', 'Munchkin', 'Maine coon', 'Savannah', 'Bengal'],
   ['Qual raça de gato híbrida vem do cruzamento com o serval africano?', 'Savannah', 'Bengal', 'Chausie', 'Toyger'],
   ['Qual gato selvagem brasileiro, pequeno e pintado, é parecido com o gato doméstico?', 'Gato-do-mato', 'Onça-pintada', 'Puma', 'Lince'],

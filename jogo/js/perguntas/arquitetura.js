@@ -128,11 +128,11 @@ QMAIS('arquitetura', [
   ['Qual castelo da Romênia é associado à lenda do Drácula?', 'Castelo de Bran', 'Castelo de Praga', 'Castelo de Edimburgo', 'Castelo de Windsor'],
   ['Qual é o maior castelo habitado do mundo, residência da família real britânica?', 'Windsor', 'Balmoral', 'Buckingham', 'Edimburgo'],
   ['Qual fortaleza de Londres guarda as joias da coroa?', 'Torre de Londres', 'Windsor', 'Westminster', 'Hampton Court'],
-  ['Como se chama o fosso com água em volta do castelo?', 'Fosso', 'Muralha', 'Torre de menagem', 'Ameia'],
+  ['O que cercava muitos castelos, cheio de água, para dificultar o ataque?', 'Fosso', 'Muralha', 'Torre de menagem', 'Ameia'],
   ['Como se chama a grade que desce para fechar o portão do castelo?', 'Grade levadiça', 'Ponte levadiça', 'Seteira', 'Barbacã'],
   ['Qual fortaleza moura na Espanha é um dos monumentos mais visitados?', 'Alhambra', 'Alcázar de Segóvia', 'Escorial', 'Montserrat'],
   ['Qual castelo japonês branco é chamado de "Garça Branca"?', 'Himeji', 'Osaka', 'Matsumoto', 'Nijo'],
-  ['Qual castelo do Rio de Janeiro na Ilha Fiscal sediou o último baile do Império?', 'Ilha Fiscal', 'Forte de Copacabana', 'Paço Imperial', 'Castelo de Itaipava'],
+  ['Em qual ilha do Rio aconteceu o último baile do Império?', 'Ilha Fiscal', 'Ilha do Governador', 'Ilha de Paquetá', 'Ilha Grande'],
   ['Qual castelo medieval na Bahia, ligado a Garcia d\'Ávila, é o único do tipo no Brasil?', 'Castelo Garcia d\'Ávila', 'Castelo de São Jorge', 'Castelo de Brennand', 'Forte de Monte Serrat'],
   ['Qual castelo em Lisboa fica no alto da cidade antiga?', 'Castelo de São Jorge', 'Castelo de Guimarães', 'Palácio da Pena', 'Torre de Belém']
 ]);

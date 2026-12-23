@@ -72,7 +72,7 @@ QMAIS('redessociais', [
   ['Qual rede social é focada em perguntas e respostas de especialistas?', 'Quora', 'Reddit', 'Tumblr', 'Pinterest'],
   ['Qual rede social profissional pertence à Microsoft desde 2016?', 'LinkedIn', 'Glassdoor', 'Indeed', 'Xing'],
   ['Qual app de namoro popularizou o gesto de deslizar para a direita?', 'Tinder', 'Bumble', 'Happn', 'Badoo'],
-  ['Qual app de namoro exige que a mulher envie a primeira mensagem?', 'Bumble', 'Tinder', 'Happn', 'Grindr'],
+  ['Qual app de namoro ficou famoso por deixar só a mulher mandar a primeira mensagem?', 'Bumble', 'Tinder', 'Happn', 'Grindr'],
   ['Qual rede social de áudio ao vivo virou febre em 2021?', 'Clubhouse', 'Spaces', 'Discord', 'Spotify Live'],
   ['Qual app francês pede uma foto simultânea das câmeras frontal e traseira, numa hora aleatória?', 'BeReal', 'Snapchat', 'Lomotif', 'Poparazzi'],
   ['Qual rede de fotos profissionais foi pioneira nos anos 2000?', 'Flickr', 'Instagram', 'Pinterest', 'Behance'],

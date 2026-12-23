@@ -11,7 +11,7 @@ QMAIS('shrek', [
   ['Qual animação da Illumination tem animais cantando num concurso?', 'Sing', 'Trolls', 'Pets', 'Zootopia'],
   ['Qual animação mostra o que os bichos fazem quando os donos saem?', 'Pets: A Vida Secreta dos Bichos', 'Bolt', 'Toy Story', 'Madagascar'],
   ['Qual filme de 2023 da Illumination tem o Mario e foi bilheteria gigante?', 'Super Mario Bros. O Filme', 'Sonic', 'Detetive Pikachu', 'Wish'],
-  ['Qual animação tem um gato de botas espadachim, spin-off de Shrek?', 'Gato de Botas', 'Zorro', 'O Gato', 'Garfield'],
+  ['Qual felino espadachim da turma de Shrek ganhou filmes próprios?', 'Gato de Botas', 'Zorro', 'O Gato', 'Garfield'],
   ['Qual animação da DreamWorks se passa no Egito com Moisés?', 'O Príncipe do Egito', 'Sinbad', 'El Dorado', 'Spirit'],
   ['Qual animação tem uma família pré-histórica descobrindo o mundo?', 'Os Croods', 'Os Flintstones', 'A Era do Gelo', 'Dino Rei']
 ]);

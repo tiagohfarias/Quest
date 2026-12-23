@@ -32,11 +32,11 @@ QMAIS('funk', [
   ['Qual MC paulista gravou "Olha a Explosão"?', 'MC Kevinho', 'MC Guimê', 'MC Fioti', 'MC Hariel'],
   ['Qual produtora de clipes de funk de São Paulo é a maior do YouTube no Brasil?', 'KondZilla', 'Furacão 2000', 'GR6', 'Big Mix'],
   ['Qual série da Netflix de 2019, criada por KondZilla, mostra jovens da periferia de SP?', 'Sintonia', 'Cidade Invisível', '3%', 'Irmandade'],
-  ['Qual produtora paulista de funk tem como sigla GR6?', 'GR6 Explode', 'KondZilla', 'Furacão 2000', 'Pipo\'s'],
+  ['Qual produtora paulista de funk lançou MC Don Juan e MC Hariel?', 'GR6 Explode', 'KondZilla', 'Furacão 2000', 'Pipo\'s'],
   ['Qual MC paulista morreu ao cair de uma sacada em 2021?', 'MC Kevin', 'MC Daleste', 'MC Guimê', 'MC Fioti'],
   ['Qual MC gravou "Lei do Retorno" com MC Don Juan?', 'MC Hariel', 'MC Kevinho', 'MC Guimê', 'MC Fioti'],
   ['Qual MC gravou "Amar, Amei" e é um dos nomes do funk romântico paulista?', 'MC Don Juan', 'MC Hariel', 'MC Kevin', 'MC Fioti'],
-  ['Qual MC paulista gravou "Ela é do Tipo"?', 'MC Kevin', 'MC Kevinho', 'MC Guimê', 'MC Livinho'],
+  ['Qual cantor carioca gravou "Ela é do Tipo", que ganhou remix com Drake?', 'Kevin O Chris', 'MC Kevinho', 'MC Livinho', 'MC Guimê'],
   ['Qual MC paulista gravou "Fazer Falta" e "Cheia de Marra"?', 'MC Livinho', 'MC Kevinho', 'MC Fioti', 'MC Hariel'],
   ['Qual MC gravou "Bum Bum Tam Tam" usando a flauta de qual compositor?', 'J. S. Bach (Partita)', 'Mozart', 'Beethoven', 'Vivaldi'],
   ['Qual cantor paulista do funk gravou "Deu Onda"?', 'MC G15', 'MC Kevinho', 'MC Fioti', 'MC Livinho'],
@@ -84,7 +84,7 @@ QMAIS('funk', [
   ['Qual cantora drag gravou "Bonekinha" e é de São Paulo?', 'Gloria Groove', 'Pabllo Vittar', 'Lia Clark', 'Aretuza Lovi'],
   ['Qual ritmo pernambucano, primo do funk, tem batidas aceleradas e se chama "brega..."?', 'Bregafunk', 'Frevo', 'Manguebeat', 'Xote'],
   ['Qual bairro carioca tem o Baile da Gaiola?', 'Penha (Complexo da Penha)', 'Leblon', 'Copacabana', 'Barra da Tijuca'],
-  ['Qual instrumento eletrônico, a bateria eletrônica Roland TR-808, é famosa no Miami bass?', 'Roland TR-808', 'Piano Steinway', 'Guitarra Fender', 'Moog'],
+  ['Qual bateria eletrônica marcou o som do Miami bass?', 'Roland TR-808', 'Linn LM-1', 'Korg M1', 'Yamaha DX7'],
   ['Qual cantor americano lançou "Planet Rock", base do electro e do Miami bass?', 'Afrika Bambaataa', 'James Brown', 'Prince', 'Michael Jackson'],
   ['O "Volt Mix" foi uma batida usada no funk carioca de qual década?', 'Anos 1990', 'Anos 1960', 'Anos 2020', 'Anos 1950']
 ]);

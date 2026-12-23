@@ -46,7 +46,7 @@ QMAIS('anos80', [
 
 // Escritas em 22/12/2026.
 QMAIS('anos80', [
-  ['Qual filme de 1983 tem "Flashdance... What a Feeling"?', 'Flashdance', 'Fama', 'Footloose', 'Dirty Dancing'],
+  ['Qual filme de 1983 tem uma soldadora que sonha em ser bailarina?', 'Flashdance', 'Fama', 'Footloose', 'Dirty Dancing'],
   ['Quem canta "Flashdance... What a Feeling"?', 'Irene Cara', 'Donna Summer', 'Laura Branigan', 'Pat Benatar'],
   ['Qual filme tem "(I\'ve Had) The Time of My Life"?', 'Dirty Dancing', 'Footloose', 'Ghost', 'Top Gun'],
   ['Qual filme tem "Take My Breath Away"?', 'Top Gun', 'Dirty Dancing', 'Cocktail', 'Ghost'],

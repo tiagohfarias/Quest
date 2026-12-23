@@ -12,7 +12,7 @@ QMAIS('gospel', [
   ['Qual irmão de Ana Paula Valadão também é cantor e pastor?', 'André Valadão', 'Davi Sacer', 'Nívea Soares', 'Kleber Lucas'],
   ['Qual cantora do Diante do Trono gravou "Rio"?', 'Nívea Soares', 'Mariana Valadão', 'Ludmila Ferber', 'Helena Tannure'],
   ['Qual grupo gravou "Preciso de Ti"?', 'Diante do Trono', 'Toque no Altar', 'Trazendo a Arca', 'Renascer Praise'],
-  ['Qual ministério gravou "Restitui" e "Toque no Altar"?', 'Toque no Altar', 'Diante do Trono', 'Hillsong', 'Livres para Adorar'],
+  ['Qual ministério gravou "Restitui"?', 'Toque no Altar', 'Diante do Trono', 'Hillsong', 'Livres para Adorar'],
   ['Qual banda nasceu de ex-integrantes do Toque no Altar?', 'Trazendo a Arca', 'Oficina G3', 'Katsbarnea', 'Resgate'],
   ['Qual banda de rock cristão tem o guitarrista Juninho Afram?', 'Oficina G3', 'Resgate', 'Rebanhão', 'Fruto Sagrado'],
   ['Qual grupo foi pioneiro do rock gospel brasileiro nos anos 1980?', 'Rebanhão', 'Titãs', 'Capital Inicial', 'Biquíni Cavadão'],

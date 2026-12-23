@@ -68,7 +68,7 @@ QMAIS('literatura', [
   ['Quem escreveu "As Vinhas da Ira"?', 'John Steinbeck', 'Faulkner', 'Hemingway', 'Twain'],
   ['Quem escreveu "O Sol é Para Todos" (To Kill a Mockingbird)?', 'Harper Lee', 'Toni Morrison', 'Maya Angelou', 'Alice Walker'],
   ['Qual escritora americana ganhou o Nobel com obras como "Amada"?', 'Toni Morrison', 'Harper Lee', 'Alice Walker', 'Maya Angelou'],
-  ['Quem escreveu "O Diário de Anne Frank"?', 'Anne Frank', 'Otto Frank', 'Miep Gies', 'Elie Wiesel'],
+  ['Em qual cidade Anne Frank escreveu o seu diário?', 'Amsterdã', 'Berlim', 'Paris', 'Varsóvia'],
   ['Qual escritor argentino escreveu "O Aleph" e "Ficções"?', 'Jorge Luis Borges', 'Julio Cortázar', 'Ernesto Sabato', 'Manuel Puig'],
   ['Qual escritor japonês escreveu "Kafka à Beira-Mar" e "1Q84"?', 'Haruki Murakami', 'Yukio Mishima', 'Kenzaburo Oe', 'Kazuo Ishiguro'],
   ['Qual poeta persa do século XIII é muito lido até hoje?', 'Rumi', 'Omar Khayyam', 'Hafez', 'Ferdusi'],
@@ -89,7 +89,7 @@ QMAIS('literatura', [
   ['Qual escritor gaúcho criou "O Analista de Bagé" e "Ed Mort"?', 'Luis Fernando Verissimo', 'Érico Veríssimo', 'Moacyr Scliar', 'Mário Quintana'],
   ['Qual dramaturgo escreveu "Vestido de Noiva" e "Toda Nudez Será Castigada"?', 'Nelson Rodrigues', 'Ariano Suassuna', 'Dias Gomes', 'Plínio Marcos'],
   ['Qual escritora escreveu o romance "Ponciá Vicêncio" e criou o termo "escrevivência"?', 'Conceição Evaristo', 'Carolina Maria de Jesus', 'Djamila Ribeiro', 'Ana Maria Gonçalves'],
-  ['Qual escritor baiano escreveu "Torto Arado", premiado em 2019?', 'Itamar Vieira Junior', 'Jorge Amado', 'João Ubaldo Ribeiro', 'Antônio Torres'],
+  ['Qual escritor baiano ganhou o Prêmio Jabuti de 2020 com "Torto Arado"?', 'Itamar Vieira Junior', 'Jorge Amado', 'João Ubaldo Ribeiro', 'Antônio Torres'],
   ['Qual escritor baiano escreveu "Viva o Povo Brasileiro"?', 'João Ubaldo Ribeiro', 'Jorge Amado', 'Itamar Vieira Junior', 'Adonias Filho'],
   ['Qual poeta simbolista catarinense era chamado de "Cisne Negro"?', 'Cruz e Sousa', 'Alphonsus de Guimaraens', 'Olavo Bilac', 'Augusto dos Anjos'],
   ['Qual poeta paraibano escreveu o livro "Eu", com versos sombrios?', 'Augusto dos Anjos', 'Cruz e Sousa', 'Castro Alves', 'Raul de Leoni']
@@ -167,7 +167,7 @@ QMAIS('literatura', [
   ['Qual escritora escreveu "Entrevista com o Vampiro"?', 'Anne Rice', 'Stephenie Meyer', 'Mary Shelley', 'Charlaine Harris'],
   ['Qual livro de King tem uma fã que prende seu escritor favorito?', 'Misery', 'O Iluminado', 'Christine', 'Cujo'],
   ['Qual carro assassino é personagem de King?', 'Christine', 'Herbie', 'KITT', 'Eleanor'],
-  ['Qual série de King gira em torno de Roland e a Torre Negra?', 'A Torre Negra', 'O Talismã', 'A Dança da Morte', 'Sob a Redoma']
+  ['Qual série de Stephen King segue o pistoleiro Roland Deschain?', 'A Torre Negra', 'O Talismã', 'A Dança da Morte', 'Sob a Redoma']
 ]);
 
 // Veio da quest "Best-sellers Mundiais", juntada em 22/12/2026.

@@ -20,7 +20,7 @@ QMAIS('corpo', [
   ['Quais células do sangue ajudam na coagulação?', 'Plaquetas', 'Hemácias', 'Leucócitos', 'Neurônios'],
   ['Qual é a maior artéria do corpo?', 'Aorta', 'Carótida', 'Femoral', 'Jugular'],
   ['Quantas vezes o coração bate por minuto em repouso, num adulto, aproximadamente?', 'Entre 60 e 100', 'Entre 20 e 40', 'Entre 150 e 200', 'Cerca de 10'],
-  ['Qual é a pressão arterial considerada normal, popularmente?', '12 por 8', '18 por 12', '8 por 4', '20 por 10'],
+  ['Desde 2025, como os médicos brasileiros classificam a pressão 12 por 8?', 'Pré-hipertensão', 'Pressão baixa', 'Hipertensão grave', 'Pressão ideal'],
   ['Qual tipo sanguíneo é o receptor universal?', 'AB positivo', 'O negativo', 'A positivo', 'B negativo'],
   ['Qual cientista austríaco descobriu os grupos sanguíneos A, B e O?', 'Karl Landsteiner', 'Pasteur', 'Koch', 'Freud'],
   ['Qual é o maior órgão interno do corpo?', 'Fígado', 'Pulmão', 'Intestino', 'Cérebro'],
@@ -74,7 +74,7 @@ QMAIS('corpo', [
   ['Qual é o osso da base da coluna, resquício de uma cauda?', 'Cóccix', 'Sacro', 'Atlas', 'Esterno'],
   ['Qual é o nome da primeira vértebra do pescoço, que sustenta a cabeça?', 'Atlas', 'Áxis', 'Cóccix', 'Sacro'],
   ['Qual é o nome do osso do peito onde se ligam as costelas?', 'Esterno', 'Clavícula', 'Escápula', 'Úmero'],
-  ['Qual é o osso da mandíbula, o único móvel do crânio?', 'Mandíbula', 'Maxila', 'Occipital', 'Temporal'],
+  ['Qual é o único osso do rosto que se move, usado para mastigar?', 'Mandíbula', 'Maxila', 'Occipital', 'Temporal'],
   ['Qual nervo dá a sensação de choque quando batemos o cotovelo?', 'Nervo ulnar', 'Nervo ciático', 'Nervo óptico', 'Nervo vago'],
   ['O que causa o soluço?', 'Contrações involuntárias do diafragma', 'Gases no estômago', 'Falta de ar', 'Frio'],
   ['Por que bocejamos, segundo uma das hipóteses principais?', 'Para resfriar o cérebro', 'Por falta de comida', 'Para limpar o nariz', 'Por excesso de luz'],
@@ -90,7 +90,7 @@ QMAIS('corpo', [
   ['Qual válvula separa o átrio esquerdo do ventrículo esquerdo?', 'Mitral', 'Tricúspide', 'Aórtica', 'Pulmonar'],
   ['Qual nervo é o mais longo do corpo, descendo pela perna?', 'Ciático', 'Ulnar', 'Vago', 'Femoral'],
   ['Qual veia do pescoço leva o sangue da cabeça de volta ao coração?', 'Jugular', 'Carótida', 'Aorta', 'Safena'],
-  ['Qual veia da perna é muito usada em pontes de safena?', 'Safena', 'Jugular', 'Femoral', 'Porta']
+  ['De qual parte do corpo costuma sair a veia usada na ponte de safena?', 'Perna', 'Braço', 'Pescoço', 'Barriga']
 ]);
 
 // Veio da quest "Saúde e Medicina", juntada em 22/12/2026.

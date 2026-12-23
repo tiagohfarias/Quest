@@ -169,7 +169,7 @@ QMAIS('tecnologia', [
   ['Qual é o serviço de nuvem da Microsoft?', 'Azure', 'AWS', 'Dropbox', 'iCloud'],
   ['Qual tipo de malware sequestra arquivos e pede resgate?', 'Ransomware', 'Spyware', 'Adware', 'Worm'],
   ['Qual tipo de malware se disfarça de programa legítimo?', 'Cavalo de Troia', 'Worm', 'Ransomware', 'Adware'],
-  ['Qual vírus de 2000 chegava por e-mail com o assunto "ILOVEYOU"?', 'ILOVEYOU (Love Bug)', 'Melissa', 'WannaCry', 'Stuxnet'],
+  ['Qual vírus de 2000 se espalhou por e-mail com uma falsa carta de amor?', 'ILOVEYOU (Love Bug)', 'Melissa', 'WannaCry', 'Stuxnet'],
   ['Qual ransomware de 2017 atingiu hospitais e empresas no mundo todo?', 'WannaCry', 'ILOVEYOU', 'Stuxnet', 'Conficker'],
   ['O que faz um firewall?', 'Filtra o tráfego de rede para bloquear acessos indevidos', 'Apaga vírus do HD', 'Resfria o processador', 'Acelera downloads'],
   ['O que é criptografia?', 'Codificar dados para que só quem tem a chave possa ler', 'Apagar dados', 'Comprimir arquivos', 'Imprimir códigos'],
@@ -217,7 +217,7 @@ QMAIS('tecnologia', [
 QMAIS('tecnologia', [
   ['Quais foram os fundadores da Apple em 1976?', 'Steve Jobs, Steve Wozniak e Ronald Wayne', 'Bill Gates e Paul Allen', 'Larry Page e Sergey Brin', 'Jobs e Tim Cook'],
   ['Em que ano Steve Jobs apresentou o primeiro iPhone?', '2007', '2005', '2010', '2001'],
-  ['Quem é o CEO da Apple desde 2011?', 'Tim Cook', 'Jony Ive', 'Craig Federighi', 'Phil Schiller'],
+  ['Quem comandou a Apple como CEO de 2011 a 2026?', 'Tim Cook', 'Jony Ive', 'Craig Federighi', 'Phil Schiller'],
   ['Qual tablet da Apple foi lançado em 2010?', 'iPad', 'iPod', 'Kindle', 'Surface'],
   ['Qual relógio inteligente a Apple lançou em 2015?', 'Apple Watch', 'Galaxy Watch', 'Fitbit', 'Pebble'],
   ['Qual chip próprio a Apple passou a usar nos Macs a partir de 2020?', 'Apple Silicon (M1)', 'Intel Core i9', 'Snapdragon', 'AMD Ryzen'],
@@ -240,7 +240,7 @@ QMAIS('tecnologia', [
 
 // Veio da quest "Gigantes da Tecnologia", juntada em 22/12/2026.
 QMAIS('tecnologia', [
-  ['Qual empresa criou o Facebook, Instagram e WhatsApp, hoje chamada Meta?', 'Meta', 'Google', 'Microsoft', 'Apple'],
+  ['Em que ano a empresa Facebook mudou o nome para Meta?', '2021', '2018', '2012', '2023'],
   ['Qual empresa chinesa é dona do TikTok?', 'ByteDance', 'Tencent', 'Alibaba', 'Huawei'],
   ['Qual empresa chinesa criou o WeChat?', 'Tencent', 'Alibaba', 'Baidu', 'Xiaomi'],
   ['Qual empresa criou o assistente de IA Claude?', 'Anthropic', 'OpenAI', 'Google', 'Meta'],

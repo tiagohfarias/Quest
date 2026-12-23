@@ -94,7 +94,7 @@ QMAIS('xadrez', [
   ['Qual site de xadrez online é gratuito e sem anúncios, de código aberto?', 'Lichess', 'Chess.com', 'Chess24', 'ICC'],
   ['Qual foi o primeiro grande mestre brasileiro?', 'Henrique Mecking', 'Rafael Leitão', 'Gilberto Milos', 'Giovanni Vescovi'],
   ['Qual peça representa uma fortaleza no tabuleiro?', 'Torre', 'Rei', 'Bispo', 'Dama'],
-  ['Qual peça se chamava "vizir" (conselheiro) no xadrez antigo e virou a dama?', 'Dama', 'Bispo', 'Rei', 'Torre'],
+  ['Qual peça andava só uma casa na diagonal no xadrez antigo e ficou poderosa?', 'Dama', 'Bispo', 'Rei', 'Torre'],
   ['Qual peça era um elefante no xadrez antigo?', 'Bispo', 'Torre', 'Cavalo', 'Dama'],
   ['Qual filme de 1993 conta a história real do prodígio Josh Waitzkin?', 'Lances Inocentes', 'O Gambito da Rainha', 'Rainha de Katwe', 'O Dono do Jogo'],
   ['Qual filme da Disney de 2016 conta a história de uma enxadrista de Uganda?', 'Rainha de Katwe', 'Lances Inocentes', 'O Dono do Jogo', 'O Sétimo Selo'],

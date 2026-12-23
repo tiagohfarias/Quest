@@ -62,7 +62,7 @@ QMAIS('tubaroes', [
   ['Qual presa favorita do tubarão-martelo ele prende com a cabeça no fundo?', 'Raias', 'Focas', 'Baleias', 'Pinguins'],
   ['Qual tubarão-martelo é o maior da família?', 'Tubarão-martelo-gigante', 'Tubarão-martelo-liso', 'Tubarão-cabeça-de-pá', 'Tubarão-martelo-recortado'],
   ['Qual peixe pequeno costuma acompanhar tubarões grudado neles por uma ventosa?', 'Rêmora', 'Peixe-palhaço', 'Baiacu', 'Cavalo-marinho'],
-  ['Qual peixe listrado nada à frente dos tubarões e era chamado de "peixe-piloto"?', 'Peixe-piloto', 'Rêmora', 'Atum', 'Peixe-espada'],
+  ['Qual peixe listrado nada junto com os tubarões e come restos?', 'Peixe-piloto', 'Rêmora', 'Atum', 'Peixe-espada'],
   ['Qual ilha mexicana é famosa para mergulho com tubarões-brancos em gaiola?', 'Ilha Guadalupe', 'Cozumel', 'Cancún', 'Ilha Mujeres'],
   ['Qual ilha do Equador tem grandes cardumes de tubarões-martelo?', 'Galápagos', 'Páscoa', 'Fernando de Noronha', 'Madagascar'],
   ['Qual país asiático tem um famoso tour para nadar com tubarões-baleia em Oslob?', 'Filipinas', 'Japão', 'China', 'Coreia'],
@@ -83,7 +83,7 @@ QMAIS('tubaroes', [
   ['Qual tubarão tem o padrão de pele com pintas claras que é único em cada indivíduo, como uma digital?', 'Tubarão-baleia', 'Tubarão-branco', 'Tubarão-tigre', 'Tubarão-lixa'],
   ['Qual tubarão pequeno tira pedaços redondos de baleias e até de submarinos?', 'Tubarão-charuto (cookiecutter)', 'Tubarão-lanterna', 'Tubarão-duende', 'Tubarão-anjo'],
   ['Qual cientista é chamada de "Shark Lady" pelos estudos com tubarões?', 'Eugenie Clark', 'Sylvia Earle', 'Jane Goodall', 'Rachel Carson'],
-  ['Qual tubarão de cor amarelada é chamado de tubarão-limão?', 'Tubarão-limão', 'Tubarão-tigre', 'Tubarão-lixa', 'Tubarão-azul'],
+  ['Qual tubarão tem nome de fruta por causa da cor amarelada?', 'Tubarão-limão', 'Tubarão-tigre', 'Tubarão-lixa', 'Tubarão-azul'],
   ['O que um tubarão sente ao ser virado de barriga para cima?', 'Entra num estado de paralisia (imobilidade tônica)', 'Fica agressivo', 'Morre na hora', 'Começa a nadar mais rápido'],
   ['Qual animal marinho usa a imobilidade tônica para matar tubarões-brancos?', 'Orca', 'Golfinho', 'Polvo', 'Cachalote']
 ]);

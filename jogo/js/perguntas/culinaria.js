@@ -10,7 +10,7 @@ QMAIS('culinaria', [
   ['Qual caldo amazônico quente é servido numa cuia com camarão e jambu?', 'Tacacá', 'Tucupi puro', 'Caldo de cana', 'Mingau'],
   ['Qual prato mineiro leva feijão amassado com farinha?', 'Tutu de feijão', 'Feijão tropeiro', 'Baião de dois', 'Virado'],
   ['Qual prato mineiro leva feijão, farinha, linguiça, ovo e torresmo?', 'Feijão tropeiro', 'Tutu', 'Feijoada', 'Baião de dois'],
-  ['Qual prato mineiro combina frango com quiabo?', 'Frango com quiabo', 'Galinhada', 'Frango ao molho pardo', 'Xinxim'],
+  ['De qual estado o frango com quiabo é um prato típico?', 'Minas Gerais', 'Bahia', 'Pará', 'Rio Grande do Sul'],
   ['Qual prato nordestino mistura arroz, feijão-de-corda e queijo coalho?', 'Baião de dois', 'Arrumadinho', 'Mungunzá', 'Paçoca'],
   ['Qual carne salgada e seca ao sol é típica do Nordeste?', 'Carne de sol', 'Charque', 'Bacalhau', 'Presunto'],
   ['Qual prato gaúcho é feito com arroz e charque?', 'Arroz de carreteiro', 'Galinhada', 'Arroz de forno', 'Risoto'],

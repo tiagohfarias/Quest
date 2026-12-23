@@ -16,7 +16,7 @@ QMAIS('doces', [
   ['Qual doce feito de milho cozido na palha pode ser doce ou salgado?', 'Pamonha', 'Curau', 'Canjica', 'Tapioca'],
   ['Qual doce de arroz cozido com leite, açúcar e canela é tradição luso-brasileira?', 'Arroz-doce', 'Canjica', 'Ambrosia', 'Manjar'],
   ['Qual sobremesa branca de leite e coco com calda de ameixa é tradicional no Natal?', 'Manjar branco', 'Pudim', 'Pavê', 'Mousse'],
-  ['Qual sobremesa em camadas de biscoito e creme é o centro da piada "é pavê ou pra comer"?', 'Pavê', 'Torta holandesa', 'Pudim', 'Mousse'],
+  ['Qual sobremesa em camadas de biscoito e creme rende a piada "é pra ver ou pra comer"?', 'Pavê', 'Torta holandesa', 'Pudim', 'Mousse'],
   ['Qual torta tem base de biscoito, creme de manteiga e cobertura de chocolate com biscoitos nas bordas?', 'Torta holandesa', 'Torta alemã', 'Torta de limão', 'Cheesecake'],
   ['Qual torta brasileira leva biscoitos champanhe com creme de manteiga e chocolate?', 'Torta alemã', 'Torta holandesa', 'Torta de limão', 'Banoffee'],
   ['Qual torta inglesa leva banana, doce de leite e chantili?', 'Banoffee', 'Cheesecake', 'Torta de maçã', 'Pavlova'],

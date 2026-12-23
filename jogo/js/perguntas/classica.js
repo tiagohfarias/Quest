@@ -83,7 +83,7 @@ QMAIS('classica', [
   ['Como se chama o primeiro violinista, líder da orquestra?', 'Spalla', 'Maestro', 'Solista', 'Concertino'],
   ['Qual maestro brasileiro teve as mãos afetadas e voltou a tocar com luvas biônicas?', 'João Carlos Martins', 'Isaac Karabtchevsky', 'Júlio Medaglia', 'Eleazar de Carvalho'],
   ['Qual pianista paulista, Guiomar, foi aclamada no mundo por Chopin e Schumann?', 'Guiomar Novaes', 'Guiomar Tavares', 'Guiomar Moraes', 'Guiomar Silveira'],
-  ['Qual pianista mineiro foi célebre intérprete de Chopin e morreu em 2024?', 'Nelson Freire', 'Arthur Moreira Lima', 'Jacques Klein', 'Roberto Szidon'],
+  ['Qual pianista mineiro foi célebre intérprete de Chopin e morreu em 2021?', 'Nelson Freire', 'Arthur Moreira Lima', 'Jacques Klein', 'Roberto Szidon'],
   ['Qual peça de Villa-Lobos imita um trem caipira?', 'O Trenzinho do Caipira', 'O Uirapuru', 'Choros nº 10', 'Bachianas nº 5'],
   ['Qual compositor carioca de tangos brasileiros escreveu "Odeon"?', 'Ernesto Nazareth', 'Chiquinha Gonzaga', 'Pixinguinha', 'Villa-Lobos'],
   ['Qual compositora brasileira escreveu a primeira marchinha de Carnaval, "Ó Abre Alas"?', 'Chiquinha Gonzaga', 'Dona Ivone Lara', 'Tia Ciata', 'Clementina de Jesus'],

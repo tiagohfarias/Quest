@@ -81,7 +81,7 @@ QMAIS('clubesbr', [
   ['Qual clube de Florianópolis é o "Furacão do Estreito"?', 'Figueirense', 'Avaí', 'Hercílio Luz', 'Brusque'],
   ['Qual clube de Natal é rival do América-RN?', 'ABC', 'Alecrim', 'Potiguar', 'Globo'],
   ['Qual clube alagoano é rival do CSA?', 'CRB', 'ASA', 'Coruripe', 'Murici'],
-  ['Qual clube de Cuiabá chegou à Série A em 2021?', 'Cuiabá', 'Mixto', 'Operário', 'Luverdense'],
+  ['Qual clube mato-grossense estreou na Série A em 2021?', 'Cuiabá', 'Luverdense', 'Operário-VG', 'Mixto'],
   ['Qual cor predomina na camisa do Palmeiras?', 'Verde', 'Branco', 'Azul', 'Vermelho'],
   ['Qual clube foi fundado por imigrantes italianos como Palestra Itália?', 'Palmeiras', 'Cruzeiro', 'Juventus-SP', 'Corinthians'],
   ['Qual clube mineiro também se chamava Palestra Itália até 1942?', 'Cruzeiro', 'Atlético Mineiro', 'América Mineiro', 'Villa Nova'],

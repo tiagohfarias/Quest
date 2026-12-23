@@ -52,7 +52,7 @@ QMAIS('frutas', [
   ['Quais são os tipos de jaca conhecidos no Brasil?', 'Mole e dura', 'Doce e azeda', 'Verde e roxa', 'Grande e anã'],
   ['Qual fruta verde é usada como "carne vegana" desfiada?', 'Jaca verde', 'Banana verde', 'Abacate', 'Mamão verde'],
   ['Qual fruta de casca verde e espinhenta tem polpa branca e azedinha, usada em sucos?', 'Graviola', 'Pinha', 'Jaca', 'Cupuaçu'],
-  ['Qual fruta do Nordeste, pequena e amarela, dá um suco azedinho e sorvete, também chamada de cajá?', 'Cajá (taperebá)', 'Umbu', 'Seriguela', 'Mangaba'],
+  ['Qual fruta pequena e amarela do Nordeste dá um suco azedinho?', 'Cajá (taperebá)', 'Umbu', 'Seriguela', 'Mangaba'],
   ['Qual fruta do sertão, verde e azedinha, é usada na umbuzada?', 'Umbu', 'Cajá', 'Seriguela', 'Pitomba'],
   ['Qual fruta nordestina vermelha e pequena tem gosto doce e é parente do cajá?', 'Seriguela', 'Pitanga', 'Acerola', 'Jambo'],
   ['Qual fruta vermelha e com formato de sino é chamada de jambo?', 'Jambo-vermelho', 'Pitanga', 'Acerola', 'Romã'],
@@ -77,7 +77,7 @@ QMAIS('frutas', [
   ['Qual é a diferença entre o coco verde e o coco seco?', 'O verde tem mais água; o seco, mais polpa', 'São espécies diferentes', 'O seco é venenoso', 'O verde não tem polpa'],
   ['Qual fruta é tradicional no Natal brasileiro, junto com nozes e castanhas?', 'Uva, figo e pêssego em calda', 'Manga', 'Jaca', 'Caju'],
   ['Qual fruta de palmeira do Cerrado é laranja e escamosa, usada em doces e óleos?', 'Buriti', 'Pequi', 'Açaí', 'Babaçu'],
-  ['Qual fruta é parente do tomate e tem casca de "papel", a physalis?', 'Physalis', 'Tomatillo', 'Kinkan', 'Groselha'],
+  ['Qual fruta parente do tomate vem dentro de uma casca de "papel"?', 'Physalis', 'Tomatillo', 'Kinkan', 'Groselha'],
   ['Qual fruta tem casca marrom peluda e polpa verde?', 'Kiwi', 'Lichia', 'Rambutã', 'Pitaya'],
   ['Qual país popularizou o kiwi no mundo e deu o nome à fruta?', 'Nova Zelândia', 'China', 'Itália', 'Chile'],
   ['Qual estado americano é famoso pelas laranjas e suco?', 'Flórida', 'Alasca', 'Texas', 'Nevada'],
@@ -96,6 +96,6 @@ QMAIS('frutas', [
   ['Qual estado brasileiro é o maior produtor de melão?', 'Rio Grande do Norte', 'São Paulo', 'Paraná', 'Pará'],
   ['Qual fruta japonesa quadrada é vendida cara no Japão?', 'Melancia quadrada', 'Maçã quadrada', 'Uva quadrada', 'Banana quadrada'],
   ['Qual fruta japonesa de melão perfeito pode custar milhares de reais?', 'Melão Yubari King', 'Melão cantaloupe', 'Melão-pele-de-sapo', 'Melão amarelo'],
-  ['Qual fruta é chamada de caqui e é muito cultivada em São Paulo?', 'Caqui', 'Pêssego', 'Tomate', 'Nêspera'],
-  ['Qual fruta amarela pequena, também chamada de ameixa-amarela, é a nêspera?', 'Nêspera', 'Caqui', 'Damasco', 'Kinkan']
+  ['Qual fruta laranja e doce, vinda da Ásia, é muito cultivada em São Paulo?', 'Caqui', 'Pêssego', 'Tomate', 'Nêspera'],
+  ['Qual fruta também é chamada de ameixa-amarela?', 'Nêspera', 'Caqui', 'Damasco', 'Kinkan']
 ]);

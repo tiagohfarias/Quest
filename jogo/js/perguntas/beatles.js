@@ -72,7 +72,7 @@ QMAIS('beatles', [
   ['Em que ano George Harrison morreu?', '2001', '1995', '2010', '1980'],
   ['Qual álbum de Paul McCartney & Wings de 1973 tem "Jet"?', 'Band on the Run', 'Venus and Mars', 'Ram', 'McCartney'],
   ['Qual canção dos Wings foi tema de um filme de James Bond?', 'Live and Let Die', 'Jet', 'Band on the Run', 'Mull of Kintyre'],
-  ['Qual canção de Paul com Michael Jackson fez sucesso em 1982?', 'Say Say Say', 'Ebony and Ivory', 'Billie Jean', 'The Girl Is Mine'],
+  ['Qual dueto de Paul com Michael Jackson está no disco "Pipes of Peace"?', 'Say Say Say', 'Ebony and Ivory', 'Billie Jean', 'The Girl Is Mine'],
   ['Qual canção de Paul com Stevie Wonder fala de teclas pretas e brancas?', 'Ebony and Ivory', 'Say Say Say', 'Superstition', 'Let It Be'],
   ['Qual Beatle narrou a série infantil "Thomas e Seus Amigos"?', 'Ringo Starr', 'Paul McCartney', 'George Harrison', 'John Lennon'],
   ['Qual é o nome da banda de turnê de Ringo Starr?', 'All-Starr Band', 'Wings', 'Ringo Band', 'Starr Club'],

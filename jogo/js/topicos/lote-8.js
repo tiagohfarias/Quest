@@ -62,7 +62,7 @@ QTOPICOS([
     ['Qual mamífero tem um esporão venenoso nas patas traseiras dos machos?', 'Ornitorrinco', 'Morcego', 'Ouriço', 'Gambá'],
     ['Qual peixe de recife é um dos mais venenosos do mundo?', 'Peixe-pedra', 'Peixe-palhaço', 'Garoupa', 'Sardinha'],
     ['Qual cobra australiana tem o veneno mais potente entre as terrestres?', 'Taipan-do-interior', 'Mamba-negra', 'Naja', 'Jararaca'],
-    ['Qual pequeno polvo, de anéis azuis, tem veneno mortal?', 'Polvo-de-anéis-azuis', 'Polvo-gigante', 'Polvo-dumbo', 'Polvo-mímico'],
+    ['Qual polvo pequeno e muito venenoso brilha quando se sente ameaçado?', 'Polvo-de-anéis-azuis', 'Polvo-gigante', 'Polvo-dumbo', 'Polvo-mímico'],
     ['As rãs-dardo-venenosas vivem em qual região?', 'Américas Central e do Sul', 'Europa', 'Austrália', 'Sibéria'],
     ['Qual lagarta brasileira pode causar hemorragias graves ao ser tocada?', 'Taturana (Lonomia)', 'Lagarta-do-cartucho', 'Bicho-da-seda', 'Mandarová'],
     ['Qual aranha tem fama de a fêmea às vezes comer o macho após o acasalamento?', 'Viúva-negra', 'Caranguejeira', 'Armadeira', 'Aranha-de-jardim'],
@@ -98,7 +98,7 @@ QTOPICOS([
     ['O panettone é originalmente de qual cidade?', 'Milão', 'Roma', 'Nápoles', 'Palermo'],
     ['O que é o prosciutto?', 'Um presunto curado', 'Um queijo', 'Um tipo de massa', 'Um molho'],
     ['O que é o "antipasto" numa refeição italiana?', 'A entrada', 'A sobremesa', 'O prato principal', 'O café'],
-    ['A mozzarella di bufala é feita com leite de qual animal?', 'Búfala', 'Cabra', 'Ovelha', 'Vaca'],
+    ['De qual animal vem o leite da mozzarella tradicional da Campânia?', 'Búfala', 'Cabra', 'Ovelha', 'Vaca'],
     ['O cannolo, canudo recheado de ricota, é doce típico de qual região?', 'Sicília', 'Piemonte', 'Lombardia', 'Vêneto'],
     ['A lasanha é uma massa servida de qual forma?', 'Em camadas', 'Em espiral', 'Em tiras finas', 'Em bolinhas']
   ] },

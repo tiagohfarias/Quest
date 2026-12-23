@@ -69,7 +69,7 @@ QMAIS('mulheres', [
   ['Qual foi a primeira mulher a se formar médica no Brasil, em 1887?', 'Rita Lobato', 'Nise da Silveira', 'Zilda Arns', 'Bertha Lutz'],
   ['Qual educadora potiguar do século XIX é considerada a primeira feminista brasileira?', 'Nísia Floresta', 'Bertha Lutz', 'Chiquinha Gonzaga', 'Leolinda Daltro'],
   ['Qual foi a primeira mulher a ocupar uma cadeira no STF?', 'Ellen Gracie', 'Cármen Lúcia', 'Rosa Weber', 'Ana Arraes'],
-  ['Qual brasileira foi a primeira mulher a voar sozinha no Brasil, em 1922?', 'Anésia Pinheiro Machado', 'Ada Rogato', 'Thereza de Marzo', 'Bertha Lutz'],
+  ['Quais pioneiras brasileiras voaram sozinhas pela primeira vez no mesmo dia, em 1922?', 'Anésia Machado e Thereza de Marzo', 'Ada Rogato e Bertha Lutz', 'Pagu e Tarsila do Amaral', 'Anita Malfatti e Nair de Teffé'],
   ['Qual aviadora americana desapareceu em 1937 tentando dar a volta ao mundo?', 'Amelia Earhart', 'Bessie Coleman', 'Jacqueline Cochran', 'Harriet Quimby'],
   ['Qual tenista brasileira venceu Wimbledon nos anos 1950 e 1960?', 'Maria Esther Bueno', 'Bia Haddad', 'Gisele Miró', 'Niege Dias'],
   ['Qual ginasta brasileira ganhou o ouro olímpico no salto em Tóquio?', 'Rebeca Andrade', 'Daiane dos Santos', 'Jade Barbosa', 'Flávia Saraiva'],

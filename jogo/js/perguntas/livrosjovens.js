@@ -50,7 +50,7 @@ QMAIS('livrosjovens', [
   ['Em qual plataforma parte o trem de Hogwarts?', '9¾', '7½', '10', '13'],
   ['Qual esporte se joga com vassouras?', 'Quadribol', 'Hóquei', 'Críquete', 'Polo'],
   ['Quantas edições dos Jogos Vorazes Katniss disputa?', '2', '1', '3', '4'],
-  ['Qual é o nome do primeiro livro de "Jogos Vorazes"?', 'Jogos Vorazes', 'Em Chamas', 'A Esperança', 'A Cantiga'],
+  ['Qual é o segundo livro da trilogia "Jogos Vorazes"?', 'Em Chamas', 'A Esperança', 'Jogos Vorazes', 'Convergente'],
   ['Qual livro de 2025 conta a história do mentor Haymitch?', 'Amanhecer na Colheita', 'Em Chamas', 'A Esperança', 'Pássaros e Serpentes'],
   ['Quem é o mentor bêbado de Katniss?', 'Haymitch', 'Cinna', 'Finnick', 'Caesar'],
   ['Quem é o estilista de Katniss?', 'Cinna', 'Effie', 'Plutarch', 'Portia'],

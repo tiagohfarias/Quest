@@ -58,7 +58,7 @@ QMAIS('cinemabr', [
   ['Qual filme de 1998 abre na estação de trem do Rio?', 'Central do Brasil', 'Orfeu', 'Bossa Nova', 'Pequeno Dicionário Amoroso'],
   ['Em qual filme Selton Mello é Leléu e Débora Falabella ama cinema?', 'Lisbela e o Prisioneiro', 'O Palhaço', 'Meu Nome Não é Johnny', 'A Dona da História'],
   ['Em qual filme João Estrella é um traficante carioca?', 'Meu Nome Não é Johnny', 'Tropa de Elite', 'Última Parada 174', 'Era uma Vez'],
-  ['Qual filme conta a história de Olga Benário?', 'Olga', 'Zuzu Angel', 'Batismo de Sangue', 'Lamarca'],
+  ['Qual filme tem Camila Morgado como uma militante judia alemã?', 'Olga', 'Zuzu Angel', 'Batismo de Sangue', 'Lamarca'],
   ['Quem interpretou Olga no cinema?', 'Camila Morgado', 'Mariana Ximenes', 'Débora Falabella', 'Letícia Sabatella'],
   ['Qual filme conta a história da estilista que procurava o filho?', 'Zuzu Angel', 'Olga', 'Hoje', 'Elis'],
   ['Quem viveu Zuzu Angel no cinema?', 'Patrícia Pillar', 'Camila Morgado', 'Marieta Severo', 'Malu Mader'],

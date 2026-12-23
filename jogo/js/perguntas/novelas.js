@@ -61,11 +61,11 @@ QMAIS('novelas', [
   ['Qual atriz interpretou a vilã Soraya Montenegro em "Maria do Bairro"?', 'Itatí Cantoral', 'Thalía', 'Gabriela Spanic', 'Lucero'],
   ['Qual novela mexicana tinha as gêmeas Paola e Paulina?', 'A Usurpadora', 'Maria do Bairro', 'Rubi', 'Marimar'],
   ['Qual novela mexicana adolescente deu origem a uma banda famosa, o RBD?', 'Rebelde', 'Carrossel', 'Clase 406', 'Chiquititas'],
-  ['Qual novela mexicana tinha a ambiciosa Rubi?', 'Rubi', 'A Usurpadora', 'Marimar', 'Esmeralda'],
+  ['Qual novela mexicana tinha Bárbara Mori como uma vilã ambiciosa?', 'Rubi', 'A Usurpadora', 'Marimar', 'Esmeralda'],
   ['Qual novela infantil do SBT de 2012 era remake de uma mexicana sobre uma escola com a professora Helena?', 'Carrossel', 'Chiquititas', 'Cúmplices de um Resgate', 'Carinha de Anjo'],
   ['Qual novela infantil do SBT de 2016 tinha a menina Dulce Maria?', 'Carinha de Anjo', 'Carrossel', 'Chiquititas', 'Poliana'],
   ['Qual novela infantil do SBT adaptou um clássico sobre uma menina do "jogo do contente"?', 'As Aventuras de Poliana', 'Carinha de Anjo', 'Cúmplices de um Resgate', 'Chiquititas'],
-  ['Qual novela turca de grande sucesso no Brasil em 2020 tinha a jovem Nihan e Kemal?', 'Amor Infinito', 'Fatmagul', 'Mil e Uma Noites', 'Força de Mulher'],
+  ['Qual novela turca tem o casal Nihan e Kemal?', 'Amor Sem Fim', 'Fatmagul', 'Mil e Uma Noites', 'Força de Mulher'],
   ['Qual novela turca exibida na Band tinha Sherazade e Onur?', 'Mil e Uma Noites', 'Fatmagul', 'Amor Infinito', 'Sila'],
   ['Qual autor escreveu "O Bem-Amado" e "Roque Santeiro"?', 'Dias Gomes', 'Janete Clair', 'Aguinaldo Silva', 'Benedito Ruy Barbosa'],
   ['Qual autora era chamada de "Nossa Senhora das Oito" e escreveu "Selva de Pedra"?', 'Janete Clair', 'Glória Perez', 'Ivani Ribeiro', 'Glória Magadan'],
@@ -84,7 +84,7 @@ QMAIS('novelas', [
   ['Qual novela de 2023 tinha Sol, uma ex-cantora de funk que vende marmitas?', 'Vai na Fé', 'Travessia', 'Amor Perfeito', 'Fuzuê'],
   ['Qual atriz protagonizou "Vai na Fé" como Sol?', 'Sheron Menezzes', 'Taís Araújo', 'Juliana Paes', 'Camila Pitanga'],
   ['Em que ano a Globo exibiu o remake de "Vale Tudo"?', '2025', '2022', '2024', '2023'],
-  ['Qual personagem de "Mulheres Apaixonadas" era a vilã Dóris, que maltratava os avós?', 'Dóris', 'Salete', 'Raquel', 'Heloísa'],
+  ['Qual neta de "Mulheres Apaixonadas" maltratava os avós?', 'Dóris', 'Salete', 'Raquel', 'Heloísa'],
   ['Qual atriz interpretou a interesseira Valdirene em "Amor à Vida"?', 'Tatá Werneck', 'Paolla Oliveira', 'Bruna Linzmeyer', 'Vanessa Giácomo'],
   ['Qual atriz interpretou a beata Perpétua em "Tieta"?', 'Joana Fomm', 'Betty Faria', 'Regina Duarte', 'Arlete Salles'],
   ['Qual ator interpretou o bicheiro Giovanni Improtta, do bordão "Felomenal"?', 'José Wilker', 'Tony Ramos', 'Antônio Fagundes', 'Lima Duarte']
@@ -100,7 +100,7 @@ QMAIS('novelas', [
   ['Qual banda surgiu da novela "Rebelde"?', 'RBD', 'Menudo', 'Timbiriche', 'Kabah'],
   ['Novelas mexicanas: qual emissora mexicana produziu a maioria dessas novelas?', 'Televisa', 'TV Azteca', 'Telemundo', 'Univision'],
   ['Em qual novela Thalía vive uma moça pobre que mora na praia com os avós?', 'Marimar', 'Rubi', 'A Usurpadora', 'Carrossel'],
-  ['Qual novela tem uma moça cega chamada Esmeralda?', 'Esmeralda', 'Maria do Bairro', 'Rubi', 'Marisol'],
+  ['Qual novela mexicana tinha uma mocinha cega trocada ao nascer?', 'Esmeralda', 'Maria do Bairro', 'Rubi', 'Marisol'],
   ['Qual atriz franco-mexicana estrelou "Teresa" (2010)?', 'Angelique Boyer', 'Thalía', 'Maite Perroni', 'Anahí']
 ]);
 
@@ -115,7 +115,7 @@ QMAIS('novelas', [
   ['Qual novela brasileira se passa entre o Brasil e o Marrocos com clonagem?', 'O Clone', 'Caminho das Índias', 'Salve Jorge', 'Explode Coração'],
   ['Qual novela brasileira se passa na Índia?', 'Caminho das Índias', 'O Clone', 'Salve Jorge', 'Negócio da China'],
   ['Qual novela argentina juvenil tinha a banda Erreway?', 'Rebelde Way', 'Chiquititas', 'Floricienta', 'Violetta'],
-  ['Qual série da Disney argentina tem Violetta cantando?', 'Violetta', 'Soy Luna', 'Floricienta', 'Patito Feo'],
+  ['Qual série argentina da Disney revelou a cantora Tini Stoessel?', 'Violetta', 'Soy Luna', 'Floricienta', 'Patito Feo'],
   ['Qual série coreana sobre jogos mortais virou fenômeno mundial?', 'Round 6', 'Kingdom', 'Sweet Home', 'Alice in Borderland'],
-  ['Qual série espanhola se passa num colégio de elite com assassinatos?', 'Elite', 'La Casa de Papel', 'Vis a Vis', 'Las Chicas del Cable']
+  ['Qual série espanhola se passa no colégio Las Encinas?', 'Elite', 'La Casa de Papel', 'Vis a Vis', 'Las Chicas del Cable']
 ]);

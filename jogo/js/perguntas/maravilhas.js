@@ -38,7 +38,7 @@ QMAIS('maravilhas', [
   ['Qual palácio francês tem a famosa Galeria dos Espelhos?', 'Versalhes', 'Louvre', 'Fontainebleau', 'Chambord'],
   ['Qual castelo alemão inspirou o castelo da Cinderela da Disney?', 'Neuschwanstein', 'Hohenzollern', 'Heidelberg', 'Linderhof'],
   ['Qual palácio mouro fica em Granada, na Espanha?', 'Alhambra', 'Alcázar', 'Escorial', 'Mezquita'],
-  ['Qual cidade proibida foi o palácio dos imperadores chineses em Pequim?', 'Cidade Proibida', 'Palácio de Verão', 'Templo do Céu', 'Praça da Paz'],
+  ['Qual palácio de Pequim foi a casa dos imperadores chineses por séculos?', 'Cidade Proibida', 'Palácio de Verão', 'Templo do Céu', 'Praça da Paz'],
   ['Qual conjunto de templos fica em Bagan?', 'Mianmar', 'Tailândia', 'Laos', 'Vietnã'],
   ['Qual templo budista gigante fica na ilha de Java, na Indonésia?', 'Borobudur', 'Angkor Wat', 'Prambanan', 'Wat Arun'],
   ['Qual exército de estátuas de terracota foi enterrado com um imperador chinês?', 'Guerreiros de Xi\'an', 'Guardiões de Pequim', 'Soldados de Xangai', 'Monges de Shaolin'],

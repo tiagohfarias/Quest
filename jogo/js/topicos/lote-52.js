@@ -9,7 +9,7 @@ QTOPICOS([
     ['Qual pintura de Grant Wood mostra um fazendeiro com forcado ao lado da filha?', 'Gótico Americano', 'Nighthawks', 'Christina\'s World', 'O Grito'],
     ['Qual pintura de Seurat é feita com pontinhos, num parque à beira do Sena?', 'Uma Tarde de Domingo na Ilha de Grande Jatte', 'O Almoço na Relva', 'Impressão, Nascer do Sol', 'Bal du Moulin'],
     ['Qual pintor holandês medieval fez "O Jardim das Delícias Terrenas"?', 'Hieronymus Bosch', 'Bruegel', 'Van Eyck', 'Rembrandt'],
-    ['Qual pintura de Delacroix mostra a Liberdade guiando o povo com uma bandeira?', 'A Liberdade Guiando o Povo', 'A Jangada da Medusa', 'O Juramento dos Horácios', 'A Coroação'],
+    ['Qual pintura de Delacroix mostra uma mulher com a bandeira francesa na barricada?', 'A Liberdade Guiando o Povo', 'A Jangada da Medusa', 'O Juramento dos Horácios', 'A Coroação'],
     ['Qual pintor francês fez "O Almoço sobre a Relva", que chocou Paris?', 'Manet', 'Monet', 'Renoir', 'Degas'],
     ['Qual pintor francês pintava bailarinas?', 'Degas', 'Monet', 'Cézanne', 'Gauguin'],
     ['Qual pintura de Tarsila do Amaral é a mais cara da arte brasileira?', 'Abaporu', 'Operários', 'A Negra', 'Antropofagia']

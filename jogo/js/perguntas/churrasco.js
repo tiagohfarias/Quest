@@ -97,7 +97,7 @@ QMAIS('churrasco', [
 
 // Veio da quest "Cortes de Carne", juntada em 22/12/2026.
 QMAIS('churrasco', [
-  ['Qual corte mais macio do boi fica no lombo e é usado no filé mignon?', 'Filé mignon', 'Fraldinha', 'Cupim', 'Costela'],
+  ['Em qual parte do boi fica o filé-mignon?', 'No lombo, perto da coluna', 'No pescoço', 'Na pata dianteira', 'No peito, junto às costelas'],
   ['Qual corte é a corcova do boi zebu, assado por horas?', 'Cupim', 'Picanha', 'Maminha', 'Alcatra'],
   ['O que é o "marmoreio" de uma carne?', 'A gordura entremeada nas fibras', 'A cor do osso', 'A casca', 'O tempero'],
   ['Qual corte de porco é usado no bacon?', 'Barriga', 'Lombo', 'Pernil', 'Paleta'],

@@ -2,7 +2,7 @@
 QMAIS('imperio', [
   ['Qual episódio de 9 de janeiro de 1822 marcou a decisão de Dom Pedro de ficar no Brasil?', 'Dia do Fico', 'Grito do Ipiranga', 'Noite das Garrafadas', 'Abdicação'],
   ['Qual político santista é chamado de "Patriarca da Independência"?', 'José Bonifácio', 'Diogo Feijó', 'Joaquim Nabuco', 'Barão de Mauá'],
-  ['Em qual cidade Dom Pedro estava voltando quando proclamou a independência?', 'Santos (rumo a São Paulo)', 'Rio de Janeiro', 'Salvador', 'Ouro Preto'],
+  ['De qual cidade Dom Pedro voltava quando proclamou a independência?', 'Santos', 'Rio de Janeiro', 'Salvador', 'Ouro Preto'],
   ['Qual província resistiu à independência e só foi libertada em 2 de julho de 1823?', 'Bahia', 'Pernambuco', 'Pará', 'Maranhão'],
   ['Qual heroína baiana lutou disfarçada de homem pela independência?', 'Maria Quitéria', 'Joana Angélica', 'Anita Garibaldi', 'Maria Felipa'],
   ['Qual freira foi morta defendendo seu convento na guerra de independência na Bahia?', 'Joana Angélica', 'Maria Quitéria', 'Irmã Dulce', 'Maria Felipa'],
@@ -67,7 +67,7 @@ QMAIS('imperio', [
   ['Qual instituição cultural Dom Pedro II apoiou e frequentou, fundada em 1838?', 'Instituto Histórico e Geográfico Brasileiro', 'Academia Brasileira de Letras', 'USP', 'Museu do Ipiranga'],
   ['Qual movimento literário predominou no Brasil durante o Segundo Reinado?', 'Romantismo', 'Modernismo', 'Barroco', 'Concretismo'],
   ['Qual poeta escreveu "Canção do Exílio", símbolo do nacionalismo romântico?', 'Gonçalves Dias', 'Castro Alves', 'Álvares de Azevedo', 'Casimiro de Abreu'],
-  ['Qual romance indianista de José de Alencar tem a personagem Iracema?', 'Iracema', 'O Guarani', 'Ubirajara', 'Senhora'],
+  ['Qual romance de José de Alencar tem a "virgem dos lábios de mel"?', 'Iracema', 'O Guarani', 'Ubirajara', 'Senhora'],
   ['Qual compositor brasileiro do Império criou a ópera "O Guarani"?', 'Carlos Gomes', 'Villa-Lobos', 'Chiquinha Gonzaga', 'Francisco Manuel da Silva'],
   ['Qual compositor criou a melodia do Hino Nacional Brasileiro?', 'Francisco Manuel da Silva', 'Carlos Gomes', 'Villa-Lobos', 'Leopoldo Miguez'],
   ['Qual cultura enriqueceu o Vale do Paraíba e o oeste paulista no Segundo Reinado?', 'Café', 'Cana-de-açúcar', 'Borracha', 'Cacau'],

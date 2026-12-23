@@ -56,7 +56,7 @@ QMAIS('rio', [
   ['Qual foi o primeiro aeroporto civil do centro do Rio?', 'Santos Dumont', 'Galeão', 'Jacarepaguá', 'Campo dos Afonsos'],
   ['Qual ilha do Rio não tem carros e se passeia de bicicleta?', 'Paquetá', 'Ilha do Governador', 'Ilha do Fundão', 'Ilha Fiscal'],
   ['Qual praça do Centro tem o aquário e a roda-gigante por perto?', 'Praça Mauá', 'Praça XV', 'Cinelândia', 'Praça Paris'],
-  ['Qual aquário gigante fica na zona portuária?', 'AquaRio', 'Oceanic', 'Acqua Mundo', 'SeaWorld'],
+  ['Qual atração com tubarões fica na zona portuária do Rio?', 'AquaRio', 'Oceanic', 'Acqua Mundo', 'SeaWorld'],
   ['Qual parque da orla foi projetado por Burle Marx?', 'Aterro do Flamengo', 'Parque Lage', 'Quinta da Boa Vista', 'Parque Madureira'],
   ['Quem desenhou o calçadão atual de Copacabana?', 'Burle Marx', 'Niemeyer', 'Lúcio Costa', 'Athos Bulcão'],
   ['Qual hotel branco é símbolo de Copacabana?', 'Copacabana Palace', 'Fasano', 'Glória', 'Fairmont'],

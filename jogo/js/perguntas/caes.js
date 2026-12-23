@@ -64,7 +64,7 @@ QMAIS('caes', [
   ['O que geralmente indica um cão com o rabo entre as pernas?', 'Medo ou submissão', 'Alegria', 'Fome', 'Sono'],
   ['Por que os cães cheiram o traseiro uns dos outros?', 'Para obter informações químicas sobre o outro', 'Por falta de educação', 'Por fome', 'Para brigar'],
   ['Qual cientista russo estudou o reflexo condicionado com cães e sinos?', 'Ivan Pavlov', 'Darwin', 'Freud', 'Skinner'],
-  ['Qual cachorro de desenho é o "detetive" que fala "Scooby-Doo, cadê você?"', 'Scooby-Doo', 'Pluto', 'Snoopy', 'Bidu'],
+  ['Qual cachorro de desenho investiga mistérios com Salsicha e Velma?', 'Scooby-Doo', 'Pluto', 'Snoopy', 'Bidu'],
   ['Qual cachorro amarelo é o animal de estimação do Mickey?', 'Pluto', 'Pateta', 'Bidu', 'Scooby'],
   ['Qual cão é o melhor amigo de Charlie Brown?', 'Snoopy', 'Garfield', 'Odie', 'Pluto'],
   ['Qual cão amarelo e babão é o parceiro de Garfield?', 'Odie', 'Snoopy', 'Pluto', 'Bidu'],

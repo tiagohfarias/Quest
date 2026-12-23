@@ -50,8 +50,8 @@ QMAIS('moda', [
   ['Qual revista americana de moda tem uma rival chamada "Harper\'s Bazaar"?', 'Vogue', 'Elle', 'Marie Claire', 'Glamour'],
   ['Qual filme de 2006 mostra uma editora de moda inspirada em Anna Wintour?', 'O Diabo Veste Prada', 'Sex and the City', 'Confissões de uma Compulsiva', 'Zoolander'],
   ['Qual baile anual de moda acontece no Metropolitan Museum de Nova York?', 'Met Gala', 'Oscar', 'Baile da Vogue', 'Fashion Ball'],
-  ['Qual tecido vem da planta do algodão?', 'Algodão', 'Linho', 'Seda', 'Lã'],
-  ['Qual tecido fresco vem da planta do linho?', 'Linho', 'Seda', 'Viscose', 'Poliéster'],
+  ['De qual planta vem a fibra da maioria das camisetas?', 'Algodão', 'Bambu', 'Milho', 'Eucalipto'],
+  ['Qual tecido fresco, feito de fibra de planta, amassa com facilidade?', 'Linho', 'Lã', 'Seda', 'Poliéster'],
   ['Qual fibra macia e cara vem de uma cabra do Himalaia?', 'Caxemira', 'Angorá', 'Mohair', 'Alpaca'],
   ['Qual tecido sintético elástico é usado em roupas de ginástica?', 'Elastano', 'Linho', 'Seda', 'Lã'],
   ['Qual tecido aveludado tem sulcos verticais?', 'Veludo cotelê', 'Cetim', 'Chiffon', 'Tweed'],
@@ -99,7 +99,7 @@ QMAIS('moda', [
 // Veio da quest "Grifes e Estilistas", juntada em 22/12/2026.
 QMAIS('moda', [
   ['Qual cidade sedia uma das semanas de moda mais famosas, ao lado de Paris e Nova York?', 'Milão', 'Madri', 'Berlim', 'Tóquio'],
-  ['Qual tecido é feito com fibras do bicho-da-seda?', 'Seda', 'Linho', 'Algodão', 'Lã'],
+  ['Em qual país começou a produção de seda, há milhares de anos?', 'China', 'Itália', 'Egito', 'Brasil'],
   ['Qual tecido grosso azul é usado nas calças jeans?', 'Denim', 'Veludo', 'Cetim', 'Tricoline'],
   ['Qual marca italiana de luxo tem dois Gs entrelaçados?', 'Gucci', 'Prada', 'Versace', 'Armani'],
   ['Qual marca tem a cabeça da Medusa como símbolo?', 'Versace', 'Gucci', 'Dior', 'Fendi'],

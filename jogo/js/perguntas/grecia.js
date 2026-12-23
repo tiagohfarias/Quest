@@ -106,5 +106,5 @@ QMAIS('grecia', [
   ['Até qual região Alexandre chegou no leste, onde o exército se recusou a seguir?', 'Índia', 'China', 'Japão', 'Sibéria'],
   ['Com quantos anos Alexandre morreu?', '32', '50', '25', '45'],
   ['Como se chamava a formação de lanças longas do exército macedônio?', 'Falange', 'Legião', 'Tartaruga', 'Cunha'],
-  ['Qual era o famoso farol de Alexandria, uma das Sete Maravilhas?', 'Farol de Alexandria', 'Colosso de Rodes', 'Mausoléu', 'Templo de Ártemis']
+  ['Em qual cidade ficava o farol que era uma das Sete Maravilhas?', 'Alexandria', 'Atenas', 'Rodes', 'Esparta']
 ]);
