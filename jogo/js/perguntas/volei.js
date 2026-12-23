@@ -44,7 +44,7 @@ QMAIS('volei', [
   ['Em quais Olimpíadas a seleção feminina de quadra ganhou o ouro?', '2008 e 2012', '2004 e 2008', '2012 e 2016', '2016 e 2020'],
   ['Qual geração brasileira ganhou a prata em Los Angeles 1984?', 'Geração de Prata', 'Geração de Ouro', 'Geração Bernardinho', 'Geração 92'],
   ['Qual jogador da Geração de Prata era famoso pelo saque "Jornada nas Estrelas"?', 'Bernard Rajzman', 'Renan', 'Montanaro', 'William'],
-  ['Qual levantador brasileiro foi campeão olímpico em 2004 e é filho de Bernardinho?', 'Bruninho', 'Ricardinho', 'Maurício', 'Marcelinho'],
+  ['Qual levantador, filho de Bernardinho, foi campeão olímpico em 2016?', 'Bruninho', 'Ricardinho', 'Maurício', 'Marcelinho'],
   ['Qual levantador foi ouro em Barcelona 1992?', 'Maurício', 'Ricardinho', 'Bruninho', 'William'],
   ['Qual líbero brasileiro foi ouro em 2004 e 2016?', 'Serginho', 'Giba', 'Dante', 'Murilo'],
   ['Qual ponteiro brasileiro foi eleito o melhor jogador das Olimpíadas de 2004?', 'Giba', 'Dante', 'Nalbert', 'André Nascimento'],

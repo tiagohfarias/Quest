@@ -53,7 +53,7 @@ QMAIS('cidades', [
   ['Qual cidade egípcia fica ao lado das pirâmides de Gizé?', 'Cairo', 'Alexandria', 'Luxor', 'Assuã'],
   ['Qual cidade do Marrocos tem a Mesquita Hassan II, com minarete gigante à beira-mar?', 'Casablanca', 'Rabat', 'Marrakech', 'Fez'],
   ['Qual cidade sul-africana fica ao pé da Montanha da Mesa?', 'Cidade do Cabo', 'Joanesburgo', 'Durban', 'Pretória'],
-  ['Qual cidade queniana é a maior da África Oriental?', 'Nairóbi', 'Mombaça', 'Dar es Salaam', 'Kampala'],
+  ['Qual é a maior cidade do Quênia?', 'Nairóbi', 'Mombaça', 'Kisumu', 'Nakuru'],
   ['Qual cidade indiana era chamada de Bombaim?', 'Mumbai', 'Chennai', 'Calcutá', 'Bangalore'],
   ['Qual cidade indiana era chamada de Madras?', 'Chennai', 'Mumbai', 'Kolkata', 'Hyderabad'],
   ['Qual cidade da China era chamada de Peking no Ocidente?', 'Pequim', 'Xangai', 'Nanquim', 'Cantão'],
@@ -76,7 +76,7 @@ QMAIS('cidades', [
   ['Qual cidade argentina é a segunda maior do país?', 'Córdoba', 'Rosário', 'Mendoza', 'La Plata'],
   ['Qual cidade argentina é a terra natal de Messi?', 'Rosário', 'Córdoba', 'Buenos Aires', 'Mendoza'],
   ['Qual cidade chilena é o principal destino para ver o deserto do Atacama?', 'San Pedro de Atacama', 'Antofagasta', 'Iquique', 'Calama'],
-  ['Qual cidade venezuelana fica às margens do Lago de Maracaibo?', 'Maracaibo', 'Caracas', 'Valência', 'Barquisimeto'],
+  ['Qual cidade da Venezuela cresceu com o petróleo e tem um lago de mesmo nome?', 'Maracaibo', 'Caracas', 'Valência', 'Barquisimeto'],
   ['Qual cidade americana tem a Estátua da Liberdade em seu porto?', 'Nova York', 'Boston', 'Filadélfia', 'Washington'],
   ['Qual cidade americana é sede da Disney original, a Disneylândia de 1955?', 'Anaheim', 'Orlando', 'Los Angeles', 'San Diego'],
   ['Qual cidade americana é a capital do jogo e tem uma réplica da Torre Eiffel?', 'Las Vegas', 'Atlantic City', 'Reno', 'Miami'],
@@ -138,5 +138,5 @@ QMAIS('cidades', [
   ['Qual grande mercado de peixes de Tóquio se mudou para Toyosu?', 'Tsukiji', 'Kuromon', 'Nishiki', 'Ameyoko'],
   ['Qual montanha pode ser vista de Tóquio em dias claros?', 'Monte Fuji', 'Monte Aso', 'Monte Takao', 'Monte Ontake'],
   ['Em que ano Tóquio sediou Olimpíadas adiadas pela pandemia?', '2021', '2020', '2016', '2022'],
-  ['Qual é a região metropolitana mais populosa do mundo?', 'Tóquio', 'Nova York', 'São Paulo', 'Londres']
+  ['Qual cidade a ONU passou a apontar como a mais populosa do mundo em 2025?', 'Jacarta', 'Tóquio', 'São Paulo', 'Nova York']
 ]);

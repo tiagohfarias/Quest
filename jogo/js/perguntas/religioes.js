@@ -27,7 +27,7 @@ QMAIS('religioes', [
   ['Qual dia celebra a visita dos Reis Magos ao menino Jesus?', 'Dia de Reis (6 de janeiro)', '25 de dezembro', '1º de novembro', '2 de fevereiro'],
   ['Quantos sacramentos tem a Igreja Católica?', 'Sete', 'Dois', 'Dez', 'Doze'],
   ['Qual é o primeiro sacramento cristão, com água?', 'Batismo', 'Crisma', 'Eucaristia', 'Ordem'],
-  ['Qual oração cristã ensinada por Jesus começa com "Pai nosso"?', 'Pai-Nosso', 'Ave-Maria', 'Credo', 'Salve-Rainha'],
+  ['Qual oração Jesus ensinou aos discípulos, segundo os Evangelhos?', 'Pai-Nosso', 'Ave-Maria', 'Credo', 'Salve-Rainha'],
   ['Qual objeto de contas os católicos usam para rezar?', 'Terço (rosário)', 'Menorá', 'Mala', 'Kipá'],
   ['Quantas teses Lutero teria afixado na porta da igreja de Wittenberg?', '95', '10', '50', '100'],
   ['Qual prática da Igreja Lutero criticava, a venda de perdão dos pecados?', 'Indulgências', 'Batismo', 'Missas', 'Peregrinações'],

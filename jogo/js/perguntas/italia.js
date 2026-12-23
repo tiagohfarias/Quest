@@ -95,7 +95,7 @@ QMAIS('italia', [
   ['Quem dirigiu "A Doce Vida"?', 'Federico Fellini', 'Roberto Benigni', 'Sergio Leone', 'Vittorio De Sica'],
   ['Qual filme italiano mostra um pai que brinca para proteger o filho em um campo nazista?', 'A Vida é Bela', 'Cinema Paradiso', 'Ladrões de Bicicleta', 'Malèna'],
   ['Qual ator dirigiu e estrelou "A Vida é Bela"?', 'Roberto Benigni', 'Marcello Mastroianni', 'Totò', 'Massimo Troisi'],
-  ['Quem criou "O Bom, o Mau e o Feio"?', 'Sergio Leone', 'Fellini', 'Antonioni', 'Visconti'],
+  ['Quem dirigiu "Três Homens em Conflito", com Clint Eastwood?', 'Sergio Leone', 'Fellini', 'Antonioni', 'Visconti'],
   ['Quais duas montadoras de luxo, além da Ferrari, são italianas?', 'Lamborghini e Maserati', 'Porsche e Audi', 'Bentley e Jaguar', 'Bugatti e Peugeot'],
   ['Qual mulher aparece no quadro mais famoso de Leonardo da Vinci?', 'Lisa Gherardini', 'Beatriz', 'Laura', 'Simonetta'],
   ['Qual inventor italiano é ligado ao rádio?', 'Marconi', 'Volta', 'Galvani', 'Meucci']

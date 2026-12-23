@@ -40,7 +40,7 @@ QTOPICOS([
     ['Qual região do sul de Portugal é famosa pelas praias?', 'Algarve', 'Alentejo', 'Minho', 'Trás-os-Montes'],
     ['Qual revolução de 1974 acabou com a ditadura em Portugal?', 'Revolução dos Cravos', 'Revolução Liberal', 'Revolução de Outubro', 'Revolução do Porto'],
     ['Qual cantora é a "Rainha do Fado"?', 'Amália Rodrigues', 'Mariza', 'Dulce Pontes', 'Ana Moura'],
-    ['Como se chamam os azulejos decorados típicos de Portugal?', 'Azulejos', 'Mosaicos', 'Ladrilhos hidráulicos', 'Pastilhas']
+    ['Quais peças de cerâmica pintada cobrem muitas fachadas em Portugal?', 'Azulejos', 'Mosaicos', 'Ladrilhos hidráulicos', 'Pastilhas']
   ] },
   { id: 'italia', name: 'Itália', cat: 'geo', color: '#2E8B57', icon: 'map-trifold', titles: ['Turista', 'Comedor de Gelato', 'Gondoleiro', 'Romano', 'Florentino', 'Imperador'], q: [
     ['Qual cidade italiana é cortada por canais e gôndolas?', 'Veneza', 'Florença', 'Milão', 'Nápoles'],

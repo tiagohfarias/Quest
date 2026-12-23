@@ -8,7 +8,7 @@ QMAIS('fps', [
   ['Qual série de tiro da EA se passa em grandes guerras com veículos?', 'Battlefield', 'Medal of Honor', 'Halo', 'Rainbow Six'],
   ['Qual jogo de tiro tático tem operadores e paredes destrutíveis?', 'Rainbow Six Siege', 'Valorant', 'CS2', 'Overwatch'],
   ['Qual jogo de tiro com heróis da Blizzard tem Tracer e Mercy?', 'Overwatch', 'Apex Legends', 'Paladins', 'Valorant'],
-  ['Qual série tem o fuzileiro "Doom Slayer" contra demônios?', 'Doom', 'Quake', 'Wolfenstein', 'Serious Sam'],
+  ['Qual série tem um fuzileiro que enfrenta demônios em Marte?', 'Doom', 'Quake', 'Wolfenstein', 'Serious Sam'],
   ['Qual jogo da Valve tem Gordon Freeman e um pé de cabra?', 'Half-Life', 'Portal', 'Left 4 Dead', 'Team Fortress'],
   ['Qual jogo da Valve usa uma arma que cria portais?', 'Portal', 'Half-Life', 'Prey', 'Bioshock'],
   ['O que significa "headshot"?', 'Tiro na cabeça', 'Tiro no pé', 'Granada', 'Facada'],

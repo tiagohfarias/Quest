@@ -65,7 +65,7 @@ QMAIS('economia', [
   ['Qual plano americano ajudou a reconstruir a Europa após a Segunda Guerra?', 'Plano Marshall', 'New Deal', 'Bretton Woods', 'Plano Real'],
   ['Qual programa de Roosevelt combateu a Grande Depressão?', 'New Deal', 'Plano Marshall', 'Great Society', 'Fair Deal'],
   ['O que foi o "milagre econômico" brasileiro?', 'Período de grande crescimento entre 1968 e 1973', 'A criação do real', 'A descoberta do pré-sal', 'O fim da inflação'],
-  ['Qual período dos anos 1980 no Brasil foi chamado de "década perdida"?', 'Anos 1980', 'Anos 1990', 'Anos 1970', 'Anos 2010'],
+  ['Qual década foi chamada de "década perdida" na economia do Brasil?', 'Anos 1980', 'Anos 1990', 'Anos 1970', 'Anos 2010'],
   ['Qual é o imposto que os trabalhadores declaram todo ano à Receita?', 'Imposto de Renda', 'ICMS', 'IPTU', 'IPVA'],
   ['Qual imposto é cobrado sobre a propriedade de veículos?', 'IPVA', 'IPTU', 'ICMS', 'ISS'],
   ['Qual imposto é cobrado sobre imóveis urbanos?', 'IPTU', 'IPVA', 'ITR', 'IOF'],

@@ -11,7 +11,7 @@ QTOPICOS([
     ['Qual rapper gravou "Até Quando?" e "Cachimbo da Paz"?', 'Gabriel o Pensador', 'Marcelo D2', 'Xis', 'Thaíde'],
     ['Como se chamam as disputas de rima improvisada na rua?', 'Batalhas de rima', 'Slams de poesia', 'Rodas de samba', 'Duelos de DJ'],
     ['Qual coletivo carioca lançou os "Poesia Acústica"?', 'Pineapple StormTv', 'Brasil Grime Show', 'Mainstreet', 'Recayd Mob'],
-    ['Qual rapper de Fortaleza gravou o disco "Ladrão"?', 'Don L', 'Matuê', 'Djonga', 'BK'],
+    ['Qual rapper de Fortaleza gravou o disco "Roteiro pra Aïnouz"?', 'Don L', 'Matuê', 'Djonga', 'BK'],
     ['Qual rapper mineiro lança um álbum todo dia 13 de março?', 'Djonga', 'Matuê', 'Baco Exu do Blues', 'Kayblack']
   ] }
 ]);

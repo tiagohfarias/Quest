@@ -70,7 +70,7 @@ QMAIS('lendasfutebol', [
   ['Qual era o apelido de Lev Yashin?', 'Aranha Negra', 'Muralha', 'Gato', 'Polvo'],
   ['Qual goleiro brasileiro fez mais de 100 gols de falta e pênalti?', 'Rogério Ceni', 'Taffarel', 'Marcos', 'Dida'],
   ['Qual goleiro pegou pênaltis decisivos para o Brasil na Copa de 1994?', 'Taffarel', 'Dida', 'Júlio César', 'Marcos'],
-  ['Qual goleiro do Palmeiras é chamado de "São Marcos"?', 'Marcos', 'Weverton', 'Velloso', 'Sérgio'],
+  ['Qual goleiro do Palmeiras ganhou da torcida o apelido de santo?', 'Marcos', 'Weverton', 'Velloso', 'Sérgio'],
   ['Qual goleiro alemão popularizou o estilo "goleiro-líbero"?', 'Manuel Neuer', 'Oliver Kahn', 'Ter Stegen', 'Lehmann'],
   ['Qual goleiro colombiano fez a defesa "escorpião" em Wembley em 1995?', 'René Higuita', 'Chilavert', 'Campos', 'Córdoba'],
   ['Qual goleiro paraguaio batia faltas e pênaltis?', 'José Luis Chilavert', 'Higuita', 'Jorge Campos', 'Villar'],

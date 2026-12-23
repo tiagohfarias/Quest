@@ -85,7 +85,7 @@ QMAIS('olimpiadas', [
   ['Qual mascote dos Jogos do Rio 2016 era uma mistura de animais brasileiros?', 'Vinicius', 'Tom', 'Fuleco', 'Zé Gotinha'],
   ['Qual era o mascote paralímpico do Rio 2016?', 'Tom', 'Vinicius', 'Fuleco', 'Canarinho'],
   ['Qual foi o mascote de Paris 2024, um gorro vermelho?', 'Phryge', 'Miraitowa', 'Bing Dwen Dwen', 'Wenlock'],
-  ['Qual cidade sediará os Jogos Olímpicos de Inverno de 2026?', 'Milão e Cortina d\'Ampezzo', 'Paris e Chamonix', 'Pequim', 'Salt Lake City'],
+  ['Em qual país foram os Jogos Olímpicos de Inverno de 2026?', 'Itália', 'França', 'China', 'Estados Unidos'],
   ['Quantos atletas, aproximadamente, participaram dos Jogos de Paris 2024?', 'Cerca de 10 mil', 'Cerca de 2 mil', 'Cerca de 50 mil', 'Cerca de 500']
 ]);
 
@@ -118,7 +118,7 @@ QMAIS('olimpiadas', [
   ['Qual é o apelido de Alison dos Santos?', 'Piu', 'Raio', 'Flecha', 'Bala'],
   ['Qual americana é recordista dos 400 m com barreiras feminino?', 'Sydney McLaughlin-Levrone', 'Dalilah Muhammad', 'Femke Bol', 'Allyson Felix'],
   ['Qual atleta americana é a maior medalhista do atletismo dos EUA, com 11 medalhas?', 'Allyson Felix', 'Jackie Joyner-Kersee', 'Sanya Richards', 'Gail Devers'],
-  ['Qual queniano correu a maratona oficial em 2:00:35 em 2023, recorde mundial?', 'Kelvin Kiptum', 'Eliud Kipchoge', 'Kenenisa Bekele', 'Dennis Kimetto'],
+  ['Quem foi o primeiro a correr uma maratona oficial em menos de 2 horas, em 2026?', 'Sabastian Sawe', 'Eliud Kipchoge', 'Kelvin Kiptum', 'Kenenisa Bekele'],
   ['Qual etíope ganhou o ouro na maratona masculina em Paris 2024?', 'Tamirat Tola', 'Kenenisa Bekele', 'Eliud Kipchoge', 'Sisay Lemma'],
   ['Qual tcheco ganhou 5.000 m, 10.000 m e maratona em Helsinque 1952?', 'Emil Zátopek', 'Paavo Nurmi', 'Lasse Virén', 'Abebe Bikila'],
   ['Qual finlandês era chamado de "Finlandês Voador" nos anos 1920?', 'Paavo Nurmi', 'Lasse Virén', 'Emil Zátopek', 'Hannes Kolehmainen'],
@@ -263,7 +263,7 @@ QMAIS('olimpiadas', [
   ['Qual era o nome anterior da World Aquatics?', 'FINA', 'FIBA', 'FIG', 'IAAF'],
   ['O que usam os nadadores para proteger os olhos do cloro?', 'Óculos de natação', 'Máscara', 'Snorkel', 'Viseira'],
   ['Por que os nadadores usam touca?', 'Para reduzir o atrito da água', 'Para não pegar frio', 'Para não ouvir barulho', 'Para ficar mais bonito'],
-  ['Qual é o nome da prancha de isopor usada em treinos de pernada?', 'Prancha (kickboard)', 'Palmar', 'Pull buoy', 'Snorkel'],
+  ['O que o nadador segura nos treinos só de pernada?', 'Prancha', 'Bola', 'Corda', 'Garrafa'],
   ['Qual acessório de espuma fica entre as pernas para treinar só os braços?', 'Pull buoy', 'Prancha', 'Nadadeira', 'Palmar'],
   ['Qual acessório de plástico nas mãos aumenta a força da braçada no treino?', 'Palmar', 'Pull buoy', 'Prancha', 'Snorkel'],
   ['O que mede o placar eletrônico quando o nadador toca na borda?', 'O tempo pela placa de toque', 'A força', 'A velocidade média', 'O número de braçadas'],
@@ -284,7 +284,7 @@ QMAIS('olimpiadas', [
   ['Qual é o esporte de nadar sob o gelo ou em águas muito frias?', 'Natação em águas geladas', 'Polo aquático', 'Mergulho livre', 'Triatlo'],
   ['Como se chama o mergulho em profundidade prendendo a respiração?', 'Apneia (mergulho livre)', 'Mergulho autônomo', 'Snorkeling', 'Saltos'],
   ['Qual equipamento permite respirar debaixo da água no mergulho autônomo?', 'Cilindro de ar com regulador', 'Snorkel', 'Óculos', 'Nadadeira'],
-  ['Qual é o nado artístico em que atletas fazem coreografias com música?', 'Nado artístico', 'Polo aquático', 'Saltos', 'Natação adaptada'],
+  ['Qual esporte de piscina com coreografias já se chamou nado sincronizado?', 'Nado artístico', 'Polo aquático', 'Saltos', 'Natação adaptada'],
   ['Qual prendedor as atletas de nado artístico usam?', 'Prendedor de nariz', 'Touca', 'Óculos', 'Faixa de cabelo'],
   ['Desde qual Olimpíada homens podem competir no nado artístico por equipes?', 'Paris 2024', 'Tóquio 2020', 'Rio 2016', 'Londres 2012'],
   ['Qual país é a maior potência do nado artístico nas Olimpíadas até 2016?', 'Rússia', 'China', 'Japão', 'Espanha'],

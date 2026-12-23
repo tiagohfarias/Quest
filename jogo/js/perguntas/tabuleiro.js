@@ -30,7 +30,7 @@ QMAIS('tabuleiro', [
   ['Qual jogo usa pinos coloridos para descobrir um código secreto?', 'Senha (Mastermind)', 'Batalha Naval', 'Lig 4', 'Resta Um'],
   ['Qual jogo solitário de tabuleiro com pinos termina idealmente com um só no centro?', 'Resta Um', 'Senha', 'Trilha', 'Jogo da velha'],
   ['Qual jogo brasileiro de tabuleiro também é conhecido como "moinho"?', 'Trilha', 'Damas', 'Ludo', 'Gamão'],
-  ['Qual jogo de raciocínio de 2005 tem estrada, cidades e mosteiros feitos de peças?', 'Carcassonne', 'Catan', 'Ticket to Ride', 'Dominion'],
+  ['Em qual país fica Carcassonne, cidade que dá nome a um jogo de tabuleiro?', 'França', 'Itália', 'Espanha', 'Portugal'],
   ['Qual jogo de construir rotas de trem pelo mapa é um sucesso moderno?', 'Ticket to Ride', 'Carcassonne', 'Catan', 'Pandemic'],
   ['Qual jogo cooperativo pede que os jogadores salvem o mundo de doenças?', 'Pandemic', 'Catan', 'Risk', 'Dixit'],
   ['Qual jogo de coleta de recursos tem o ladrão e a ilha com hexágonos?', 'Catan', 'Carcassonne', 'Ticket to Ride', 'Azul'],
@@ -49,7 +49,7 @@ QMAIS('tabuleiro', [
   ['Qual é a variante de pôquer mais jogada nos torneios, com duas cartas na mão?', 'Texas Hold\'em', 'Omaha', 'Five Card Draw', 'Stud'],
   ['Em qual jogo de cartas o objetivo é chegar a 21 sem estourar?', 'Vinte e Um (Blackjack)', 'Pôquer', 'Bacará', 'Truco'],
   ['Qual jogo de cartas solitário vinha no Windows?', 'Paciência', 'Pôquer', 'Truco', 'Buraco'],
-  ['Qual jogo de cartas do Windows pedia evitar copas e a dama de espadas?', 'Copas', 'Paciência Spider', 'FreeCell', 'Truco'],
+  ['Qual jogo de cartas do Windows punia quem ficava com a dama de espadas?', 'Copas', 'Paciência Spider', 'FreeCell', 'Truco'],
   ['Quais são os quatro naipes do baralho?', 'Copas, ouros, espadas e paus', 'Copas, estrelas, ouros e paus', 'Espadas, coroas, ouros e copas', 'Paus, pedras, copas e espadas'],
   ['No truco mineiro, qual é a carta mais forte, o "zap"?', '4 de paus', 'Ás de espadas', '7 de copas', '7 de ouros'],
   ['No truco, quanto vale uma mão depois de pedir "truco" e o adversário aceitar?', '3 pontos', '6 pontos', '2 pontos', '12 pontos'],
@@ -101,7 +101,7 @@ QMAIS('tabuleiro', [
   ['Qual jogo de cartas ilustradas usa histórias e imaginação?', 'Dixit', 'Uno', 'Codenames', 'Exploding Kittens'],
   ['Qual jogo de espiões usa palavras e dicas de uma palavra só?', 'Codenames', 'Dixit', 'Imagem & Ação', 'Stop'],
   ['Qual jogo de conquista mundial é chamado de "War" no Brasil?', 'Risk', 'Diplomacy', 'Axis & Allies', 'Catan'],
-  ['Qual jogo de detetive pergunta quem matou, onde e com qual arma?', 'Detetive', 'Scotland Yard', 'Mansions of Madness', 'Sherlock'],
+  ['Em qual jogo se descobre quem matou, onde e com qual arma?', 'Detetive', 'Scotland Yard', 'Mansions of Madness', 'Sherlock'],
   ['Qual jogo de compra de imóveis é chamado de Banco Imobiliário no Brasil?', 'Monopoly', 'Jogo da Vida', 'Acquire', 'Business'],
   ['Qual dado é símbolo do RPG de mesa?', 'D20', 'D6', 'D4', 'D100']
 ]);
@@ -109,13 +109,13 @@ QMAIS('tabuleiro', [
 // Veio da quest "Jogos de Cartas Colecionáveis", juntada em 22/12/2026.
 QMAIS('tabuleiro', [
   ['Qual anime de cartas tem o protagonista Yugi e o Mago Negro?', 'Yu-Gi-Oh!', 'Cardfight!! Vanguard', 'Beyblade', 'Digimon'],
-  ['Qual carta lendária de Yu-Gi-Oh! é um dragão branco de olhos azuis?', 'Dragão Branco de Olhos Azuis', 'Exodia', 'Mago Negro', 'Slifer'],
+  ['Qual é a carta mais famosa de Seto Kaiba em Yu-Gi-Oh!?', 'Dragão Branco de Olhos Azuis', 'Exodia', 'Mago Negro', 'Slifer'],
   ['Qual monstro de Yu-Gi-Oh! vence a partida se você juntar suas cinco partes?', 'Exodia', 'Obelisco', 'Ra', 'Kuriboh'],
   ['Qual jogo digital de cartas da Blizzard usa heróis de Warcraft?', 'Hearthstone', 'Gwent', 'Legends of Runeterra', 'Marvel Snap'],
   ['Qual jogo de cartas de Pokémon é o mais vendido do mundo?', 'Pokémon Estampas Ilustradas', 'Yu-Gi-Oh!', 'Magic', 'One Piece Card Game'],
   ['Qual jogo de cartas tem as cores branca, azul, preta, vermelha e verde?', 'Magic: The Gathering', 'Yu-Gi-Oh!', 'Pokémon', 'Uno'],
   ['Qual carta de Pokémon é das mais caras, do ilustrador japonês?', 'Pikachu Illustrator', 'Charizard básico', 'Mewtwo promocional', 'Dragonite holo'],
   ['Qual jogo de cartas simples tem as cores e o grito quando sobra uma carta?', 'Uno', 'Truco', 'Buraco', 'Canastra'],
-  ['Qual jogo de cartas brasileiro tem "seis!" e "truco!" gritados?', 'Truco', 'Buraco', 'Pife', 'Tranca'],
+  ['No truco, o que se pode pedir depois de "truco!" e "seis!"?', 'Nove', 'Cinco', 'Quinze', 'Vinte'],
   ['Qual jogo de cartas de cassino tem o objetivo de chegar a 21?', 'Blackjack', 'Pôquer', 'Bacará', 'Truco']
 ]);

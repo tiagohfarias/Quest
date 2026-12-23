@@ -104,7 +104,7 @@ QMAIS('portugues', [
   ['Qual é o plural de "mão"?', 'Mãos', 'Mães', 'Mões', 'Mãoses'],
   ['Qual é o plural de "pão"?', 'Pães', 'Pãos', 'Pões', 'Pãoses'],
   ['Qual sinal indica crase?', 'Acento grave', 'Acento agudo', 'Til', 'Trema'],
-  ['Qual sinal foi abolido no português pelo Acordo Ortográfico de 2009?', 'Trema', 'Til', 'Cedilha', 'Crase'],
+  ['Qual sinal o Acordo Ortográfico, em vigor desde 2009, aboliu do português?', 'Trema', 'Til', 'Cedilha', 'Crase'],
   ['Qual palavra é proparoxítona?', 'Lâmpada', 'Café', 'Mesa', 'Jacaré'],
   ['O que é um substantivo?', 'Palavra que dá nome a seres e coisas', 'Palavra de ação', 'Palavra que liga frases', 'Exclamação'],
   ['O que é um verbo?', 'Palavra que indica ação ou estado', 'Nome de coisa', 'Qualidade', 'Número']

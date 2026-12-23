@@ -81,7 +81,7 @@ QMAIS('americalatina', [
   ['Qual famoso estádio da Cidade do México recebeu duas finais de Copa?', 'Estádio Azteca', 'Estádio Jalisco', 'Bombonera', 'Monumental'],
   ['Qual estádio de Buenos Aires é a casa do Boca Juniors?', 'La Bombonera', 'Monumental de Núñez', 'Centenário', 'Azteca'],
   ['Qual estádio de Montevidéu sediou a final da primeira Copa do Mundo, em 1930?', 'Estádio Centenário', 'Maracanã', 'Bombonera', 'Azteca'],
-  ['Qual cidade boliviana fica perto do Salar de Uyuni e da antiga mina de prata de Potosí?', 'Potosí', 'Sucre', 'Oruro', 'Tarija'],
+  ['Qual cidade boliviana ficou famosa pela prata do Cerro Rico?', 'Potosí', 'Sucre', 'Oruro', 'Tarija'],
   ['Qual montanha de Potosí forneceu enorme quantidade de prata à Espanha?', 'Cerro Rico', 'Huascarán', 'Illimani', 'Sajama'],
   ['Qual rio forma a fronteira entre Brasil e Paraguai, onde fica Itaipu?', 'Paraná', 'Paraguai', 'Uruguai', 'Iguaçu'],
   ['Qual cidade paraguaia na fronteira com Foz do Iguaçu é famosa pelo comércio?', 'Ciudad del Este', 'Assunção', 'Encarnación', 'Pedro Juan Caballero'],

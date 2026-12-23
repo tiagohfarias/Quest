@@ -52,10 +52,10 @@ QMAIS('animacao', [
   ['Em "Zootopia", qual animal é a policial Judy Hopps?', 'Coelha', 'Raposa', 'Gata', 'Ovelha'],
   ['Em "Zootopia", qual animal é o lento funcionário do departamento de trânsito?', 'Bicho-preguiça', 'Tartaruga', 'Lesma', 'Coala'],
   ['Qual robô inflável cuida de Hiro em "Operação Big Hero"?', 'Baymax', 'WALL-E', 'Gigante de Ferro', 'EVA'],
-  ['Qual personagem de videogame quer ser herói em "Detona Ralph"?', 'Ralph', 'Felix', 'Vanellope', 'Sonic'],
+  ['Qual vilão de fliperama cansa de ser malvado num filme da Disney de 2012?', 'Ralph', 'Felix', 'Vanellope', 'Sonic'],
   ['Qual estúdio fez "Shrek"?', 'DreamWorks', 'Pixar', 'Disney', 'Illumination'],
   ['Qual é o nome da princesa que vira ogra em "Shrek"?', 'Fiona', 'Rapunzel', 'Cinderela', 'Branca'],
-  ['Qual gato de botas espadachim aparece em "Shrek 2"?', 'Gato de Botas', 'Garfield', 'Tom', 'Frajola'],
+  ['Qual espadachim felino aparece em "Shrek 2"?', 'Gato de Botas', 'Garfield', 'Tom', 'Frajola'],
   ['Qual filme da DreamWorks tem animais do zoológico de Nova York perdidos na África?', 'Madagascar', 'Kung Fu Panda', 'Rio', 'A Era do Gelo'],
   ['Qual é o nome do rei lêmure que canta "Eu me remexo muito" em "Madagascar"?', 'Rei Julien', 'Maurice', 'Mort', 'Skipper'],
   ['Qual panda vira o Dragão Guerreiro em "Kung Fu Panda"?', 'Po', 'Shifu', 'Tai Lung', 'Oogway'],
@@ -83,7 +83,7 @@ QMAIS('animacao', [
   ['Qual família pré-histórica de desenho mora em Bedrock?', 'Os Flintstones', 'Os Jetsons', 'Os Croods', 'Os Simpsons'],
   ['Qual família de desenho vive num futuro com carros voadores?', 'Os Jetsons', 'Os Flintstones', 'Futurama', 'Os Incríveis'],
   ['Qual cachorro medroso resolve mistérios com Salsicha?', 'Scooby-Doo', 'Coragem', 'Muttley', 'Snoopy'],
-  ['Qual cachorro do desenho "Coragem" mora com um casal de idosos no meio do nada?', 'Coragem', 'Scooby-Doo', 'Bidu', 'Pluto'],
+  ['Qual cachorro medroso mora com Muriel e Eustácio no meio do nada?', 'Coragem', 'Scooby-Doo', 'Bidu', 'Pluto'],
   ['Qual beagle dorme em cima da casinha e é dono de Charlie Brown?', 'Snoopy', 'Bidu', 'Odie', 'Pluto'],
   ['Qual cientista menino tem um laboratório secreto que a irmã Dee Dee invade?', 'Dexter', 'Jimmy Neutron', 'Phineas', 'Johnny Test'],
   ['Quais são os nomes das Meninas Superpoderosas?', 'Florzinha, Lindinha e Docinho', 'Ana, Bia e Clara', 'Rosa, Azul e Verde', 'Bela, Feia e Fera'],
@@ -95,7 +95,7 @@ QMAIS('animacao', [
   ['Qual desenho brasileiro tem um peixe agente que usa traje para respirar fora da água?', 'Peixonauta', 'Show da Luna', 'Meu AmigãoZão', 'Escola pra Cachorro'],
   ['Qual animação infantil brasileira com músicas virou fenômeno no YouTube?', 'Galinha Pintadinha', 'Show da Luna', 'Peppa Pig', 'Patati Patatá'],
   ['Qual porquinha britânica adora pular em poças de lama?', 'Peppa Pig', 'Miss Piggy', 'Porky', 'Babe'],
-  ['Qual família de cachorros australianos tem as irmãs Bluey e Bingo?', 'Bluey', 'Peppa', 'Clifford', 'Paw Patrol'],
+  ['Qual desenho australiano mostra uma família de cachorros com duas irmãs?', 'Bluey', 'Peppa', 'Clifford', 'Paw Patrol'],
   ['Qual desenho tem filhotes de cachorro de resgate liderados por Ryder?', 'Patrulha Canina', 'Bluey', 'PJ Masks', 'Pocoyo'],
   ['Qual estúdio criou "Bob Esponja"?', 'Nickelodeon', 'Cartoon Network', 'Disney', 'DreamWorks']
 ]);
@@ -117,7 +117,7 @@ QMAIS('animacao', [
 // Veio da quest "Desenhos Clássicos", juntada em 22/12/2026.
 QMAIS('animacao', [
   ['Qual gato e rato vivem brigando num desenho clássico da MGM?', 'Tom e Jerry', 'Frajola e Piu-Piu', 'Comichão e Coçadinha', 'Manda-Chuva e Gatão'],
-  ['Qual coiote vive tentando pegar o Papa-Léguas com produtos ACME?', 'Coiote', 'Taz', 'Frajola', 'Pateta'],
+  ['Quem vive tentando pegar o Papa-Léguas com produtos ACME?', 'Coiote', 'Taz', 'Frajola', 'Pateta'],
   ['Qual porquinho gago encerra os Looney Tunes?', 'Gaguinho', 'Pernalonga', 'Patolino', 'Hortelino'],
   ['Qual família vive na Idade da Pedra com Fred e Wilma?', 'Os Flintstones', 'Os Jetsons', 'Os Simpsons', 'Os Croods'],
   ['Qual estúdio criou Flintstones, Jetsons e Scooby-Doo?', 'Hanna-Barbera', 'Disney', 'Warner', 'Pixar'],

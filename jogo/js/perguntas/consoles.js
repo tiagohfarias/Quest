@@ -37,7 +37,7 @@ QMAIS('consoles', [
   ['Qual estúdio da Sony criou os jogos do Homem-Aranha de 2018?', 'Insomniac Games', 'Naughty Dog', 'Sucker Punch', 'Guerrilla'],
   ['Qual estúdio da Sony criou a série Horizon, com Aloy?', 'Guerrilla Games', 'Naughty Dog', 'Insomniac', 'Bend'],
   ['Qual pequeno robô é o mascote do PS5, vindo em jogo pré-instalado?', 'Astro Bot', 'Ratchet', 'Sackboy', 'Knack'],
-  ['Qual jogo do Astro Bot ganhou o prêmio de Jogo do Ano no The Game Awards 2024?', 'Astro Bot', 'Elden Ring', 'Final Fantasy VII Rebirth', 'Black Myth: Wukong'],
+  ['Qual jogo ganhou o prêmio de Jogo do Ano no The Game Awards 2024?', 'Astro Bot', 'Elden Ring', 'Final Fantasy VII Rebirth', 'Black Myth: Wukong'],
   ['Qual personagem de tricô é o mascote de LittleBigPlanet?', 'Sackboy', 'Astro Bot', 'Ratchet', 'Sly Cooper'],
   ['Qual dupla de um alienígena e um robô estrela jogos de plataforma da Sony?', 'Ratchet & Clank', 'Jak and Daxter', 'Sly e Bentley', 'Banjo e Kazooie'],
   ['Qual dupla de um garoto e uma doninha falante estrelou jogos no PS2?', 'Jak and Daxter', 'Ratchet & Clank', 'Banjo-Kazooie', 'Sly Cooper'],

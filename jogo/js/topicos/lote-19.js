@@ -8,7 +8,7 @@ QTOPICOS([
     ['Qual país fictício é a terra do Pantera Negra?', 'Wakanda', 'Latvéria', 'Sokóvia', 'Genosha'],
     ['Qual filme de 2019 foi a maior bilheteria da história por um tempo?', 'Vingadores: Ultimato', 'Guerra Infinita', 'Homem-Aranha: Sem Volta para Casa', 'Pantera Negra'],
     ['Qual metal reveste o escudo do Capitão América?', 'Vibranium', 'Adamantium', 'Uru', 'Titânio'],
-    ['Qual guardião é uma árvore que só diz "Eu sou Groot"?', 'Groot', 'Rocket', 'Drax', 'Mantis'],
+    ['Qual guardião é uma árvore que repete sempre o próprio nome?', 'Groot', 'Rocket', 'Drax', 'Mantis'],
     ['Qual é o nome verdadeiro da Viúva Negra?', 'Natasha Romanoff', 'Wanda Maximoff', 'Carol Danvers', 'Yelena Belova'],
     ['Qual feiticeiro supremo usa a Joia do Tempo?', 'Doutor Estranho', 'Wong', 'Mordo', 'Loki'],
     ['Quem é o irmão adotivo de Thor, deus da trapaça?', 'Loki', 'Odin', 'Heimdall', 'Hela'],

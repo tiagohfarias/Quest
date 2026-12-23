@@ -100,7 +100,7 @@
       ['Charlie Chaplin ficou famoso por qual personagem?', 'Carlitos', 'Zorro', 'Tarzan', 'Pernalonga'],
       ['Qual filme brasileiro de 2019 ganhou o Prêmio do Júri em Cannes?', 'Bacurau', 'Aquarius', 'Que Horas Ela Volta?', 'Marte Um'],
       ['Quem dirigiu "Pulp Fiction"?', 'Quentin Tarantino', 'David Fincher', 'Christopher Nolan', 'Ridley Scott'],
-      ['Qual cidade sedia o Festival de Cinema de Gramado?', 'Gramado', 'Canela', 'Porto Alegre', 'Caxias do Sul']
+      ['Qual cidade gaúcha sedia um dos festivais de cinema mais tradicionais do Brasil?', 'Gramado', 'Canela', 'Porto Alegre', 'Caxias do Sul']
     ],
     musicabr: [
       ['Quem compôs "Garota de Ipanema" com Vinicius de Moraes?', 'Tom Jobim', 'João Gilberto', 'Chico Buarque', 'Toquinho'],
@@ -150,7 +150,7 @@
       ['O "Maracanazo", em 1950, foi a derrota do Brasil para qual seleção?', 'Uruguai', 'Argentina', 'Itália', 'Suécia'],
       ['Qual clube tem mais títulos da Liga dos Campeões da Europa?', 'Real Madrid', 'Milan', 'Bayern de Munique', 'Barcelona'],
       ['Qual a distância da marca do pênalti até a linha do gol?', '11 metros', '9 metros', '12 metros', '16,5 metros'],
-      ['Quem é o maior artilheiro da história das Copas do Mundo?', 'Miroslav Klose', 'Ronaldo', 'Pelé', 'Gerd Müller'],
+      ['Quem se tornou o maior artilheiro da história das Copas em 2026?', 'Kylian Mbappé', 'Lionel Messi', 'Miroslav Klose', 'Ronaldo'],
       ['A Copa Libertadores reúne clubes de qual região?', 'América do Sul', 'Europa', 'América do Norte', 'África']
     ],
     olimpiadas: [

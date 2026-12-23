@@ -40,7 +40,7 @@ QMAIS('series', [
   ['Qual série britânica tem episódios independentes sobre os perigos da tecnologia?', 'Black Mirror', 'Years and Years', 'Electric Dreams', 'Humans'],
   ['Qual série britânica acompanha uma gangue de Birmingham nos anos 1920?', 'Peaky Blinders', 'Boardwalk Empire', 'Taboo', 'Gangs of London'],
   ['Quem interpreta Thomas Shelby em "Peaky Blinders"?', 'Cillian Murphy', 'Tom Hardy', 'Tom Hiddleston', 'Benedict Cumberbatch'],
-  ['Qual série britânica moderniza Sherlock Holmes com Benedict Cumberbatch?', 'Sherlock', 'Elementary', 'Ripper Street', 'Luther'],
+  ['Qual série da BBC traz para os dias de hoje o detetive da Baker Street?', 'Sherlock', 'Elementary', 'Ripper Street', 'Luther'],
   ['Qual série britânica tem um alienígena que viaja numa cabine policial azul?', 'Doctor Who', 'Torchwood', 'Red Dwarf', 'Misfits'],
   ['Como se chama a nave de Doctor Who em forma de cabine azul?', 'TARDIS', 'Enterprise', 'Millennium', 'Serenity'],
   ['Qual série britânica retrata uma família aristocrata e seus criados no início do século XX?', 'Downton Abbey', 'The Crown', 'Bridgerton', 'Victoria'],
@@ -227,7 +227,7 @@ QMAIS('series', [
   ['Qual série de época mostra romances da alta sociedade londrina com fofoqueira anônima?', 'Bridgerton', 'Downton Abbey', 'Orgulho e Preconceito', 'Victoria'],
   ['Qual série criou o formato de documentário de escritório antes da versão americana?', 'The Office', 'Extras', 'Brass Eye', 'Peep Show'],
   ['Qual série da BBC mostra um jovem mago em Camelot?', 'Merlin', 'Doctor Who', 'Atlantis', 'Robin Hood'],
-  ['Qual série de 2019 tem Fleabag quebrando a quarta parede?', 'Fleabag', 'Killing Eve', 'Sex Education', 'Normal People']
+  ['Qual série tem uma londrina que fala com a câmera e se apaixona por um padre?', 'Fleabag', 'Killing Eve', 'Sex Education', 'Normal People']
 ]);
 
 // Veio da quest "Séries Policiais e de Investigação", juntada em 22/12/2026.
@@ -240,7 +240,7 @@ QMAIS('series', [
   ['Qual série tem um ex-vidente falso que ajuda a polícia da Califórnia?', 'The Mentalist', 'Psych', 'Castle', 'Lucifer'],
   ['Qual série tem um escritor de mistério que ajuda uma detetive em Nova York?', 'Castle', 'Bones', 'Monk', 'Elementary'],
   ['Qual série tem o diabo ajudando a polícia de Los Angeles?', 'Lucifer', 'Supernatural', 'Constantine', 'Castle'],
-  ['Qual série britânica tem o detetive John Luther?', 'Luther', 'Sherlock', 'Broadchurch', 'Line of Duty'],
+  ['Qual série britânica tem Idris Elba como detetive?', 'Luther', 'Sherlock', 'Broadchurch', 'Line of Duty'],
   ['Qual série de 2014 com Matthew McConaughey investiga crimes na Louisiana?', 'True Detective', 'Mindhunter', 'Fargo', 'The Wire'],
   ['Qual série da HBO acompanha traficantes e policiais em Baltimore?', 'The Wire', 'The Sopranos', 'Oz', 'Boardwalk Empire']
 ]);

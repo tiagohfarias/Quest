@@ -36,7 +36,7 @@ QMAIS('divaspop', [
 QMAIS('divaspop', [
   ['De qual cidade é Adele?', 'Londres', 'Liverpool', 'Manchester', 'Dublin'],
   ['Os álbuns de Adele têm nomes de quê?', 'A idade dela na época', 'Cidades', 'Cores', 'Meses'],
-  ['Qual música de Adele começa com "Hello, it\'s me"?', 'Hello', 'Someone Like You', 'Rolling in the Deep', 'Easy on Me'],
+  ['Qual música de Adele, de 2015, parece uma ligação para alguém do passado?', 'Hello', 'Someone Like You', 'Rolling in the Deep', 'Easy on Me'],
   ['Qual música de Adele foi tema de James Bond e ganhou o Oscar?', 'Skyfall', 'Writing\'s on the Wall', 'No Time to Die', 'Spectre'],
   ['Qual álbum de 2011 é o mais vendido de Adele?', '21', '19', '25', '30'],
   ['Qual música de Adele diz "nunca me importe, vou encontrar alguém como você"?', 'Someone Like You', 'Hello', 'Skyfall', 'When We Were Young'],

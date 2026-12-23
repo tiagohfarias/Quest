@@ -75,7 +75,7 @@ QMAIS('amazonia', [
   ['Qual é o nome do pequeno barco a motor muito usado pelos ribeirinhos?', 'Rabeta', 'Jangada', 'Gôndola', 'Caravela'],
   ['Qual fruta amazônica é a base de um creme roxo consumido com granola?', 'Açaí', 'Cupuaçu', 'Bacuri', 'Taperebá'],
   ['Como o açaí é consumido tradicionalmente no Pará?', 'Com farinha e peixe, sem açúcar', 'Com granola e leite condensado', 'Só como sorvete', 'Em cápsulas'],
-  ['Qual fruta amazônica tem polpa cremosa e casca amarela e é usada em sorvetes, o bacuri?', 'Bacuri', 'Açaí', 'Graviola', 'Cupuaçu'],
+  ['Qual fruta amazônica de casca amarela e grossa tem polpa branca, boa para sorvete?', 'Bacuri', 'Açaí', 'Graviola', 'Cupuaçu'],
   ['Qual fruto amazônico de cor laranja nasce em uma palmeira e é cozido com sal?', 'Pupunha', 'Tucumã', 'Açaí', 'Buriti'],
   ['Qual fruto de palmeira amazônica é usado no recheio do X-Caboquinho?', 'Tucumã', 'Pupunha', 'Buriti', 'Bacaba'],
   ['Qual semente amazônica tem muita cafeína e vira refrigerante?', 'Guaraná', 'Cacau', 'Castanha', 'Cupuaçu'],

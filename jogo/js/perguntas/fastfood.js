@@ -5,7 +5,7 @@ QMAIS('fastfood', [
   ['Qual nobre inglês deu nome ao sanduíche?', 'Conde de Sandwich', 'Duque de Wellington', 'Lorde Byron', 'Rei Jorge'],
   ['Qual sanduíche brasileiro com pão sírio tem nome de capital do Líbano?', 'Beirute', 'Bauru', 'Damasco', 'Cairo'],
   ['Qual sanduíche vietnamita usa baguete, por influência francesa?', 'Bánh mì', 'Gyro', 'Kebab', 'Arepa'],
-  ['Qual sanduíche cubano tem porco, presunto, queijo e picles prensados?', 'Cubano', 'Reuben', 'Po\'boy', 'Muffuletta'],
+  ['Qual sanduíche prensado leva porco, presunto, queijo e picles?', 'Cubano', 'Reuben', 'Po\'boy', 'Muffuletta'],
   ['Qual sanduíche de Nova York tem pastrami ou carne curada, chucrute e pão de centeio?', 'Reuben', 'Cubano', 'Club', 'BLT'],
   ['O que significa BLT no sanduíche americano?', 'Bacon, alface e tomate', 'Bife, limão e trigo', 'Batata, linguiça e torrada', 'Bacon, leite e trigo'],
   ['Qual sanduíche português do Porto é coberto de queijo e molho de cerveja?', 'Francesinha', 'Bifana', 'Prego', 'Bauru'],

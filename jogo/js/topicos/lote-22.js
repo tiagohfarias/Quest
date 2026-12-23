@@ -38,7 +38,7 @@ QTOPICOS([
     ['Qual jogo coloca caçadores de fantasmas usando aparelhos e voz?', 'Phasmophobia', 'Outlast', 'Amnesia', 'Alan Wake'],
     ['Qual jogo de engenheiro espacial tem Isaac Clarke contra necromorfos?', 'Dead Space', 'Alien: Isolation', 'Prey', 'Doom'],
     ['Qual cooperativo da Valve tem zumbis e quatro sobreviventes?', 'Left 4 Dead', 'Half-Life', 'Portal', 'Dead Rising'],
-    ['Qual escritor é protagonista de "Alan Wake"?', 'Alan Wake', 'Leon Kennedy', 'Harry Mason', 'Ethan Winters'],
+    ['Qual é a profissão do protagonista de "Alan Wake"?', 'Escritor', 'Policial', 'Médico', 'Padre'],
     ['Qual policial novato é protagonista de Resident Evil 2?', 'Leon S. Kennedy', 'Chris Redfield', 'Albert Wesker', 'Barry Burton'],
     ['Qual jogo de terror indie de 2023 tem coleta de sucata em luas perigosas?', 'Lethal Company', 'Content Warning', 'Phasmophobia', 'R.E.P.O.']
   ] },

@@ -89,7 +89,7 @@ QMAIS('contosdefadas', [
   ['O que a pequena vendedora oferece na noite de Ano-Novo?', 'Fósforos', 'Flores', 'Maçãs', 'Jornais'],
   ['Qual história de Andersen tem Kay, Gerda e um castelo de gelo?', 'A Rainha da Neve', 'A Pequena Sereia', 'Os Cisnes Selvagens', 'O Rouxinol'],
   ['Qual filme da Disney se inspirou em "A Rainha da Neve"?', 'Frozen', 'Valente', 'Moana', 'Encanto'],
-  ['Qual personagem tem barba azul e um quarto proibido?', 'Barba Azul', 'Rumpelstiltskin', 'O Ogro', 'O Gigante'],
+  ['Qual homem rico proíbe a esposa de abrir um quarto?', 'Barba Azul', 'Rumpelstiltskin', 'O Ogro', 'O Gigante'],
   ['Na fábula, o que a raposa não alcança e diz que está verde?', 'Uvas', 'Maçãs', 'Peras', 'Figos'],
   ['Na fábula, o que o corvo deixa cair ao cantar?', 'Um queijo', 'Uma uva', 'Um peixe', 'Uma pena'],
   ['Na fábula, qual ave põe ovos de ouro?', 'A galinha', 'O pavão', 'A coruja', 'O ganso-bravo'],

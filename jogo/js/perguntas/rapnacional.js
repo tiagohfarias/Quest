@@ -5,7 +5,7 @@ QMAIS('rapnacional', [
   ['De qual região de São Paulo é Mano Brown?', 'Capão Redondo', 'Itaquera', 'Brasilândia', 'Mooca'],
   ['Qual é o nome verdadeiro de Mano Brown?', 'Pedro Paulo', 'Leandro Roque', 'Mauro Mateus', 'Gustavo Pereira'],
   ['Qual música dos Racionais narra o massacre do Carandiru?', 'Diário de um Detento', 'Negro Drama', 'Vida Loka', 'Jesus Chorou'],
-  ['Qual música dos Racionais começa com "Negro drama, entre o sucesso e a lama"?', 'Negro Drama', 'Capítulo 4, Versículo 3', 'Fim de Semana no Parque', 'Homem na Estrada'],
+  ['Qual clássico dos Racionais abre com Edi Rock falando de sucesso e lama?', 'Negro Drama', 'Capítulo 4, Versículo 3', 'Fim de Semana no Parque', 'Homem na Estrada'],
   ['Qual disco dos Racionais virou leitura obrigatória da Unicamp?', 'Sobrevivendo no Inferno', 'Nada como um Dia após o Outro Dia', 'Holocausto Urbano', 'Cores & Valores'],
   ['De quem é "Vida Loka (Parte 1 e 2)"?', 'Racionais MC\'s', 'Facção Central', 'RZO', 'Trilha Sonora do Gueto'],
   ['Em qual estação do metrô paulistano nasceu a cultura hip hop?', 'São Bento', 'Sé', 'Luz', 'Consolação'],

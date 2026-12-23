@@ -67,7 +67,7 @@ QMAIS('memes', [
   ['Qual filme tem o meme "um não simplesmente entra em Mordor"?', 'O Senhor dos Anéis', 'Harry Potter', 'Star Wars', 'Gladiador'],
   ['Qual filme deu a frase "eu sou seu pai", sempre imitada?', 'Star Wars', 'Superman', 'Matrix', 'Tron'],
   ['O que os brasileiros comentam nas páginas de famosos estrangeiros?', 'Come to Brazil', 'Go home', 'Good night', 'Sorry'],
-  ['Qual personagem de Chaves diz "ninguém tem paciência comigo"?', 'Chaves', 'Quico', 'Seu Madruga', 'Chiquinha'],
+  ['Quem diz "ninguém tem paciência comigo"?', 'Chaves', 'Quico', 'Seu Madruga', 'Chiquinha'],
   ['Qual personagem de Chaves virou símbolo de quem deve aluguel?', 'Seu Madruga', 'Quico', 'Professor Girafales', 'Seu Barriga'],
   ['Quantos meses de aluguel Seu Madruga deve?', '14', '3', '6', '24'],
   ['Qual apresentadora virou meme com "Acorda, menina!"?', 'Ana Maria Braga', 'Fátima Bernardes', 'Xuxa', 'Eliana'],

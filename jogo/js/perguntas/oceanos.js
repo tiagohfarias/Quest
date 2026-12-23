@@ -130,7 +130,7 @@ QMAIS('oceanos', [
   ['Qual é a cor do sangue do polvo?', 'Azul', 'Vermelho', 'Verde', 'Transparente'],
   ['O que o polvo solta para fugir de predadores?', 'Tinta', 'Veneno', 'Bolhas', 'Luz'],
   ['Quantos braços tem uma lula, contando os dois tentáculos longos?', '10', '8', '6', '12'],
-  ['Qual lula gigante tem os maiores olhos do reino animal?', 'Lula-colossal', 'Lula-comum', 'Lula-vampira', 'Lula-de-humboldt'],
+  ['Qual lula tem os maiores olhos do reino animal?', 'Lula-colossal', 'Lula-comum', 'Lula-vampira', 'Lula-de-humboldt'],
   ['Qual monstro marinho lendário nórdico parece uma lula gigante?', 'Kraken', 'Leviatã', 'Nessie', 'Hidra'],
   ['Qual água-viva é considerada "imortal" por rejuvenescer?', 'Turritopsis dohrnii', 'Caravela-portuguesa', 'Vespa-do-mar', 'Água-viva-lua'],
   ['Qual animal marinho australiano tem um dos venenos mais potentes do mundo?', 'Vespa-do-mar', 'Polvo-comum', 'Lula', 'Estrela-do-mar'],

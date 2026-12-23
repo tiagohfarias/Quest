@@ -12,7 +12,7 @@ QMAIS('pixar', [
   ['Toy Story: qual dinossauro verde é medroso?', 'Rex', 'Rocky', 'Dino', 'Bala no Alvo'],
   ['Qual cavalo é o companheiro de Woody?', 'Bala no Alvo', 'Pé de Pano', 'Spirit', 'Maximus'],
   ['Quais pequenos alienígenas verdes adoram "a garra"?', 'Os Aliens', 'Os Minions', 'Os Smurfs', 'Os Martianos'],
-  ['Qual garfinho vira brinquedo em Toy Story 4?', 'Garfinho', 'Colherzinha', 'Faquinha', 'Palito'],
+  ['Quem é o brinquedo feito de talher em "Toy Story 4"?', 'Garfinho', 'Colherzinha', 'Faquinha', 'Palito'],
   ['Qual urso de pelúcia rosa com cheiro de morango é vilão em Toy Story 3?', 'Lotso', 'Ted', 'Pooh', 'Fozzie']
 ]);
 

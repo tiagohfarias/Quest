@@ -89,7 +89,7 @@ QMAIS('sonic', [
   ['Quando foi lançado o primeiro jogo do Sonic?', '1991', '1985', '1995', '2000'],
   ['De que cor são os tênis do Sonic?', 'Vermelhos', 'Azuis', 'Verdes', 'Pretos'],
   ['De que cor são os olhos do Sonic moderno?', 'Verdes', 'Azuis', 'Pretos', 'Vermelhos'],
-  ['Qual jogo de RPG da Sega tem Kiryu e o mundo da Yakuza?', 'Yakuza', 'Persona', 'Shenmue', 'Phantasy Star'],
+  ['Qual série da Sega tem Kiryu e a máfia japonesa?', 'Yakuza', 'Persona', 'Shenmue', 'Phantasy Star'],
   ['Qual jogo da Sega dos anos 1990 tem um golfinho?', 'Ecco', 'Flipper', 'Aquaria', 'Splash'],
   ['Qual jogo da Sega tem um príncipe que voa nos sonhos?', 'NiGHTS', 'Ristar', 'Alex Kidd', 'Billy Hatcher'],
   ['Qual jogo do Dreamcast tinha um peixe com rosto humano?', 'Seaman', 'Chu Chu Rocket', 'Ecco', 'Space Channel 5'],

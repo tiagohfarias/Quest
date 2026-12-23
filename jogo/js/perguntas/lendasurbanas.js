@@ -27,7 +27,7 @@ QMAIS('lendasurbanas', [
   ['Qual presidente americano assassinado em 1963 é alvo de muitas teorias?', 'John F. Kennedy', 'Lincoln', 'Nixon', 'Reagan'],
   ['Como se chama o método de checar se uma informação é verdadeira?', 'Checagem de fatos', 'Fofoca', 'Spoiler', 'Clickbait'],
   ['O que é "fake news"?', 'Notícia falsa espalhada como verdadeira', 'Notícia antiga', 'Notícia boa', 'Notícia de esporte'],
-  ['Qual cidade brasileira é famosa pelo "ET de Varginha" de 1996?', 'Varginha', 'Campinas', 'Ouro Preto', 'Uberlândia'],
+  ['Em que ano aconteceu o caso do ET de Varginha?', '1996', '1986', '2006', '1976'],
   ['Qual filósofo grego observou a sombra redonda da Terra na Lua durante um eclipse?', 'Aristóteles', 'Platão', 'Sócrates', 'Pitágoras']
 ]);
 

@@ -34,7 +34,7 @@ QTOPICOS([
     ['Qual canção de Luiz Gonzaga fala da seca e da saída do sertanejo de sua terra?', 'Asa Branca', 'Xote das Meninas', 'Qui Nem Jiló', 'Baião de Dois'],
     ['Qual sanfoneiro, discípulo de Luiz Gonzaga, compôs "Eu Só Quero um Xodó"?', 'Dominguinhos', 'Oswaldinho', 'Sivuca', 'Waldonys'],
     ['Quem é o filho de Luiz Gonzaga, autor de "O Que É, O Que É?"?', 'Gonzaguinha', 'Gonzagão Jr.', 'Zé Gonzaga', 'Luizinho'],
-    ['Qual banda de forró eletrônico gravou "Anjo Azul" e "Caso Indecifrável"?', 'Calcinha Preta', 'Aviões do Forró', 'Mastruz com Leite', 'Limão com Mel'],
+    ['Qual banda de forró eletrônico é de Aracaju?', 'Calcinha Preta', 'Aviões do Forró', 'Mastruz com Leite', 'Limão com Mel'],
     ['Qual cantor de forró universitário gravou "Xote dos Milagres" com o Falamansa?', 'Tato', 'Wesley Safadão', 'Xand Avião', 'Flávio José'],
     ['Wesley Safadão ficou famoso com qual banda?', 'Garota Safada', 'Aviões do Forró', 'Calcinha Preta', 'Saia Rodada'],
     ['Qual festa nordestina é a época de ouro do forró?', 'São João', 'Carnaval', 'Natal', 'Réveillon'],
@@ -47,14 +47,14 @@ QTOPICOS([
     ['Qual cantora gospel brasileira ganhou vários Grammys Latinos, com "Ressuscita-me"?', 'Aline Barros', 'Fernanda Brum', 'Bruna Karla', 'Gabriela Rocha'],
     ['Qual cantor gospel gravou "Faz Chover"?', 'Fernandinho', 'Regis Danese', 'Davi Sacer', 'Leonardo Gonçalves'],
     ['Qual ministério de louvor de Belo Horizonte é liderado por Ana Paula Valadão?', 'Diante do Trono', 'Toque no Altar', 'Vineyard', 'Hillsong'],
-    ['Qual banda brasileira de rock cristão gravou "Meus Prazeres"?', 'Oficina G3', 'Catedral', 'Rosa de Saron', 'Resgate'],
+    ['Qual banda brasileira de rock cristão gravou "Meus Próprios Meios"?', 'Oficina G3', 'Catedral', 'Rosa de Saron', 'Resgate'],
     ['O gênero gospel nasceu nas igrejas de qual comunidade americana?', 'Afro-americana', 'Irlandesa', 'Italiana', 'Mexicana'],
     ['Qual igreja australiana tem um ministério de louvor mundialmente famoso?', 'Hillsong', 'Bethel', 'Elevation', 'Vineyard'],
-    ['Qual hino diz "Amazing grace, how sweet the sound"?', 'Amazing Grace', 'Oh Happy Day', 'How Great Thou Art', 'Joyful Joyful'],
+    ['Qual hino famoso foi escrito por um ex-traficante de escravizados?', 'Amazing Grace', 'Oh Happy Day', 'How Great Thou Art', 'Joyful Joyful'],
     ['Qual cantora gospel brasileira gravou "Lugar Secreto"?', 'Gabriela Rocha', 'Aline Barros', 'Damares', 'Shirley Carvalhaes'],
     ['Qual coral americano gravou "Oh Happy Day" (1969)?', 'Edwin Hawkins Singers', 'Harlem Gospel Choir', 'Mormon Tabernacle Choir', 'Soweto Gospel Choir'],
     ['Qual cantora, rainha do gospel, inspirou Aretha Franklin?', 'Mahalia Jackson', 'Whitney Houston', 'Tina Turner', 'Diana Ross'],
-    ['Qual grande evento anual reúne gospel em São Paulo com a Marcha para Jesus?', 'Marcha para Jesus', 'Virada Cultural', 'Parada do Orgulho', 'Festa do Divino']
+    ['Qual evento evangélico leva multidões às ruas de São Paulo todo ano?', 'Marcha para Jesus', 'Virada Cultural', 'Parada do Orgulho', 'Festa do Divino']
   ] },
   { id: 'michaeljackson', name: 'Michael Jackson', cat: 'musica', color: '#B8312F', icon: 'star', titles: ['Fã', 'Dançarino do Moonwalk', 'Luva Branca', 'Jackson 5', 'Thriller', 'Rei do Pop'], q: [
     ['Qual é o álbum mais vendido da história, de Michael Jackson?', 'Thriller', 'Bad', 'Off the Wall', 'Dangerous'],

@@ -96,7 +96,7 @@ QTOPICOS([
     ['Qual é o nome da fusão de Goku e Vegeta com os brincos Potara?', 'Vegetto', 'Gogeta', 'Gotenks', 'Kefla'],
     ['Quem é a cientista que inventou o radar do dragão?', 'Bulma', 'Chi-Chi', 'Videl', 'Lunch'],
     ['Qual é o nome do filho mais velho de Goku?', 'Gohan', 'Goten', 'Trunks', 'Pan'],
-    ['Em qual nuvem voadora Goku viaja quando criança?', 'Nuvem Voadora (Kintoun)', 'Nuvem de Algodão', 'Nuvem Dourada', 'Cápsula Hoi-Poi']
+    ['O que Goku usa para voar quando é criança?', 'Nuvem Voadora (Kintoun)', 'Nuvem de Algodão', 'Nuvem Dourada', 'Cápsula Hoi-Poi']
   ] },
   { id: 'naruto', name: 'Naruto', cat: 'tv', color: '#E0702A', icon: 'shield-star', titles: ['Estudante da Academia', 'Genin', 'Chunin', 'Jonin', 'Sannin', 'Hokage'], q: [
     ['Qual demônio está selado dentro de Naruto?', 'Raposa de Nove Caudas (Kurama)', 'Shukaku', 'Gyuki', 'Matatabi'],
@@ -219,7 +219,7 @@ QTOPICOS([
     ['Qual filme coreano de zumbis se passa num trem?', 'Invasão Zumbi (Train to Busan)', 'Alive', 'Kingdom', '#Alive'],
     ['O que costuma significar "oppa" nos doramas?', 'Irmão mais velho, dito por uma mulher', 'Professor', 'Namorada', 'Chefe'],
     ['Qual dorama mostra um mafioso ítalo-coreano advogado?', 'Vincenzo', 'Itaewon Class', 'Mr. Sunshine', 'Signal'],
-    ['Qual dorama de 2016 tem um goblin imortal?', 'Goblin', 'Vagabond', 'Hotel del Luna', 'My Love from the Star'],
+    ['Qual dorama de 2016 tem um ser imortal que procura a noiva?', 'Goblin', 'Vagabond', 'Hotel del Luna', 'My Love from the Star'],
     ['Qual dorama acompanha um jovem que abre um bar em Itaewon?', 'Itaewon Class', 'Reply 1988', 'Fight for My Way', 'Record of Youth'],
     ['Qual é a palavra coreana para "obrigado" muito ouvida nos doramas?', 'Gamsahamnida', 'Annyeong', 'Saranghae', 'Aigoo'],
     ['Qual dorama retrata amigos de bairro em Seul, em 1988?', 'Reply 1988', 'Twenty-Five Twenty-One', 'Hometown Cha-Cha-Cha', 'Our Beloved Summer']

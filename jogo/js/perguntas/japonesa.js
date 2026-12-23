@@ -40,7 +40,7 @@ QMAIS('japonesa', [
   ['O que é o katsuobushi?', 'Lascas de bonito seco e defumado', 'Alga seca', 'Gengibre', 'Tofu frito'],
   ['Qual é o "quinto sabor", identificado por um cientista japonês em 1908?', 'Umami', 'Amargo', 'Picante', 'Azedo'],
   ['Qual cientista japonês identificou o umami?', 'Kikunae Ikeda', 'Hideki Yukawa', 'Shinya Yamanaka', 'Akira Toriyama'],
-  ['Qual substância dá o sabor umami e virou o "glutamato monossódico"?', 'Glutamato', 'Sacarose', 'Cafeína', 'Capsaicina'],
+  ['Qual substância é responsável pelo sabor umami?', 'Glutamato', 'Sacarose', 'Cafeína', 'Capsaicina'],
   ['Qual prato de panela leva carne fatiada cozida em molho adocicado e mergulhada em ovo cru?', 'Sukiyaki', 'Shabu-shabu', 'Oden', 'Nabe'],
   ['Qual prato tem carne fatiada fininha passada rapidamente em caldo quente?', 'Shabu-shabu', 'Sukiyaki', 'Yakiniku', 'Teppanyaki'],
   ['Qual estilo de cozinha usa uma chapa de ferro na frente do cliente, com chefs fazendo truques?', 'Teppanyaki', 'Yakitori', 'Robatayaki', 'Kaiseki'],

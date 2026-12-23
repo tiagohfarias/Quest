@@ -109,7 +109,7 @@ QMAIS('rockpop', [
   ['Qual música dos Stones diz "I can\'t get no..."?', 'Satisfaction', 'Paint It Black', 'Angie', 'Start Me Up'],
   ['Em qual praia os Stones tocaram de graça para 1,5 milhão em 2006?', 'Copacabana', 'Ipanema', 'Boa Viagem', 'Barra'],
   ['Qual álbum do Pink Floyd tem um prisma na capa?', 'The Dark Side of the Moon', 'The Wall', 'Wish You Were Here', 'Animals'],
-  ['Qual álbum do Pink Floyd tem a música "Another Brick in the Wall"?', 'The Wall', 'Animals', 'Meddle', 'The Division Bell'],
+  ['Qual álbum duplo do Pink Floyd, de 1979, virou filme com Bob Geldof?', 'The Wall', 'Animals', 'Meddle', 'The Division Bell'],
   ['Qual baixista e compositor liderou o Pink Floyd em "The Wall"?', 'Roger Waters', 'David Gilmour', 'Syd Barrett', 'Nick Mason'],
   ['Qual animal inflável flutuava sobre uma usina na capa de "Animals"?', 'Um porco', 'Uma vaca', 'Um cachorro', 'Uma ovelha'],
   ['Qual foi o primeiro líder do Pink Floyd, que saiu cedo da banda?', 'Syd Barrett', 'Roger Waters', 'Richard Wright', 'David Gilmour'],
@@ -159,7 +159,7 @@ QMAIS('rockpop', [
   ['De qual país é o baterista Lars Ulrich?', 'Dinamarca', 'Estados Unidos', 'Suécia', 'Alemanha'],
   ['Qual baixista do Metallica morreu num acidente de ônibus em 1986, na Suécia?', 'Cliff Burton', 'Jason Newsted', 'Robert Trujillo', 'Ron McGovney'],
   ['Qual guitarrista foi expulso do Metallica e fundou o Megadeth?', 'Dave Mustaine', 'Kirk Hammett', 'Marty Friedman', 'Kerry King'],
-  ['Qual álbum do Metallica de 1991 tem capa preta e ficou conhecido como "Black Album"?', 'Metallica', 'Load', 'Reload', 'St. Anger'],
+  ['Qual banda lançou em 1991 o disco apelidado de "Black Album"?', 'Metallica', 'Megadeth', 'Slayer', 'Anthrax'],
   ['Qual música do Metallica, do "Black Album", fala de pesadelos e de um "homem da areia"?', 'Enter Sandman', 'Nothing Else Matters', 'Sad But True', 'The Unforgiven'],
   ['Qual balada do Metallica diz que "nada mais importa"?', 'Nothing Else Matters', 'Enter Sandman', 'One', 'Fade to Black'],
   ['Qual música do Metallica, de 1988, conta a história de um soldado mutilado e teve o primeiro clipe da banda?', 'One', 'Master of Puppets', 'Fade to Black', 'Battery'],
@@ -176,7 +176,7 @@ QMAIS('rockpop', [
   ['Qual música do Motörhead fala do "ás de espadas"?', 'Ace of Spades', 'Overkill', 'Killed by Death', 'Bomber'],
   ['Em que ano morreu Lemmy Kilmister?', '2015', '2005', '2020', '2010'],
   ['Qual vocalista do Rainbow, Black Sabbath e Dio morreu em 2010?', 'Ronnie James Dio', 'Ozzy Osbourne', 'Rob Halford', 'Bruce Dickinson'],
-  ['Qual música do Dio fala de um "Holy Diver"?', 'Holy Diver', 'Rainbow in the Dark', 'Stand Up and Shout', 'We Rock'],
+  ['Qual banda gravou "Holy Diver"?', 'Dio', 'Rainbow', 'Whitesnake', 'Judas Priest'],
   ['Qual vocalista do AC/DC morreu em 1980?', 'Bon Scott', 'Brian Johnson', 'Angus Young', 'Malcolm Young'],
   ['Qual banda alemã gravou "Wind of Change" e "Still Loving You"?', 'Scorpions', 'Rammstein', 'Accept', 'Helloween'],
   ['Qual banda alemã de metal industrial canta em alemão e usa muitos efeitos de fogo?', 'Rammstein', 'Scorpions', 'Helloween', 'Kreator'],
@@ -289,7 +289,7 @@ QMAIS('rockpop', [
   ['Qual banda canadense gravou "Welcome to My Life" e "Perfect"?', 'Simple Plan', 'Sum 41', 'Good Charlotte', 'Blink-182'],
   ['Qual cantora canadense gravou "Sk8er Boi" e "Complicated"?', 'Avril Lavigne', 'Alanis Morissette', 'Hayley Williams', 'Gwen Stefani'],
   ['Qual vocalista do The Offspring tem doutorado em biologia molecular?', 'Dexter Holland', 'Billie Joe Armstrong', 'Mark Hoppus', 'Greg Graffin'],
-  ['Qual música do The Offspring brinca com o espanhol e diz "Pretty Fly"?', 'Pretty Fly (for a White Guy)', 'Self Esteem', 'Come Out and Play', 'Why Don\'t You Get a Job?'],
+  ['Qual banda gravou "Pretty Fly (for a White Guy)"?', 'The Offspring', 'Green Day', 'Blink-182', 'Sum 41'],
   ['Qual banda californiana tem Greg Graffin, professor universitário?', 'Bad Religion', 'NOFX', 'Pennywise', 'Rancid'],
   ['Qual subgênero dos anos 2000 mistura punk e letras emocionais, como My Chemical Romance?', 'Emo', 'Grunge', 'Oi!', 'Crust'],
   ['Qual banda de Nova Jersey gravou "Welcome to the Black Parade"?', 'My Chemical Romance', 'Fall Out Boy', 'Paramore', 'Panic! at the Disco'],
@@ -299,7 +299,7 @@ QMAIS('rockpop', [
   ['O que aparece na capa de "Nevermind", do Nirvana?', 'Um bebê nadando atrás de uma nota de dólar', 'Um anjo', 'Uma flor', 'Um carro'],
   ['Qual foi o último álbum de estúdio do Nirvana, de 1993?', 'In Utero', 'Nevermind', 'Bleach', 'MTV Unplugged in New York'],
   ['Em que ano morreu Kurt Cobain?', '1994', '1991', '1997', '2000'],
-  ['Qual baixista do Nirvana era Krist Novoselic?', 'Krist Novoselic', 'Dave Grohl', 'Pat Smear', 'Chad Channing'],
+  ['Quem era o baixista do Nirvana?', 'Krist Novoselic', 'Dave Grohl', 'Pat Smear', 'Chad Channing'],
   ['Qual cantora, viúva de Kurt Cobain, liderava a banda Hole?', 'Courtney Love', 'Kim Gordon', 'Kathleen Hanna', 'Shirley Manson'],
   ['Qual movimento feminista punk dos anos 1990 teve Bikini Kill?', 'Riot grrrl', 'Emo', 'Oi!', 'Straight edge'],
   ['Qual canção do Pearl Jam fala de um menino que se mata na escola?', 'Jeremy', 'Alive', 'Black', 'Even Flow'],
@@ -351,7 +351,7 @@ QMAIS('rockpop', [
   ['Qual era o nome da esposa de Elvis?', 'Priscilla', 'Lisa Marie', 'Ann-Margret', 'Marilyn'],
   ['Em qual cidade Elvis fez muitos shows nos anos 70, de macacão branco?', 'Las Vegas', 'Nova York', 'Chicago', 'Nashville'],
   ['Qual frase anunciava o fim dos shows de Elvis?', '"Elvis has left the building"', '"Thank you very much"', '"Good night"', '"Rock on"'],
-  ['Qual filme de 2022 de Baz Luhrmann conta a vida de Elvis?', 'Elvis', 'Bohemian Rhapsody', 'Rocketman', 'Walk the Line'],
+  ['Quem dirigiu "Elvis", filme de 2022?', 'Baz Luhrmann', 'Bryan Singer', 'Dexter Fletcher', 'James Mangold'],
   ['Qual empresário controlava a carreira de Elvis?', 'Coronel Tom Parker', 'Sam Phillips', 'Brian Epstein', 'Berry Gordy']
 ]);
 
@@ -395,7 +395,7 @@ QMAIS('rockpop', [
   ['Qual cantora gravou "Crazy in Love" com Jay-Z?', 'Beyoncé', 'Rihanna', 'Ciara', 'Alicia Keys'],
   ['Qual grupo pop brasileiro surgiu do programa "Popstars" do SBT em 2002?', 'Rouge', 'Br\'oz', 'KLB', 'Twister'],
   ['Qual canção de Gnarls Barkley foi hit em 2006?', 'Crazy', 'Hips Don\'t Lie', 'SexyBack', 'Umbrella'],
-  ['Qual programa da Globo revelou cantores e bandas nos anos 2000, como Banda Calypso no Faustão?', 'Domingão do Faustão', 'Fantástico', 'Mais Você', 'Caldeirão'],
+  ['Em qual programa de domingo da Globo muitas bandas dos anos 2000 se apresentavam?', 'Domingão do Faustão', 'Mais Você', 'Caldeirão do Huck', 'Altas Horas'],
   ['Qual aparelho da Apple, lançado em 2001, mudou o jeito de ouvir música?', 'iPod', 'iPhone', 'iMac', 'Walkman']
 ]);
 
@@ -406,7 +406,7 @@ QMAIS('rockpop', [
   ['Qual hit latino de 1996 tinha uma dança famosa de braços?', 'Macarena', 'Livin\' la Vida Loca', 'Despacito', 'La Bamba'],
   ['Qual cantor porto-riquenho lançou "Livin\' la Vida Loca"?', 'Ricky Martin', 'Enrique Iglesias', 'Marc Anthony', 'Chayanne'],
   ['Qual música dos Backstreet Boys diz "Tell me why"?', 'I Want It That Way', 'Everybody', 'As Long as You Love Me', 'Larger than Life'],
-  ['Qual grupo brasileiro dos anos 90 cantava "É o Tchan"?', 'É o Tchan', 'Mamonas Assassinas', 'Skank', 'Raça Negra'],
+  ['Qual grupo dos anos 90 tinha Carla Perez, Scheila Carvalho e Jacaré?', 'É o Tchan', 'Terra Samba', 'Molejo', 'Harmonia do Samba'],
   ['Qual banda brasileira de humor lançou "Pelados em Santos" em 1995?', 'Mamonas Assassinas', 'Raimundos', 'Ultraje a Rigor', 'Charlie Brown Jr.']
 ]);
 
