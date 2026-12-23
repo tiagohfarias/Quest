@@ -105,7 +105,7 @@ QMAIS('anime', [
   ['Em "O Serviço de Entregas da Kiki", o que Kiki é?', 'Uma bruxa aprendiz', 'Uma princesa', 'Uma piloto', 'Uma sereia'],
   ['Como se chama o gato preto falante de Kiki?', 'Jiji', 'Gatobus', 'Luna', 'Salem'],
   ['Em "A Viagem de Chihiro", em que os pais de Chihiro são transformados?', 'Porcos', 'Sapos', 'Pássaros', 'Pedras'],
-  ['Studio Ghibli: qual filme fala de um peixinho que quer ser humana?', 'Ponyo', 'Arrietty', 'Porco Rosso', 'Nausicaä'],
+  ['Studio Ghibli: qual filme fala de uma peixinha que quer ser humana?', 'Ponyo', 'Arrietty', 'Porco Rosso', 'Nausicaä'],
   ['Qual demônio de fogo vive no castelo de Howl?', 'Calcifer', 'Kamaji', 'Haku', 'Yubaba'],
   ['Qual veículo com forma de gato aparece em "Meu Amigo Totoro"?', 'Gatobus', 'Gatotrem', 'Gatomóvel', 'Gatonave'],
   ['Em qual país fica o Studio Ghibli?', 'Japão', 'Coreia do Sul', 'China', 'Taiwan']
@@ -136,7 +136,7 @@ QMAIS('anime', [
   ['Qual herói metálico japonês fez sucesso enorme no Brasil nos anos 80?', 'Jaspion', 'Ultraman', 'Kamen Rider', 'Goku'],
   ['Qual era o nome do gigante robô de Jaspion?', 'Daileon', 'Megazord', 'Gundam', 'Mazinger'],
   ['Qual vilão espacial perseguia Jaspion?', 'Satan Goss', 'Rita Repulsa', 'Lord Zedd', 'Mestre Vile'],
-  ['Qual série tem cinco heróis coloridos e era da Manchete, com "Changeman"?', 'Esquadrão Relâmpago Changeman', 'Flashman', 'Maskman', 'Bioman'],
+  ['Qual esquadrão colorido da Manchete lutava contra o império Gozma?', 'Changeman', 'Flashman', 'Maskman', 'Goggle Five'],
   ['Qual herói japonês de moto e máscara de inseto existe desde 1971?', 'Kamen Rider', 'Ultraman', 'Jiraiya', 'Spectreman'],
   ['Qual ninja tokusatsu dizia ser o "incrível ninja"?', 'Jiraiya', 'Jaspion', 'Black Kamen Rider', 'Changeman'],
   ['Qual emissora brasileira exibiu muitos tokusatsus nos anos 80 e 90?', 'Rede Manchete', 'Globo', 'Cultura', 'Band']

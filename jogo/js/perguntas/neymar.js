@@ -88,7 +88,7 @@ QMAIS('neymar', [
   ['Em qual filme "Triplo X" Neymar aparece?', 'Reativado', 'Estado de Emergência', 'O Retorno do Pantera', 'Força Total'],
   ['Em qual série da Netflix Neymar fez uma ponta como monge?', 'La Casa de Papel', 'Elite', 'Narcos', 'Sintonia'],
   ['Como se chama o documentário da Netflix sobre Neymar?', 'Neymar: O Caos Perfeito', 'Neymar: O Rei', 'Neymar: Menino da Vila', 'Neymar: A Dor'],
-  ['Qual personagem de luto ou herói Neymar tatuou nas costas, entre dois?', 'Homem-Aranha e Batman', 'Hulk e Thor', 'Superman e Flash', 'Goku e Vegeta'],
+  ['Quais heróis Neymar tatuou nas costas?', 'Homem-Aranha e Batman', 'Hulk e Thor', 'Superman e Flash', 'Goku e Vegeta'],
   ['Qual cruzeiro musical leva o nome de Neymar?', 'Ney em Alto Mar', 'Navio do Craque', 'Neymar Tour', 'Cruzeiro da Vila'],
   ['Qual marca esportiva Neymar trocou pela Puma em 2020?', 'Nike', 'Adidas', 'Umbro', 'Mizuno']
 ]);

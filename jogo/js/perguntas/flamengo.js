@@ -91,7 +91,7 @@ QMAIS('flamengo', [
   ['Em qual bairro do Rio Zico nasceu?', 'Quintino', 'Madureira', 'Bangu', 'Tijuca'],
   ['Qual cantor de "País Tropical" se declara Flamengo na letra?', 'Jorge Ben Jor', 'Tim Maia', 'Wilson Simonal', 'Djavan'],
   ['Como se chama a namorada citada junto do Flamengo em "País Tropical"?', 'Tereza', 'Maria', 'Aline', 'Carolina'],
-  ['Qual fio atacante folclórico inspirou uma música de Jorge Ben?', 'Fio Maravilha', 'Obina', 'Dario', 'Beijoca'],
+  ['Qual atacante folclórico inspirou uma música de Jorge Ben?', 'Fio Maravilha', 'Obina', 'Dario', 'Beijoca'],
   ['Qual torneio da Conmebol, já extinto, o Flamengo venceu em 1999?', 'Copa Mercosul', 'Copa Conmebol', 'Supercopa', 'Copa Ouro'],
   ['Quantas Copas do Brasil o Flamengo tinha até 2024?', '5', '3', '6', '2'],
   ['Em que ano o Flamengo ganhou sua primeira Copa do Brasil?', '1990', '1995', '2006', '2013']

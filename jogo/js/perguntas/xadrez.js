@@ -5,7 +5,7 @@ QMAIS('xadrez', [
   ['Em qual casa a dama branca começa a partida?', 'd1', 'e1', 'c1', 'f1'],
   ['Em qual casa o rei branco começa a partida?', 'e1', 'd1', 'f1', 'e8'],
   ['De que cor deve ficar a casa do canto inferior direito de cada jogador?', 'Branca', 'Preta', 'Tanto faz', 'Vermelha'],
-  ['Como se chamam as colunas verticais do tabuleiro?', 'Colunas (de a a h)', 'Fileiras', 'Diagonais', 'Casas'],
+  ['Como se chamam as linhas verticais do tabuleiro, marcadas de "a" a "h"?', 'Colunas (de a a h)', 'Fileiras', 'Diagonais', 'Casas'],
   ['Como se chamam as linhas horizontais do tabuleiro, numeradas de 1 a 8?', 'Fileiras (ou linhas)', 'Colunas', 'Diagonais', 'Filas de peões'],
   ['Como a torre se move?', 'Em linha reta na horizontal ou vertical', 'Na diagonal', 'Em L', 'Uma casa em qualquer direção'],
   ['Como o rei se move?', 'Uma casa em qualquer direção', 'Quantas casas quiser', 'Em L', 'Só na diagonal'],

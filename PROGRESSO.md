@@ -14,7 +14,7 @@ Ao concluir uma pendência, tire-a daqui e registre o que foi feito no fim de `d
 
 - Meta de 100 perguntas por quest: alcançada em todas. Bandeiras, Capitais e Matemática Rápida criam as perguntas na hora, sem lista fixa. Falta pôr imagens.
 - Formato: `jogo/js/perguntas/<id>.js` com `QMAIS('<id>', [...])`, e a tag dele no `index.html`.
-- Terminar de conferir as perguntas: faltam ler cerca de 13 mil, das que não têm data, recorde nem nome (numa amostra de 400, nenhum fato errado). As alternativas erradas não foram checadas uma a uma.
+- As alternativas erradas das perguntas não foram checadas uma a uma. Recordes, cargos e contagem de títulos precisam de nova conferência de tempos em tempos.
 - Todas as perguntas carregam ao abrir o jogo (cerca de 3,5 MB). Antes do deploy, vale carregar só as da quest escolhida.
 - Perguntas com imagem: o formato está em `js/topicos/registrar.js`. Já usam: Bandeiras e Trânsito e Placas.
 - Capitais ainda sorteia só 56 países: falta escrever a capital dos outros em `js/data.js`.

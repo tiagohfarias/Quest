@@ -25,7 +25,7 @@ QTOPICOS([
     ['Qual herói é o homem mais rápido do mundo?', 'Flash', 'Superman', 'Aquaman', 'Ciborgue'],
     ['Qual diretor fez a trilogia "O Cavaleiro das Trevas"?', 'Christopher Nolan', 'Tim Burton', 'Zack Snyder', 'Matt Reeves'],
     ['Qual ator ganhou Oscar póstumo como Coringa em 2009?', 'Heath Ledger', 'Joaquin Phoenix', 'Jack Nicholson', 'Jared Leto'],
-    ['Qual é o nome do anel de poder de Hal Jordan?', 'Lanterna Verde', 'Anel de Oa', 'Anel Negro', 'Anel Solar'],
+    ['Qual é o nome de herói de Hal Jordan, dono de um anel de poder?', 'Lanterna Verde', 'Anel de Oa', 'Anel Negro', 'Anel Solar'],
     ['Como os pais de Bruce Wayne morreram?', 'Assassinados num assalto', 'Num acidente de carro', 'Num incêndio', 'De doença']
   ] },
   { id: 'turmadamonica', name: 'Turma da Mônica', cat: 'tv', color: '#C9302C', icon: 'book-bookmark', titles: ['Leitor de Gibi', 'Morador do Limoeiro', 'Cascão', 'Cebolinha', 'Plano Infalível', 'Dona da Rua'], q: [

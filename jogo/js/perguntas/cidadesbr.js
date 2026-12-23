@@ -152,7 +152,7 @@ QMAIS('cidadesbr', [
   ['Qual cidade do agreste tem um dos maiores São João do Brasil?', 'Caruaru', 'Garanhuns', 'Arcoverde', 'Gravatá'],
   ['Qual arquipélago pernambucano é um paraíso ecológico?', 'Fernando de Noronha', 'Abrolhos', 'Atol das Rocas', 'São Pedro e São Paulo'],
   ['Qual movimento musical dos anos 1990 teve Chico Science?', 'Manguebeat', 'Tropicália', 'Axé', 'Clube da Esquina'],
-  ['Qual bolo pernambucano de rolo é Patrimônio Imaterial do estado?', 'Bolo de rolo', 'Bolo de fubá', 'Bolo Souza Leão', 'Pé de moleque'],
+  ['Qual doce de camadas finas com goiabada é Patrimônio Imaterial de Pernambuco?', 'Bolo de rolo', 'Bolo de fubá', 'Bolo Souza Leão', 'Pé de moleque'],
   ['Qual povo europeu ocupou Pernambuco no século XVII?', 'Holandeses', 'Franceses', 'Ingleses', 'Espanhóis'],
   ['Qual governante holandês trouxe artistas e cientistas para Recife?', 'Maurício de Nassau', 'Johan van Oldenbarnevelt', 'Calabar', 'Pieter Heyn'],
   ['Qual ritmo pernambucano tem reis, rainhas e tambores de origem africana?', 'Maracatu', 'Frevo', 'Ciranda', 'Forró'],
@@ -170,7 +170,7 @@ QMAIS('cidadesbr', [
   ['Qual parque estadual paranaense tem formações de arenito?', 'Vila Velha', 'Guartelá', 'Ilha do Mel', 'Superagui'],
   ['Qual trem turístico desce a Serra do Mar até Morretes?', 'Serra Verde Express', 'Trem do Vinho', 'Maria Fumaça', 'Trem de Prata'],
   ['Qual ilha paranaense não permite carros?', 'Ilha do Mel', 'Ilhabela', 'Ilha Grande', 'Ilha do Cardoso'],
-  ['Qual imigrante formou grande comunidade no Paraná, com igrejas de cúpulas ucranianas?', 'Ucranianos', 'Japoneses', 'Holandeses', 'Árabes']
+  ['Qual povo imigrante deixou forte marca em Prudentópolis, no Paraná?', 'Ucranianos', 'Japoneses', 'Holandeses', 'Árabes']
 ]);
 
 // Veio da quest "Santa Catarina", juntada em 22/12/2026.
@@ -183,7 +183,7 @@ QMAIS('cidadesbr', [
   ['Qual cidade serrana catarinense é das mais frias do Brasil?', 'Urubici', 'Florianópolis', 'Balneário Camboriú', 'Itajaí'],
   ['Santa Catarina: qual cidade litorânea tem prédios altíssimos à beira-mar?', 'Balneário Camboriú', 'Bombinhas', 'Garopaba', 'Laguna'],
   ['Como se chama o morador nativo de Florianópolis?', 'Manezinho', 'Barriga-verde', 'Ilhéu', 'Catarina'],
-  ['Qual prato com ostras é famoso em Florianópolis?', 'Ostras gratinadas', 'Moqueca', 'Bobó', 'Caranguejada'],
+  ['Qual fruto do mar, criado em fazendas marinhas, é famoso em Florianópolis?', 'Ostra', 'Lagosta', 'Siri', 'Lula'],
   ['Qual cidade catarinense de colonização açoriana tem rendeiras?', 'Florianópolis (Lagoa da Conceição)', 'Blumenau', 'Pomerode', 'Joinville']
 ]);
 

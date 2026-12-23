@@ -10,7 +10,7 @@ QTOPICOS([
     ['Qual autódromo paulistano recebe a Fórmula 1?', 'Interlagos', 'Jacarepaguá', 'Goiânia', 'Tarumã'],
     ['Qual padre jesuíta ajudou a fundar São Paulo em 1554?', 'José de Anchieta', 'Antônio Vieira', 'Feijó', 'Diogo Antônio'],
     ['Qual litoral paulista tem a cidade de Santos e o porto?', 'Baixada Santista', 'Litoral Norte', 'Vale do Ribeira', 'Costa Verde'],
-    ['Qual é o estádio municipal do Pacaembu chamado oficialmente?', 'Paulo Machado de Carvalho', 'Cícero Pompeu de Toledo', 'Allianz Parque', 'Neo Química Arena'],
+    ['Qual dirigente esportivo dá nome ao estádio do Pacaembu?', 'Paulo Machado de Carvalho', 'Cícero Pompeu de Toledo', 'João Havelange', 'Vicente Matheus'],
     ['Qual grande ponte estaiada é cartão-postal da Marginal Pinheiros?', 'Ponte Octávio Frias de Oliveira', 'Ponte das Bandeiras', 'Ponte Rio-Niterói', 'Ponte do Morumbi'],
     ['Qual bairro paulistano é conhecido pelas cantinas italianas?', 'Bixiga', 'Liberdade', 'Bom Retiro', 'Brás']
   ] },

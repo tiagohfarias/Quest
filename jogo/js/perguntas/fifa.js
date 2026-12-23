@@ -49,7 +49,7 @@ QMAIS('fifa', [
   ['O que é "bola na trave" para quem joga por diversão com amigos?', 'Chute que bate no poste', 'Gol anulado', 'Pênalti perdido fora', 'Empate técnico'],
   ['O que é um "x1" de FIFA entre amigos?', 'Partida um contra um', 'Primeiro gol', 'Um jogador expulso', 'Jogo com um time só'],
   ['O que significa "rage quit"?', 'Sair da partida com raiva', 'Vencer de virada', 'Pausar para o lanche', 'Trocar o técnico'],
-  ['Qual jogo de tabuleiro com botões imita o futebol?', 'Futebol de botão', 'Pebolim', 'Air hockey', 'Sinuca']
+  ['Qual brincadeira de mesa usa disquinhos e palheta para imitar uma partida?', 'Futebol de botão', 'Pebolim', 'Air hockey', 'Sinuca']
 ]);
 
 // Escritas em 22/12/2026.

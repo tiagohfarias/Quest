@@ -19,7 +19,7 @@ QMAIS('ditadura', [
   ['Qual ex-deputado desaparecido em 1971 é retratado em "Ainda Estou Aqui"?', 'Rubens Paiva', 'Carlos Marighella', 'Ulysses Guimarães', 'Márcio Moreira Alves'],
   ['Qual líder guerrilheiro foi morto em São Paulo em 1969?', 'Carlos Marighella', 'Luís Carlos Prestes', 'Leonel Brizola', 'Miguel Arraes'],
   ['Qual capitão desertou do Exército e entrou na luta armada?', 'Carlos Lamarca', 'Carlos Marighella', 'Golbery', 'Castelo Branco'],
-  ['Qual guerrilha aconteceu na região do rio Araguaia?', 'Guerrilha do Araguaia', 'Guerra de Canudos', 'Coluna Prestes', 'Cabanagem'],
+  ['Qual guerrilha o Exército combateu no sul do Pará nos anos 70?', 'Guerrilha do Araguaia', 'Guerra de Canudos', 'Coluna Prestes', 'Cabanagem'],
   ['Que embaixador foi sequestrado em 1969 em troca de presos?', 'O dos Estados Unidos', 'O da França', 'O da Itália', 'O do Japão'],
   ['Qual livro de Fernando Gabeira conta o sequestro de 1969?', 'O que É Isso, Companheiro?', 'Feliz Ano Velho', '1968: O Ano que Não Terminou', 'Olga'],
   ['Qual grande passeata estudantil aconteceu no Rio em 1968?', 'Passeata dos Cem Mil', 'Marcha da Família', 'Diretas Já', 'Marcha da Maconha'],

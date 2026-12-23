@@ -54,7 +54,7 @@ QMAIS('oceanos', [
   ['Qual tubarão tem a cabeça em forma de T?', 'Tubarão-martelo', 'Tubarão-tigre', 'Tubarão-lixa', 'Tubarão-mako'],
   ['Qual cidade brasileira é famosa por ataques de tubarão nas praias?', 'Recife', 'Florianópolis', 'Salvador', 'Rio de Janeiro'],
   ['Qual tubarão é o mais rápido do oceano?', 'Tubarão-mako', 'Tubarão-branco', 'Tubarão-baleia', 'Tubarão-martelo'],
-  ['Qual sentido ajuda os tubarões a detectar campos elétricos das presas?', 'Ampolas de Lorenzini', 'Linha lateral apenas', 'Olfato', 'Visão'],
+  ['Qual órgão ajuda os tubarões a detectar campos elétricos das presas?', 'Ampolas de Lorenzini', 'Linha lateral apenas', 'Olfato', 'Visão'],
   ['Qual peixe infla o corpo como uma bola e pode ser venenoso?', 'Baiacu', 'Peixe-espada', 'Robalo', 'Sardinha'],
   ['Qual prato japonês usa o baiacu e exige chefs licenciados?', 'Fugu', 'Sashimi de atum', 'Tempurá', 'Sushi de salmão'],
   ['Qual peixe tem um "bico" longo e é um dos mais rápidos do mar?', 'Agulhão-vela', 'Atum', 'Garoupa', 'Linguado'],
@@ -66,15 +66,15 @@ QMAIS('oceanos', [
   ['Qual água-viva tem uma das toxinas mais mortais do mundo?', 'Vespa-do-mar', 'Caravela-portuguesa', 'Água-viva-da-lua', 'Medusa-juba-de-leão'],
   ['Qual animal parecido com água-viva é na verdade uma colônia de organismos?', 'Caravela-portuguesa', 'Vespa-do-mar', 'Polvo', 'Anêmona'],
   ['Os corais são animais, plantas ou minerais?', 'Animais', 'Plantas', 'Minerais', 'Fungos'],
-  ['Como se chama o embranquecimento dos corais causado pelo aquecimento da água?', 'Branqueamento', 'Calcificação', 'Fossilização', 'Desova'],
+  ['Como se chama a perda de cor dos corais causada pelo aquecimento da água?', 'Branqueamento', 'Calcificação', 'Fossilização', 'Desova'],
   ['Qual é o comprimento aproximado da Grande Barreira de Corais?', 'Cerca de 2.300 km', 'Cerca de 230 km', 'Cerca de 23 mil km', 'Cerca de 50 km'],
-  ['Qual famoso recife fica no litoral de Porto de Galinhas, em Pernambuco?', 'Piscinas naturais', 'Grande Barreira', 'Recife de Abrolhos', 'Atol das Rocas'],
+  ['O que os recifes de Porto de Galinhas formam na maré baixa?', 'Piscinas naturais', 'Cachoeiras', 'Vulcões', 'Dunas'],
   ['Qual ave marinha tem a maior envergadura do mundo?', 'Albatroz-errante', 'Gaivota', 'Pelicano', 'Fragata'],
   ['Qual ave marinha não voa e vive no hemisfério sul?', 'Pinguim', 'Albatroz', 'Gaivota', 'Atobá'],
   ['Qual pinguim aparece no litoral brasileiro no inverno?', 'Pinguim-de-magalhães', 'Pinguim-imperador', 'Pinguim-rei', 'Pinguim-de-humboldt'],
   ['Qual tartaruga marinha é a maior do mundo?', 'Tartaruga-de-couro', 'Tartaruga-verde', 'Tartaruga-cabeçuda', 'Tartaruga-de-pente'],
   ['Qual lixo mais ameaça as tartarugas marinhas, confundido com águas-vivas?', 'Sacolas plásticas', 'Garrafas de vidro', 'Latas', 'Papel'],
-  ['Qual acúmulo de lixo plástico no Pacífico é chamado de "grande mancha"?', 'Grande Mancha de Lixo do Pacífico', 'Ilha de Lixo do Atlântico', 'Mar de Plástico do Índico', 'Triângulo do Lixo'],
+  ['O que é a "Grande Mancha" que flutua no Pacífico?', 'Acúmulo de lixo plástico', 'Vazamento de petróleo', 'Floresta de algas', 'Cardume gigante'],
   ['O que são microplásticos?', 'Pequenos fragmentos de plástico menores que 5 mm', 'Plásticos biodegradáveis', 'Algas marinhas', 'Peixes muito pequenos'],
   ['Que proporção do oxigênio da Terra vem dos oceanos, aproximadamente?', 'Cerca de metade', 'Cerca de 5%', 'Quase nenhum', '100%'],
   ['Quais seres microscópicos dos oceanos produzem grande parte do oxigênio?', 'Fitoplâncton', 'Zooplâncton', 'Corais', 'Peixes'],
@@ -116,11 +116,11 @@ QMAIS('oceanos', [
   ['Como se chama a produção de luz por seres vivos?', 'Bioluminescência', 'Fotossíntese', 'Fluorescência', 'Quimiossíntese'],
   ['Qual lula gigantesca pode ter olhos do tamanho de uma bola de futebol?', 'Lula-colossal', 'Lula-comum', 'Náutilo', 'Sépia'],
   ['Qual peixe gelatinoso foi eleito o "animal mais feio do mundo"?', 'Peixe-bolha', 'Peixe-lua', 'Moreia', 'Peixe-sapo'],
-  ['Qual polvo das profundezas tem "orelhas" parecidas com o Dumbo?', 'Polvo-dumbo', 'Polvo-mímico', 'Polvo-de-anéis-azuis', 'Argonauta'],
+  ['Qual polvo das profundezas tem "orelhas" como as do elefante voador da Disney?', 'Polvo-dumbo', 'Polvo-mímico', 'Polvo-de-anéis-azuis', 'Argonauta'],
   ['Como vivem seres perto de fontes hidrotermais sem luz do sol?', 'Por quimiossíntese de bactérias', 'Por fotossíntese', 'Comendo plantas', 'Hibernando'],
   ['Quanto do fundo do mar já foi mapeado em alta resolução, aproximadamente?', 'Bem menos da metade', 'Tudo', 'Quase tudo', 'Exatamente a metade'],
   ['Qual mergulhador francês inventou o aqualung e fez documentários do mar?', 'Jacques Cousteau', 'Auguste Piccard', 'Sylvia Earle', 'Hans Hass'],
-  ['Qual tubarão raro de boca enorme é chamado de "boca-grande"?', 'Tubarão-boca-grande (megamouth)', 'Tubarão-baleia', 'Tubarão-frade', 'Tubarão-duende']
+  ['Qual tubarão raro e filtrador só foi descoberto em 1976?', 'Tubarão-boca-grande (megamouth)', 'Tubarão-baleia', 'Tubarão-frade', 'Tubarão-duende']
 ]);
 
 // Veio da quest "Polvos, Lulas e Águas-vivas", juntada em 22/12/2026.

@@ -100,7 +100,7 @@ QMAIS('medieval', [
 QMAIS('medieval', [
   ['Qual cidade os cruzados queriam conquistar?', 'Jerusalém', 'Roma', 'Constantinopla', 'Meca'],
   ['Qual papa convocou a Primeira Cruzada, em 1095?', 'Urbano II', 'Gregório VII', 'Inocêncio III', 'Leão X'],
-  ['Qual lenda conta que milhares de crianças partiram numa cruzada?', 'Cruzada das Crianças', 'Cruzada Albigense', 'Cruzada do Norte', 'Cruzada dos Reis'],
+  ['Segundo a lenda, quem partiu numa cruzada em 1212 e nunca voltou?', 'Milhares de crianças', 'Mil monges', 'Cem reis', 'Os cavaleiros de Artur'],
   ['Qual rei francês santo morreu na Oitava Cruzada?', 'Luís IX', 'Filipe Augusto', 'Carlos Magno', 'Luís XIV'],
   ['Qual ordem de cavaleiros sobreviveu e se tornou a Ordem de Malta?', 'Hospitalários', 'Templários', 'Teutônicos', 'Ordem de Cristo'],
   ['Qual filme de Ridley Scott de 2005 mostra Saladino e Jerusalém?', 'Cruzada', 'Gladiador', 'Coração Valente', 'Robin Hood']

@@ -25,7 +25,7 @@ QMAIS('reinounido', [
   ['Qual é o animal nacional da Escócia?', 'Unicórnio', 'Leão', 'Cervo', 'Dragão'],
   ['Qual saia xadrez os escoceses usam?', 'Kilt', 'Sari', 'Tartã de lã', 'Quimono'],
   ['Qual instrumento é símbolo da Escócia?', 'Gaita de foles', 'Harpa', 'Violino', 'Flauta'],
-  ['Qual bebida leva o nome da Escócia?', 'Uísque escocês', 'Gim', 'Rum', 'Conhaque'],
+  ['Qual bebida destilada é o produto mais famoso da Escócia?', 'Uísque escocês', 'Gim', 'Rum', 'Conhaque'],
   ['De que cor são os ônibus tradicionais de Londres?', 'Vermelhos', 'Azuis', 'Verdes', 'Amarelos'],
   ['De que cor são as cabines telefônicas clássicas?', 'Vermelhas', 'Pretas', 'Azuis', 'Brancas'],
   ['Como os ingleses chamam o metrô de Londres?', 'Tube', 'Metro', 'Subway', 'Rail'],
@@ -57,7 +57,7 @@ QMAIS('reinounido', [
   ['Que chapéu usam os guardas do palácio?', 'De pele de urso preta', 'De palha', 'Capacete dourado', 'Boina vermelha'],
   ['Onde ficam guardadas as Joias da Coroa?', 'Torre de Londres', 'Museu Britânico', 'Windsor', 'Westminster'],
   ['Qual pedra do Museu Britânico ajudou a decifrar os hieróglifos?', 'Pedra de Roseta', 'Pedra do Sol', 'Pedra de Scone', 'Pedra Filosofal'],
-  ['Qual loja de trem de Londres tem a plataforma 9¾?', 'King\'s Cross', 'Paddington', 'Victoria', 'Waterloo'],
+  ['Qual estação de trem de Londres tem a plataforma 9¾?', 'King\'s Cross', 'Paddington', 'Victoria', 'Waterloo'],
   ['Qual ursinho peruano leva o nome de uma estação de Londres?', 'Paddington', 'Pooh', 'Baloo', 'Ted']
 ]);
 

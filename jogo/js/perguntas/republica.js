@@ -89,7 +89,7 @@ QMAIS('republica', [
   ['Qual ponte de 13 km cruza a Baía de Guanabara desde 1974?', 'Ponte Rio-Niterói', 'Ponte Hercílio Luz', 'Ponte JK', 'Ponte da Amizade'],
   ['Qual bióloga e feminista liderou a luta pelo voto feminino no Brasil?', 'Bertha Lutz', 'Nísia Floresta', 'Chiquinha Gonzaga', 'Pagu'],
   ['Qual presidente assinou a lei que criou o SUS, previsto na Constituição de 1988?', 'Fernando Collor (Lei Orgânica da Saúde, 1990)', 'José Sarney', 'FHC', 'Lula'],
-  ['Qual foi o lema da ditadura que dizia "ame-o ou deixe-o"?', '"Brasil, ame-o ou deixe-o"', '"Ordem e Progresso"', '"Pra frente, Brasil"', '"Diretas Já"'],
+  ['Qual slogan da ditadura mandava os descontentes saírem do país?', '"Brasil, ame-o ou deixe-o"', '"Ordem e Progresso"', '"Pra frente, Brasil"', '"Diretas Já"'],
   ['Qual marchinha embalou a Copa de 1970 e foi usada pela propaganda da ditadura?', 'Pra Frente, Brasil', 'Aquarela do Brasil', 'Cidade Maravilhosa', 'Meu Brasil Brasileiro'],
   ['Qual presidente iniciou a "abertura lenta, gradual e segura"?', 'Ernesto Geisel', 'Médici', 'Castelo Branco', 'Figueiredo']
 ]);
@@ -112,7 +112,7 @@ QMAIS('republica', [
   ['Qual líder religioso fundou o arraial de Canudos, na Bahia?', 'Antônio Conselheiro', 'Padre Cícero', 'Lampião', 'Frei Caneca'],
   ['Qual escritor narrou a Guerra de Canudos no livro "Os Sertões"?', 'Euclides da Cunha', 'Machado de Assis', 'Graciliano Ramos', 'Jorge Amado'],
   ['Qual revolta gaúcha durou 10 anos e criou a República Rio-Grandense?', 'Farroupilha', 'Cabanagem', 'Balaiada', 'Sabinada'],
-  ['Qual italiana lutou na Revolução Farroupilha ao lado do marido Giuseppe?', 'Anita Garibaldi', 'Maria Quitéria', 'Joana Angélica', 'Bárbara de Alencar'],
+  ['Qual catarinense lutou na Revolução Farroupilha ao lado de Giuseppe Garibaldi?', 'Anita', 'Leopoldina', 'Maria Quitéria', 'Bárbara Heliodora'],
   ['Qual revolta popular no Pará ganhou nome por causa das cabanas dos revoltosos?', 'Cabanagem', 'Balaiada', 'Sabinada', 'Praieira'],
   ['Qual revolta maranhense tem nome ligado a cestos de palha?', 'Balaiada', 'Cabanagem', 'Farroupilha', 'Sabinada'],
   ['Qual revolta de escravizados muçulmanos aconteceu em Salvador em 1835?', 'Revolta dos Malês', 'Balaiada', 'Sabinada', 'Canudos'],
@@ -126,7 +126,7 @@ QMAIS('republica', [
   ['Qual companheira de Lampião foi a primeira mulher no cangaço?', 'Maria Bonita', 'Dadá', 'Anita Garibaldi', 'Maria Quitéria'],
   ['Qual cangaceiro loiro era chamado de "Diabo Loiro"?', 'Corisco', 'Lampião', 'Antônio Silvino', 'Jesuíno Brilhante'],
   ['Como se chamavam as tropas policiais que caçavam os cangaceiros?', 'Volantes', 'Bandeirantes', 'Jagunços', 'Capitães do mato'],
-  ['Qual chapéu de couro em meia-lua era marca dos cangaceiros?', 'Chapéu de couro com abas dobradas', 'Sombrero', 'Boina', 'Cartola'],
+  ['Qual acessório de couro em forma de meia-lua era marca dos cangaceiros?', 'Chapéu', 'Gravata', 'Capa', 'Luva'],
   ['Em qual estado Lampião foi morto, na Grota de Angico, em 1938?', 'Sergipe', 'Pernambuco', 'Bahia', 'Ceará'],
   ['Em qual estado nasceu Lampião?', 'Pernambuco', 'Bahia', 'Alagoas', 'Paraíba'],
   ['Qual padre do Juazeiro do Norte deu a Lampião uma patente de "capitão"?', 'Padre Cícero', 'Frei Damião', 'Padre Anchieta', 'Padre Vieira'],

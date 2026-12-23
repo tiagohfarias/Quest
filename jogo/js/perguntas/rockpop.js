@@ -144,14 +144,14 @@ QMAIS('rockpop', [
   ['De qual cidade inglesa é o Judas Priest?', 'Birmingham', 'Londres', 'Sheffield', 'Leeds'],
   ['Qual vocalista do Judas Priest é chamado de "Metal God"?', 'Rob Halford', 'Bruce Dickinson', 'Ozzy Osbourne', 'Ronnie James Dio'],
   ['Qual álbum do Judas Priest de 1980 tem "Breaking the Law"?', 'British Steel', 'Painkiller', 'Screaming for Vengeance', 'Defenders of the Faith'],
-  ['Qual visual de couro e tachas foi popularizado no metal pelo Judas Priest?', 'Couro preto com tachas', 'Terno e gravata', 'Roupas floridas', 'Fantasias de pirata'],
+  ['Qual banda popularizou o visual de couro preto e tachas no heavy metal?', 'Judas Priest', 'Bee Gees', 'Pink Floyd', 'Genesis'],
   ['Qual movimento britânico do fim dos anos 1970 revelou Iron Maiden e Saxon?', 'NWOBHM (Nova Onda do Heavy Metal Britânico)', 'Britpop', 'Punk', 'Grunge'],
   ['Qual baixista fundou o Iron Maiden?', 'Steve Harris', 'Dave Murray', 'Nicko McBrain', 'Adrian Smith'],
   ['Qual música do Iron Maiden fala do número da besta?', 'The Number of the Beast', 'Run to the Hills', 'Hallowed Be Thy Name', 'Aces High'],
   ['Qual música do Iron Maiden fala da colonização e dos indígenas americanos?', 'Run to the Hills', 'Aces High', 'Fear of the Dark', 'Wasted Years'],
   ['Qual música do Iron Maiden é cantada pelo público no Rock in Rio 2001, sobre o medo do escuro?', 'Fear of the Dark', 'Run to the Hills', 'The Trooper', 'Powerslave'],
   ['Qual música do Iron Maiden é sobre a Carga da Brigada Ligeira na Guerra da Crimeia?', 'The Trooper', 'Aces High', 'Run to the Hills', 'Flight of Icarus'],
-  ['Qual hobby de Bruce Dickinson o leva a pilotar o avião da banda?', 'Piloto de avião', 'Paraquedismo', 'Automobilismo', 'Iatismo'],
+  ['Qual é a outra profissão de Bruce Dickinson, vocalista do Iron Maiden?', 'Piloto de avião', 'Médico', 'Arquiteto', 'Veterinário'],
   ['Como se chamava o Boeing 747 que levava o Iron Maiden em turnê?', 'Ed Force One', 'Air Maiden', 'Eddie Jet', 'Metal Wings'],
   ['Qual foi o primeiro vocalista do Iron Maiden em álbuns?', 'Paul Di\'Anno', 'Bruce Dickinson', 'Blaze Bayley', 'Rob Halford'],
   ['Em que cidade foi formado o Metallica?', 'Los Angeles', 'Nova York', 'Seattle', 'Chicago'],
@@ -236,7 +236,7 @@ QMAIS('rockpop', [
   ['Qual álbum do Nirvana tem um bebê nadando atrás de uma nota de dólar?', 'Nevermind', 'In Utero', 'Bleach', 'Unplugged'],
   ['Qual banda gravou "Creep" e "Karma Police"?', 'Radiohead', 'Coldplay', 'Muse', 'Blur'],
   ['Qual banda irlandesa de Dolores O\'Riordan gravou "Zombie"?', 'The Cranberries', 'U2', 'The Corrs', 'Sinéad O\'Connor'],
-  ['Como ficou conhecida a rivalidade Oasis x Blur nos anos 90?', 'Britpop', 'Grunge', 'New Wave', 'Emo']
+  ['Qual movimento do rock britânico teve Oasis e Blur como rivais nos anos 90?', 'Britpop', 'Grunge', 'New Wave', 'Emo']
 ]);
 
 // Veio da quest "Punk e Grunge", juntada em 22/12/2026.
@@ -331,7 +331,7 @@ QMAIS('rockpop', [
   ['Qual música do Nirvana, do Nevermind, tem um riff com efeito chorus e convida a "vir como você é"?', 'Come as You Are', 'Lithium', 'In Bloom', 'Polly'],
   ['Qual canção folk de Lead Belly o Nirvana tocou no "MTV Unplugged"?', 'Where Did You Sleep Last Night', 'The Man Who Sold the World', 'Lake of Fire', 'Plateau'],
   ['Qual música de David Bowie o Nirvana regravou no "Unplugged"?', 'The Man Who Sold the World', 'Heroes', 'Starman', 'Space Oddity'],
-  ['Qual ritmo jamaicano se misturou ao punk no "ska punk" de bandas como Rancid e Sublime?', 'Ska', 'Reggaeton', 'Calipso', 'Dancehall'],
+  ['Qual ritmo jamaicano, anterior ao reggae, bandas como Rancid misturaram ao punk?', 'Ska', 'Reggaeton', 'Calipso', 'Dancehall'],
   ['Qual gravadora punk californiana foi fundada por Brett Gurewitz, do Bad Religion?', 'Epitaph', 'Sub Pop', 'Dischord', 'SST'],
   ['Qual gravadora punk de Washington pertence a Ian MacKaye, do Minor Threat e Fugazi?', 'Dischord', 'Epitaph', 'Sub Pop', 'SST'],
   ['Qual festival itinerante americano de punk e skate surgiu em 1995?', 'Vans Warped Tour', 'Lollapalooza', 'Ozzfest', 'Coachella'],

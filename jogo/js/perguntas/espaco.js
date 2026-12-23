@@ -42,7 +42,7 @@ QMAIS('espaco', [
   ['Qual constelação é usada para achar o sul no Hemisfério Sul?', 'Cruzeiro do Sul', 'Órion', 'Ursa Maior', 'Escorpião'],
   ['Quais três estrelas alinhadas formam o "cinturão" de Órion, as Três Marias?', 'Alnitak, Alnilam e Mintaka', 'Sirius, Vega e Altair', 'Rigel, Betelgeuse e Bellatrix', 'Castor, Pólux e Procyon'],
   ['Qual estrela gigante vermelha de Órion pode explodir como supernova?', 'Betelgeuse', 'Rigel', 'Sirius', 'Polaris'],
-  ['O que vai acontecer entre a Via Láctea e Andrômeda em bilhões de anos?', 'Vão colidir e se fundir', 'Vão se afastar para sempre', 'Nada', 'Vão trocar de lugar'],
+  ['O que pode acontecer entre a Via Láctea e Andrômeda em bilhões de anos?', 'Vão colidir e se fundir', 'Vão se afastar para sempre', 'Nada', 'Vão trocar de lugar'],
   ['Que formato tem a Via Láctea?', 'Espiral barrada', 'Elíptica', 'Irregular', 'Esférica'],
   ['Qual é a idade aproximada da Terra?', '4,5 bilhões de anos', '13,8 bilhões de anos', '10 mil anos', '500 milhões de anos'],
   ['Como se chama a teoria de que o universo surgiu de uma grande expansão?', 'Big Bang', 'Big Crunch', 'Estado Estacionário', 'Multiverso'],

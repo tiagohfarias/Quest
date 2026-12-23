@@ -97,7 +97,7 @@ QMAIS('instrumentos', [
 
 // Veio da quest "Instrumentos do Mundo", juntada em 22/12/2026.
 QMAIS('instrumentos', [
-  ['Qual tambor australiano aborígene é um tubo longo de madeira?', 'Didgeridoo', 'Djembê', 'Tabla', 'Bongô'],
+  ['Qual instrumento de sopro aborígene é um tubo longo de madeira?', 'Didgeridoo', 'Djembê', 'Tabla', 'Bongô'],
   ['Qual tambor africano em forma de taça é tocado com as mãos?', 'Djembê', 'Cajón', 'Tabla', 'Timbal'],
   ['Qual caixa de madeira peruana se toca sentado em cima?', 'Cajón', 'Djembê', 'Bombo', 'Cuíca'],
   ['Qual pequeno violão havaiano tem quatro cordas?', 'Ukulele', 'Cavaquinho', 'Charango', 'Banjo'],

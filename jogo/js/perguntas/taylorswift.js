@@ -95,5 +95,5 @@ QMAIS('taylorswift', [
   ['Do que Katy Perry se vestiu no clipe em que faz as pazes com Taylor?', 'Hambúrguer', 'Unicórnio', 'Abacaxi', 'Gato'],
   ['Qual time de Travis Kelce Taylor vai ver jogar?', 'Kansas City Chiefs', 'San Francisco 49ers', 'Philadelphia Eagles', 'Dallas Cowboys'],
   ['Qual foi o primeiro single de "The Life of a Showgirl"?', 'The Fate of Ophelia', 'Opalite', 'Elizabeth Taylor', 'Father Figure'],
-  ['Qual personagem de "Hamlet" dá nome a esse single?', 'Ofélia', 'Gertrudes', 'Julieta', 'Cordélia']
+  ['Qual personagem de "Hamlet" dá nome a um single de Taylor de 2025?', 'Ofélia', 'Gertrudes', 'Julieta', 'Cordélia']
 ]);

@@ -29,7 +29,7 @@ QMAIS('italiana', [
   ['Qual molho napolitano leva azeitonas, alcaparras e anchovas?', 'Puttanesca', 'Arrabbiata', 'Bolonhesa', 'Pesto'],
   ['Qual molho de tomate é picante, com pimenta vermelha?', 'Arrabbiata', 'Pomodoro', 'Bolonhesa', 'Alfredo'],
   ['Qual molho cremoso de manteiga e parmesão ficou mais famoso nos EUA que na Itália?', 'Alfredo', 'Carbonara', 'Pesto', 'Bolonhesa'],
-  ['Qual é o nome do ragù tradicional de Bolonha?', 'Ragù alla bolognese', 'Ragù napoletano', 'Sugo finto', 'Ragù bianco'],
+  ['Qual é a base do ragù tradicional de Bolonha?', 'Carne moída', 'Frutos do mar', 'Cogumelos', 'Berinjela'],
   ['Com qual massa o ragù bolonhês é servido tradicionalmente em Bolonha?', 'Tagliatelle', 'Espaguete', 'Penne', 'Farfalle'],
   ['Quais ingredientes vão no pesto alla genovese?', 'Manjericão, pinoli, alho, parmesão, pecorino e azeite', 'Tomate, alho e orégano', 'Creme de leite e presunto', 'Salsinha e limão'],
   ['Com qual massa o pesto é tradicionalmente servido na Ligúria?', 'Trofie (ou trenette)', 'Lasanha', 'Ravioli', 'Rigatoni'],
@@ -54,9 +54,9 @@ QMAIS('italiana', [
   ['Qual sopa de legumes é a mais famosa da Itália?', 'Minestrone', 'Ribollita', 'Stracciatella', 'Zuppa inglese'],
   ['Qual bife alto toscano, de raça chianina, é assado na brasa?', 'Bistecca alla fiorentina', 'Cotoletta', 'Saltimbocca', 'Tagliata'],
   ['Qual raça bovina branca dá a bistecca alla fiorentina?', 'Chianina', 'Angus', 'Nelore', 'Wagyu'],
-  ['Qual carne empanada é típica de Milão, parecida com a milanesa?', 'Cotoletta alla milanese', 'Ossobuco', 'Saltimbocca', 'Brasato'],
+  ['Qual carne empanada e frita na manteiga leva o nome de uma cidade do norte da Itália?', 'Cotoletta alla milanese', 'Ossobuco', 'Saltimbocca', 'Brasato'],
   ['Qual porco assado inteiro, recheado com ervas, é típico do centro da Itália?', 'Porchetta', 'Cotechino', 'Zampone', 'Bresaola'],
-  ['Qual embutido grande de Bolonha deu nome à mortadela?', 'Mortadella Bologna', 'Salame Milano', 'Prosciutto di Parma', 'Speck'],
+  ['De qual cidade italiana vem a mortadela?', 'Bolonha', 'Nápoles', 'Palermo', 'Turim'],
   ['Qual presunto cru italiano mais famoso vem de Parma?', 'Prosciutto di Parma', 'Speck', 'Bresaola', 'Coppa'],
   ['Qual carne bovina curada e seca é típica da Valtellina?', 'Bresaola', 'Speck', 'Pancetta', 'Coppa'],
   ['Qual queijo azul italiano vem da Lombardia?', 'Gorgonzola', 'Taleggio', 'Fontina', 'Pecorino'],
@@ -98,7 +98,7 @@ QMAIS('italiana', [
   ['Qual uva é a principal do Chianti?', 'Sangiovese', 'Nebbiolo', 'Malbec', 'Pinot Noir'],
   ['Qual espumante italiano vem do Vêneto?', 'Prosecco', 'Champagne', 'Cava', 'Lambrusco'],
   ['Qual vinho tinto frisante é típico da Emília-Romanha?', 'Lambrusco', 'Barolo', 'Chianti', 'Brunello'],
-  ['Qual tradição italiana é o passeio de aperitivo com petiscos no fim da tarde?', 'Aperitivo', 'Siesta', 'Brunch', 'Happy hour americano'],
+  ['Qual hábito italiano reúne bebida e petiscos no fim da tarde?', 'Aperitivo', 'Siesta', 'Brunch', 'Happy hour americano'],
   ['Qual é a ordem tradicional de uma refeição italiana?', 'Antipasto, primo, secondo, dolce', 'Dolce, primo, antipasto', 'Secondo, antipasto, dolce', 'Primo, dolce, secondo'],
   ['O que é servido no "primo piatto"?', 'Massa, risoto ou sopa', 'Carne ou peixe', 'Sobremesa', 'Café'],
   ['O que é servido no "secondo piatto"?', 'Carne ou peixe', 'Massa', 'Sobremesa', 'Pão'],
@@ -123,7 +123,7 @@ QMAIS('italiana', [
 
 // Veio da quest "Massas e Macarrão", juntada em 22/12/2026.
 QMAIS('italiana', [
-  ['Como se diz o ponto da massa "firme ao dente" em italiano?', 'Al dente', 'Ben cotto', 'Molto morbido', 'Crudo'],
+  ['Qual expressão italiana indica massa cozida, mas ainda firme?', 'Al dente', 'Ben cotto', 'Molto morbido', 'Crudo'],
   ['Qual massa em forma de gravata-borboleta?', 'Farfalle', 'Penne', 'Fusilli', 'Rigatoni'],
   ['Qual massa recheada em formato de travesseirinho quadrado?', 'Ravioli', 'Capeletti', 'Nhoque', 'Lasanha'],
   ['Qual macarrão de Roma leva ovo, queijo pecorino e guanciale, sem creme?', 'Carbonara', 'Bolonhesa', 'Alfredo', 'Pesto'],

@@ -24,7 +24,7 @@ QMAIS('colonia', [
   ['Qual jesuíta liderou o primeiro grupo de missionários no Brasil?', 'Manuel da Nóbrega', 'José de Anchieta', 'Antônio Vieira', 'Inácio de Loyola'],
   ['Qual jesuíta escreveu a primeira gramática da língua tupi?', 'José de Anchieta', 'Manuel da Nóbrega', 'Antônio Vieira', 'Fernão Cardim'],
   ['Como se chamavam as aldeias organizadas pelos jesuítas para catequizar indígenas?', 'Missões (reduções)', 'Quilombos', 'Engenhos', 'Bandeiras'],
-  ['Qual conjunto de missões jesuíticas no Rio Grande do Sul é Patrimônio da Humanidade?', 'São Miguel das Missões', 'Sete Povos de Itaipu', 'Missões de Goiás', 'Reduções de Piratininga'],
+  ['Qual ruína jesuítica do Rio Grande do Sul é Patrimônio da Humanidade?', 'São Miguel das Missões', 'Sete Povos de Itaipu', 'Missões de Goiás', 'Reduções de Piratininga'],
   ['Qual jesuíta famoso pelos sermões defendia os indígenas no século XVII?', 'Padre Antônio Vieira', 'Anchieta', 'Nóbrega', 'Frei Caneca'],
   ['Qual colônia francesa foi fundada na Baía de Guanabara em 1555?', 'França Antártica', 'França Equinocial', 'Nova França', 'Guiana Francesa'],
   ['Qual militar francês liderou a França Antártica?', 'Nicolas de Villegagnon', 'Daniel de La Touche', 'Jean de Léry', 'Charles de Gaulle'],

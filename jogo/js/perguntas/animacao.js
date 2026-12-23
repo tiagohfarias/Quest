@@ -84,7 +84,7 @@ QMAIS('animacao', [
   ['Qual família de desenho vive num futuro com carros voadores?', 'Os Jetsons', 'Os Flintstones', 'Futurama', 'Os Incríveis'],
   ['Qual cachorro medroso resolve mistérios com Salsicha?', 'Scooby-Doo', 'Coragem', 'Muttley', 'Snoopy'],
   ['Qual cachorro medroso mora com Muriel e Eustácio no meio do nada?', 'Coragem', 'Scooby-Doo', 'Bidu', 'Pluto'],
-  ['Qual beagle dorme em cima da casinha e é dono de Charlie Brown?', 'Snoopy', 'Bidu', 'Odie', 'Pluto'],
+  ['Qual beagle dorme em cima da casinha e tem Charlie Brown como dono?', 'Snoopy', 'Bidu', 'Odie', 'Pluto'],
   ['Qual cientista menino tem um laboratório secreto que a irmã Dee Dee invade?', 'Dexter', 'Jimmy Neutron', 'Phineas', 'Johnny Test'],
   ['Quais são os nomes das Meninas Superpoderosas?', 'Florzinha, Lindinha e Docinho', 'Ana, Bia e Clara', 'Rosa, Azul e Verde', 'Bela, Feia e Fera'],
   ['Qual desenho tem dois irmãos que inventam algo novo a cada dia de férias?', 'Phineas e Ferb', 'Irmão do Jorel', 'Hora de Aventura', 'Gravity Falls'],

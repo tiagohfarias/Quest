@@ -130,7 +130,7 @@ QMAIS('tecnologia', [
   ['Qual combinação de teclas abria o gerenciador de tarefas no Windows antigo?', 'Ctrl + Alt + Del', 'Alt + F4', 'Ctrl + Esc', 'Shift + Tab'],
   ['De onde vem o nome do teclado QWERTY?', 'Das primeiras letras da fileira de cima', 'Do inventor', 'De uma marca', 'De uma cidade'],
   ['Qual layout de teclado é o padrão brasileiro, com a tecla Ç?', 'ABNT2', 'QWERTZ', 'AZERTY', 'Dvorak'],
-  ['Qual centro de pesquisa da Xerox inventou a interface gráfica com janelas?', 'Xerox PARC', 'Bell Labs', 'MIT Media Lab', 'IBM Research'],
+  ['Qual laboratório da Califórnia inventou a interface gráfica com janelas nos anos 70?', 'Xerox PARC', 'Bell Labs', 'MIT Media Lab', 'IBM Research'],
   ['Qual computador de 1981 da IBM popularizou o termo "PC"?', 'IBM PC', 'Apple II', 'Commodore 64', 'Macintosh'],
   ['Qual computador doméstico de 1982 é um dos mais vendidos da história?', 'Commodore 64', 'IBM PC', 'Amiga', 'ZX Spectrum'],
   ['Qual foi o primeiro computador da Apple, montado à mão em 1976?', 'Apple I', 'Macintosh', 'Lisa', 'Apple II'],

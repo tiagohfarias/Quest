@@ -70,7 +70,7 @@ QMAIS('chaves', [
   ['Quem é a sobrinha de Glória, que encanta os meninos?', 'Paty', 'Popis', 'Chiquinha', 'Malicha'],
   ['Quem é a bisavó da Chiquinha?', 'Dona Neves', 'Dona Florinda', 'Dona Edwiges', 'Dona Clotilde'],
   ['Quem interpreta a Dona Neves?', 'A mesma atriz da Chiquinha', 'A mesma da Florinda', 'A mesma da Clotilde', 'Uma convidada'],
-  ['Qual restaurante a Dona Florinda abre?', 'Restaurante da Dona Florinda', 'Cantina da Vila', 'Churros do Madruga', 'Café Girafales'],
+  ['Que tipo de negócio a Dona Florinda abre na série?', 'Restaurante', 'Padaria', 'Farmácia', 'Loja de roupas'],
   ['O que o Seu Madruga e a Dona Florinda venderam em sociedade?', 'Churros', 'Pizzas', 'Pastéis', 'Balões'],
   ['Qual festa a turma faz com "boa noite, vizinhança"?', 'O Festival da Boa Vizinhança', 'A Festa Junina', 'O Natal', 'O Carnaval'],
   ['Qual poema o Chaves recita no festival?', 'O Cão Arrependido', 'A Rosa', 'O Mar', 'O Barril'],

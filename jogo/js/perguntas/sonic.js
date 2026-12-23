@@ -71,7 +71,7 @@ QMAIS('sonic', [
   ['A que a Death Egg faz referência?', 'À Estrela da Morte', 'Ao Titanic', 'À Lua cheia', 'A um ovo de Páscoa'],
   ['Qual música toca quando o Sonic está se afogando?', 'Uma contagem tensa', 'Uma valsa', 'O tema de vitória', 'Silêncio total'],
   ['O que Sonic respira embaixo d\'água?', 'Bolhas de ar', 'Algas', 'Anéis', 'Nada'],
-  ['Qual jogo tem o gerador de fases com bola de pinball?', 'Sonic Spinball', 'Sonic R', 'Sonic Blast', 'Sonic Drift'],
+  ['Qual jogo transforma o Sonic em bola de pinball?', 'Sonic Spinball', 'Sonic R', 'Sonic Blast', 'Sonic Drift'],
   ['Qual desenho dos anos 1990 mostrava Sonic contra o Robotnik sombrio?', 'Sonic SatAM', 'Sonic X', 'Sonic Boom', 'Sonic Prime'],
   ['Em qual anime Sonic vai parar no mundo dos humanos?', 'Sonic X', 'Sonic Prime', 'Sonic Boom', 'Sonic Underground'],
   ['Qual menino é amigo de Sonic em "Sonic X"?', 'Chris', 'Tom', 'Kai', 'Danny'],

@@ -92,5 +92,5 @@ QMAIS('portugal', [
   ['Qual cantora portuguesa gravou "Uma Casa Portuguesa"?', 'Amália Rodrigues', 'Mariza', 'Dulce Pontes', 'Ana Moura'],
   ['Qual cantor venceu o Eurovision de 2017 com "Amar pelos Dois"?', 'Salvador Sobral', 'Tony Carreira', 'António Zambujo', 'Rui Veloso'],
   ['Qual fruta seca do Algarve vai em muitos doces?', 'Amêndoa', 'Castanha-do-pará', 'Pistache', 'Avelã'],
-  ['Qual castanha se come assada nas ruas no dia de São Martinho?', 'Portuguesa', 'De caju', 'Do Pará', 'De baru']
+  ['O que se come assado nas ruas no dia de São Martinho?', 'Castanha', 'Pipoca', 'Milho', 'Batata-doce']
 ]);

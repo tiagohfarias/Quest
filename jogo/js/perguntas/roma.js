@@ -85,7 +85,7 @@ QMAIS('roma', [
   ['Qual formação romana com escudos em forma de casco protegia os soldados?', 'Tartaruga (testudo)', 'Falange', 'Cunha', 'Muralha'],
   ['Qual era a espada curta típica do legionário romano?', 'Gládio', 'Cimitarra', 'Katana', 'Rapieira'],
   ['Qual era o ritual de desfile de um general vitorioso em Roma?', 'Triunfo', 'Bacanal', 'Coroação', 'Marcha'],
-  ['Qual estrutura em forma de arco celebrava vitórias em Roma?', 'Arco do triunfo', 'Aqueduto', 'Obelisco', 'Coluna'],
+  ['Qual monumento os romanos erguiam para celebrar vitórias militares?', 'Arco do triunfo', 'Aqueduto', 'Anfiteatro', 'Termas'],
   ['Qual estrada romana famosa ligava Roma a Brindisi?', 'Via Ápia', 'Via Flamínia', 'Via Aurélia', 'Via Ênia'],
   ['Qual material de construção os romanos aperfeiçoaram, usando cinza vulcânica?', 'Concreto (opus caementicium)', 'Aço', 'Vidro temperado', 'Plástico'],
   ['Qual era o centro da vida pública, política e comercial de Roma?', 'Fórum Romano', 'Coliseu', 'Panteão', 'Circo Máximo'],

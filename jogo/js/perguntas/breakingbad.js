@@ -95,5 +95,5 @@ QMAIS('breakingbad', [
 
 // Escritas em 22/12/2026.
 QMAIS('breakingbad', [
-  ['Qual cor de camisa Jesse e Walter usam no superlaboratório?', 'Macacão amarelo', 'Avental branco', 'Jaleco azul', 'Terno preto']
+  ['O que Jesse e Walter vestem no superlaboratório?', 'Macacão amarelo', 'Avental branco', 'Jaleco azul', 'Terno preto']
 ]);

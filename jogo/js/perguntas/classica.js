@@ -118,5 +118,5 @@ QMAIS('classica', [
   ['Qual ópera de Mozart tem a famosa ária da "Rainha da Noite"?', 'A Flauta Mágica', 'Don Giovanni', 'As Bodas de Fígaro', 'Così fan tutte'],
   ['Qual compositor brasileiro escreveu a ópera "O Guarani"?', 'Carlos Gomes', 'Villa-Lobos', 'Chiquinha Gonzaga', 'Ernesto Nazareth'],
   ['Qual teatro de Manaus, inaugurado em 1896, recebe ópera?', 'Teatro Amazonas', 'Theatro da Paz', 'Theatro Municipal', 'Teatro José de Alencar'],
-  ['Qual ópera de Rossini tem a abertura muito conhecida do "Fígaro, Fígaro"?', 'O Barbeiro de Sevilha', 'Guilherme Tell', 'Cinderela', 'Otelo']
+  ['De qual ópera é a ária do famoso "Fígaro, Fígaro, Fígaro"?', 'O Barbeiro de Sevilha', 'Guilherme Tell', 'Cinderela', 'Otelo']
 ]);

@@ -68,7 +68,7 @@ QMAIS('mario', [
   ['Que traje deixa Mario nadar melhor em Super Mario Bros. 3?', 'De sapo', 'De tanuki', 'De urso', 'De pinguim'],
   ['Que traje faz Mario virar estátua?', 'Tanuki', 'Sapo', 'Pinguim', 'Abelha'],
   ['Que traje faz Mario deslizar no gelo?', 'Pinguim', 'Sapo', 'Abelha', 'Gato'],
-  ['O que Mario vira com o cogumelo-abelha em Galaxy?', 'Uma abelha', 'Uma mola', 'Um fantasma', 'Uma pedra'],
+  ['Qual animal Mario vira para voar e grudar no mel em Super Mario Galaxy?', 'Abelha', 'Sapo', 'Gato', 'Pinguim'],
   ['Em que animal Mario se transforma em Super Mario Bros. Wonder?', 'Elefante', 'Hipopótamo', 'Tamanduá', 'Mamute'],
   ['Quantas estrelas há em Super Mario 64?', '120', '100', '150', '70'],
   ['O que o coelho Mips guarda em Super Mario 64?', 'Uma estrela', 'Uma moeda azul', 'Um boné', 'Uma chave'],

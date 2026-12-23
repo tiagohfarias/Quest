@@ -58,7 +58,7 @@ QMAIS('zelda', [
 // Escritas em 22/12/2026.
 QMAIS('zelda', [
   ['Quem rouba a Máscara de Majora no começo do jogo?', 'Skull Kid', 'Vaati', 'Zant', 'Ghirahim'],
-  ['Qual inimigo de um olho só atira pedras pela boca e parece um polvo?', 'Octorok', 'Moblin', 'Keese', 'Stalfos'],
+  ['Qual inimigo parece um polvo e atira pedras pela boca?', 'Octorok', 'Moblin', 'Keese', 'Stalfos'],
   ['Como se chamam os morcegos inimigos de Zelda?', 'Keese', 'Octorok', 'Tektite', 'Gibdo'],
   ['Como se chamam os guerreiros esqueletos de Zelda?', 'Stalfos', 'Moblins', 'Darknuts', 'Lynels'],
   ['Qual inimigo tem corpo de leão e centauro e é muito forte?', 'Lynel', 'Hinox', 'Moblin', 'Bokoblin'],
