@@ -60,7 +60,7 @@ QMAIS('piratashist', [
   ['Qual instrumento mostra o norte no mar?', 'Bússola', 'Luneta', 'Barômetro', 'Relógio de areia'],
   ['Qual objeto ajuda a ver longe no mar?', 'Luneta', 'Bússola', 'Sextante', 'Ampulheta'],
   ['Qual instrumento mede a altura dos astros?', 'Sextante', 'Luneta', 'Bússola', 'Sino'],
-  ['Com que velocidade se mede um navio?', 'Nós', 'Metros', 'Quilos', 'Graus'],
+  ['Em qual unidade se mede a velocidade de um navio?', 'Nós', 'Metros', 'Quilos', 'Graus'],
   ['Qual moeda de prata espanhola os piratas mais roubavam?', 'Peça de oito', 'Libra', 'Franco', 'Rublo'],
   ['Quais navios espanhóis levavam prata da América?', 'Galeões', 'Drakkars', 'Jangadas', 'Trirremes'],
   ['Qual corsário galês atacou o Panamá em 1671?', 'Henry Morgan', 'Barba Negra', 'Kidd', 'Black Bart'],

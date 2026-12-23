@@ -42,7 +42,7 @@ QMAIS('fisica', [
   ['Quem descobriu o elétron, em 1897?', 'J. J. Thomson', 'Rutherford', 'Bohr', 'Chadwick'],
   ['Quem descobriu o nêutron, em 1932?', 'James Chadwick', 'Rutherford', 'Fermi', 'Bohr'],
   ['Qual princípio de Heisenberg diz que não se pode saber posição e velocidade com precisão total?', 'Princípio da incerteza', 'Princípio da exclusão', 'Princípio de Pascal', 'Princípio da relatividade'],
-  ['Qual experimento mental de Schrödinger tem um gato vivo e morto ao mesmo tempo?', 'Gato de Schrödinger', 'Demônio de Maxwell', 'Paradoxo dos gêmeos', 'Navio de Teseu'],
+  ['Qual animal aparece no famoso experimento mental de Schrödinger?', 'Gato', 'Cachorro', 'Rato', 'Coelho'],
   ['Qual físico alemão é o pai da física quântica, com a constante h?', 'Max Planck', 'Einstein', 'Heisenberg', 'Schrödinger'],
   ['Qual partícula transmite a luz?', 'Fóton', 'Elétron', 'Glúon', 'Neutrino'],
   ['Qual partícula foi confirmada no LHC em 2012, chamada de "partícula de Deus"?', 'Bóson de Higgs', 'Quark top', 'Neutrino', 'Gráviton'],

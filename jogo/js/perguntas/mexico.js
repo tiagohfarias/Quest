@@ -55,7 +55,7 @@ QMAIS('mexico', [
   ['Qual cidade maia fica de frente para o mar do Caribe?', 'Tulum', 'Palenque', 'Teotihuacán', 'Monte Albán'],
   ['Qual sombra aparece na pirâmide de Chichén Itzá no equinócio?', 'Uma serpente', 'Uma águia', 'Um jaguar', 'Um sol'],
   ['Qual povo mexicano antigo fez cabeças gigantes de pedra?', 'Olmecas', 'Astecas', 'Toltecas', 'Zapotecas'],
-  ['Qual esporte com bola de borracha os maias jogavam?', 'Jogo de bola mesoamericano', 'Críquete', 'Hóquei', 'Polo'],
+  ['Com qual parte do corpo os maias mais batiam na bola em seu jogo sagrado?', 'Quadril', 'Pé', 'Mão', 'Cabeça'],
   ['Qual grão os astecas usavam como dinheiro?', 'Cacau', 'Milho', 'Feijão', 'Café'],
   ['Qual calendário fez gente temer o fim do mundo em 2012?', 'O maia', 'O asteca', 'O gregoriano', 'O inca'],
   ['Quem traduziu para Cortés e é figura polêmica?', 'Malinche', 'Frida', 'Adelita', 'Sor Juana'],

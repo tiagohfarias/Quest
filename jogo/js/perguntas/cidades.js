@@ -121,7 +121,7 @@ QMAIS('cidades', [
   ['Qual ponte de Londres abre para os navios passarem?', 'Tower Bridge', 'London Bridge', 'Millennium Bridge', 'Westminster Bridge'],
   ['Qual fortaleza guarda as Joias da Coroa?', 'Torre de Londres', 'Buckingham', 'Westminster', 'Windsor'],
   ['Qual igreja histórica é palco das coroações britânicas?', 'Abadia de Westminster', 'Catedral de São Paulo', 'Catedral de Canterbury', 'St. Martin'],
-  ['Qual meridiano passa pelo bairro de Greenwich?', 'Meridiano de Greenwich', 'Equador', 'Trópico de Câncer', 'Linha de Data'],
+  ['Qual linha imaginária, marco zero dos fusos horários, passa por um bairro de Londres?', 'Meridiano de Greenwich', 'Equador', 'Trópico de Câncer', 'Linha de Data'],
   ['Qual estação de trem tem a "Plataforma 9¾" para fãs de Harry Potter?', 'King\'s Cross', 'Victoria', 'Paddington', 'Waterloo'],
   ['Qual ursinho de chapéu vermelho tem nome de estação londrina?', 'Paddington', 'Pooh', 'Rupert', 'Fozzie']
 ]);

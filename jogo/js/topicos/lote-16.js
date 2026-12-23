@@ -44,9 +44,9 @@ QTOPICOS([
   ] },
   { id: 'signos', name: 'Signos e Astrologia', cat: 'vida', color: '#7A4FA0', icon: 'star', titles: ['Curioso', 'Leitor de Horóscopo', 'Mapa Astral', 'Astrólogo', 'Místico', 'Senhor dos Astros'], q: [
     ['Quantos signos tem o zodíaco ocidental?', '12', '10', '13', '7'],
-    ['Qual signo é representado por um leão?', 'Leão', 'Áries', 'Touro', 'Sagitário'],
+    ['De qual signo é quem nasce em 15 de novembro?', 'Escorpião', 'Libra', 'Sagitário', 'Virgem'],
     ['Qual signo é representado por uma balança?', 'Libra', 'Virgem', 'Aquário', 'Gêmeos'],
-    ['Qual signo é representado por gêmeos?', 'Gêmeos', 'Peixes', 'Câncer', 'Libra'],
+    ['Qual signo é representado pelos irmãos Castor e Pólux?', 'Gêmeos', 'Peixes', 'Câncer', 'Libra'],
     ['Qual signo é representado por um caranguejo?', 'Câncer', 'Escorpião', 'Peixes', 'Capricórnio'],
     ['Quais são os quatro elementos da astrologia?', 'Fogo, terra, ar e água', 'Sol, lua, terra e mar', 'Madeira, metal, fogo e água', 'Luz, sombra, céu e terra'],
     ['Qual signo é representado por um arqueiro meio cavalo?', 'Sagitário', 'Áries', 'Capricórnio', 'Leão'],

@@ -21,7 +21,7 @@ QMAIS('series', [
   ['Em "Friends", com quem Chandler se casa?', 'Monica', 'Rachel', 'Phoebe', 'Janice'],
   ['Em "The Office", qual é o nome do gerente regional interpretado por Steve Carell?', 'Michael Scott', 'Dwight Schrute', 'Jim Halpert', 'Andy Bernard'],
   ['Em "The Office", qual personagem cultiva beterrabas?', 'Dwight', 'Jim', 'Kevin', 'Creed'],
-  ['Em "The Big Bang Theory", qual é o lugar fixo de Sheldon no sofá?', 'A ponta esquerda', 'O meio', 'A ponta direita', 'O chão'],
+  ['Em qual andar moram Sheldon e Leonard em "The Big Bang Theory"?', 'Quarto', 'Primeiro', 'Segundo', 'Décimo'],
   ['Em "The Big Bang Theory", qual é a palavra que Sheldon diz após uma pegadinha?', 'Bazinga', 'Gotcha', 'Pegadinha', 'Booyah'],
   ['Qual série derivada conta a infância de Sheldon Cooper?', 'Young Sheldon', 'Little Sheldon', 'Sheldon Jr.', 'Sheldon Kids'],
   ['Em "Os Simpsons", qual é a cidade onde a família vive?', 'Springfield', 'Shelbyville', 'Quahog', 'South Park'],
@@ -85,9 +85,9 @@ QMAIS('series', [
   ['Qual série brasileira da Netflix mostra uma escrivã que investiga abusos e crimes?', 'Bom Dia, Verônica', 'Irmandade', 'Sintonia', 'O Escolhido'],
   ['Qual série brasileira da Netflix reconstitui o furto ao Banco Central de Fortaleza em 2005?', 'Assalto ao Banco Central', 'La Casa de Papel', 'Irmandade', 'DNA do Crime'],
   ['Qual série brasileira da Netflix mostra uma advogada que se infiltra numa facção para salvar o irmão?', 'Irmandade', 'Sintonia', 'Cidade Invisível', 'Bom Dia, Verônica'],
-  ['Qual série brasileira da Globo mostra crianças órfãs num internato e virou sucesso infantil?', 'Chiquititas', 'Carrossel', 'Cúmplices de um Resgate', 'Malhação'],
+  ['Qual novela do SBT se passa num orfanato e virou sucesso entre as crianças?', 'Chiquititas', 'Carrossel', 'Cúmplices de um Resgate', 'Malhação'],
   ['Qual série teen da Globo durou de 1995 a 2020?', 'Malhação', 'Rebelde', 'Confissões de Adolescente', 'Sandy & Junior'],
-  ['Qual série brasileira dos anos 90 tinha os irmãos cantores Sandy e Junior?', 'Sandy & Junior', 'Malhação', 'Chiquititas', 'Castelo Rá-Tim-Bum'],
+  ['Em qual emissora passava o seriado "Sandy & Junior"?', 'Globo', 'SBT', 'Record', 'Band'],
   ['Qual série da Globo mostra a família de Lineu e Nenê?', 'A Grande Família', 'Os Normais', 'Sai de Baixo', 'Toma Lá, Dá Cá'],
   ['Qual série da Globo tinha o casal Rui e Vani, interpretados por Luiz Fernando Guimarães e Fernanda Torres?', 'Os Normais', 'A Grande Família', 'Sai de Baixo', 'Tapas & Beijos'],
   ['Qual programa humorístico tinha Caco Antibes e o bordão "Eu tenho horror a pobre"?', 'Sai de Baixo', 'Os Normais', 'Zorra Total', 'A Praça É Nossa'],
@@ -137,7 +137,7 @@ QMAIS('series', [
   ['Round 6: quanto dinheiro o vencedor da primeira temporada leva, em wons?', '45,6 bilhões', '1 milhão', '100 milhões', '1 trilhão'],
   ['Em qual plataforma Round 6 foi lançada em 2021?', 'Netflix', 'Disney+', 'Prime Video', 'HBO'],
   ['Qual ator de Round 6 ganhou o Emmy de melhor ator em série dramática?', 'Lee Jung-jae', 'Park Hae-soo', 'Gong Yoo', 'Lee Byung-hun'],
-  ['Round 6: qual jogo com bolinhas de gude deixou o público em lágrimas?', 'O episódio "Gganbu"', 'O cabo de guerra', 'A ponte de vidro', 'O dalgona'],
+  ['Qual episódio de "Round 6", com bolinhas de gude, deixou o público em lágrimas?', 'Gganbu', 'Inferno', 'Front Man', 'VIPs'],
   ['Round 6: em que ano saiu a terceira e última temporada?', '2025', '2023', '2022', '2027']
 ]);
 
@@ -200,7 +200,7 @@ QMAIS('series', [
   ['Qual série derivada conta a juventude da Rainha Charlotte?', 'Rainha Charlotte: Uma História Bridgerton', 'A Rainha Branca', 'Victoria', 'The Great'],
   ['Que tipo de música toca nos bailes de Bridgerton?', 'Sucessos pop em versão de cordas', 'Rock pesado', 'Sertanejo', 'Funk'],
   ['Qual atriz de "Orgulho e Preconceito" (2005) fez Elizabeth Bennet?', 'Keira Knightley', 'Emma Watson', 'Anne Hathaway', 'Kate Winslet'],
-  ['Qual baile é o evento principal da "temporada" das debutantes?', 'Os bailes da temporada social', 'O carnaval', 'A festa junina', 'O Halloween']
+  ['Para que serviam os bailes da temporada em "Bridgerton"?', 'Arranjar casamentos', 'Eleger políticos', 'Escolher a rainha', 'Treinar soldados']
 ]);
 
 // Veio da quest "Peaky Blinders e Séries de Gângster", juntada em 22/12/2026.

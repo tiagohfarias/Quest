@@ -25,7 +25,7 @@ QTOPICOS([
     ['Quem escreveu "Pinóquio"?', 'Carlo Collodi', 'Gianni Rodari', 'Italo Calvino', 'Hans Andersen'],
     ['Qual princesa dorme por cem anos após se picar num fuso?', 'Bela Adormecida', 'Rapunzel', 'Branca de Neve', 'Cinderela'],
     ['Quem joga as tranças da torre para o príncipe subir?', 'Rapunzel', 'Bela', 'Ariel', 'Gretel'],
-    ['Qual patinho é rejeitado por ser feio e vira um cisne?', 'O Patinho Feio', 'Pato Donald', 'Pequeno Polegar', 'Patinho Dourado'],
+    ['Que ave o Patinho Feio descobre ser no fim da história?', 'Um cisne', 'Um pato', 'Um ganso', 'Uma águia'],
     ['De que é feita a casa da bruxa em "João e Maria"?', 'Doces', 'Pedra', 'Palha', 'Gelo']
   ] },
   { id: 'shakespeare', name: 'Shakespeare', cat: 'letras', color: '#7A2E3A', icon: 'mask-happy', titles: ['Plateia do Globe', 'Ator Amador', 'Dramaturgo', 'Bardo', 'Cisne de Avon', 'Ser ou Não Ser'], q: [
@@ -43,7 +43,7 @@ QTOPICOS([
     ['Em que ano Shakespeare morreu?', '1616', '1564', '1700', '1588']
   ] },
   { id: 'livrosjovens', name: 'Sagas Juvenis', cat: 'letras', color: '#3E7AB5', icon: 'book-open', titles: ['Leitor Iniciante', 'Maratonista de Livros', 'Fã de Saga', 'Booktuber', 'Colecionador', 'Lenda da Leitura'], q: [
-    ['Qual saga tem o semideus Percy, filho de Poseidon?', 'Percy Jackson', 'As Crônicas de Nárnia', 'Eragon', 'Artemis Fowl'],
+    ['Qual saga de Rick Riordan tem um semideus filho de Poseidon?', 'Percy Jackson', 'As Crônicas de Nárnia', 'Eragon', 'Artemis Fowl'],
     ['Qual saga de vampiros tem Bella e Edward?', 'Crepúsculo', 'Diários do Vampiro', 'Entrevista com o Vampiro', 'Fallen'],
     ['Em "As Crônicas de Nárnia", por qual móvel as crianças chegam a Nárnia?', 'Um guarda-roupa', 'Um espelho', 'Uma porta', 'Uma cama'],
     ['Qual leão é o rei de Nárnia?', 'Aslam', 'Mufasa', 'Simba', 'Leo'],

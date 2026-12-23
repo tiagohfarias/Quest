@@ -23,7 +23,7 @@ QMAIS('animaisbr', [
   ['Qual ave grande cava o ninho no chão e é parente do avestruz?', 'Ema', 'Seriema', 'Tuiuiú', 'Mutum'],
   ['Na ema, quem choca os ovos?', 'O macho', 'A fêmea', 'Os dois revezando sempre', 'Nenhum'],
   ['Qual ave grande e preta da Amazônia e da Mata Atlântica é muito caçada?', 'Mutum', 'Jacu', 'Inhambu', 'Seriema'],
-  ['Qual pássaro preto e amarelo canta muito e é popular em gaiolas, o "pássaro-preto"?', 'Graúna', 'Canário-da-terra', 'Tiziu', 'Sanhaço'],
+  ['Qual pássaro de penas todas pretas e canto forte é chamado de "pássaro-preto"?', 'Graúna', 'Canário-da-terra', 'Tiziu', 'Sanhaço'],
   ['Qual pássaro amarelo brasileiro é muito capturado ilegalmente para brigas?', 'Canário-da-terra', 'Sabiá', 'Bem-te-vi', 'Beija-flor'],
   ['Qual lei proíbe a captura e o comércio de animais silvestres no Brasil?', 'Lei de Crimes Ambientais', 'Lei Áurea', 'Lei Maria da Penha', 'Lei do Inquilinato'],
   ['Qual órgão federal fiscaliza o tráfico de animais silvestres?', 'Ibama', 'Anvisa', 'Anatel', 'IBGE'],
@@ -37,7 +37,7 @@ QMAIS('animaisbr', [
   ['Qual tamanduá pequeno vive em árvores e tem "colete" preto?', 'Tamanduá-mirim', 'Tamanduá-bandeira', 'Tamanduaí', 'Preguiça'],
   ['Qual preguiça tem três dedos e "sorriso" no rosto?', 'Preguiça-de-três-dedos (bentinho)', 'Preguiça-de-dois-dedos', 'Bicho-preguiça-gigante', 'Tamanduá'],
   ['Por que a preguiça é tão lenta?', 'Tem metabolismo muito baixo, comendo folhas pouco nutritivas', 'Por preguiça de verdade', 'Por doença', 'Por causa do frio'],
-  ['Qual cor esverdeada aparece no pelo da preguiça?', 'Algas que crescem no pelo', 'Tinta natural', 'Mofo venenoso', 'Pólen'],
+  ['O que deixa o pelo da preguiça esverdeado?', 'Algas que crescem no pelo', 'Tinta natural', 'Mofo venenoso', 'Pólen'],
   ['Qual marsupial brasileiro carrega filhotes numa bolsa e solta cheiro forte?', 'Gambá (saruê)', 'Cuíca', 'Canguru', 'Coala'],
   ['O gambá é imune a qual tipo de veneno?', 'Veneno de cobras como jararaca', 'Veneno de abelha', 'Nenhum', 'Picada de mosquito'],
   ['Qual cachorro selvagem brasileiro de pelo avermelhado e pernas longas come frutas?', 'Lobo-guará', 'Cachorro-do-mato', 'Raposa-do-campo', 'Cachorro-vinagre'],
@@ -66,7 +66,7 @@ QMAIS('animaisbr', [
   ['Qual tartaruga de água doce é a maior da Amazônia?', 'Tartaruga-da-amazônia', 'Tracajá', 'Jabuti', 'Cágado'],
   ['Qual quelônio terrestre brasileiro tem casco alto e manchas amarelas ou vermelhas?', 'Jabuti', 'Tracajá', 'Cágado', 'Tartaruga-verde'],
   ['Qual jacaré é o maior do Brasil, preto, da Amazônia?', 'Jacaré-açu', 'Jacaré-do-pantanal', 'Jacaré-de-papo-amarelo', 'Jacaré-coroa'],
-  ['Qual jacaré do Sudeste e Sul tem o pescoço amarelado?', 'Jacaré-de-papo-amarelo', 'Jacaré-açu', 'Jacaré-do-pantanal', 'Crocodilo'],
+  ['Qual jacaré é típico da Mata Atlântica, no Sudeste e no Sul?', 'Jacaré-de-papo-amarelo', 'Jacaré-açu', 'Jacaré-do-pantanal', 'Crocodilo'],
   ['Qual é a maior cobra do Brasil, que vive em rios e pântanos?', 'Sucuri (anaconda)', 'Jiboia', 'Jararaca', 'Cascavel'],
   ['Qual cobra brasileira sem veneno é muito usada como animal de estimação?', 'Jiboia', 'Jararaca', 'Coral', 'Cascavel'],
   ['Qual cobra peçonhenta causa a maioria dos acidentes no Brasil?', 'Jararaca', 'Cascavel', 'Coral', 'Surucucu'],
@@ -84,7 +84,7 @@ QMAIS('animaisbr', [
   ['Qual peixe dos rios brasileiros sobe correntezas na piracema e é muito pescado no Sul e Sudeste?', 'Dourado', 'Tilápia', 'Carpa', 'Salmão'],
   ['O que é a piracema?', 'A subida dos peixes rio acima para desovar', 'Uma doença dos peixes', 'Uma festa de pescadores', 'Uma rede de pesca'],
   ['Qual inseto brasileiro produz mel e não tem ferrão?', 'Abelha jataí (abelhas sem ferrão)', 'Abelha africanizada', 'Vespa', 'Marimbondo'],
-  ['Qual borboleta azul brilhante vive nas florestas brasileiras?', 'Morfo-azul', 'Monarca', 'Borboleta-coruja', 'Borboleta-88'],
+  ['Qual borboleta de asas com brilho metálico vive nas florestas brasileiras?', 'Morfo-azul', 'Monarca', 'Borboleta-coruja', 'Borboleta-88'],
   ['Qual borboleta brasileira tem um "88" desenhado nas asas?', 'Borboleta-88', 'Morfo-azul', 'Monarca', 'Borboleta-coruja'],
   ['Qual aranha grande e peluda é comum no Brasil e tem pelos urticantes?', 'Caranguejeira', 'Viúva-negra', 'Armadeira', 'Aranha-marrom'],
   ['Qual formiga brasileira cultiva fungos com pedaços de folhas?', 'Saúva (cortadeira)', 'Formiga-de-fogo', 'Formiga-bala', 'Formiga-carpinteira'],
@@ -94,7 +94,7 @@ QMAIS('animaisbr', [
   ['Qual caranguejo azulado de terra é muito ameaçado e saboroso no Nordeste?', 'Guaiamum', 'Uçá', 'Siri', 'Aratu'],
   ['Qual animal marinho é o símbolo do Projeto Tamar?', 'Tartaruga marinha', 'Golfinho', 'Baleia', 'Peixe-boi'],
   ['Qual pinguim aparece às vezes no litoral sul do Brasil no inverno?', 'Pinguim-de-magalhães', 'Pinguim-imperador', 'Pinguim-rei', 'Pinguim-de-galápagos'],
-  ['Qual lobo-marinho visita as praias do Rio Grande do Sul?', 'Lobo-marinho-sul-americano', 'Morsa', 'Foca-leopardo', 'Elefante-marinho']
+  ['Qual mamífero marinho descansa nos molhes e praias do Rio Grande do Sul?', 'Lobo-marinho', 'Morsa', 'Narval', 'Urso-polar']
 ]);
 
 // Veio da quest "Pantanal e Cerrado", juntada em 22/12/2026.

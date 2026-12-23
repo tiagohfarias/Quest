@@ -92,7 +92,7 @@ QMAIS('egito', [
   ['Qual povo da Núbia governou o Egito como a 25ª dinastia, os "faraós negros"?', 'Cuxitas (reino de Kush)', 'Hicsos', 'Líbios', 'Persas'],
   ['Qual conquistador macedônio dominou o Egito em 332 a.C.?', 'Alexandre, o Grande', 'Júlio César', 'Ciro', 'Dario'],
   ['Qual dinastia grega governou o Egito após Alexandre?', 'Ptolemaica', 'Selêucida', 'Antigônida', 'Aquemênida'],
-  ['Qual maravilha do mundo antigo ficava em Alexandria?', 'O Farol de Alexandria', 'O Colosso de Rodes', 'Os Jardins da Babilônia', 'O Mausoléu'],
+  ['Qual maravilha do mundo antigo guiava os navios no litoral do Egito?', 'O Farol de Alexandria', 'O Colosso de Rodes', 'Os Jardins da Babilônia', 'O Mausoléu'],
   ['Qual ilha abriga o templo de Ísis, também resgatado de uma represa?', 'Philae', 'Elefantina', 'Creta', 'Chipre'],
   ['Como morreu Cleópatra, segundo a tradição?', 'Picada de uma serpente (áspide)', 'Envenenada por Otávio', 'Em batalha', 'De velhice'],
   ['Qual batalha naval de 31 a.C. derrotou Marco Antônio e Cleópatra?', 'Batalha de Áccio', 'Batalha de Salamina', 'Batalha de Kadesh', 'Batalha do Nilo'],
@@ -111,7 +111,7 @@ QMAIS('egito', [
   ['Qual foi a última faraó do Egito, aliada de Júlio César e Marco Antônio?', 'Cleópatra VII', 'Nefertiti', 'Hatshepsut', 'Berenice'],
   ['Em qual vale ficam as tumbas de muitos faraós do Novo Império?', 'Vale dos Reis', 'Vale do Nilo', 'Vale da Lua', 'Vale das Pirâmides'],
   ['O que se guardava nos vasos canópicos das múmias?', 'Os órgãos internos', 'Ouro', 'Comida', 'Cartas'],
-  ['Qual "maldição" ficou famosa após a abertura da tumba de Tutancâmon?', 'A maldição do faraó', 'A maldição da múmia azul', 'A maldição do Nilo', 'A maldição de Rá']
+  ['Quem morreu meses após a abertura da tumba de Tutancâmon, alimentando a lenda da maldição?', 'Lorde Carnarvon', 'Howard Carter', 'Napoleão', 'Champollion']
 ]);
 
 // Veio da quest "Mitologia Egípcia", juntada em 22/12/2026.

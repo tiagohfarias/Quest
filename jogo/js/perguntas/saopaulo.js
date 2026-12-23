@@ -32,7 +32,7 @@ QMAIS('saopaulo', [
   ['Qual dia é "o dia da pizza" em São Paulo?', '10 de julho', '25 de janeiro', '1º de maio', '12 de outubro'],
   ['Qual parque da zona sul tem o Planetário e o Museu Afro?', 'Ibirapuera', 'Villa-Lobos', 'Aclimação', 'Carmo'],
   ['Qual monumento de Brecheret é chamado de "Empurra-Empurra"?', 'Monumento às Bandeiras', 'Obelisco', 'Monumento à Independência', 'Borba Gato'],
-  ['Qual animal estampa o Instituto Butantan e seu serpentário?', 'Cobra', 'Aranha-gigante', 'Jacaré', 'Onça'],
+  ['Qual animal é a grande atração do Instituto Butantan?', 'Cobra', 'Aranha-gigante', 'Jacaré', 'Onça'],
   ['Qual aeroporto internacional atende São Paulo, na Grande SP?', 'Guarulhos', 'Galeão', 'Confins', 'Viracopos'],
   ['Qual aeroporto fica dentro da cidade de São Paulo, na zona sul?', 'Congonhas', 'Santos Dumont', 'Pampulha', 'Viracopos'],
   ['Qual rio dá nome à outra marginal, além do Tietê?', 'Pinheiros', 'Tamanduateí', 'Anhangabaú', 'Paraíba'],

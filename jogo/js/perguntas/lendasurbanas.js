@@ -3,7 +3,7 @@
 // Veio da quest "Mistérios do Mundo", juntada em 22/12/2026.
 QMAIS('lendasurbanas', [
   ['Qual aviadora americana desapareceu sobre o Pacífico em 1937?', 'Amelia Earhart', 'Bessie Coleman', 'Anne Morrow', 'Jacqueline Cochran'],
-  ['Quais desenhos gigantes no deserto peruano só são vistos do alto?', 'Linhas de Nazca', 'Moais', 'Stonehenge', 'Petróglifos'],
+  ['Quais desenhos gigantes no deserto peruano são mais bem vistos do alto?', 'Linhas de Nazca', 'Moais', 'Stonehenge', 'Petróglifos'],
   ['Qual monumento inglês de pedras em círculo tem origem misteriosa?', 'Stonehenge', 'Carnac', 'Avebury', 'Newgrange'],
   ['Qual exército de estátuas de barro foi encontrado na China em 1974?', 'Guerreiros de Terracota', 'Moais', 'Colosso de Rodes', 'Budas de Bamiyan'],
   ['Qual lago escocês teria um monstro chamado Nessie?', 'Lago Ness', 'Lago Lomond', 'Lago Katrine', 'Lago Tay'],
@@ -42,7 +42,7 @@ QMAIS('lendasurbanas', [
   ['O que faria a mulher de branco nas estradas?', 'Pedir carona e sumir', 'Vender flores', 'Consertar carros', 'Cantar ópera'],
   ['Qual lenda fala de um palhaço em uma van que roubava crianças?', 'Palhaço da Kombi', 'Palhaço do circo', 'Palhaço Bozo', 'Palhaço do parque'],
   ['Qual animal viveria nos esgotos de Nova York, segundo a lenda?', 'Jacaré', 'Tigre', 'Cobra marinha', 'Tubarão'],
-  ['Qual mito diz que não se pode misturar com leite?', 'Manga', 'Banana', 'Maçã', 'Morango'],
+  ['Qual fruta, segundo o mito, não se pode misturar com leite?', 'Manga', 'Banana', 'Maçã', 'Morango'],
   ['Por que surgiu o mito da manga com leite no Brasil?', 'Para afastar escravizados do leite', 'Por causa de um remédio', 'Por uma lei', 'Por causa de um filme'],
   ['Qual lenda japonesa pergunta "eu sou bonita?" com a boca cortada?', 'Kuchisake-onna', 'Hanako-san', 'Sadako', 'Teke Teke'],
   ['Qual fantasma japonesa vive no banheiro da escola?', 'Hanako-san', 'Kuchisake-onna', 'Oiwa', 'Yuki-onna'],
@@ -56,7 +56,7 @@ QMAIS('lendasurbanas', [
   ['O que se escuta sobre as "13 almas" do Edifício Joelma?', 'Que atendem pedidos', 'Que cobram dívidas', 'Que dançam', 'Que voltam no Natal'],
   ['Qual lenda diz que um disco voador caiu nos EUA e foi escondido?', 'Caso Roswell', 'Projeto Apollo', 'Caso Watergate', 'Dia D'],
   ['O que o governo americano disse que caiu em Roswell?', 'Um balão', 'Um avião russo', 'Um meteoro', 'Um satélite'],
-  ['Qual mancha na foto do lago Ness era uma fraude famosa?', 'A Foto do Cirurgião', 'A Foto do Turista', 'A Foto do Pescador', 'A Foto da Rainha'],
+  ['Como ficou conhecida a foto falsa mais famosa do monstro do lago Ness?', 'A Foto do Cirurgião', 'A Foto do Turista', 'A Foto do Pescador', 'A Foto da Rainha'],
   ['Quem estaria congelado para voltar no futuro, segundo um mito?', 'Walt Disney', 'Charlie Chaplin', 'Albert Einstein', 'James Dean'],
   ['Quem os fãs dizem que "não morreu"?', 'Elvis Presley', 'Frank Sinatra', 'Ray Charles', 'Nat King Cole'],
   ['Qual cantora teria sido trocada por uma sósia chamada Melissa?', 'Avril Lavigne', 'Britney Spears', 'Shakira', 'Pink']

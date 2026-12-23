@@ -62,7 +62,7 @@ QMAIS('superherois', [
   ['Qual animal é Rocket, dos Guardiões da Galáxia?', 'Guaxinim', 'Raposa', 'Esquilo', 'Furão'],
   ['Quantas Joias do Infinito existem?', '6', '5', '7', '4'],
   ['Qual objeto Thanos usa para reunir as Joias do Infinito?', 'Manopla do Infinito', 'Tesseract', 'Mjölnir', 'Cetro'],
-  ['Qual é o martelo de Thor que substituiu o Mjölnir em "Guerra Infinita"?', 'Rompe-Tormentas', 'Gungnir', 'Jarnbjorn', 'Stormbringer'],
+  ['Qual arma de Thor substituiu o Mjölnir em "Guerra Infinita"?', 'Rompe-Tormentas', 'Gungnir', 'Jarnbjorn', 'Stormbringer'],
   ['Qual equipe da Marvel tem Senhor Fantástico, Mulher Invisível, Tocha Humana e Coisa?', 'Quarteto Fantástico', 'X-Men', 'Vingadores', 'Inumanos'],
   ['Qual é o grande vilão do Quarteto Fantástico, com máscara de metal?', 'Doutor Destino', 'Galactus', 'Magneto', 'Doutor Octopus'],
   ['Qual devorador de planetas é anunciado pelo Surfista Prateado?', 'Galactus', 'Thanos', 'Ego', 'Darkseid'],

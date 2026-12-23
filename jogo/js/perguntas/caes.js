@@ -81,7 +81,7 @@ QMAIS('caes', [
   ['Qual constelação é chamada de "Cão Maior" e contém a estrela Sírius?', 'Canis Major', 'Ursa Maior', 'Órion', 'Lupus'],
   ['Qual estrela, a mais brilhante do céu noturno, é chamada de "estrela do cão"?', 'Sírius', 'Vega', 'Polaris', 'Betelgeuse'],
   ['Qual período quente do ano recebeu o nome em inglês de "dias do cão" por causa de Sírius?', 'Canícula (dog days)', 'Primavera', 'Inverno', 'Monção'],
-  ['Qual cão terra-nova de Edimburgo ficou 14 anos junto ao túmulo do dono?', 'Greyfriars Bobby', 'Hachiko', 'Balto', 'Laika'],
+  ['Qual cãozinho terrier ficou 14 anos junto ao túmulo do dono em Edimburgo?', 'Greyfriars Bobby', 'Hachiko', 'Balto', 'Laika'],
   ['Qual husky liderou a entrega de remédios contra difteria no Alasca, em 1925?', 'Balto (com Togo)', 'Hachiko', 'Laika', 'Bobby'],
   ['Quais duas cadelas soviéticas foram ao espaço e voltaram vivas, em 1960?', 'Belka e Strelka', 'Laika e Belka', 'Strelka e Laika', 'Mushka e Laika'],
   ['Qual esporte canino tem obstáculos, túneis e rampas?', 'Agility', 'Mushing', 'Canicross', 'Dog dancing'],

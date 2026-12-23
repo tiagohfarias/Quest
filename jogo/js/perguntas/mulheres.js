@@ -44,7 +44,7 @@ QMAIS('mulheres', [
   ['Qual escritora criou "Frankenstein" aos 20 anos?', 'Mary Shelley', 'Jane Austen', 'Emily Brontë', 'Virginia Woolf'],
   ['Qual escritora é a romancista mais vendida de todos os tempos, segundo o Guinness?', 'Agatha Christie', 'J.K. Rowling', 'Danielle Steel', 'Jane Austen'],
   ['Qual escritora americana negra ganhou o Nobel de Literatura em 1993?', 'Toni Morrison', 'Maya Angelou', 'Alice Walker', 'Zora Neale Hurston'],
-  ['Qual escritora brasileira favelada escreveu "Quarto de Despejo"?', 'Carolina Maria de Jesus', 'Conceição Evaristo', 'Clarice Lispector', 'Cora Coralina'],
+  ['Qual escritora, moradora da favela do Canindé, escreveu "Quarto de Despejo"?', 'Carolina Maria de Jesus', 'Conceição Evaristo', 'Clarice Lispector', 'Cora Coralina'],
   ['Qual escritora ucraniana-brasileira escreveu "A Hora da Estrela"?', 'Clarice Lispector', 'Cecília Meireles', 'Lygia Fagundes Telles', 'Hilda Hilst'],
   ['Qual poetisa goiana publicou o primeiro livro aos 75 anos?', 'Cora Coralina', 'Adélia Prado', 'Cecília Meireles', 'Hilda Hilst'],
   ['Qual escritora mineira é referência da literatura negra brasileira e criou o termo "escrevivência"?', 'Conceição Evaristo', 'Carolina Maria de Jesus', 'Djamila Ribeiro', 'Lélia Gonzalez'],
@@ -102,7 +102,7 @@ QMAIS('mulheres', [
   ['Qual rainha espanhola financiou a viagem de Colombo?', 'Isabel de Castela', 'Joana, a Louca', 'Maria Luísa', 'Leonor'],
   ['Qual rainha britânica reinou por 70 anos, até 2022?', 'Elizabeth II', 'Vitória', 'Elizabeth I', 'Ana'],
   ['Qual rainha angolana resistiu aos portugueses no século XVII?', 'Nzinga', 'Amina', 'Makeda', 'Yaa Asantewaa'],
-  ['Qual rainha da Etiópia visitou o rei Salomão, segundo a Bíblia?', 'Rainha de Sabá', 'Cleópatra', 'Nefertiti', 'Zenóbia'],
+  ['Qual rainha visitou o rei Salomão para testar sua sabedoria, segundo a Bíblia?', 'Rainha de Sabá', 'Cleópatra', 'Nefertiti', 'Zenóbia'],
   ['Qual princesa brasileira assinou a Lei Áurea?', 'Princesa Isabel', 'Maria Leopoldina', 'Teresa Cristina', 'Carlota Joaquina'],
   ['Qual imperatriz do Brasil, austríaca, apoiou a independência?', 'Maria Leopoldina', 'Teresa Cristina', 'Amélia', 'Isabel']
 ]);

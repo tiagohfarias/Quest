@@ -57,7 +57,7 @@ QMAIS('arte', [
   ['Qual quadro de Tarsila mostra muitos rostos diante de fábricas?', 'Operários', 'Abaporu', 'A Negra', 'Antropofagia'],
   ['Qual manifesto de Oswald de Andrade foi inspirado no "Abaporu"?', 'Manifesto Antropófago', 'Manifesto Pau-Brasil', 'Manifesto Futurista', 'Manifesto Verde-Amarelo'],
   ['Qual pintora brasileira expôs na Semana de 1922 e pintou "A Boba"?', 'Anita Malfatti', 'Tarsila do Amaral', 'Djanira', 'Lygia Clark'],
-  ['Qual pintor modernista retratou mulatas e cenas de samba?', 'Di Cavalcanti', 'Portinari', 'Volpi', 'Segall'],
+  ['Qual pintor modernista retratou o samba, as favelas e o Carnaval do Rio?', 'Di Cavalcanti', 'Portinari', 'Volpi', 'Segall'],
   ['Qual pintor ítalo-brasileiro ficou famoso pelas bandeirinhas de festa junina?', 'Alfredo Volpi', 'Di Cavalcanti', 'Portinari', 'Guignard'],
   ['Qual pintor lituano-brasileiro pintou "Navio de Emigrantes"?', 'Lasar Segall', 'Volpi', 'Portinari', 'Di Cavalcanti'],
   ['Qual artista brasileira criou os "Bichos", esculturas de metal articuladas?', 'Lygia Clark', 'Lygia Pape', 'Tomie Ohtake', 'Anita Malfatti'],

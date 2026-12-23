@@ -93,5 +93,5 @@ QMAIS('anos80', [
   ['Qual filme de 1984 tem a música "Ghostbusters"?', 'Os Caça-Fantasmas', 'Gremlins', 'Karatê Kid', 'Footloose'],
   ['Quem canta "Ghostbusters"?', 'Ray Parker Jr.', 'Huey Lewis', 'Kenny Loggins', 'Lionel Richie'],
   ['Qual projeto de 1984 gravou "Do They Know It\'s Christmas?"?', 'Band Aid', 'USA for Africa', 'Live Aid', 'Traveling Wilburys'],
-  ['Qual cubo mágico colorido virou mania nos anos 80?', 'Cubo de Rubik', 'Genius', 'Pogobol', 'Aquaplay']
+  ['Qual quebra-cabeça colorido de girar virou mania nos anos 80?', 'Cubo de Rubik', 'Genius', 'Pogobol', 'Aquaplay']
 ]);

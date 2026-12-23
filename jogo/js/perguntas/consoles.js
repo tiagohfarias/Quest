@@ -27,7 +27,7 @@ QMAIS('consoles', [
   ['Quais são os dois modelos de Xbox lançados em 2020?', 'Series X e Series S', 'One X e One S', '360 e One', 'Pro e Slim'],
   ['Qual modelo de Xbox de 2020 não tem leitor de disco e é mais barato?', 'Xbox Series S', 'Xbox Series X', 'Xbox One X', 'Xbox 360 E'],
   ['Qual serviço de assinatura da Microsoft dá acesso a um catálogo de jogos?', 'Xbox Game Pass', 'PlayStation Plus', 'Apple Arcade', 'Apple TV+'],
-  ['Qual serviço online do Xbox tinha o nome "Live"?', 'Xbox Live', 'Xbox Network Pro', 'Xbox Connect', 'Xbox Cloud'],
+  ['Qual é o antigo nome da rede online do console da Microsoft?', 'Xbox Live', 'Xbox Network Pro', 'Xbox Connect', 'Xbox Cloud'],
   ['Qual grande editora de jogos a Microsoft comprou em 2023, dona de Call of Duty?', 'Activision Blizzard', 'Electronic Arts', 'Ubisoft', 'Take-Two'],
   ['Qual estúdio de Minecraft a Microsoft comprou em 2014?', 'Mojang', 'Bethesda', 'Rare', 'Bungie'],
   ['Qual estúdio, dono de The Elder Scrolls e Fallout, a Microsoft comprou?', 'Bethesda', 'Mojang', 'Rockstar', 'Bungie'],
@@ -101,7 +101,7 @@ QMAIS('consoles', [
 
 // Veio da quest "PlayStation e Xbox", juntada em 22/12/2026.
 QMAIS('consoles', [
-  ['Qual série de tiro espacial com Master Chief é exclusiva do Xbox?', 'Halo', 'Gears of War', 'Destiny', 'Killzone'],
+  ['Qual série de tiro espacial com Master Chief nasceu no primeiro Xbox?', 'Halo', 'Gears of War', 'Destiny', 'Killzone'],
   ['Qual jogo de PlayStation tem Kratos, o deus da guerra?', 'God of War', 'Uncharted', 'Ratchet & Clank', 'Spider-Man'],
   ['Qual série de aventura tem o caçador de tesouros Nathan Drake?', 'Uncharted', 'Tomb Raider', 'Assassin\'s Creed', 'Far Cry'],
   ['Qual serviço de assinatura de jogos é do Xbox?', 'Game Pass', 'PlayStation Plus', 'Nintendo Online', 'Steam Deck'],
@@ -122,5 +122,5 @@ QMAIS('consoles', [
   ['Qual defeito do Xbox 360 era chamado de "anel vermelho da morte"?', 'Luzes vermelhas indicando falha de hardware', 'Um vírus', 'Um jogo', 'Um controle'],
   ['Qual sensor de movimento sem controle foi lançado para o Xbox 360?', 'Kinect', 'Wii Remote', 'PlayStation Move', 'EyeToy'],
   ['Qual jogo de construção a Microsoft comprou junto com a Mojang em 2014?', 'Minecraft', 'Roblox', 'Terraria', 'Fortnite'],
-  ['Qual série de corrida em mundo aberto é exclusiva do Xbox?', 'Forza Horizon', 'Gran Turismo', 'Mario Kart', 'Need for Speed']
+  ['Qual série de corrida em mundo aberto é da Microsoft?', 'Forza Horizon', 'Gran Turismo', 'Mario Kart', 'Need for Speed']
 ]);

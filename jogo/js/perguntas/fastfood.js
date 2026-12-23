@@ -40,7 +40,7 @@ QMAIS('fastfood', [
   ['De qual peixe costuma ser o sanduíche McFish?', 'Peixe branco, como polaca', 'Salmão', 'Atum', 'Sardinha'],
   ['Em qual estado americano nasceu o McDonald\'s?', 'Califórnia', 'Texas', 'Nova York', 'Flórida'],
   ['Qual ator interpreta Ray Kroc no filme "Fome de Poder"?', 'Michael Keaton', 'Tom Hanks', 'Steve Carell', 'Kevin Costner'],
-  ['Qual rei é mascote de uma rede de hambúrguer?', 'O do Burger King', 'O do Bob\'s', 'O do Wendy\'s', 'O do Subway'],
+  ['Qual rede de hambúrguer tem um rei como mascote?', 'Burger King', 'Wendy\'s', 'Bob\'s', 'Giraffas'],
   ['O que a rede KFC vende principalmente?', 'Frango frito', 'Pizza', 'Hambúrguer', 'Peixe'],
   ['O que significa a sigla KFC?', 'Kentucky Fried Chicken', 'King Food Company', 'Kids Fast Chicken', 'Kansas Fresh Chicken'],
   ['Quantos temperos tem a receita secreta do KFC?', '11', '7', '21', '3'],

@@ -1,6 +1,6 @@
 /* Quest — perguntas extras: China. */
 QMAIS('china', [
-  ['Qual muralha famosa protegia o norte da China?', 'Grande Muralha', 'Muralha de Adriano', 'Muralha de Berlim', 'Muralha de Jericó'],
+  ['Qual construção gigantesca protegia o norte da China?', 'Grande Muralha', 'Muralha de Adriano', 'Muralha de Berlim', 'Muralha de Jericó'],
   ['Qual país é o mais populoso do mundo, depois de passar a China em 2023?', 'Índia', 'Estados Unidos', 'Indonésia', 'Nigéria'],
   ['Qual é a língua oficial da China?', 'Mandarim', 'Cantonês', 'Tibetano', 'Japonês'],
   ['Quais são as cores da bandeira da China?', 'Vermelho e amarelo', 'Vermelho e branco', 'Azul e branco', 'Verde e amarelo'],
@@ -36,7 +36,7 @@ QMAIS('china', [
   ['Qual deserto fica no norte da China?', 'Gobi', 'Saara', 'Atacama', 'Kalahari'],
   ['Qual montanha fica na fronteira da China com o Nepal?', 'Everest', 'K2', 'Fuji', 'Mont Blanc'],
   ['Em que ano Pequim sediou os Jogos de Verão?', '2008', '2000', '2012', '1996'],
-  ['Qual estádio olímpico de Pequim lembra um ninho?', 'Ninho de Pássaro', 'Cubo d\'Água', 'Templo do Céu', 'Arena de Bambu'],
+  ['Qual é o apelido do estádio olímpico de Pequim?', 'Ninho de Pássaro', 'Cubo d\'Água', 'Templo do Céu', 'Arena de Bambu'],
   ['Qual praça de Pequim teve protestos em 1989?', 'Praça da Paz Celestial', 'Praça Vermelha', 'Praça do Povo', 'Praça Tahrir'],
   ['Qual política limitou o número de filhos por décadas?', 'Política do filho único', 'Lei dos dois lares', 'Plano da família', 'Regra dos netos'],
   ['Qual é o "WhatsApp" chinês, que faz de tudo?', 'WeChat', 'TikTok', 'Weibo', 'Baidu'],
@@ -64,7 +64,7 @@ QMAIS('china', [
   ['Quais montanhas coloridas lembram um arco-íris?', 'Zhangye Danxia', 'Everest', 'Huangshan', 'Tai'],
   ['Qual região montanhosa tem Lhasa como capital?', 'Tibete', 'Xinjiang', 'Mongólia Interior', 'Yunnan'],
   ['Qual líder espiritual tibetano vive no exílio?', 'Dalai Lama', 'Buda', 'Confúcio', 'Lao Tsé'],
-  ['Qual rio chinês tem água barrenta e nome de cor?', 'Rio Amarelo', 'Rio Azul', 'Rio Vermelho', 'Rio Pérola'],
+  ['Qual rio de água barrenta é chamado de berço da civilização chinesa?', 'Rio Amarelo', 'Rio Azul', 'Rio Vermelho', 'Rio Pérola'],
   ['Qual cidade é o centro da tecnologia, vizinha de Hong Kong?', 'Shenzhen', 'Harbin', 'Xi\'an', 'Lhasa'],
   ['Qual é a cidade do cassino, a "Las Vegas da Ásia"?', 'Macau', 'Hong Kong', 'Xangai', 'Pequim'],
   ['Qual língua europeia ainda é oficial em Macau?', 'Português', 'Inglês', 'Espanhol', 'Francês'],

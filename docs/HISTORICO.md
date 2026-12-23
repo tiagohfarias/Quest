@@ -402,3 +402,11 @@ Atualizado em 17/12/2026. Resume o que já foi feito no jogo e o que ficou pende
 - **Resposta entregue (232):** perguntas que traziam a resposta no próprio enunciado foram reescritas. Ficaram algumas de propósito, como as de charadas e de idiomas.
 - **Contagem:** nenhuma quest perdeu perguntas.
 - **Pode envelhecer:** recordes, cargos, contagem de títulos e maior cidade do mundo.
+
+### Segunda parte da conferência, com 226 correções (22/12/2026)
+
+- **Pedido do Tiago:** ler as cerca de 13 mil perguntas que faltavam. Com isso, as 27.848 foram lidas.
+- **Fatos corrigidos (cerca de 30):** os casos duvidosos foram buscados em fontes externas. Três recordes do atletismo caíram em 2026: Alison dos Santos nos 400 m com barreiras, Ja'Kobe Tharp nos 110 m com barreiras e Josh Kerr na milha. Outros erros: Anita Garibaldi aparecia como italiana, Rubião como o filósofo de "Quincas Borba", a Estrela como dona do War, a graúna como amarela e Halo e Forza Horizon como exclusivos do Xbox.
+- **Resposta entregue ou enunciado confuso (o restante):** perguntas reescritas para não trazer a resposta e para ficar claras.
+- **Contagem:** nenhuma quest perdeu perguntas.
+- **Limite:** foi uma leitura, com busca externa só do que pareceu duvidoso. Ainda pode haver erro.

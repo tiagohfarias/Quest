@@ -193,7 +193,7 @@ QTOPICOS([
     ['O formato Big Brother nasceu em qual país?', 'Holanda', 'Estados Unidos', 'Inglaterra', 'Suécia'],
     ['Qual reality do SBT, de 2001, reuniu famosos numa casa?', 'Casa dos Artistas', 'A Fazenda', 'BBB', 'Power Couple'],
     ['No BBB, como se chama o participante com imunidade e poder de indicar?', 'Líder', 'Anjo', 'Monstro', 'Coringa'],
-    ['Qual reality de drag queens é apresentado por RuPaul?', 'RuPaul\'s Drag Race', 'Queer Eye', 'Project Runway', 'Next Top Model'],
+    ['Quem apresenta o reality de drag queens mais famoso do mundo?', 'RuPaul', 'Ellen DeGeneres', 'Oprah Winfrey', 'Tyra Banks'],
     ['Qual programa de talentos britânico revelou Susan Boyle?', 'Britain\'s Got Talent', 'The X Factor', 'Pop Idol', 'The Voice UK']
   ] },
   { id: 'bobesponja', name: 'Bob Esponja', cat: 'tv', color: '#F5D33B', icon: 'waves', titles: ['Plâncton', 'Gary', 'Patrick', 'Lula Molusco', 'Siri Cascudo', 'Fenda do Biquíni'], q: [

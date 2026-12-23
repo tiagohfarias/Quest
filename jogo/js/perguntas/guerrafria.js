@@ -51,7 +51,7 @@ QMAIS('guerrafria', [
   ['Qual período de distensão entre EUA e URSS nos anos 1970 teve acordos de armas?', 'Détente', 'Glasnost', 'Perestroika', 'Contenção'],
   ['Qual tratado dos anos 1970 limitou armas estratégicas?', 'SALT', 'OTAN', 'Pacto Andino', 'Tratado de Roma'],
   ['Qual presidente americano visitou a China em 1972, reaproximando os países?', 'Richard Nixon', 'Kennedy', 'Reagan', 'Carter'],
-  ['Qual "diplomacia" envolvendo um esporte ajudou a aproximar EUA e China?', 'Diplomacia do pingue-pongue', 'Diplomacia do futebol', 'Diplomacia do xadrez', 'Diplomacia do beisebol'],
+  ['Qual esporte ajudou a aproximar os EUA e a China em 1971?', 'Pingue-pongue', 'Basquete', 'Xadrez', 'Vôlei'],
   ['Qual partida de xadrez de 1972 foi um símbolo da Guerra Fria?', 'Fischer x Spassky', 'Kasparov x Karpov', 'Carlsen x Anand', 'Kasparov x Deep Blue'],
   ['Qual país invadiu o Afeganistão em 1979?', 'União Soviética', 'EUA', 'China', 'Irã'],
   ['Quais países boicotaram as Olimpíadas de Moscou em 1980?', 'EUA e vários aliados', 'URSS e aliados', 'Brasil e Argentina', 'Nenhum'],

@@ -87,7 +87,7 @@ QMAIS('jogosdeluta', [
   ['Qual mercenário tem um olho de laser?', 'Kano', 'Kabal', 'Jarek', 'Erron Black'],
   ['Qual guerreiro tem lâminas nos braços e dentes de fora?', 'Baraka', 'Reptile', 'Goro', 'Ermac'],
   ['Qual ninja de cor vermelha usa almas para lutar?', 'Ermac', 'Scorpion', 'Rain', 'Smoke'],
-  ['Qual ninja azul é o "clã Lin Kuei" e virou ciborgue em um dos jogos?', 'Sub-Zero', 'Rain', 'Smoke', 'Noob Saibot'],
+  ['Qual ninja azul do clã Lin Kuei virou ciborgue em um dos jogos?', 'Sub-Zero', 'Rain', 'Smoke', 'Noob Saibot'],
   ['De qual clã era Scorpion?', 'Shirai Ryu', 'Lin Kuei', 'Lótus Branca', 'Dragão Negro'],
   ['Qual é o nome verdadeiro de Scorpion?', 'Hanzo Hasashi', 'Kuai Liang', 'Bi-Han', 'Liu Kang'],
   ['Qual golpe humilhante transforma o rival em bebê?', 'Babality', 'Friendship', 'Animality', 'Brutality'],

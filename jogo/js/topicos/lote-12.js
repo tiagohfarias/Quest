@@ -18,7 +18,7 @@ QTOPICOS([
     ['Qual é a capital da China?', 'Pequim', 'Xangai', 'Hong Kong', 'Cantão'],
     ['Qual é o maior rio da China?', 'Yangtzé', 'Rio Amarelo', 'Mekong', 'Pérola'],
     ['Qual é a moeda chinesa?', 'Yuan (renminbi)', 'Iene', 'Won', 'Rúpia'],
-    ['Qual exército de estátuas de barro foi achado perto de Xi\'an?', 'Exército de Terracota', 'Guardas de Jade', 'Soldados de Bronze', 'Legião de Pedra'],
+    ['Qual tesouro com milhares de estátuas em tamanho real foi achado perto de Xi\'an?', 'Exército de Terracota', 'Guardas de Jade', 'Soldados de Bronze', 'Legião de Pedra'],
     ['Qual animal símbolo da China vive nas florestas de bambu?', 'Panda-gigante', 'Tigre-branco', 'Grou', 'Dragão-de-komodo'],
     ['Qual é o antigo palácio imperial no centro de Pequim?', 'Cidade Proibida', 'Palácio de Verão', 'Templo do Céu', 'Potala'],
     ['Qual cidade chinesa é a mais populosa, com o arranha-céu Shanghai Tower?', 'Xangai', 'Pequim', 'Chongqing', 'Shenzhen'],
@@ -108,7 +108,7 @@ QTOPICOS([
     ['Qual festival espanhol tem uma guerra de tomates?', 'La Tomatina', 'San Fermín', 'Las Fallas', 'Feria de Abril'],
     ['Qual festa de Pamplona tem a corrida de touros pelas ruas?', 'San Fermín', 'La Tomatina', 'Semana Santa', 'Las Fallas'],
     ['Qual ilha espanhola é famosa pelas festas eletrônicas?', 'Ibiza', 'Tenerife', 'Gran Canária', 'Menorca'],
-    ['Qual é o caminho de peregrinação até Santiago de Compostela?', 'Caminho de Santiago', 'Rota de Fátima', 'Via Francigena', 'Caminho Real'],
+    ['Qual rota de peregrinos cruza o norte da Espanha até o túmulo de um apóstolo?', 'Caminho de Santiago', 'Rota de Fátima', 'Via Francigena', 'Caminho Real'],
     ['Qual pintor espanhol criou "Guernica"?', 'Pablo Picasso', 'Salvador Dalí', 'Joan Miró', 'Goya'],
     ['Qual é a sopa fria espanhola de tomate?', 'Gaspacho', 'Cozido', 'Caldo verde', 'Minestrone']
   ] }

@@ -92,7 +92,7 @@ QMAIS('disney', [
   ['Qual personagem é o cachorro desastrado amigo do Mickey que fala?', 'Pateta', 'Pluto', 'Bafo de Onça', 'Horácio'],
   ['Qual vilão gordo é inimigo do Mickey nos quadrinhos?', 'Bafo de Onça', 'Mancha Negra', 'Pateta', 'Professor Ludovico'],
   ['Qual vilão misterioso em forma de mancha é inimigo do Mickey?', 'Mancha Negra', 'Bafo de Onça', 'Maga Patalógika', 'Irmãos Metralha'],
-  ['Qual bruxa italiana quer roubar a moedinha número 1 do Tio Patinhas?', 'Maga Patalógika', 'Madame Min', 'Malévola', 'Úrsula'],
+  ['Qual bruxa italiana quer roubar a moedinha número 1 do Tio Patinhas?', 'Maga Patalójika', 'Madame Min', 'Malévola', 'Úrsula'],
   ['Qual gangue de ladrões tenta roubar a caixa-forte do Tio Patinhas?', 'Irmãos Metralha', 'Irmãos Dalton', 'Gangue do Bafo', 'Os Ladrões de Patópolis'],
   ['Em qual cidade fictícia mora o Pato Donald?', 'Patópolis', 'Ratópolis', 'Springfield', 'Gotham'],
   ['Qual inventor genial dos quadrinhos Disney tem um ajudante lâmpada?', 'Professor Pardal', 'Professor Ludovico', 'Gastão', 'Peninha']

@@ -84,7 +84,7 @@ QMAIS('contosdefadas', [
   ['O que a princesa perdeu no poço em "O Príncipe Sapo"?', 'Uma bola de ouro', 'Um anel', 'Uma coroa', 'Um espelho'],
   ['Quem a Bela aprende a amar no castelo?', 'A Fera', 'O caçador', 'O rei', 'O espelho'],
   ['O que o pai de Bela colhe e irrita a Fera?', 'Uma rosa', 'Uma maçã', 'Um lírio', 'Uma uva'],
-  ['Qual soldado de brinquedo tem uma perna só?', 'Soldadinho de Chumbo', 'Quebra-Nozes', 'Pinóquio', 'Capitão Lata'],
+  ['Qual personagem de Andersen é um brinquedo com uma perna só?', 'Soldadinho de Chumbo', 'Quebra-Nozes', 'Pinóquio', 'Capitão Lata'],
   ['Por quem o Soldadinho se apaixona?', 'Uma bailarina', 'Uma princesa', 'Uma boneca de pano', 'Uma sereia'],
   ['O que a pequena vendedora oferece na noite de Ano-Novo?', 'Fósforos', 'Flores', 'Maçãs', 'Jornais'],
   ['Qual história de Andersen tem Kay, Gerda e um castelo de gelo?', 'A Rainha da Neve', 'A Pequena Sereia', 'Os Cisnes Selvagens', 'O Rouxinol'],
@@ -95,7 +95,7 @@ QMAIS('contosdefadas', [
   ['Na fábula, qual ave põe ovos de ouro?', 'A galinha', 'O pavão', 'A coruja', 'O ganso-bravo'],
   ['Quem criou o Sítio do Picapau Amarelo?', 'Monteiro Lobato', 'Ziraldo', 'Ruth Rocha', 'Ana Maria Machado'],
   ['Qual boneca de pano falante mora no Sítio?', 'Emília', 'Narizinho', 'Cuca', 'Anastácia'],
-  ['Qual lobo se veste de ovelha para enganar o rebanho?', 'O da fábula', 'O dos porquinhos', 'O da Chapeuzinho', 'O de Pedro'],
+  ['Na fábula, com a pele de qual animal o lobo se disfarça?', 'Ovelha', 'Porco', 'Urso', 'Raposa'],
   ['Quantos ladrões acompanham o chefe em "Ali Babá"?', '40', '7', '12', '100'],
   ['Qual marinheiro das Mil e Uma Noites faz sete viagens?', 'Simbad', 'Aladim', 'Ali Babá', 'Popeye'],
   ['Quantos desejos o gênio da lâmpada costuma dar nos filmes?', '3', '1', '7', '10']

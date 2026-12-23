@@ -66,7 +66,7 @@ QMAIS('olimpiadas', [
   ['Qual modalidade mistura esgrima, natação, hipismo, tiro e corrida?', 'Pentatlo moderno', 'Decatlo', 'Triatlo', 'Biatlo'],
   ['De que é feita a maior parte da medalha de "ouro" olímpica?', 'Prata', 'Ouro maciço', 'Bronze', 'Cobre'],
   ['O que havia de especial nas medalhas de Paris 2024?', 'Um pedaço de ferro da Torre Eiffel', 'Eram de chocolate', 'Eram quadradas', 'Tinham diamantes'],
-  ['O que significam as cores dos anéis olímpicos?', 'A união dos continentes', 'Os cinco esportes originais', 'As cores das bandeiras da Grécia', 'Os planetas'],
+  ['O que simbolizam os cinco anéis olímpicos entrelaçados?', 'A união dos continentes', 'Os cinco esportes originais', 'As cores das bandeiras da Grécia', 'Os planetas'],
   ['Em qual cerimônia a bandeira olímpica é passada para a próxima cidade-sede?', 'Cerimônia de encerramento', 'Cerimônia de abertura', 'Revezamento da tocha', 'Juramento olímpico'],
   ['Qual competição reúne atletas com deficiência logo após os Jogos Olímpicos?', 'Jogos Paralímpicos', 'Jogos Pan-Americanos', 'Universíada', 'Jogos Mundiais'],
   ['Qual competição reúne os países das Américas um ano antes das Olimpíadas?', 'Jogos Pan-Americanos', 'Copa América', 'Jogos Sul-Americanos', 'Jogos da Commonwealth'],
@@ -75,7 +75,7 @@ QMAIS('olimpiadas', [
   ['Qual tenista sérvio ganhou ouro em Paris 2024?', 'Novak Djokovic', 'Carlos Alcaraz', 'Rafael Nadal', 'Jannik Sinner'],
   ['Qual tenista brasileira ganhou bronze em duplas em Tóquio com Luisa Stefani?', 'Laura Pigossi', 'Bia Haddad', 'Teliana Pereira', 'Carol Meligeni'],
   ['Qual tenista brasileiro, tricampeão de Roland Garros, disputou os Jogos de 2000 e 2004?', 'Gustavo Kuerten', 'Fernando Meligeni', 'Thomaz Bellucci', 'João Fonseca'],
-  ['Qual atleta queniano é recordista da maratona e bicampeão olímpico?', 'Eliud Kipchoge', 'Kenenisa Bekele', 'Haile Gebrselassie', 'Mo Farah'],
+  ['Qual queniano é bicampeão olímpico da maratona e já foi recordista mundial?', 'Eliud Kipchoge', 'Kenenisa Bekele', 'Haile Gebrselassie', 'Mo Farah'],
   ['Qual atleta etíope correu descalço e ganhou a maratona de Roma 1960?', 'Abebe Bikila', 'Haile Gebrselassie', 'Kenenisa Bekele', 'Miruts Yifter'],
   ['Qual saltador sueco bate seguidamente o recorde mundial do salto com vara?', 'Armand Duplantis', 'Sergey Bubka', 'Renaud Lavillenie', 'Thiago Braz'],
   ['Qual atleta americano ganhou nove ouros no atletismo, incluindo salto em distância?', 'Carl Lewis', 'Jesse Owens', 'Michael Johnson', 'Bob Beamon'],
@@ -113,7 +113,7 @@ QMAIS('olimpiadas', [
   ['Qual atleta do Quênia é recordista mundial dos 800 m?', 'David Rudisha', 'Eliud Kipchoge', 'Kipyegon Bett', 'Emmanuel Korir'],
   ['Qual atleta marroquino é recordista mundial dos 1.500 m desde 1998?', 'Hicham El Guerrouj', 'Saïd Aouita', 'Noureddine Morceli', 'Jakob Ingebrigtsen'],
   ['Qual atleta norueguês dominou os 1.500 m e 5.000 m nos anos 2020?', 'Jakob Ingebrigtsen', 'Karsten Warholm', 'Henrik Ingebrigtsen', 'Filip Ingebrigtsen'],
-  ['Qual norueguês é recordista mundial dos 400 m com barreiras?', 'Karsten Warholm', 'Rai Benjamin', 'Alison dos Santos', 'Kevin Young'],
+  ['Qual brasileiro bateu o recorde mundial dos 400 m com barreiras em 2026?', 'Alison dos Santos', 'Thiago Braz', 'Darlan Romani', 'Caio Bonfim'],
   ['Qual brasileiro foi bronze nos 400 m com barreiras em Tóquio 2020?', 'Alison dos Santos', 'Thiago Braz', 'Darlan Romani', 'Paulo André'],
   ['Qual é o apelido de Alison dos Santos?', 'Piu', 'Raio', 'Flecha', 'Bala'],
   ['Qual americana é recordista dos 400 m com barreiras feminino?', 'Sydney McLaughlin-Levrone', 'Dalilah Muhammad', 'Femke Bol', 'Allyson Felix'],
@@ -153,7 +153,7 @@ QMAIS('olimpiadas', [
   ['Qual paquistanês ganhou o ouro olímpico no dardo em Paris 2024?', 'Arshad Nadeem', 'Neeraj Chopra', 'Anderson Peters', 'Julius Yego'],
   ['Qual é a altura das barreiras nos 110 m masculino?', '1,067 m', '0,84 m', '1,20 m', '0,91 m'],
   ['Quantas barreiras há nas provas de 100 m, 110 m e 400 m com barreiras?', '10', '8', '12', '5'],
-  ['Qual americano é recordista mundial dos 110 m com barreiras?', 'Aries Merritt', 'Colin Jackson', 'Liu Xiang', 'Grant Holloway'],
+  ['Qual americano bateu o recorde mundial dos 110 m com barreiras em 2026?', 'Ja\'Kobe Tharp', 'Grant Holloway', 'Aries Merritt', 'Noah Lyles'],
   ['Qual chinês ganhou o ouro nos 110 m com barreiras em Atenas 2004?', 'Liu Xiang', 'Su Bingtian', 'Shi Dongpeng', 'Xie Zhenye'],
   ['Qual é o tamanho de uma pista de atletismo oficial?', '400 metros', '200 metros', '500 metros', '1 km'],
   ['Quantas raias tem uma pista oficial de atletismo?', '8 ou 9', '6', '10', '12'],
@@ -224,7 +224,7 @@ QMAIS('olimpiadas', [
   ['O que acontece se o nadador sair antes do sinal?', 'É desclassificado', 'Perde 1 segundo', 'Recomeça a prova', 'Recebe advertência'],
   ['Quem é o maior medalhista da história das Olimpíadas, de qualquer esporte?', 'Michael Phelps', 'Larisa Latynina', 'Usain Bolt', 'Carl Lewis'],
   ['Qual era o apelido de Michael Phelps?', 'Tubarão de Baltimore', 'Torpedo', 'Peixe Voador', 'Míssil'],
-  ['Qual nadador australiano era chamado de "Torpedo"?', 'Ian Thorpe', 'Grant Hackett', 'Kieren Perkins', 'Cameron McEvoy'],
+  ['Qual nadador australiano somou cinco ouros olímpicos entre 2000 e 2004?', 'Ian Thorpe', 'Grant Hackett', 'Kieren Perkins', 'Cameron McEvoy'],
   ['Qual nadador francês brilhou em Paris 2024 com quatro ouros individuais?', 'Léon Marchand', 'Florent Manaudou', 'Yannick Agnel', 'Maxime Grousset'],
   ['Qual nadador americano rivalizou com Phelps no medley e é dono de 12 medalhas olímpicas?', 'Ryan Lochte', 'Caeleb Dressel', 'Aaron Peirsol', 'Matt Biondi'],
   ['Qual nadador americano ganhou 5 ouros em Tóquio 2020?', 'Caeleb Dressel', 'Ryan Murphy', 'Michael Phelps', 'Bobby Finke'],
@@ -342,7 +342,7 @@ QMAIS('olimpiadas', [
   ['Quantas medalhas de ouro olímpicas Bolt tem, depois de perder uma?', '8', '9', '6', '10'],
   ['Qual é o recorde mundial de Bolt nos 200 m?', '19,19 s', '19,32 s', '20,01 s', '18,99 s'],
   ['Qual corredor queniano baixou a maratona de 2 horas num evento especial?', 'Eliud Kipchoge', 'Kelvin Kiptum', 'Haile Gebrselassie', 'Paul Tergat'],
-  ['Qual corredor marroquino tem o recorde da milha desde 1999?', 'Hicham El Guerrouj', 'Said Aouita', 'Noureddine Morceli', 'Seb Coe']
+  ['Qual corredor marroquino foi dono do recorde da milha de 1999 a 2026?', 'Hicham El Guerrouj', 'Said Aouita', 'Noureddine Morceli', 'Seb Coe']
 ]);
 
 // Veio da quest "Phelps e Lendas da Natação", juntada em 22/12/2026.

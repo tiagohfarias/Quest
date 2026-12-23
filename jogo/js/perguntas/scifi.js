@@ -52,7 +52,7 @@ QMAIS('scifi', [
   ['Qual livro de Ray Bradbury reúne histórias sobre a colonização de Marte?', 'Crônicas Marcianas', 'Fahrenheit 451', 'O Homem Ilustrado', 'Duna'],
   ['Qual livro de H. G. Wells mostra uma viagem ao ano 802.701?', 'A Máquina do Tempo', 'A Guerra dos Mundos', 'O Homem Invisível', 'A Ilha do Dr. Moreau'],
   ['Qual escritor francês escreveu "Da Terra à Lua"?', 'Júlio Verne', 'Victor Hugo', 'Alexandre Dumas', 'H. G. Wells'],
-  ['Qual livro de Júlio Verne viaja ao centro da Terra?', 'Viagem ao Centro da Terra', 'Volta ao Mundo em 80 Dias', 'A Ilha Misteriosa', 'Cinco Semanas num Balão'],
+  ['Em qual livro de Júlio Verne um professor desce por um vulcão da Islândia?', 'Viagem ao Centro da Terra', 'Volta ao Mundo em 80 Dias', 'A Ilha Misteriosa', 'Cinco Semanas num Balão'],
   ['Qual objeto o "Guia do Mochileiro" diz para sempre levar?', 'Uma toalha', 'Uma lanterna', 'Um mapa', 'Um guarda-chuva'],
   ['Qual livro de Orson Scott Card mostra um menino gênio treinado para a guerra?', 'O Jogo do Exterminador', 'Fundação', 'Tropas Estelares', 'Hyperion'],
   ['Qual autor chinês escreveu "O Problema dos Três Corpos"?', 'Liu Cixin', 'Ken Liu', 'Yu Hua', 'Mo Yan'],
@@ -121,7 +121,7 @@ QMAIS('scifi', [
   ['Qual frase pede para ser transportado: "Beam me up, ..."?', 'Scotty', 'Spock', 'Kirk', 'Bones'],
   ['Qual era o apelido do médico da Enterprise original?', 'Bones', 'Doc', 'Scotty', 'Sulu'],
   ['Em que década estreou a série original de Star Trek?', 'Anos 1960', 'Anos 1980', 'Anos 1950', 'Anos 1990'],
-  ['Qual fã-clube de Star Trek tem um nome próprio?', 'Trekkies', 'Jedis', 'Whovians', 'Potterheads']
+  ['Como são chamados os fãs de Star Trek?', 'Trekkies', 'Jedis', 'Whovians', 'Potterheads']
 ]);
 
 // Veio da quest "Exterminador do Futuro e Alien", juntada em 22/12/2026.

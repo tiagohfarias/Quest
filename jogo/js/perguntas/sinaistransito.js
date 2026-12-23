@@ -40,7 +40,7 @@ QMAIS('sinaistransito', [
   ['O que se deve aumentar em dia de chuva?', 'A distância do carro da frente', 'A velocidade', 'O volume do som', 'A pressão no freio'],
   ['O que o bafômetro mede?', 'O álcool no ar expirado', 'A velocidade', 'O cansaço', 'A pressão do pneu'],
   ['O que é o "cavalo de pau"?', 'Giro brusco com freio de mão', 'Troca de pneu', 'Tipo de reboque', 'Subida íngreme'],
-  ['Qual fila especial existe em estacionamentos por lei?', 'Vagas para idosos e deficientes', 'Vagas para carros vermelhos', 'Vagas para motos grandes', 'Vagas para turistas'],
+  ['Quem tem vagas reservadas por lei nos estacionamentos?', 'Idosos e pessoas com deficiência', 'Donos de carros vermelhos', 'Turistas', 'Quem chega primeiro'],
   ['Qual figura aparece na placa azul de vaga reservada?', 'Cadeira de rodas', 'Bicicleta', 'Avião', 'Garfo e faca'],
   ['Como pedestres devem andar em estrada sem calçada?', 'Em fila, contra o fluxo', 'No meio da pista', 'A favor do fluxo, juntos', 'Correndo'],
   ['O que a placa com um pedestre na faixa avisa?', 'Passagem de pedestres', 'Escola fechada', 'Corrida de rua', 'Praia próxima'],

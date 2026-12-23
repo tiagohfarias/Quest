@@ -60,8 +60,8 @@ QMAIS('nintendo', [
   ['Qual caçadora de recompensas usa armadura e é a heroína de Metroid?', 'Samus Aran', 'Fox McCloud', 'Bayonetta', 'Palutena'],
   ['Qual foi a surpresa no final do primeiro Metroid?', 'Samus era uma mulher', 'Samus era um robô', 'O vilão era Mario', 'O planeta explodia'],
   ['Qual série de naves da Nintendo tem a raposa Fox McCloud?', 'Star Fox', 'F-Zero', 'Kid Icarus', 'Metroid'],
-  ['Qual piloto de corrida futurista da Nintendo se chama Captain Falcon?', 'F-Zero', 'Star Fox', 'Mario Kart', 'Wave Race'],
-  ['Qual série da Nintendo tem a guerreira Palutena e o anjo Pit?', 'Kid Icarus', 'Fire Emblem', 'Xenoblade', 'Metroid'],
+  ['Qual série de corrida futurista da Nintendo tem o piloto Captain Falcon?', 'F-Zero', 'Star Fox', 'Mario Kart', 'Wave Race'],
+  ['Qual série da Nintendo tem a deusa Palutena e o anjo Pit?', 'Kid Icarus', 'Fire Emblem', 'Xenoblade', 'Metroid'],
   ['Qual série de estratégia da Nintendo tem o príncipe Marth?', 'Fire Emblem', 'Advance Wars', 'Xenoblade', 'Kid Icarus'],
   ['Qual jogo de tiro com tinta da Nintendo tem crianças que viram lulas?', 'Splatoon', 'ARMS', 'Pikmin', 'Metroid Prime'],
   ['Qual jogo do Switch de 2020 virou febre na pandemia com vida tranquila numa ilha?', 'Animal Crossing: New Horizons', 'Stardew Valley', 'Ring Fit', 'Pikmin 3'],
@@ -112,7 +112,7 @@ QMAIS('nintendo', [
   ['Qual gorila de gravata vermelha é estrela da Nintendo?', 'Donkey Kong', 'Diddy Kong', 'Cranky Kong', 'Funky Kong'],
   ['No primeiro Donkey Kong, de 1981, o que o gorila jogava no herói?', 'Barris', 'Bananas', 'Cocos', 'Pedras'],
   ['Qual surpresa o final do primeiro Metroid revelava?', 'Que Samus é uma mulher', 'Que era um sonho', 'Que Mario era o vilão', 'Que tudo era um vírus'],
-  ['Qual criatura que suga energia dá nome à série Metroid?', 'Os Metroids', 'Os Chozo', 'Os Piratas Espaciais', 'Os X'],
+  ['O que as criaturas chamadas Metroids sugam de suas vítimas?', 'Energia', 'Água', 'Luz', 'Metal'],
   ['Qual gênero de jogo mistura "Metroid" e "Castlevania" no nome?', 'Metroidvania', 'Roguelike', 'Soulslike', 'Battle royale'],
   ['Qual raposa piloto é herói de Star Fox?', 'Fox McCloud', 'Falco', 'Slippy', 'Peppy']
 ]);

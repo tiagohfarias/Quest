@@ -22,7 +22,7 @@ QMAIS('carros', [
   ['Qual esportivo da Honda teve ajustes sugeridos por Ayrton Senna?', 'NSX', 'Civic Type R', 'S2000', 'Accord'],
   ['Qual marca italiana tem um touro bravo no logotipo?', 'Lamborghini', 'Ferrari', 'Maserati', 'Pagani'],
   ['Qual marca de carros tem um tridente no logotipo?', 'Maserati', 'Lamborghini', 'Alfa Romeo', 'Ferrari'],
-  ['Qual marca alemã tem um cavalo no brasão da cidade de Stuttgart?', 'Porsche', 'Mercedes-Benz', 'BMW', 'Audi'],
+  ['Qual marca alemã traz no logotipo o cavalo do brasão da cidade de Stuttgart?', 'Porsche', 'Mercedes-Benz', 'BMW', 'Audi'],
   ['Qual modelo esportivo clássico da Porsche existe desde 1964?', '911', 'Cayenne', 'Boxster', 'Panamera'],
   ['Qual marca britânica de luxo tem a estatueta "Espírito do Êxtase" no capô?', 'Rolls-Royce', 'Bentley', 'Jaguar', 'Aston Martin'],
   ['Qual marca britânica fabrica os carros de James Bond?', 'Aston Martin', 'Jaguar', 'Bentley', 'Lotus'],
@@ -118,7 +118,7 @@ QMAIS('carros', [
   ['Qual categoria de corrida usa só carros elétricos?', 'Fórmula E', 'Fórmula 1', 'Stock Car', 'Nascar'],
   ['Onde se recarrega um carro elétrico?', 'Num eletroposto ou tomada', 'No posto de gasolina comum', 'Na oficina só', 'Não precisa recarregar'],
   ['Qual metal leve é essencial nas baterias e tem grandes reservas na América do Sul?', 'Lítio', 'Ouro', 'Chumbo', 'Estanho'],
-  ['Qual montadora vai fabricar elétricos em Camaçari, na Bahia?', 'BYD', 'Tesla', 'Ford', 'Volvo'],
+  ['Qual montadora chinesa fabrica carros elétricos em Camaçari, na Bahia?', 'BYD', 'Tesla', 'Ford', 'Volvo'],
   ['Qual é a vantagem ambiental do carro elétrico no uso?', 'Não emite gases pelo escapamento', 'Não usa pneus', 'Não precisa de freio', 'Não tem peso'],
   ['Qual país lidera as vendas de carros elétricos no mundo?', 'China', 'Brasil', 'Índia', 'Austrália']
 ]);

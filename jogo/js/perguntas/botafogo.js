@@ -22,7 +22,7 @@ QMAIS('botafogo', [
   ['Qual meia era o "Canhotinha de Ouro" do tri?', 'Gérson', 'Rivellino', 'Tostão', 'Clodoaldo'],
   ['Quem é o maior artilheiro da história do Botafogo?', 'Quarentinha', 'Garrincha', 'Túlio', 'Jairzinho'],
   ['O que Quarentinha não fazia depois dos gols?', 'Comemorar', 'Correr', 'Sorrir ao técnico', 'Trocar a camisa'],
-  ['Qual atacante uruguaio foi "Loco" e ídolo do Botafogo?', 'Loco Abreu', 'Lodeiro', 'Suárez', 'Forlán'],
+  ['Qual atacante uruguaio marcou de cavadinha contra o Flamengo na decisão de 2010?', 'Loco Abreu', 'Lodeiro', 'Suárez', 'Forlán'],
   ['Qual pênalti de Loco Abreu ficou famoso em 2010?', 'A cavadinha contra o Flamengo', 'A paradinha contra o Vasco', 'O chute no ângulo contra o Flu', 'O rebote contra o Bangu'],
   ['Qual craque holandês jogou no Botafogo em 2012 e 2013?', 'Seedorf', 'Kluivert', 'Sneijder', 'Davids'],
   ['Qual goleiro é ídolo do Botafogo dos anos 2010?', 'Jefferson', 'Dida', 'Wagner', 'Manga'],

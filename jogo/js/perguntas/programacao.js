@@ -48,7 +48,7 @@ QMAIS('programacao', [
   ['Qual linguagem antiga ainda roda em sistemas de bancos e governos?', 'COBOL', 'Rust', 'Kotlin', 'Swift'],
   ['Qual linguagem é a mais próxima do código de máquina?', 'Assembly', 'Python', 'JavaScript', 'Java'],
   ['Qual foi uma das primeiras linguagens de alto nível, criada pela IBM em 1957?', 'Fortran', 'Python', 'C', 'BASIC'],
-  ['Qual linguagem educacional da MIT, com blocos de arrastar, ensina crianças a programar?', 'Scratch', 'Logo', 'Pascal', 'BASIC'],
+  ['Qual linguagem educacional do MIT, com blocos de arrastar, ensina crianças a programar?', 'Scratch', 'Logo', 'Pascal', 'BASIC'],
   ['Qual linguagem antiga usava uma tartaruga para desenhar na tela?', 'Logo', 'Scratch', 'Pascal', 'Fortran'],
   ['O que é um framework?', 'Um conjunto de ferramentas e estrutura pronta para criar programas', 'Um vírus', 'Um tipo de computador', 'Uma linguagem de máquina'],
   ['Qual biblioteca JavaScript do Facebook é usada para criar interfaces?', 'React', 'Django', 'Laravel', 'Flask'],

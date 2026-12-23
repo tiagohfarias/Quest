@@ -43,7 +43,7 @@ QMAIS('aviacao', [
   ['Qual peça na cauda controla o movimento de subir e descer o nariz?', 'Profundor', 'Leme', 'Aileron', 'Flap'],
   ['Como se chama a cabine onde ficam os pilotos?', 'Cockpit (cabine de comando)', 'Fuselagem', 'Galley', 'Porão'],
   ['Como se chama o corpo principal do avião?', 'Fuselagem', 'Empenagem', 'Cockpit', 'Nacele'],
-  ['Qual é o nome do piloto que comanda o voo?', 'Comandante', 'Copiloto', 'Comissário', 'Despachante'],
+  ['Como se chama o piloto responsável pelo voo?', 'Comandante', 'Copiloto', 'Comissário', 'Despachante'],
   ['Qual palavra de rádio é usada em emergências graves de aviação?', 'Mayday', 'Roger', 'Over', 'Pan-pan'],
   ['O que significa "Roger" no rádio da aviação?', 'Mensagem recebida', 'Emergência', 'Pouso autorizado', 'Repita'],
   ['Qual palavra representa a letra Z no alfabeto fonético da aviação?', 'Zulu', 'Zebra', 'Zeta', 'Zorro'],

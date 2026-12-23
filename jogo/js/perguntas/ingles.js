@@ -117,7 +117,7 @@ QMAIS('ingles', [
 // Veio da quest "Inglês Britânico x Americano", juntada em 22/12/2026.
 QMAIS('ingles', [
   ['Como os britânicos chamam o elevador, que nos EUA é "elevator"?', 'Lift', 'Hoist', 'Raiser', 'Climber'],
-  ['Como os britânicos chamam as batatas fritas finas, que nos EUA são "fries"?', 'Chips', 'Crisps', 'Wedges', 'Spuds'],
+  ['Como os britânicos chamam as batatas fritas, que nos EUA são "fries"?', 'Chips', 'Crisps', 'Wedges', 'Spuds'],
   ['Como os britânicos chamam as batatinhas de pacote, que nos EUA são "chips"?', 'Crisps', 'Chips', 'Fries', 'Snacks'],
   ['Como os britânicos chamam o apartamento, que nos EUA é "apartment"?', 'Flat', 'Home', 'Suite', 'Loft'],
   ['Como os britânicos chamam o caminhão, que nos EUA é "truck"?', 'Lorry', 'Van', 'Wagon', 'Carrier'],

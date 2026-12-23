@@ -108,7 +108,7 @@ QMAIS('cinema', [
 // Veio da quest "Cinema Clássico", juntada em 22/12/2026.
 QMAIS('cinema', [
   ['Qual personagem de Chaplin usa chapéu-coco, bengala e bigodinho?', 'Carlitos', 'O Gordo', 'Buster', 'Harold'],
-  ['Qual dupla de comédia era formada por um gordo e um magro?', 'O Gordo e o Magro', 'Os Três Patetas', 'Abbott e Costello', 'Irmãos Marx'],
+  ['Qual dupla do cinema mudo e falado era formada por Stan Laurel e Oliver Hardy?', 'O Gordo e o Magro', 'Os Três Patetas', 'Abbott e Costello', 'Irmãos Marx'],
   ['Qual filme de Chaplin satiriza a linha de produção?', 'Tempos Modernos', 'O Grande Ditador', 'Luzes da Cidade', 'O Garoto'],
   ['Qual diretor é o "mestre do suspense", de "Psicose"?', 'Alfred Hitchcock', 'Orson Welles', 'Billy Wilder', 'Stanley Kubrick'],
   ['Qual atriz ficou famosa como sex symbol de "Os Homens Preferem as Loiras"?', 'Marilyn Monroe', 'Audrey Hepburn', 'Grace Kelly', 'Rita Hayworth'],

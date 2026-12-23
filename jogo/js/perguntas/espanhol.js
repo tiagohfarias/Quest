@@ -89,7 +89,7 @@ QMAIS('espanhol', [
   ['Qual exame oficial certifica a proficiência em espanhol?', 'DELE', 'TOEFL', 'DELF', 'Celpe-Bras'],
   ['Qual é o segundo idioma com mais falantes nativos no mundo?', 'Espanhol', 'Inglês', 'Hindi', 'Árabe'],
   ['Qual país tem o maior número de falantes nativos de espanhol?', 'México', 'Espanha', 'Colômbia', 'Argentina'],
-  ['Qual é o nome do espanhol falado na região central da Espanha, também chamado de castelhano?', 'Castelhano', 'Catalão', 'Galego', 'Basco'],
+  ['Qual é o outro nome do idioma espanhol?', 'Castelhano', 'Catalão', 'Galego', 'Basco'],
   ['Qual idioma da Espanha não tem origem latina?', 'Basco', 'Catalão', 'Galego', 'Castelhano'],
   ['Qual idioma da Espanha é muito parecido com o português?', 'Galego', 'Catalão', 'Basco', 'Aranês'],
   ['Qual é a ordem do "ñ" no alfabeto espanhol?', 'Logo depois do "n"', 'No fim do alfabeto', 'Antes do "a"', 'Depois do "z"'],

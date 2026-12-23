@@ -31,7 +31,7 @@ QTOPICOS([
   { id: 'minecraft', name: 'Minecraft', cat: 'games', color: '#5B8C32', icon: 'squares-four', titles: ['Novato', 'Lenhador', 'Minerador', 'Construtor', 'Caçador de Dragão', 'Lenda do Bloco'], q: [
     ['Qual mob verde explode quando chega perto?', 'Creeper', 'Zumbi', 'Enderman', 'Esqueleto'],
     ['Qual chefe final vive no The End?', 'Ender Dragon', 'Wither', 'Warden', 'Elder Guardian'],
-    ['Qual minério é necessário para minerar diamante?', 'Picareta de ferro ou melhor', 'Picareta de madeira', 'Pá de pedra', 'Machado de ouro'],
+    ['O que é necessário para conseguir minerar diamante?', 'Picareta de ferro ou melhor', 'Picareta de madeira', 'Pá de pedra', 'Machado de ouro'],
     ['Como se chama a dimensão de fogo do Minecraft?', 'Nether', 'The End', 'Overworld', 'Aether'],
     ['Que material constrói o portal para o Nether?', 'Obsidiana', 'Diamante', 'Pedra', 'Ouro'],
     ['Quem criou o Minecraft?', 'Markus "Notch" Persson', 'Gabe Newell', 'Shigeru Miyamoto', 'Hideo Kojima'],
@@ -138,6 +138,6 @@ QTOPICOS([
     ['Qual cor é o boné de Luigi?', 'Verde', 'Vermelho', 'Azul', 'Amarelo'],
     ['Qual jogo de 1996 levou Mario ao 3D?', 'Super Mario 64', 'Super Mario Sunshine', 'Super Mario Galaxy', 'Super Mario World'],
     ['Qual item dá invencibilidade temporária?', 'Estrela', 'Moeda', 'Flor de fogo', 'Pena'],
-    ['Qual é o rival vilão de bigode amarelo e roupa roxa e amarela?', 'Wario', 'Waluigi', 'Bowser Jr.', 'Kamek']
+    ['Qual rival de Mario usa roupa amarela e roxa e bigode em zigue-zague?', 'Wario', 'Waluigi', 'Bowser Jr.', 'Kamek']
   ] }
 ]);

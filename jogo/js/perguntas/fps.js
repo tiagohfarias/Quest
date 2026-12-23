@@ -26,7 +26,7 @@ QMAIS('fps', [
   ['Qual console portátil para PC a Valve lançou em 2022?', 'Steam Deck', 'Switch', 'ROG Ally', 'PS Vita'],
   ['Qual promoção da Steam é famosa por descontos enormes no verão?', 'Steam Summer Sale', 'Black Friday Steam', 'Steam Days', 'Prime Day'],
   ['Qual jogo cooperativo de zumbis da Valve tem quatro sobreviventes?', 'Left 4 Dead', 'Dead Rising', 'Days Gone', 'State of Decay'],
-  ['Qual cofundador da Valve é chamado de "Gabe" pelos fãs?', 'Gabe Newell', 'Gabe Logan', 'Gabriel Knight', 'Gabe Kaplan'],
+  ['Qual presidente da Valve virou meme nas promoções da Steam?', 'Gabe Newell', 'Gabe Logan', 'Gabriel Knight', 'Gabe Kaplan'],
   ['Qual jogo de VR da Valve de 2020 continuou a história de Half-Life?', 'Half-Life: Alyx', 'Half-Life 3', 'Portal 3', 'Black Mesa']
 ]);
 
@@ -65,7 +65,7 @@ QMAIS('fps', [
   ['Qual estúdio criou Halo e depois Destiny?', 'Bungie', 'Infinity Ward', 'DICE', 'Rare'],
   ['Em qual guerra se passavam os primeiros Call of Duty?', 'Segunda Guerra Mundial', 'Guerra do Vietnã', 'Guerra Fria', 'Primeira Guerra Mundial'],
   ['Qual personagem de Modern Warfare usa máscara de caveira?', 'Ghost', 'Price', 'Soap', 'Gaz'],
-  ['Qual mapa pequeno em um navio é clássico de Call of Duty?', 'Shipment', 'Nuketown', 'Rust', 'Terminal'],
+  ['Qual mapa minúsculo, cheio de contêineres, é clássico de Call of Duty?', 'Shipment', 'Nuketown', 'Rust', 'Terminal'],
   ['Qual mapa de Black Ops é uma cidadezinha de teste nuclear?', 'Nuketown', 'Rust', 'Shipment', 'Crash'],
   ['Em qual guerra se passa Battlefield 1?', 'Primeira Guerra Mundial', 'Segunda Guerra Mundial', 'Guerra do Golfo', 'Guerra Civil'],
   ['Qual cidade submersa aparece em BioShock?', 'Rapture', 'Atlantis', 'Columbia', 'Zion'],
@@ -100,7 +100,7 @@ QMAIS('fps', [
   ['Qual clássico de tiro da id Software nasceu em 1996?', 'Quake', 'Unreal', 'Duke Nukem', 'Blood'],
   ['Qual jogo cooperativo de 2024 é sobre espalhar a "democracia" contra insetos?', 'Helldivers 2', 'Destiny 2', 'Warframe', 'Deep Rock Galactic'],
   ['Qual jogo de tiro e saque tem o robô Claptrap?', 'Borderlands', 'Destiny', 'The Division', 'Warframe'],
-  ['Qual vilão é o "Jack Bonitão" de Borderlands 2?', 'Handsome Jack', 'Troy', 'Typhon', 'Vaas'],
+  ['Quem é o vilão mascarado de Borderlands 2, chefe da Hyperion?', 'Handsome Jack', 'Troy', 'Typhon', 'Vaas'],
   ['Qual jogo da Bohemia simula a guerra com muito realismo?', 'Arma', 'Splatoon', 'Fortnite', 'Overwatch'],
   ['Qual jogo de tiro russo se passa no metrô depois da guerra nuclear?', 'Metro 2033', 'Stalker', 'Atomic Heart', 'Escape from Tarkov'],
   ['Qual jogo russo é sobre sair vivo com o equipamento?', 'Escape from Tarkov', 'Metro Exodus', 'War Thunder', 'Atomic Heart']
